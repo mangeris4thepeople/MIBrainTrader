@@ -1,18 +1,27 @@
 name: MIBrain Network
 
+# GitHub's cron skips runs on busy days, so the network does not depend on it.
+# One run starts before the open and stays alive all session, checking every 15 minutes.
+# If it reaches GitHub's 6 hour job limit while the market is still open, it starts its
+# own successor. The extra start times below are backups that only matter if a run was missed;
+# a backup that finds the session already running waits in line and exits when the market closes.
 on:
   schedule:
-    # every 30 minutes while US markets can be open (UTC), weekdays
-    - cron: "7,37 13-21 * * 1-5"
-    # evening sweep: filings keep landing after the close
-    - cron: "17 23 * * 1-5"
+    - cron: "41 12 * * 1-5"   # before the open (covers both daylight and standard time)
+    - cron: "13 15 * * 1-5"   # backup
+    - cron: "47 17 * * 1-5"   # backup
+    - cron: "17 23 * * 1-5"   # evening sweep: filings land after the close, scorecard refresh
   workflow_dispatch:
     inputs:
       mode:
         description: "live = paper orders, dry = show what it would do, watch = watchers only"
-        default: dry
+        default: live
         type: choice
-        options: [dry, live, watch]
+        options: [live, dry, watch]
+      loop:
+        description: "keep running every 15 minutes until the market closes"
+        default: true
+        type: boolean
 
 concurrency:
   group: network
@@ -20,11 +29,18 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 355
+    env:
+      ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+      ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+      GH_TOKEN: ${{ github.token }}
+      MODE: ${{ github.event_name == 'schedule' && 'live' || inputs.mode }}
+      LOOP: ${{ github.event_name == 'schedule' && github.event.schedule != '17 23 * * 1-5' && 'true' || (github.event_name == 'workflow_dispatch' && inputs.loop && 'true') || 'false' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,20 +49,30 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Run the network
-        env:
-          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
-          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
-          MODE: ${{ github.event_name == 'schedule' && 'live' || inputs.mode }}
-        run: |
-          set -o pipefail
-          mkdir -p data
-          python -m bots.run_network --mode "$MODE" 2>&1 | tee data/last_run.log
-      - name: Save the ledger
-        if: always()
         run: |
           git config user.name "mibrain-bot"
           git config user.email "mibrain-bot@users.noreply.github.com"
-          git add data REPORT.md || true
-          git diff --cached --quiet && exit 0
-          git commit -m "ledger: $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          mkdir -p data
+          start=$(date +%s)
+          save() {
+            git add data REPORT.md || true
+            git diff --cached --quiet && return 0
+            git commit -q -m "ledger: $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && return 0; sleep 5; done
+          }
+          while true; do
+            state=$(python -m bots.clock || echo soon)
+            echo "market: $state"
+            if [ "$state" = "open" ] || [ "$LOOP" != "true" ]; then
+              python -m bots.run_network --mode "$MODE" 2>&1 | tee data/last_run.log || echo "run failed, continuing"
+              save
+            fi
+            [ "$LOOP" != "true" ] && break
+            [ "$state" = "closed" ] && { echo "market closed, session done"; break; }
+            if [ $(( $(date +%s) - start )) -gt 20400 ]; then
+              echo "near the 6 hour limit, starting the next session run"
+              gh workflow run network.yml -f mode="$MODE" -f loop=true
+              break
+            fi
+            sleep 900
+          done

@@ -28,7 +28,7 @@ def member_record(history):
     """Member Profiler: past closed results per person, from the trade ledger."""
     rec = defaultdict(lambda: {"wins": 0, "losses": 0})
     for t in history:
-        if t.get("event") == "closed" and t.get("person"):
+        if t.get("event") == "closed" and t.get("person") and t.get("pnl") is not None:
             key = "wins" if (t.get("pnl") or 0) > 0 else "losses"
             rec[t["person"]][key] += 1
     return rec

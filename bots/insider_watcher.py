@@ -62,7 +62,9 @@ def parse_form4(xml_bytes, accession, url):
         root = ET.fromstring(xml_bytes)
     except ET.ParseError:
         return []
-    ticker = _txt(root, "issuer/issuerTradingSymbol").upper().split()[0] if _txt(root, "issuer/issuerTradingSymbol") else ""
+    raw = _txt(root, "issuer/issuerTradingSymbol").upper()
+    # filers sometimes write "NYSE:FLG", "FLG, FLGW" or "BRK.B"
+    ticker = re.split(r"[\s,;/]+", raw.split(":")[-1].strip())[0].replace(".", "-") if raw else ""
     issuer = _txt(root, "issuer/issuerName")
     owner = _txt(root, "reportingOwner/reportingOwnerId/rptOwnerName")
     rel = root.find("reportingOwner/reportingOwnerRelationship")

@@ -37,13 +37,20 @@ def exits(api, live, sell_signals):
     sellers = {}
     for s in sell_signals:
         sellers.setdefault(s["ticker"], set()).add(s.get("person"))
+    pending = {o["symbol"] for o in api.open_orders()}
     events = []
     for sym, m in list(meta.items()):
         if sym not in held:
-            # Reconciler: bracket stop or target already closed it
+            if sym in pending:
+                continue  # buy not filled yet: still working, not closed
+            # Reconciler: the bracket stop or target closed it. Price the exit from the fill.
+            exit_px = api.last_sell_fill(sym)
+            pnl = round((exit_px - m["entry"]) * m["qty"], 2) if exit_px and m.get("entry") and m.get("qty") else None
             events.append({"event": "closed", "ticker": sym, "person": m.get("person"),
-                           "reason": "stop or target hit", "date": today_str(), "entry": m.get("entry")})
-            meta.pop(sym)
+                           "reason": "stop or target hit" if exit_px else "no position found (order never filled)",
+                           "pnl": pnl, "exit": exit_px, "date": today_str(), "entry": m.get("entry")})
+            if live:
+                meta.pop(sym)
             continue
         p = held[sym]
         age = (now_utc().date() - (parse_iso(m.get("date")) or now_utc().date())).days

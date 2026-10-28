@@ -38,6 +38,19 @@ class Alpaca:
     def open_orders(self):
         return self._get(TRADE, "/v2/orders", status="open", limit=500)
 
+    def last_sell_fill(self, sym):
+        try:
+            orders = self._get(TRADE, "/v2/orders", status="closed", symbols=sym, limit=20, nested="true")
+        except requests.HTTPError:
+            return None
+        flat = []
+        for o in orders:
+            flat.append(o)
+            flat.extend(o.get("legs") or [])
+        sells = [o for o in flat if o.get("side") == "sell" and o.get("filled_avg_price")]
+        sells.sort(key=lambda o: o.get("filled_at") or "", reverse=True)
+        return float(sells[0]["filled_avg_price"]) if sells else None
+
     def asset(self, sym):
         try:
             return self._get(TRADE, f"/v2/assets/{sym}")
