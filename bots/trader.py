@@ -1,0 +1,119 @@
+"""Bots 27 to 31: Position Sizer, Risk Governor, Executor, Exit Manager, Reconciler (Alpaca paper)."""
+import math
+from datetime import timedelta
+
+from .common import RISK, DATA, load_json, save_json, append_jsonl, log, now_utc, parse_iso, today_str
+
+BOT = "trader"
+
+
+def size_pct(score):
+    for floor, pct in RISK["size_pct_by_score"]:
+        if score >= floor:
+            return pct
+    return 0
+
+
+def governor_blocks(acct, positions, buys_today):
+    """Risk Governor. Returns a reason string when no new buys are allowed, else None."""
+    if (DATA / "KILL").exists():
+        return "kill switch file data/KILL is present"
+    equity, last = float(acct["equity"]), float(acct["last_equity"])
+    if last and equity < last * (1 - RISK["daily_loss_halt_pct"]):
+        return f"daily loss limit hit ({equity / last - 1:.1%})"
+    if len(positions) >= RISK["max_open_positions"]:
+        return "max open positions reached"
+    if buys_today >= RISK["max_new_buys_per_day"]:
+        return "max new buys for today reached"
+    if acct.get("trading_blocked") or acct.get("account_blocked"):
+        return "account is blocked"
+    return None
+
+
+def exits(api, live, sell_signals):
+    """Exit Manager: time stop, and follow the insider or member out when they file a sale."""
+    meta = load_json("positions_meta.json", {})
+    held = {p["symbol"]: p for p in api.positions()}
+    sellers = {}
+    for s in sell_signals:
+        sellers.setdefault(s["ticker"], set()).add(s.get("person"))
+    events = []
+    for sym, m in list(meta.items()):
+        if sym not in held:
+            # Reconciler: bracket stop or target already closed it
+            events.append({"event": "closed", "ticker": sym, "person": m.get("person"),
+                           "reason": "stop or target hit", "date": today_str(), "entry": m.get("entry")})
+            meta.pop(sym)
+            continue
+        p = held[sym]
+        age = (now_utc().date() - (parse_iso(m.get("date")) or now_utc().date())).days
+        reason = None
+        if age >= RISK["max_hold_days"]:
+            reason = f"time stop ({age} days)"
+        elif m.get("person") in sellers.get(sym, set()):
+            reason = f"{m.get('person')} filed a sale"
+        if reason:
+            pnl = float(p.get("unrealized_pl") or 0)
+            log(BOT, f"EXIT {sym}: {reason}, P&L ${pnl:,.2f}" + ("" if live else " (dry run)"))
+            if live:
+                api.close_position(sym)
+                meta.pop(sym)
+            events.append({"event": "closed", "ticker": sym, "person": m.get("person"), "reason": reason,
+                           "pnl": pnl, "date": today_str(), "entry": m.get("entry"), "dry_run": not live})
+    if live:
+        save_json("positions_meta.json", meta)
+    return events
+
+
+def enter(api, live, ranked):
+    """Executor: place bracket buys for the top-scored signals the Risk Governor allows."""
+    acct = api.account()
+    positions = api.positions()
+    held = {p["symbol"] for p in positions} | {o["symbol"] for o in api.open_orders()}
+    meta = load_json("positions_meta.json", {})
+    trades_today = [t for t in load_json("buys_by_day.json", {}).get(today_str(), [])]
+    events = []
+    equity = float(acct["equity"])
+    for sig, sc, reasons, price in ranked:
+        block = governor_blocks(acct, positions, len(trades_today))
+        if block:
+            log(BOT, f"no more buys: {block}")
+            break
+        sym = sig["ticker"]
+        if sym in held:
+            continue
+        asset = api.asset(sym)
+        if not asset or not asset.get("tradable"):
+            continue
+        dollars = equity * size_pct(sc)
+        qty = math.floor(dollars / price)
+        if qty < 1:
+            continue
+        stop = price * (1 - RISK["stop_loss_pct"])
+        take = price * (1 + RISK["take_profit_pct"])
+        msg = f"BUY {qty} {sym} @~${price:.2f} (${qty * price:,.0f}) score {sc}: {sig['source']} {sig.get('person')}"
+        if live:
+            status, body = api.bracket_buy(sym, qty, stop, take, f"mib-{sig['id']}")
+            if status >= 300:
+                log(BOT, f"order rejected for {sym}: {body.get('message', status)}")
+                continue
+        log(BOT, msg + ("" if live else " (dry run)"))
+        held.add(sym)
+        trades_today.append(sym)
+        positions.append({"symbol": sym})
+        meta[sym] = {"date": today_str(), "person": sig.get("person"), "source": sig["source"],
+                     "score": sc, "signal": sig["id"], "entry": round(price, 2), "qty": qty}
+        events.append({"event": "opened", "ticker": sym, "qty": qty, "price": round(price, 2), "score": sc,
+                       "reasons": reasons, "person": sig.get("person"), "source": sig["source"],
+                       "signal": sig["id"], "date": today_str(), "dry_run": not live})
+    if live:
+        save_json("positions_meta.json", meta)
+        days = load_json("buys_by_day.json", {})
+        days[today_str()] = trades_today
+        keep = sorted(days)[-10:]
+        save_json("buys_by_day.json", {k: days[k] for k in keep})
+    return events
+
+
+def record(events):
+    append_jsonl("trades.jsonl", [e for e in events if not e.get("dry_run")])

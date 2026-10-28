@@ -1,0 +1,131 @@
+"""Shared plumbing for the MIBrain trading network: config, HTTP, storage, logging."""
+import json
+import os
+import time
+from datetime import datetime, timezone, date
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+DATA.mkdir(exist_ok=True)
+
+# SEC requires a contact in the User-Agent for automated access.
+SEC_UA = os.environ.get("SEC_USER_AGENT", "MIBrainTrader research bot douglas.mangeris@gmail.com")
+WEB_UA = "Mozilla/5.0 (X11; Linux x86_64) MIBrainTrader/1.0"
+
+# ---------- risk settings (Risk Governor reads these; nothing overrides them) ----------
+RISK = {
+    "min_score_to_buy": 65,
+    "size_pct_by_score": [(85, 0.03), (75, 0.02), (65, 0.015)],  # % of equity per position
+    "max_open_positions": 25,
+    "max_new_buys_per_day": 6,
+    "daily_loss_halt_pct": 0.03,   # stop new buys if equity drops 3% on the day
+    "stop_loss_pct": 0.08,
+    "take_profit_pct": 0.20,
+    "max_hold_days": 45,
+    "min_price": 3.00,
+    "congress_max_signal_age_days": 21,   # filings older than this are logged, not traded
+    "insider_max_signal_age_days": 10,
+}
+
+
+def now_utc():
+    return datetime.now(timezone.utc)
+
+
+def today_str():
+    return now_utc().date().isoformat()
+
+
+def log(bot, msg):
+    print(f"[{now_utc():%H:%M:%S}] [{bot}] {msg}", flush=True)
+
+
+def http_get(url, ua=WEB_UA, retries=3, **kw):
+    headers = kw.pop("headers", {})
+    headers.setdefault("User-Agent", ua)
+    for attempt in range(retries):
+        try:
+            r = requests.get(url, headers=headers, timeout=30, **kw)
+            if r.status_code == 429 or r.status_code >= 500:
+                time.sleep(2 * (attempt + 1))
+                continue
+            return r
+        except requests.RequestException:
+            time.sleep(2 * (attempt + 1))
+    return None
+
+
+# ---------- simple JSON / JSONL storage committed back to the repo ----------
+def load_json(name, default):
+    p = DATA / name
+    if p.exists():
+        try:
+            return json.loads(p.read_text())
+        except json.JSONDecodeError:
+            return default
+    return default
+
+
+def save_json(name, obj):
+    (DATA / name).write_text(json.dumps(obj, indent=1, sort_keys=True, default=str))
+
+
+def append_jsonl(name, rows):
+    if not rows:
+        return
+    with open(DATA / name, "a") as f:
+        for r in rows:
+            f.write(json.dumps(r, default=str) + "\n")
+
+
+def read_jsonl(name):
+    p = DATA / name
+    if not p.exists():
+        return []
+    out = []
+    for line in p.read_text().splitlines():
+        line = line.strip()
+        if line:
+            try:
+                out.append(json.loads(line))
+            except json.JSONDecodeError:
+                pass
+    return out
+
+
+def parse_mdy(s):
+    try:
+        return datetime.strptime(s.strip(), "%m/%d/%Y").date()
+    except (ValueError, AttributeError):
+        return None
+
+
+def parse_iso(s):
+    try:
+        return date.fromisoformat(str(s)[:10])
+    except (ValueError, TypeError):
+        return None
+
+
+AMOUNT_LOW = {
+    "$1,001": 1001, "$15,001": 15001, "$50,001": 50001, "$100,001": 100001,
+    "$250,001": 250001, "$500,001": 500001, "$1,000,001": 1000001,
+    "$5,000,001": 5000001, "$25,000,001": 25000001, "$50,000,001": 50000001,
+}
+
+
+def amount_low(text):
+    """Lower bound of a congressional amount range like '$15,001 - $50,000'."""
+    if not text:
+        return 0
+    t = text.replace(" ", "")
+    if t.lower().startswith("over"):
+        return 50000001
+    first = t.split("-")[0]
+    if first in AMOUNT_LOW:
+        return AMOUNT_LOW[first]
+    digits = "".join(c for c in first if c.isdigit())
+    return int(digits) if digits else 0

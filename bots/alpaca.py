@@ -1,0 +1,92 @@
+"""Thin Alpaca client. Paper trading endpoint only; keys come from repo secrets."""
+import os
+from datetime import timedelta
+
+import requests
+
+from .common import now_utc
+
+TRADE = os.environ.get("ALPACA_BASE_URL", "https://paper-api.alpaca.markets")
+DATA = "https://data.alpaca.markets"
+
+if "paper" not in TRADE:
+    raise SystemExit("Refusing to run: ALPACA_BASE_URL is not a paper trading endpoint.")
+
+
+class Alpaca:
+    def __init__(self):
+        key, secret = os.environ.get("ALPACA_KEY"), os.environ.get("ALPACA_SECRET")
+        if not key or not secret:
+            raise SystemExit("ALPACA_KEY / ALPACA_SECRET are not set in the repo secrets.")
+        self.h = {"APCA-API-KEY-ID": key, "APCA-API-SECRET-KEY": secret}
+
+    def _get(self, base, path, **params):
+        r = requests.get(base + path, headers=self.h, params=params, timeout=30)
+        r.raise_for_status()
+        return r.json()
+
+    # account / market
+    def account(self):
+        return self._get(TRADE, "/v2/account")
+
+    def clock(self):
+        return self._get(TRADE, "/v2/clock")
+
+    def positions(self):
+        return self._get(TRADE, "/v2/positions")
+
+    def open_orders(self):
+        return self._get(TRADE, "/v2/orders", status="open", limit=500)
+
+    def asset(self, sym):
+        try:
+            return self._get(TRADE, f"/v2/assets/{sym}")
+        except requests.HTTPError:
+            return None
+
+    # data
+    def last_price(self, sym):
+        try:
+            return float(self._get(DATA, f"/v2/stocks/{sym}/trades/latest", feed="iex")["trade"]["p"])
+        except (requests.HTTPError, KeyError, TypeError, ValueError):
+            return None
+
+    def close_on(self, sym, day):
+        """Closing price on (or the first trading day after) a date."""
+        start = day.isoformat()
+        end = (day + timedelta(days=7)).isoformat()
+        try:
+            bars = self._get(DATA, f"/v2/stocks/{sym}/bars", timeframe="1Day", start=start, end=end,
+                             feed="iex", limit=5).get("bars") or []
+        except requests.HTTPError:
+            return None
+        return float(bars[0]["c"]) if bars else None
+
+    # orders
+    def bracket_buy(self, sym, qty, stop_price, take_price, client_id):
+        body = {
+            "symbol": sym, "qty": str(qty), "side": "buy", "type": "market", "time_in_force": "gtc",
+            "order_class": "bracket", "client_order_id": client_id[:48],
+            "take_profit": {"limit_price": f"{take_price:.2f}"},
+            "stop_loss": {"stop_price": f"{stop_price:.2f}"},
+        }
+        r = requests.post(TRADE + "/v2/orders", headers=self.h, json=body, timeout=30)
+        return r.status_code, r.json() if r.content else {}
+
+    def close_position(self, sym):
+        for o in self.open_orders():
+            if o.get("symbol") == sym:
+                requests.delete(f"{TRADE}/v2/orders/{o['id']}", headers=self.h, timeout=30)
+        r = requests.delete(f"{TRADE}/v2/positions/{sym}", headers=self.h, timeout=30)
+        return r.status_code
+
+
+def market_is_open(api):
+    try:
+        return bool(api.clock().get("is_open"))
+    except requests.RequestException:
+        return False
+
+
+def utc_now():
+    return now_utc()
