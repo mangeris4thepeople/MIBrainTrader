@@ -1,19 +1,15 @@
-[18:47:56] [network] run start, mode=live
-[18:47:56] [house] 5 new electronic PTRs in the last 30 days
-[18:47:57] [house] 7 stock trades parsed
-[18:47:57] [senate] home 200, csrf found
-[18:47:57] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[18:47:58] [senate] report list failed: 403
-[18:47:58] [senate] 0 new electronic PTRs
-[18:47:58] [senate] 0 stock trades parsed
-[18:47:59] [insider] 200 recent Form 4 filings, 200 new
-[18:48:57] [insider] 14 open-market trades found (2 buys)
-[18:48:57] [network] 21 new signals saved
-[18:49:01] [network] 16 candidates scored, 3 cleared the bar of 65
-[18:49:01] [network]    73 LRN    insider  Haggart Dylan G.             director +8; $12,178,122 buy +20; fresh (<=3 days) +5
-[18:49:01] [network]    73 SRRK   insider  AKKARAJU SRINIVAS            director +8; $11,999,922 buy +20; fresh (<=3 days) +5
-[18:49:01] [network]    68 MSM    insider  JACOBSON MITCHELL            director +8; $28,984,170 buy +20
-[18:49:03] [trader] BUY 18 LRN @~$79.02 ($1,422) score 73: insider Haggart Dylan G.
-[18:49:03] [trader] BUY 34 SRRK @~$42.91 ($1,459) score 73: insider AKKARAJU SRINIVAS
-[18:49:04] [trader] BUY 12 MSM @~$122.42 ($1,469) score 68: insider JACOBSON MITCHELL
-[18:49:04] [network] run complete
+[21:20:46] [network] run start, mode=dry
+[21:20:46] [house] 0 new electronic PTRs in the last 30 days
+[21:20:46] [house] 0 stock trades parsed
+[21:20:47] [senate] home 200, csrf found
+[21:20:47] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[21:20:47] [senate] report list failed: 403
+[21:20:47] [senate] 0 new electronic PTRs
+[21:20:47] [senate] 0 stock trades parsed
+[21:20:48] [insider] 188 recent Form 4 filings, 188 new
+[21:21:59] [insider] 14 open-market trades found (4 buys)
+[21:21:59] [network] 14 new signals saved
+[21:21:59] [network] 4 candidates scored, 1 cleared the bar of 65
+[21:21:59] [network]    70 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,390,299 buy +20; fresh (<=3 days) +5
+[21:21:59] [network] market closed: scored only, no orders
+[21:22:00] [network] run complete
