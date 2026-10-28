@@ -1,6 +1,6 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-10-28 08:00 UTC. Paper account, no real money._
+_Updated 2026-10-28 08:04 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
@@ -13,5 +13,5 @@ _Updated 2026-10-28 08:00 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 8
-- Insider buys: 32
-- Sells tracked: 68
+- Insider buys: 10
+- Sells tracked: 22
