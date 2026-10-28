@@ -5,7 +5,7 @@ name: MIBrain Network
 # 2,000 free Actions minutes a private repo gets. Spread out so a skipped cron is not fatal.
 on:
   schedule:
-    - cron: "41 14 * * 1-5"   # 8:41 MT in winter, 8:41 MDT in summer: first trades of the day
+    - cron: "41 14 * * 1-5"   # 7:41 am Mountain in winter, 8:41 am in summer: first trades of the day
     - cron: "13 16 * * 1-5"
     - cron: "17 18 * * 1-5"
     - cron: "43 19 * * 1-5"   # last pass before the close
