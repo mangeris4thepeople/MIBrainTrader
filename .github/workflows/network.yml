@@ -39,6 +39,7 @@ jobs:
           MODE: ${{ github.event_name == 'schedule' && 'live' || inputs.mode }}
         run: |
           set -o pipefail
+          mkdir -p data
           python -m bots.run_network --mode "$MODE" 2>&1 | tee data/last_run.log
       - name: Save the ledger
         if: always()
