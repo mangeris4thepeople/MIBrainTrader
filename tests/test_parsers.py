@@ -35,7 +35,7 @@ def test_form4_keeps_open_market_buy_only():
     sigs = insider_watcher.parse_form4(FORM4, "0000000001-26-000001", "u")
     assert len(sigs) == 1
     s = sigs[0]
-    assert (s["ticker"], s["side"], s["value"]) == ("ACME", "buy", 255000.0)
+    assert (s["ticker"], s["side"], s["value"], s["price"]) == ("ACME", "buy", 255000.0, 25.5)
     assert "Chief Executive" in s["role"]
 
 

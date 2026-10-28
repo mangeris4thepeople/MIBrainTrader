@@ -18,8 +18,10 @@ def _session():
     s.headers["User-Agent"] = WEB_UA
     r = s.get(f"{BASE}/search/home/", timeout=30)
     token = _csrf(r.text) or s.cookies.get("csrftoken", "")
-    s.post(f"{BASE}/search/home/", data={"prohibition_agreement": "1", "csrfmiddlewaretoken": token},
-           headers={"Referer": f"{BASE}/search/home/"}, timeout=30)
+    log(BOT, f"home {r.status_code}, csrf {'found' if token else 'missing'}")
+    a = s.post(f"{BASE}/search/home/", data={"prohibition_agreement": "1", "csrfmiddlewaretoken": token},
+               headers={"Referer": f"{BASE}/search/home/"}, timeout=30)
+    log(BOT, f"agreement {a.status_code} -> {a.url}")
     return s
 
 

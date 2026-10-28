@@ -59,7 +59,13 @@ def score(sig, clusters, records, price_now=None, price_at_trade=None):
         elif sig.get("is_director"):
             s += 8; reasons.append("director +8")
         elif sig.get("is_ten_pct"):
-            s += 5; reasons.append("10% owner +5")
+            # funds stacking a stake (activists, VCs, CEF arbitrage) say less than an operator buying
+            entity = any(k in (sig.get("person") or "").lower()
+                         for k in ("capital", "management", "partners", "fund", "llc", " lp", "l.p.", "holdings"))
+            if entity:
+                s -= 10; reasons.append("fund 10% owner -10")
+            else:
+                s += 5; reasons.append("10% owner +5")
         v = sig.get("value", 0)
         for floor, pts in ((1_000_000, 20), (250_000, 15), (100_000, 10), (50_000, 5)):
             if v >= floor:

@@ -72,7 +72,7 @@ def parse_form4(xml_bytes, accession, url):
     title = _txt(rel, "officerTitle")
     if not ticker or ticker in ("NONE", "N/A"):
         return []
-    signals = []
+    agg = {}  # one signal per filing and side: several fills of one buy are one decision
     for tx in root.findall("nonDerivativeTable/nonDerivativeTransaction"):
         code = _txt(tx, "transactionCoding/transactionCode")
         if code not in ("P", "S"):
@@ -82,22 +82,29 @@ def parse_form4(xml_bytes, accession, url):
             price = float(_txt(tx, "transactionAmounts/transactionPricePerShare/value") or 0)
         except ValueError:
             continue
-        value = shares * price
-        signals.append({
-            "id": f"F4-{accession}-{len(signals)}",
-            "source": "insider",
-            "side": "buy" if code == "P" else "sell",
-            "ticker": ticker,
-            "issuer": issuer,
-            "person": owner,
-            "role": title or ("Director" if is_dir else ("10% Owner" if is_ten else "Officer" if is_off else "")),
-            "is_director": is_dir, "is_officer": is_off, "is_ten_pct": is_ten,
-            "trade_date": _txt(tx, "transactionDate/value")[:10],
-            "filed_date": now_utc().date().isoformat(),
-            "shares": shares, "price": price, "value": round(value, 2),
-            "url": url,
-        })
-    return signals
+        side = "buy" if code == "P" else "sell"
+        tdate = _txt(tx, "transactionDate/value")[:10]
+        if side not in agg:
+            agg[side] = {
+                "id": f"F4-{accession}-{side}",
+                "source": "insider",
+                "side": side,
+                "ticker": ticker,
+                "issuer": issuer,
+                "person": owner,
+                "role": title or ("Director" if is_dir else ("10% Owner" if is_ten else "Officer" if is_off else "")),
+                "is_director": is_dir, "is_officer": is_off, "is_ten_pct": is_ten,
+                "trade_date": tdate,
+                "filed_date": now_utc().date().isoformat(),
+                "shares": 0.0, "value": 0.0, "url": url,
+            }
+        a = agg[side]
+        a["shares"] += shares
+        a["value"] = round(a["value"] + shares * price, 2)
+        a["trade_date"] = max(a["trade_date"], tdate)
+    for a in agg.values():
+        a["price"] = round(a["value"] / a["shares"], 4) if a["shares"] else 0
+    return list(agg.values())
 
 
 def run():

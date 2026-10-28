@@ -37,7 +37,9 @@ jobs:
           ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
           ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
           MODE: ${{ github.event_name == 'schedule' && 'live' || inputs.mode }}
-        run: python -m bots.run_network --mode "$MODE"
+        run: |
+          set -o pipefail
+          python -m bots.run_network --mode "$MODE" 2>&1 | tee data/last_run.log
       - name: Save the ledger
         if: always()
         run: |
