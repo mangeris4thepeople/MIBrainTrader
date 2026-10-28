@@ -1,0 +1,17 @@
+[08:05:44] [network] run start, mode=dry
+[08:05:44] [house] 0 new electronic PTRs in the last 30 days
+[08:05:44] [house] 0 stock trades parsed
+[08:05:45] [senate] home 200, csrf found
+[08:05:45] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[08:05:45] [senate] report list failed: 403
+[08:05:45] [senate] 0 new electronic PTRs
+[08:05:45] [senate] 0 stock trades parsed
+[08:05:46] [insider] 146 recent Form 4 filings, 0 new
+[08:05:46] [insider] 0 open-market trades found (0 buys)
+[08:05:46] [network] 0 new signals saved
+[08:05:50] [network] 14 candidates scored, 3 cleared the bar of 65
+[08:05:50] [network]    73 LRN    insider  Haggart Dylan G.             director +8; $12,178,122 buy +20; fresh (<=3 days) +5
+[08:05:50] [network]    73 SRRK   insider  AKKARAJU SRINIVAS            director +8; $11,999,922 buy +20; fresh (<=3 days) +5
+[08:05:50] [network]    68 MSM    insider  JACOBSON MITCHELL            director +8; $28,984,170 buy +20
+[08:05:50] [network] market closed: scored only, no orders
+[08:05:51] [network] run complete
