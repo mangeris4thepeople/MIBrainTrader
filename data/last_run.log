@@ -1,15 +1,18 @@
-[21:20:46] [network] run start, mode=dry
-[21:20:46] [house] 0 new electronic PTRs in the last 30 days
-[21:20:46] [house] 0 stock trades parsed
-[21:20:47] [senate] home 200, csrf found
-[21:20:47] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[21:20:47] [senate] report list failed: 403
-[21:20:47] [senate] 0 new electronic PTRs
-[21:20:47] [senate] 0 stock trades parsed
-[21:20:48] [insider] 188 recent Form 4 filings, 188 new
-[21:21:59] [insider] 14 open-market trades found (4 buys)
-[21:21:59] [network] 14 new signals saved
-[21:21:59] [network] 4 candidates scored, 1 cleared the bar of 65
-[21:21:59] [network]    70 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,390,299 buy +20; fresh (<=3 days) +5
-[21:21:59] [network] market closed: scored only, no orders
-[21:22:00] [network] run complete
+[02:26:25] [network] run start, mode=live
+[02:26:25] [house] 0 new electronic PTRs in the last 30 days
+[02:26:25] [house] 0 stock trades parsed
+[02:26:25] [senate] home 200, csrf found
+[02:26:25] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[02:26:25] [senate] report list failed: 403
+[02:26:25] [senate] 0 new electronic PTRs
+[02:26:25] [senate] 0 stock trades parsed
+[02:26:26] [insider] 154 recent Form 4 filings, 97 new
+[02:27:00] [insider] 34 open-market trades found (10 buys)
+[02:27:01] [network] 34 new signals saved
+[02:27:01] [network] 14 candidates scored, 4 cleared the bar of 65
+[02:27:01] [network]    90 TTMI   insider  Roks Edwin                   senior exec (President and CEO) +20; $440,350 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[02:27:01] [network]    78 TTMI   insider  Ali Wajid                    director +8; $902,460 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[02:27:01] [network]    73 BPRE   insider  KAMFAR RAMIN                 director +8; $2,229,725 buy +20; fresh (<=3 days) +5
+[02:27:01] [network]    70 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,390,299 buy +20; fresh (<=3 days) +5
+[02:27:01] [network] market closed: scored only, no orders
+[02:27:01] [network] run complete
