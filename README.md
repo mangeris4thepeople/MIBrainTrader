@@ -1,10 +1,10 @@
 # MIBrainTrader
 
-Phase 1 of the MIBrain trading network: follows Congress and corporate insider stock buys and trades them small on an **Alpaca paper account** (no real money). The full 35-bot roster lives in `MIBrain Trading Network Roster.pdf` in Doug's Google Drive Claude folder.
+Phase 1 of the MIBrain trading network: follows Congress and corporate insider stock buys and trades them small on an **Alpaca paper account** (no real money). Part of a planned 35-bot network.
 
 ## What runs
 
-GitHub Actions runs `bots/run_network.py` every 30 minutes on weekdays while markets can be open, plus one evening sweep.
+GitHub Actions starts one session run each weekday morning. It stays alive through market hours, runs `bots/run_network.py` every 15 minutes, and starts its own successor before GitHub's 6 hour job limit. Several backup start times cover a dropped schedule, and an evening run picks up filings that land after the close.
 
 | Roster # | Bot | File |
 |---|---|---|

@@ -1,14 +1,21 @@
 name: MIBrain Network
 
-# Short runs at fixed times, all inside market hours in both daylight and standard time
-# (14:30 to 20:00 UTC). Each run takes about 2 minutes, so a month costs about 170 of the
-# 2,000 free Actions minutes a private repo gets. Spread out so a skipped cron is not fatal.
+# GitHub's scheduler drops runs when it is busy, so trading does not depend on it.
+# One session run starts before the open, stays alive through market hours checking
+# every 15 minutes, and starts its own successor before the 6 hour job limit.
+# The extra start times are backups: only one needs to fire for the day to be covered.
+# A backup that arrives while the session is running waits, then exits at the close.
 on:
   schedule:
-    - cron: "41 14 * * 1-5"   # 7:41 am Mountain in winter, 8:41 am in summer: first trades of the day
-    - cron: "13 16 * * 1-5"
-    - cron: "17 18 * * 1-5"
-    - cron: "43 19 * * 1-5"   # last pass before the close
+    - cron: "41 12 * * 1-5"
+    - cron: "11 13 * * 1-5"
+    - cron: "37 13 * * 1-5"
+    - cron: "9 14 * * 1-5"
+    - cron: "43 14 * * 1-5"
+    - cron: "23 15 * * 1-5"
+    - cron: "19 16 * * 1-5"
+    - cron: "29 17 * * 1-5"
+    - cron: "31 18 * * 1-5"
     - cron: "17 23 * * 1-5"   # evening: filings land after the close, scorecard refresh
   workflow_dispatch:
     inputs:
@@ -17,6 +24,10 @@ on:
         default: live
         type: choice
         options: [live, dry, watch]
+      loop:
+        description: "keep running every 15 minutes until the market closes"
+        default: true
+        type: boolean
 
 concurrency:
   group: network
@@ -24,15 +35,18 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 355
     env:
       ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
       ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+      GH_TOKEN: ${{ github.token }}
       MODE: ${{ github.event_name == 'schedule' && 'live' || inputs.mode }}
+      LOOP: ${{ (github.event_name == 'schedule' && github.event.schedule != '17 23 * * 1-5') && 'true' || ((github.event_name == 'workflow_dispatch' && inputs.loop) && 'true' || 'false') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,14 +56,37 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Run the network
         run: |
-          mkdir -p data
-          python -m bots.run_network --mode "$MODE" 2>&1 | tee data/last_run.log
-      - name: Save the ledger
-        if: always()
-        run: |
           git config user.name "mibrain-bot"
           git config user.email "mibrain-bot@users.noreply.github.com"
-          git add data REPORT.md || true
-          git diff --cached --quiet && exit 0
-          git commit -q -m "ledger: $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          mkdir -p data
+          start=$(date +%s)
+          errors=0
+          save() {
+            git add data REPORT.md || true
+            git diff --cached --quiet && return 0
+            git commit -q -m "ledger: $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && return 0; sleep 5; done
+            return 0
+          }
+          while true; do
+            state=$(python -m bots.clock || echo error)
+            echo "market: $state"
+            if [ "$state" = "error" ]; then
+              errors=$((errors + 1))
+              [ $errors -ge 4 ] && { echo "Alpaca unreachable 4 times in a row, stopping"; exit 1; }
+            else
+              errors=0
+            fi
+            if [ "$state" = "open" ] || [ "$LOOP" != "true" ]; then
+              python -m bots.run_network --mode "$MODE" 2>&1 | tee data/last_run.log || echo "run failed, continuing"
+              save
+            fi
+            [ "$LOOP" != "true" ] && break
+            [ "$state" = "closed" ] && { echo "market closed, session done"; break; }
+            if [ $(( $(date +%s) - start )) -gt 20400 ]; then
+              echo "near the 6 hour limit, starting the next session run"
+              gh workflow run network.yml -f mode="$MODE" -f loop=true
+              break
+            fi
+            sleep 900
+          done

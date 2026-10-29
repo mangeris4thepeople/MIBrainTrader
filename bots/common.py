@@ -12,7 +12,7 @@ DATA = ROOT / "data"
 DATA.mkdir(exist_ok=True)
 
 # SEC requires a contact in the User-Agent for automated access.
-SEC_UA = os.environ.get("SEC_USER_AGENT", "MIBrainTrader research bot douglas.mangeris@gmail.com")
+SEC_UA = os.environ.get("SEC_USER_AGENT", "MIBrainTrader research bot mangeris4thepeople2026@gmail.com")
 WEB_UA = "Mozilla/5.0 (X11; Linux x86_64) MIBrainTrader/1.0"
 
 # ---------- risk settings (Risk Governor reads these; nothing overrides them) ----------
