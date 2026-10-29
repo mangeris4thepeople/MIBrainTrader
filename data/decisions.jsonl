@@ -29,3 +29,10 @@
 {"signal": "F4-0001193125-26-436418-buy", "ticker": "HXL", "person": "KEATING NEAL J.", "source": "insider", "score": 63, "reasons": ["director +8", "$242,010 buy +10", "fresh (<=3 days) +5"], "date": "2026-10-29"}
 {"signal": "F4-0001510281-26-000386-buy", "ticker": "ECF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($4,652)"], "date": "2026-10-29"}
 {"signal": "F4-0001654954-26-009239-buy", "ticker": "VISM", "person": "Lucky Mark Burdon", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-10-29"}
+{"signal": "F4-0001829126-26-011778-buy", "ticker": "VRXA", "person": "Gruninger Marc", "source": "insider", "score": 0, "reasons": ["too small ($9,983)"], "date": "2026-10-29"}
+{"signal": "F4-0001193125-26-437931-buy", "ticker": "CRBG", "person": "NIPPON LIFE INSURANCE CO", "source": "insider", "score": 70, "reasons": ["10% owner +5", "$6,259,186 buy +20", "fresh (<=3 days) +5"], "date": "2026-10-29"}
+{"signal": "F4-0001733614-26-000005-buy", "ticker": "UTMD", "person": "CORNWELL KEVIN L", "source": "insider", "score": 70, "reasons": ["senior exec (Chairman, CEO) +20", "$66,750 buy +5", "fresh (<=3 days) +5"], "date": "2026-10-29"}
+{"signal": "F4-0000898243-26-000025-buy", "ticker": "AEYE", "person": "HAWKINS JAMES B", "source": "insider", "score": 43, "reasons": ["director +8", "fresh (<=3 days) +5", "already up 15% -10"], "date": "2026-10-29"}
+{"signal": "F4-0001219004-26-000004-buy", "ticker": "PNFP", "person": "INGRAM DAVID B", "source": "insider", "score": 68, "reasons": ["director +8", "$991,600 buy +15", "fresh (<=3 days) +5"], "date": "2026-10-29"}
+{"signal": "F4-0001013594-26-001116-buy", "ticker": "SAMG", "person": "Equinox Partners Investment Management LLC", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$348,694 buy +15", "fresh (<=3 days) +5"], "date": "2026-10-29"}
+{"signal": "F4-0001225208-26-008552-buy", "ticker": "HBAN", "person": "TORGOW GARY", "source": "insider", "score": 63, "reasons": ["director +8", "$199,834 buy +10", "fresh (<=3 days) +5"], "date": "2026-10-29"}

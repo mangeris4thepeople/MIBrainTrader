@@ -1,20 +1,18 @@
-[19:51:47] [network] run start, mode=live
-[19:51:47] [house] 1 new electronic PTRs in the last 30 days
-[19:51:48] [house] 0 stock trades parsed
-[19:51:48] [senate] home 200, csrf found
-[19:51:48] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[19:51:48] [senate] report list failed: 403
-[19:51:48] [senate] 0 new electronic PTRs
-[19:51:48] [senate] 0 stock trades parsed
-[19:51:51] [insider] 199 recent Form 4 filings, 199 new
-[19:53:18] [insider] 3 open-market trades found (1 buys)
-[19:53:18] [network] 3 new signals saved
-[19:53:18] [network] 5 candidates scored, 4 cleared the bar of 65
-[19:53:18] [network]    90 TTMI   insider  Roks Edwin                   senior exec (President and CEO) +20; $440,350 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[19:53:18] [network]    78 TTMI   insider  Ali Wajid                    director +8; $902,460 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[19:53:18] [network]    73 BPRE   insider  KAMFAR RAMIN                 director +8; $2,229,725 buy +20; fresh (<=3 days) +5
-[19:53:18] [network]    70 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,390,299 buy +20; fresh (<=3 days) +5
-[19:53:19] [trader] BUY 34 TTMI @~$87.47 ($2,974) score 90: insider Roks Edwin
-[19:53:19] [trader] BUY 121 BPRE @~$12.35 ($1,494) score 73: insider KAMFAR RAMIN
-[19:53:19] [trader] BUY 42 CRBG @~$35.27 ($1,481) score 70: insider NIPPON LIFE INSURANCE CO
-[19:53:19] [network] run complete
+[21:06:14] [network] run start, mode=live
+[21:06:14] [house] 0 new electronic PTRs in the last 30 days
+[21:06:14] [house] 0 stock trades parsed
+[21:06:15] [senate] home 200, csrf found
+[21:06:15] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[21:06:15] [senate] report list failed: 403
+[21:06:15] [senate] 0 new electronic PTRs
+[21:06:15] [senate] 0 stock trades parsed
+[21:06:16] [insider] 195 recent Form 4 filings, 195 new
+[21:07:33] [insider] 18 open-market trades found (7 buys)
+[21:07:33] [network] 18 new signals saved
+[21:07:35] [network] 8 candidates scored, 4 cleared the bar of 65
+[21:07:35] [network]    78 TTMI   insider  Ali Wajid                    director +8; $902,460 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[21:07:35] [network]    70 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20; fresh (<=3 days) +5
+[21:07:35] [network]    70 UTMD   insider  CORNWELL KEVIN L             senior exec (Chairman, CEO) +20; $66,750 buy +5; fresh (<=3 days) +5
+[21:07:35] [network]    68 PNFP   insider  INGRAM DAVID B               director +8; $991,600 buy +15; fresh (<=3 days) +5
+[21:07:35] [network] market closed: scored only, no orders
+[21:07:36] [network] run complete

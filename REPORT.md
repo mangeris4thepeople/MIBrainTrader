@@ -1,18 +1,21 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-10-29 19:53 UTC. Paper account, no real money._
+_Updated 2026-10-29 21:07 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,062.05 | $+49.14 | $+62.05 (+0.06%) | $+31.03 | $100 |
+| $99,946.92 | $-65.99 | $-53.08 (-0.05%) | $-26.54 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| LRN | 18 | $79.39 | $80.47 | $+19.44 | insider Haggart Dylan G. (score 73) |
-| MSM | 12 | $122.89 | $122.81 | $-0.90 | insider JACOBSON MITCHELL (score 68) |
-| SRRK | 34 | $43.14 | $44.42 | $+43.52 | insider AKKARAJU SRINIVAS (score 73) |
+| BPRE | 121 | $12.36 | $12.35 | $-1.62 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $35.29 | $+0.42 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| LRN | 18 | $79.39 | $80.70 | $+23.58 | insider Haggart Dylan G. (score 73) |
+| MSM | 12 | $122.89 | $122.92 | $+0.36 | insider JACOBSON MITCHELL (score 68) |
+| SRRK | 34 | $43.14 | $44.28 | $+38.76 | insider AKKARAJU SRINIVAS (score 73) |
+| TTMI | 34 | $87.52 | $84.15 | $-114.57 | insider Roks Edwin (score 90) |
 
 ## Track record
 - Trades opened: 6
@@ -20,12 +23,19 @@ _Updated 2026-10-29 19:53 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 8
-- Insider buys: 27
-- Sells tracked: 77
+- Insider buys: 34
+- Sells tracked: 88
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-10-29 | HBAN | 63 | TORGOW GARY | director +8; $199,834 buy +10; fresh (<=3 days) +5 |
+| 2026-10-29 | SAMG | 50 | Equinox Partners Investment Management LLC | fund 10% owner -10; $348,694 buy +15; fresh (<=3 days) +5 |
+| 2026-10-29 | PNFP | 68 | INGRAM DAVID B | director +8; $991,600 buy +15; fresh (<=3 days) +5 |
+| 2026-10-29 | AEYE | 43 | HAWKINS JAMES B | director +8; fresh (<=3 days) +5; already up 15% -10 |
+| 2026-10-29 | UTMD | 70 | CORNWELL KEVIN L | senior exec (Chairman, CEO) +20; $66,750 buy +5; fresh (<=3 days) +5 |
+| 2026-10-29 | CRBG | 70 | NIPPON LIFE INSURANCE CO | 10% owner +5; $6,259,186 buy +20; fresh (<=3 days) +5 |
+| 2026-10-29 | VRXA | 0 | Gruninger Marc | too small ($9,983) |
 | 2026-10-29 | VISM | 0 | Lucky Mark Burdon | insider trade too old |
 | 2026-10-29 | ECF | 0 | Saba Capital Management, L.P. | too small ($4,652) |
 | 2026-10-29 | HXL | 63 | KEATING NEAL J. | director +8; $242,010 buy +10; fresh (<=3 days) +5 |
@@ -44,15 +54,3 @@ _Updated 2026-10-29 19:53 UTC. Paper account, no real money._
 | 2026-10-28 | NYSE:FLG | 63 | Frank Alan L | director +8; $101,400 buy +10; fresh (<=3 days) +5 |
 | 2026-10-28 | XBIT | 0 | SIMARD JOHN | price $1.85 under minimum |
 | 2026-10-28 | MSM | 68 | JACOBSON MITCHELL | director +8; $28,984,170 buy +20 |
-| 2026-10-28 | DSM | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $111,326 buy +10; fresh (<=3 days) +5 |
-| 2026-10-28 | DAIO | 0 | Red Oak Partners, LLC | price $2.58 under minimum |
-| 2026-10-28 | LEO | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $72,478 buy +5; fresh (<=3 days) +5 |
-| 2026-10-28 | AIOK | 55 | Panagiotidis Petros Panagiotis | senior exec (Chief Executive Officer) +20; $1,059,604 buy +20; already up 153% since trade -25 |
-| 2026-10-28 | LYCA | 30 | Venrock Healthcare Capital Partners III, L.P. | fund 10% owner -10; $37,653,863 buy +20; fresh (<=3 days) +5; already up 35% since trade -25 |
-| 2026-10-28 | NXTC | 15 | ADAR1 Capital Management, LLC | fund 10% owner -10; $53,691 buy +5; fresh (<=3 days) +5; already up 20% since trade -25 |
-| 2026-10-28 | SRRK | 73 | AKKARAJU SRINIVAS | director +8; $11,999,922 buy +20; fresh (<=3 days) +5 |
-
-## This run
-- opened TTMI (score 90)
-- opened BPRE (score 73)
-- opened CRBG (score 70)
