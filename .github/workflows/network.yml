@@ -46,7 +46,8 @@ jobs:
       ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
       GH_TOKEN: ${{ github.token }}
       MODE: ${{ github.event_name == 'schedule' && 'live' || inputs.mode }}
-      LOOP: ${{ (github.event_name == 'schedule' && github.event.schedule != '17 23 * * 1-5') && 'true' || ((github.event_name == 'workflow_dispatch' && inputs.loop) && 'true' || 'false') }}
+      # all-session looping only on a public repo (unlimited minutes); a private repo gets short runs
+      LOOP: ${{ !github.event.repository.private && ((github.event_name == 'schedule' && github.event.schedule != '17 23 * * 1-5') || (github.event_name == 'workflow_dispatch' && inputs.loop)) && 'true' || 'false' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
