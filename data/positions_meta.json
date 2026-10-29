@@ -1,4 +1,22 @@
 {
+ "BPRE": {
+  "date": "2026-10-29",
+  "entry": 12.35,
+  "person": "KAMFAR RAMIN",
+  "qty": 121,
+  "score": 73,
+  "signal": "F4-0001398344-26-019008-buy",
+  "source": "insider"
+ },
+ "CRBG": {
+  "date": "2026-10-29",
+  "entry": 35.27,
+  "person": "NIPPON LIFE INSURANCE CO",
+  "qty": 42,
+  "score": 70,
+  "signal": "F4-0001193125-26-436365-buy",
+  "source": "insider"
+ },
  "LRN": {
   "date": "2026-10-28",
   "entry": 79.02,
@@ -24,6 +42,15 @@
   "qty": 34,
   "score": 73,
   "signal": "F4-0001253170-26-000014-buy",
+  "source": "insider"
+ },
+ "TTMI": {
+  "date": "2026-10-29",
+  "entry": 87.47,
+  "person": "Roks Edwin",
+  "qty": 34,
+  "score": 90,
+  "signal": "F4-0001193125-26-436562-buy",
   "source": "insider"
  }
 }

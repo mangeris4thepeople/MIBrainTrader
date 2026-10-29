@@ -28,3 +28,4 @@
 {"signal": "F4-0001510281-26-000387-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($2,997)"], "date": "2026-10-29"}
 {"signal": "F4-0001193125-26-436418-buy", "ticker": "HXL", "person": "KEATING NEAL J.", "source": "insider", "score": 63, "reasons": ["director +8", "$242,010 buy +10", "fresh (<=3 days) +5"], "date": "2026-10-29"}
 {"signal": "F4-0001510281-26-000386-buy", "ticker": "ECF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($4,652)"], "date": "2026-10-29"}
+{"signal": "F4-0001654954-26-009239-buy", "ticker": "VISM", "person": "Lucky Mark Burdon", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-10-29"}
