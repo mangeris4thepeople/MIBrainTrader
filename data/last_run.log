@@ -1,16 +1,15 @@
-[18:49:05] [network] run start, mode=live
-[18:49:05] [house] 0 new electronic PTRs in the last 30 days
-[18:49:05] [house] 0 stock trades parsed
-[18:49:05] [senate] home 200, csrf found
-[18:49:05] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[18:49:05] [senate] report list failed: 403
-[18:49:05] [senate] 0 new electronic PTRs
-[18:49:05] [senate] 0 stock trades parsed
-[18:49:08] [insider] 216 recent Form 4 filings, 50 new
-[18:49:26] [insider] 3 open-market trades found (2 buys)
-[18:49:26] [network] 3 new signals saved
-[18:49:26] [network] 3 candidates scored, 2 cleared the bar of 65
-[18:49:26] [network]    70 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20; fresh (<=3 days) +5
-[18:49:26] [network]    70 OCFC   insider  Barrett Patrick Sean         senior exec (Senior EVP & CFO) +20; $89,500 buy +5; fresh (<=3 days) +5
-[18:49:27] [trader] BUY 83 OCFC @~$17.89 ($1,484) score 70: insider Barrett Patrick Sean
-[18:49:27] [network] run complete
+[19:09:57] [network] run start, mode=live
+[19:09:57] [house] 0 new electronic PTRs in the last 30 days
+[19:09:57] [house] 0 stock trades parsed
+[19:09:57] [senate] home 200, csrf found
+[19:09:57] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[19:09:57] [senate] report list failed: 403
+[19:09:57] [senate] 0 new electronic PTRs
+[19:09:57] [senate] 0 stock trades parsed
+[19:09:59] [insider] 209 recent Form 4 filings, 33 new
+[19:10:12] [insider] 2 open-market trades found (1 buys)
+[19:10:12] [network] 2 new signals saved
+[19:10:12] [network] 2 candidates scored, 1 cleared the bar of 65
+[19:10:12] [network]    70 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20; fresh (<=3 days) +5
+[19:10:13] [trader] no more buys: max new buys for today reached
+[19:10:14] [network] run complete
