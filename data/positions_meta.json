@@ -44,6 +44,15 @@
   "signal": "F4-0000950142-26-002870-buy",
   "source": "insider"
  },
+ "OCFC": {
+  "date": "2026-10-30",
+  "entry": 17.89,
+  "person": "Barrett Patrick Sean",
+  "qty": 83,
+  "score": 70,
+  "signal": "F4-0001591893-26-000006-buy",
+  "source": "insider"
+ },
  "PNFP": {
   "date": "2026-10-30",
   "entry": 101.16,

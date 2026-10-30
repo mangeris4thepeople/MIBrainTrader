@@ -1,38 +1,40 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-10-30 18:34 UTC. Paper account, no real money._
+_Updated 2026-10-30 18:49 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,700.01 | $-387.73 | $-299.99 (-0.30%) | $-100.00 | $100 |
+| $99,696.97 | $-390.77 | $-303.03 (-0.30%) | $-101.01 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| BPRE | 121 | $12.36 | $12.36 | $+0.00 | insider KAMFAR RAMIN (score 73) |
-| CRBG | 42 | $35.28 | $34.25 | $-43.26 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| DINO | 26 | $113.97 | $114.08 | $+2.73 | insider MYERS FRANKLIN (score 85) |
-| LRN | 18 | $79.39 | $78.43 | $-17.28 | insider Haggart Dylan G. (score 73) |
-| MSM | 12 | $122.89 | $121.16 | $-20.82 | insider JACOBSON MITCHELL (score 68) |
-| PNFP | 14 | $101.12 | $100.69 | $-6.09 | insider INGRAM DAVID B (score 68) |
+| BPRE | 121 | $12.36 | $12.31 | $-6.04 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $34.31 | $-40.74 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| DINO | 26 | $113.97 | $114.06 | $+2.34 | insider MYERS FRANKLIN (score 85) |
+| LRN | 18 | $79.39 | $78.22 | $-20.97 | insider Haggart Dylan G. (score 73) |
+| MSM | 12 | $122.89 | $121.14 | $-21.00 | insider JACOBSON MITCHELL (score 68) |
+| PNFP | 14 | $101.12 | $100.88 | $-3.36 | insider INGRAM DAVID B (score 68) |
 | SCQCU | 149 | $9.99 | $9.98 | $-0.74 | insider Das Soumen (score 73) |
-| SRRK | 34 | $43.14 | $43.10 | $-1.36 | insider AKKARAJU SRINIVAS (score 73) |
-| TTMI | 24 | $80.81 | $79.88 | $-22.44 | insider Ali Wajid (score 78) |
-| UTMD | 22 | $68.70 | $67.98 | $-15.73 | insider CORNWELL KEVIN L (score 70) |
+| SRRK | 34 | $43.14 | $43.24 | $+3.40 | insider AKKARAJU SRINIVAS (score 73) |
+| TTMI | 24 | $80.81 | $80.04 | $-18.48 | insider Ali Wajid (score 78) |
+| UTMD | 22 | $68.70 | $67.68 | $-22.44 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
-- Trades opened: 11
+- Trades opened: 12
 - Trades closed: 1 (0 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 47
-- Sells tracked: 118
+- Insider buys: 49
+- Sells tracked: 119
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-10-30 | OCFC | 70 | Barrett Patrick Sean | senior exec (Senior EVP & CFO) +20; $89,500 buy +5; fresh (<=3 days) +5 |
+| 2026-10-30 | BFH | 38 | Fawcett John J. | director +8; $123,490 buy +10; fresh (<=3 days) +5; already up 315% since trade -25 |
 | 2026-10-30 | FFIN | 58 | Denny Michael B. | director +8; $99,816 buy +5; fresh (<=3 days) +5 |
 | 2026-10-30 | T | 43 | David J. Taylor | filed in 14d +8 |
 | 2026-10-30 | MED | 58 | Kiai Parsa | director +8; $68,027 buy +5; fresh (<=3 days) +5 |
@@ -56,5 +58,6 @@ _Updated 2026-10-30 18:34 UTC. Paper account, no real money._
 | 2026-10-29 | VRXA | 0 | Gruninger Marc | too small ($9,983) |
 | 2026-10-29 | VISM | 0 | Lucky Mark Burdon | insider trade too old |
 | 2026-10-29 | ECF | 0 | Saba Capital Management, L.P. | too small ($4,652) |
-| 2026-10-29 | HXL | 63 | KEATING NEAL J. | director +8; $242,010 buy +10; fresh (<=3 days) +5 |
-| 2026-10-29 | GRX | 0 | Saba Capital Management, L.P. | too small ($2,997) |
+
+## This run
+- opened OCFC (score 70)
