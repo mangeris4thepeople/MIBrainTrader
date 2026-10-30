@@ -1,26 +1,26 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-10-30 19:57 UTC. Paper account, no real money._
+_Updated 2026-10-30 20:49 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,871.81 | $-215.93 | $-128.19 (-0.13%) | $-42.73 | $100 |
+| $99,904.54 | $-183.20 | $-95.46 (-0.10%) | $-31.82 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| BPRE | 121 | $12.36 | $12.50 | $+16.94 | insider KAMFAR RAMIN (score 73) |
-| CRBG | 42 | $35.28 | $34.80 | $-19.95 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| DINO | 26 | $113.97 | $115.10 | $+29.38 | insider MYERS FRANKLIN (score 85) |
-| LRN | 18 | $79.39 | $78.34 | $-18.90 | insider Haggart Dylan G. (score 73) |
-| MSM | 12 | $122.89 | $120.81 | $-24.96 | insider JACOBSON MITCHELL (score 68) |
-| OCFC | 83 | $17.90 | $17.89 | $-1.25 | insider Barrett Patrick Sean (score 70) |
-| PNFP | 14 | $101.12 | $101.45 | $+4.62 | insider INGRAM DAVID B (score 68) |
-| SCQCU | 149 | $9.99 | $9.98 | $-0.74 | insider Das Soumen (score 73) |
-| SRRK | 34 | $43.14 | $43.92 | $+26.52 | insider AKKARAJU SRINIVAS (score 73) |
-| TTMI | 24 | $80.81 | $82.77 | $+46.92 | insider Ali Wajid (score 78) |
-| UTMD | 22 | $68.70 | $68.17 | $-11.77 | insider CORNWELL KEVIN L (score 70) |
+| BPRE | 121 | $12.36 | $12.38 | $+2.42 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $34.81 | $-19.74 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| DINO | 26 | $113.97 | $117.08 | $+80.75 | insider MYERS FRANKLIN (score 85) |
+| LRN | 18 | $79.39 | $78.36 | $-18.54 | insider Haggart Dylan G. (score 73) |
+| MSM | 12 | $122.89 | $121.02 | $-22.44 | insider JACOBSON MITCHELL (score 68) |
+| OCFC | 83 | $17.90 | $17.94 | $+3.32 | insider Barrett Patrick Sean (score 70) |
+| PNFP | 14 | $101.12 | $101.66 | $+7.56 | insider INGRAM DAVID B (score 68) |
+| SCQCU | 149 | $9.99 | $9.99 | $+0.00 | insider Das Soumen (score 73) |
+| SRRK | 34 | $43.14 | $43.40 | $+8.84 | insider AKKARAJU SRINIVAS (score 73) |
+| TTMI | 24 | $80.81 | $82.94 | $+51.12 | insider Ali Wajid (score 78) |
+| UTMD | 22 | $68.70 | $68.08 | $-13.75 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 12
@@ -29,7 +29,7 @@ _Updated 2026-10-30 19:57 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 9
 - Insider buys: 51
-- Sells tracked: 122
+- Sells tracked: 156
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |

@@ -1,15 +1,15 @@
-[19:57:22] [network] run start, mode=live
-[19:57:22] [house] 0 new electronic PTRs in the last 30 days
-[19:57:22] [house] 0 stock trades parsed
-[19:57:22] [senate] home 200, csrf found
-[19:57:22] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[19:57:23] [senate] report list failed: 403
-[19:57:23] [senate] 0 new electronic PTRs
-[19:57:23] [senate] 0 stock trades parsed
-[19:57:24] [insider] 191 recent Form 4 filings, 41 new
-[19:57:38] [insider] 0 open-market trades found (0 buys)
-[19:57:38] [network] 0 new signals saved
-[19:57:38] [network] 1 candidates scored, 1 cleared the bar of 65
-[19:57:38] [network]    70 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20; fresh (<=3 days) +5
-[19:57:38] [trader] no more buys: max new buys for today reached
-[19:57:38] [network] run complete
+[20:48:44] [network] run start, mode=live
+[20:48:44] [house] 0 new electronic PTRs in the last 30 days
+[20:48:44] [house] 0 stock trades parsed
+[20:48:44] [senate] home 200, csrf found
+[20:48:44] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[20:48:45] [senate] report list failed: 403
+[20:48:45] [senate] 0 new electronic PTRs
+[20:48:45] [senate] 0 stock trades parsed
+[20:48:46] [insider] 194 recent Form 4 filings, 194 new
+[20:49:49] [insider] 34 open-market trades found (0 buys)
+[20:49:49] [network] 34 new signals saved
+[20:49:49] [network] 1 candidates scored, 1 cleared the bar of 65
+[20:49:49] [network]    70 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20; fresh (<=3 days) +5
+[20:49:49] [network] market closed: scored only, no orders
+[20:49:50] [network] run complete
