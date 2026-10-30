@@ -1,18 +1,20 @@
-[21:06:14] [network] run start, mode=live
-[21:06:14] [house] 0 new electronic PTRs in the last 30 days
-[21:06:14] [house] 0 stock trades parsed
-[21:06:15] [senate] home 200, csrf found
-[21:06:15] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[21:06:15] [senate] report list failed: 403
-[21:06:15] [senate] 0 new electronic PTRs
-[21:06:15] [senate] 0 stock trades parsed
-[21:06:16] [insider] 195 recent Form 4 filings, 195 new
-[21:07:33] [insider] 18 open-market trades found (7 buys)
-[21:07:33] [network] 18 new signals saved
-[21:07:35] [network] 8 candidates scored, 4 cleared the bar of 65
-[21:07:35] [network]    78 TTMI   insider  Ali Wajid                    director +8; $902,460 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[21:07:35] [network]    70 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20; fresh (<=3 days) +5
-[21:07:35] [network]    70 UTMD   insider  CORNWELL KEVIN L             senior exec (Chairman, CEO) +20; $66,750 buy +5; fresh (<=3 days) +5
-[21:07:35] [network]    68 PNFP   insider  INGRAM DAVID B               director +8; $991,600 buy +15; fresh (<=3 days) +5
-[21:07:35] [network] market closed: scored only, no orders
-[21:07:36] [network] run complete
+[02:35:32] [network] run start, mode=live
+[02:35:32] [house] 0 new electronic PTRs in the last 30 days
+[02:35:32] [house] 0 stock trades parsed
+[02:35:32] [senate] home 200, csrf found
+[02:35:32] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[02:35:33] [senate] report list failed: 403
+[02:35:33] [senate] 0 new electronic PTRs
+[02:35:33] [senate] 0 stock trades parsed
+[02:35:34] [insider] 160 recent Form 4 filings, 160 new
+[02:36:28] [insider] 36 open-market trades found (9 buys)
+[02:36:28] [network] 36 new signals saved
+[02:36:32] [network] 13 candidates scored, 6 cleared the bar of 65
+[02:36:32] [network]    85 DINO   insider  MYERS FRANKLIN               senior exec (CEO) +20; $1,108,000 buy +20; fresh (<=3 days) +5
+[02:36:32] [network]    78 TTMI   insider  Ali Wajid                    director +8; $902,460 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[02:36:32] [network]    73 SCQCU  insider  Das Soumen                   director +8; $2,665,900 buy +20; fresh (<=3 days) +5
+[02:36:32] [network]    70 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20; fresh (<=3 days) +5
+[02:36:32] [network]    70 UTMD   insider  CORNWELL KEVIN L             senior exec (Chairman, CEO) +20; $66,750 buy +5; fresh (<=3 days) +5
+[02:36:32] [network]    68 PNFP   insider  INGRAM DAVID B               director +8; $991,600 buy +15; fresh (<=3 days) +5
+[02:36:32] [network] market closed: scored only, no orders
+[02:36:33] [network] run complete

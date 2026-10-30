@@ -36,3 +36,12 @@
 {"signal": "F4-0001219004-26-000004-buy", "ticker": "PNFP", "person": "INGRAM DAVID B", "source": "insider", "score": 68, "reasons": ["director +8", "$991,600 buy +15", "fresh (<=3 days) +5"], "date": "2026-10-29"}
 {"signal": "F4-0001013594-26-001116-buy", "ticker": "SAMG", "person": "Equinox Partners Investment Management LLC", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$348,694 buy +15", "fresh (<=3 days) +5"], "date": "2026-10-29"}
 {"signal": "F4-0001225208-26-008552-buy", "ticker": "HBAN", "person": "TORGOW GARY", "source": "insider", "score": 63, "reasons": ["director +8", "$199,834 buy +10", "fresh (<=3 days) +5"], "date": "2026-10-29"}
+{"signal": "F4-0001213900-26-113987-buy", "ticker": "LRN", "person": "Haggart Dylan G.", "source": "insider", "score": 58, "reasons": ["director +8", "$62,188 buy +5", "fresh (<=3 days) +5"], "date": "2026-10-30"}
+{"signal": "F4-0001628280-26-068348-buy", "ticker": "ARCC", "person": "HENSON MARY BETH", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-10-30"}
+{"signal": "F4-0001178579-26-000022-buy", "ticker": "BOLD", "person": "TANG KEVIN", "source": "insider", "score": 0, "reasons": ["price $2.47 under minimum"], "date": "2026-10-30"}
+{"signal": "F4-0001510281-26-000393-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 35, "reasons": ["fund 10% owner -10", "fresh (<=3 days) +5"], "date": "2026-10-30"}
+{"signal": "F4-0001510281-26-000392-buy", "ticker": "DSM", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($10,817)"], "date": "2026-10-30"}
+{"signal": "F4-0001510281-26-000391-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$181,704 buy +10", "fresh (<=3 days) +5"], "date": "2026-10-30"}
+{"signal": "F4-0001193125-26-438100-buy", "ticker": "DINO", "person": "MYERS FRANKLIN", "source": "insider", "score": 85, "reasons": ["senior exec (CEO) +20", "$1,108,000 buy +20", "fresh (<=3 days) +5"], "date": "2026-10-30"}
+{"signal": "F4-0001510281-26-000390-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($22,566)"], "date": "2026-10-30"}
+{"signal": "F4-0001185185-26-005072-buy", "ticker": "SCQCU", "person": "Das Soumen", "source": "insider", "score": 73, "reasons": ["director +8", "$2,665,900 buy +20", "fresh (<=3 days) +5"], "date": "2026-10-30"}
