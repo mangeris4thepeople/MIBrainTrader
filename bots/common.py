@@ -25,6 +25,7 @@ RISK = {
     "stop_loss_pct": 0.08,
     "take_profit_pct": 0.20,
     "max_hold_days": 45,
+    "reentry_cooldown_days": 7,
     "min_price": 3.00,
     "congress_max_signal_age_days": 21,   # filings older than this are logged, not traded
     "insider_max_signal_age_days": 10,

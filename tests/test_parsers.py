@@ -89,3 +89,10 @@ def test_scorer_ranks_and_lag_penalty():
     assert sc3 == 35 + 15 + 8, why3
     stale = {**congress, "filed_date": D(40).isoformat()}
     assert scorer.score(stale, {}, {}, 100, 99)[0] == 0
+
+
+def test_spac_filtered():
+    spac = {"id": "x", "source": "insider", "side": "buy", "ticker": "SCQCU", "issuer": "Some Acquisition Corp",
+            "person": "A", "trade_date": D(1).isoformat(), "filed_date": D(0).isoformat(), "value": 2_000_000,
+            "is_director": True}
+    assert scorer.score(spac, {}, {}, 10.0, 9.99) == (0, ["SPAC or SPAC unit"])

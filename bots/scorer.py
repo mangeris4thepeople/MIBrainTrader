@@ -39,6 +39,10 @@ def score(sig, clusters, records, price_now=None, price_at_trade=None):
     reasons = []
     if sig.get("side") != "buy":
         return 0, ["not a buy"]
+    # SPACs: units sit near the $10 trust value, a sponsor buying them says nothing about a business
+    t = sig.get("ticker", "")
+    if "acquisition" in (sig.get("issuer") or "").lower() or (len(t) == 5 and t[-1] in "UWR"):
+        return 0, ["SPAC or SPAC unit"]
     today = now_utc().date()
     trade_d = parse_iso(sig.get("trade_date"))
     filed_d = parse_iso(sig.get("filed_date")) or today

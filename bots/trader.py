@@ -2,7 +2,7 @@
 import math
 from datetime import timedelta
 
-from .common import RISK, DATA, load_json, save_json, append_jsonl, log, now_utc, parse_iso, today_str
+from .common import RISK, DATA, load_json, save_json, append_jsonl, read_jsonl, log, now_utc, parse_iso, today_str
 
 BOT = "trader"
 
@@ -46,9 +46,12 @@ def exits(api, live, sell_signals):
             # Reconciler: the bracket stop or target closed it. Price the exit from the fill.
             exit_px = api.last_sell_fill(sym)
             pnl = round((exit_px - m["entry"]) * m["qty"], 2) if exit_px and m.get("entry") and m.get("qty") else None
+            detail = getattr(api, "last_exit_detail", None) if exit_px else None
+            log(BOT, f"CLOSED {sym} by bracket: exit {exit_px}, P&L {pnl}, order {detail}")
             events.append({"event": "closed", "ticker": sym, "person": m.get("person"),
                            "reason": "stop or target hit" if exit_px else "no position found (order never filled)",
-                           "pnl": pnl, "exit": exit_px, "date": today_str(), "entry": m.get("entry")})
+                           "pnl": pnl, "exit": exit_px, "date": today_str(), "entry": m.get("entry"),
+                           "order": detail})
             if live:
                 meta.pop(sym)
             continue
@@ -79,6 +82,10 @@ def enter(api, live, ranked):
     held = {p["symbol"] for p in positions} | {o["symbol"] for o in api.open_orders()}
     meta = load_json("positions_meta.json", {})
     trades_today = [t for t in load_json("buys_by_day.json", {}).get(today_str(), [])]
+    # cooldown: no re-buy of a ticker that was just closed at a loss
+    cutoff = (now_utc().date() - timedelta(days=RISK["reentry_cooldown_days"])).isoformat()
+    cooling = {t["ticker"] for t in read_jsonl("trades.jsonl")
+               if t.get("event") == "closed" and (t.get("pnl") or 0) < 0 and t.get("date", "") >= cutoff}
     events = []
     equity = float(acct["equity"])
     for sig, sc, reasons, price in ranked:
@@ -88,6 +95,9 @@ def enter(api, live, ranked):
             break
         sym = sig["ticker"]
         if sym in held:
+            continue
+        if sym in cooling:
+            log(BOT, f"skip {sym}: stopped out at a loss in the last {RISK['reentry_cooldown_days']} days")
             continue
         asset = api.asset(sym)
         if not asset or not asset.get("tradable"):

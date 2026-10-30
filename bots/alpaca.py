@@ -49,7 +49,12 @@ class Alpaca:
             flat.extend(o.get("legs") or [])
         sells = [o for o in flat if o.get("side") == "sell" and o.get("filled_avg_price")]
         sells.sort(key=lambda o: o.get("filled_at") or "", reverse=True)
-        return float(sells[0]["filled_avg_price"]) if sells else None
+        if not sells:
+            return None
+        o = sells[0]
+        self.last_exit_detail = {k: o.get(k) for k in ("type", "stop_price", "limit_price", "filled_qty",
+                                                        "filled_avg_price", "filled_at", "status")}
+        return float(o["filled_avg_price"])
 
     def asset(self, sym):
         try:
