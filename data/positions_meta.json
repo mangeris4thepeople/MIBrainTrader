@@ -17,6 +17,15 @@
   "signal": "F4-0001193125-26-436365-buy",
   "source": "insider"
  },
+ "DINO": {
+  "date": "2026-10-30",
+  "entry": 114.0,
+  "person": "MYERS FRANKLIN",
+  "qty": 26,
+  "score": 85,
+  "signal": "F4-0001193125-26-438100-buy",
+  "source": "insider"
+ },
  "LRN": {
   "date": "2026-10-28",
   "entry": 79.02,
@@ -35,6 +44,24 @@
   "signal": "F4-0000950142-26-002870-buy",
   "source": "insider"
  },
+ "PNFP": {
+  "date": "2026-10-30",
+  "entry": 101.16,
+  "person": "INGRAM DAVID B",
+  "qty": 14,
+  "score": 68,
+  "signal": "F4-0001219004-26-000004-buy",
+  "source": "insider"
+ },
+ "SCQCU": {
+  "date": "2026-10-30",
+  "entry": 9.98,
+  "person": "Das Soumen",
+  "qty": 149,
+  "score": 73,
+  "signal": "F4-0001185185-26-005072-buy",
+  "source": "insider"
+ },
  "SRRK": {
   "date": "2026-10-28",
   "entry": 42.91,
@@ -45,12 +72,21 @@
   "source": "insider"
  },
  "TTMI": {
-  "date": "2026-10-29",
-  "entry": 87.47,
-  "person": "Roks Edwin",
-  "qty": 34,
-  "score": 90,
-  "signal": "F4-0001193125-26-436562-buy",
+  "date": "2026-10-30",
+  "entry": 80.82,
+  "person": "Ali Wajid",
+  "qty": 24,
+  "score": 78,
+  "signal": "F4-0001193125-26-436557-buy",
+  "source": "insider"
+ },
+ "UTMD": {
+  "date": "2026-10-30",
+  "entry": 67.19,
+  "person": "CORNWELL KEVIN L",
+  "qty": 22,
+  "score": 70,
+  "signal": "F4-0001733614-26-000005-buy",
   "source": "insider"
  }
 }

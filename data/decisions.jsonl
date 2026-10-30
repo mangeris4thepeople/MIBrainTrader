@@ -45,3 +45,6 @@
 {"signal": "F4-0001193125-26-438100-buy", "ticker": "DINO", "person": "MYERS FRANKLIN", "source": "insider", "score": 85, "reasons": ["senior exec (CEO) +20", "$1,108,000 buy +20", "fresh (<=3 days) +5"], "date": "2026-10-30"}
 {"signal": "F4-0001510281-26-000390-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($22,566)"], "date": "2026-10-30"}
 {"signal": "F4-0001185185-26-005072-buy", "ticker": "SCQCU", "person": "Das Soumen", "source": "insider", "score": 73, "reasons": ["director +8", "$2,665,900 buy +20", "fresh (<=3 days) +5"], "date": "2026-10-30"}
+{"signal": "F4-0001628280-26-068526-buy", "ticker": "BBT", "person": "Charnley Nina A", "source": "insider", "score": 0, "reasons": ["too small ($10,700)"], "date": "2026-10-30"}
+{"signal": "F4-0001736209-26-000011-buy", "ticker": "BMRC", "person": "Anderson Nicolas C", "source": "insider", "score": 0, "reasons": ["too small ($1,138)"], "date": "2026-10-30"}
+{"signal": "F4-0001213900-26-114242-buy", "ticker": "MED", "person": "Kiai Parsa", "source": "insider", "score": 58, "reasons": ["director +8", "$68,027 buy +5", "fresh (<=3 days) +5"], "date": "2026-10-30"}
