@@ -55,3 +55,7 @@
 {"signal": "F4-0001771309-26-000005-buy", "ticker": "PEO", "person": "Nelson Jane Musser", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-10-30"}
 {"signal": "F4-0001654954-26-009303-buy", "ticker": "PEBK", "person": "HOWARD DOUGLAS S", "source": "insider", "score": 0, "reasons": ["too small ($21,878)"], "date": "2026-10-30"}
 {"signal": "F4-0001292814-26-005078-buy", "ticker": "VALE", "person": "de Souza Funo Elaine Maria", "source": "insider", "score": 0, "reasons": ["too small ($3,094)"], "date": "2026-10-30"}
+{"signal": "F4-0001513845-26-000145-buy", "ticker": "NBIS", "person": "Grimme Arne", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-10-30"}
+{"signal": "F4-0001193125-26-441956-buy", "ticker": "CRBG", "person": "NIPPON LIFE INSURANCE CO", "source": "insider", "score": 70, "reasons": ["10% owner +5", "$8,671,495 buy +20", "fresh (<=3 days) +5"], "date": "2026-10-30"}
+{"signal": "F4-0001510281-26-000396-buy", "ticker": "ECF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$70,923 buy +5", "fresh (<=3 days) +5"], "date": "2026-10-30"}
+{"signal": "F4-0001510281-26-000395-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($5,045)"], "date": "2026-10-30"}
