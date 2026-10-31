@@ -59,3 +59,6 @@
 {"signal": "F4-0001193125-26-441956-buy", "ticker": "CRBG", "person": "NIPPON LIFE INSURANCE CO", "source": "insider", "score": 70, "reasons": ["10% owner +5", "$8,671,495 buy +20", "fresh (<=3 days) +5"], "date": "2026-10-30"}
 {"signal": "F4-0001510281-26-000396-buy", "ticker": "ECF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$70,923 buy +5", "fresh (<=3 days) +5"], "date": "2026-10-30"}
 {"signal": "F4-0001510281-26-000395-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($5,045)"], "date": "2026-10-30"}
+{"signal": "F4-0001731122-26-001386-buy", "ticker": "SNES", "person": "GLENBROOK CAPITAL MANAGEMENT", "source": "insider", "score": 0, "reasons": ["price $1.03 under minimum"], "date": "2026-10-31"}
+{"signal": "F4-0001104659-26-120789-buy", "ticker": "RAPP", "person": "HEALY JAMES", "source": "insider", "score": 48, "reasons": ["director +8", "$20,359,080 buy +20", "fresh (<=3 days) +5", "already up 19% since trade -25"], "date": "2026-10-31"}
+{"signal": "F4-0001231919-26-001519-buy", "ticker": "LYCA", "person": "Venrock Healthcare Capital Partners III, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$644,711 buy +15", "fresh (<=3 days) +5"], "date": "2026-10-31"}

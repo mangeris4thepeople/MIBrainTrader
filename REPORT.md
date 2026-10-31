@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-10-30 22:37 UTC. Paper account, no real money._
+_Updated 2026-10-31 02:21 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,847.46 | $-240.28 | $-152.54 (-0.15%) | $-50.85 | $100 |
+| $99,866.83 | $-220.91 | $-133.17 (-0.13%) | $-33.29 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -17,9 +17,9 @@ _Updated 2026-10-30 22:37 UTC. Paper account, no real money._
 | MSM | 12 | $122.89 | $121.02 | $-22.44 | insider JACOBSON MITCHELL (score 68) |
 | OCFC | 83 | $17.90 | $17.94 | $+3.32 | insider Barrett Patrick Sean (score 70) |
 | PNFP | 14 | $101.12 | $101.66 | $+7.56 | insider INGRAM DAVID B (score 68) |
-| SCQCU | 149 | $9.99 | $9.99 | $+0.00 | insider Das Soumen (score 73) |
-| SRRK | 34 | $43.14 | $43.01 | $-4.42 | insider AKKARAJU SRINIVAS (score 73) |
-| TTMI | 24 | $80.81 | $83.36 | $+61.27 | insider Ali Wajid (score 78) |
+| SCQCU | 149 | $9.99 | $9.98 | $-0.74 | insider Das Soumen (score 73) |
+| SRRK | 34 | $43.14 | $43.90 | $+25.84 | insider AKKARAJU SRINIVAS (score 73) |
+| TTMI | 24 | $80.81 | $82.94 | $+51.12 | insider Ali Wajid (score 78) |
 | UTMD | 22 | $68.70 | $68.08 | $-13.75 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -28,12 +28,15 @@ _Updated 2026-10-30 22:37 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 56
-- Sells tracked: 179
+- Insider buys: 59
+- Sells tracked: 200
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-10-31 | LYCA | 50 | Venrock Healthcare Capital Partners III, L.P. | fund 10% owner -10; $644,711 buy +15; fresh (<=3 days) +5 |
+| 2026-10-31 | RAPP | 48 | HEALY JAMES | director +8; $20,359,080 buy +20; fresh (<=3 days) +5; already up 19% since trade -25 |
+| 2026-10-31 | SNES | 0 | GLENBROOK CAPITAL MANAGEMENT | price $1.03 under minimum |
 | 2026-10-30 | GRX | 0 | Saba Capital Management, L.P. | too small ($5,045) |
 | 2026-10-30 | ECF | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $70,923 buy +5; fresh (<=3 days) +5 |
 | 2026-10-30 | CRBG | 70 | NIPPON LIFE INSURANCE CO | 10% owner +5; $8,671,495 buy +20; fresh (<=3 days) +5 |
@@ -56,6 +59,3 @@ _Updated 2026-10-30 22:37 UTC. Paper account, no real money._
 | 2026-10-30 | GF | 35 | Saba Capital Management, L.P. | fund 10% owner -10; fresh (<=3 days) +5 |
 | 2026-10-30 | BOLD | 0 | TANG KEVIN | price $2.47 under minimum |
 | 2026-10-30 | ARCC | 53 | HENSON MARY BETH | director +8; fresh (<=3 days) +5 |
-| 2026-10-30 | LRN | 58 | Haggart Dylan G. | director +8; $62,188 buy +5; fresh (<=3 days) +5 |
-| 2026-10-29 | HBAN | 63 | TORGOW GARY | director +8; $199,834 buy +10; fresh (<=3 days) +5 |
-| 2026-10-29 | SAMG | 50 | Equinox Partners Investment Management LLC | fund 10% owner -10; $348,694 buy +15; fresh (<=3 days) +5 |
