@@ -1,25 +1,25 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-02 23:09 UTC. Paper account, no real money._
+_Updated 2026-11-02 23:31 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,728.01 | $-138.75 | $-271.99 (-0.27%) | $-54.40 | $100 |
+| $99,705.05 | $-161.71 | $-294.95 (-0.29%) | $-58.99 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | BPRE | 121 | $12.36 | $12.47 | $+13.31 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $35.04 | $-10.08 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| DINO | 26 | $113.97 | $111.95 | $-52.52 | insider MYERS FRANKLIN (score 85) |
+| DINO | 26 | $113.97 | $111.66 | $-60.06 | insider MYERS FRANKLIN (score 85) |
 | LRN | 18 | $79.39 | $75.71 | $-66.24 | insider Haggart Dylan G. (score 73) |
 | MSM | 12 | $122.89 | $119.62 | $-39.24 | insider JACOBSON MITCHELL (score 68) |
 | OCFC | 83 | $17.90 | $18.67 | $+63.91 | insider Barrett Patrick Sean (score 70) |
 | PNFP | 14 | $101.12 | $104.32 | $+44.80 | insider INGRAM DAVID B (score 68) |
 | SCQCU | 149 | $9.99 | $9.97 | $-2.98 | insider Das Soumen (score 73) |
 | SRRK | 34 | $43.14 | $43.07 | $-2.38 | insider AKKARAJU SRINIVAS (score 73) |
-| TTMI | 24 | $80.81 | $77.22 | $-86.20 | insider Ali Wajid (score 78) |
+| TTMI | 24 | $80.81 | $76.58 | $-101.62 | insider Ali Wajid (score 78) |
 | UTMD | 22 | $68.70 | $70.55 | $+40.70 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -28,12 +28,14 @@ _Updated 2026-11-02 23:09 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 80
-- Sells tracked: 238
+- Insider buys: 82
+- Sells tracked: 241
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-02 | NTRS | 53 | Moritz Robert Edward Jr. | director +8; fresh (<=3 days) +5 |
+| 2026-11-02 | RSI | 63 | Winter Thomas | director +8; $118,310 buy +10; fresh (<=3 days) +5 |
 | 2026-11-02 | JOF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $701,861 buy +15; fresh (<=3 days) +5 |
 | 2026-11-02 | ROL | 75 | LOR INC | 10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10 |
 | 2026-11-02 | ECF | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $136,120 buy +10; fresh (<=3 days) +5 |
@@ -57,5 +59,3 @@ _Updated 2026-11-02 23:09 UTC. Paper account, no real money._
 | 2026-11-02 | BANC | 70 | WOLFF JARED M | senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5; fresh (<=3 days) +5 |
 | 2026-10-31 | LYCA | 50 | Venrock Healthcare Capital Partners III, L.P. | fund 10% owner -10; $644,711 buy +15; fresh (<=3 days) +5 |
 | 2026-10-31 | RAPP | 48 | HEALY JAMES | director +8; $20,359,080 buy +20; fresh (<=3 days) +5; already up 19% since trade -25 |
-| 2026-10-31 | SNES | 0 | GLENBROOK CAPITAL MANAGEMENT | price $1.03 under minimum |
-| 2026-10-30 | GRX | 0 | Saba Capital Management, L.P. | too small ($5,045) |

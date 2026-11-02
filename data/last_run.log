@@ -1,24 +1,24 @@
-[23:08:59] [network] run start, mode=live
-[23:08:59] [house] 0 new electronic PTRs in the last 30 days
-[23:08:59] [house] 0 stock trades parsed
-[23:08:59] [senate] home 200, csrf found
-[23:08:59] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[23:09:00] [senate] report list failed: 403
-[23:09:00] [senate] 0 new electronic PTRs
-[23:09:00] [senate] 0 stock trades parsed
-[23:09:01] [insider] 166 recent Form 4 filings, 8 new
-[23:09:05] [insider] 4 open-market trades found (1 buys)
-[23:09:05] [network] 4 new signals saved
-[23:09:06] [network] 13 candidates scored, 12 cleared the bar of 65
-[23:09:06] [network]    83 BBTX   insider  Jeggle Helmut Wolfgang       director +8; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[23:09:06] [network]    80 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[23:09:06] [network]    80 ENPH   insider  Kothandaraman Badrinarayanan senior exec (President & CEO) +20; $267,514 buy +15; fresh (<=3 days) +5
-[23:09:06] [network]    75 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[23:09:06] [network]    75 FCPT   insider  Lenehan William H            senior exec (President and CEO) +20; $226,072 buy +10; fresh (<=3 days) +5
-[23:09:06] [network]    75 ROL    insider  R. Randall Rollins Voting Tr 10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
-[23:09:06] [network]    75 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
-[23:09:06] [network]    70 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5; fresh (<=3 days) +5
-[23:09:06] [network]    68 SEVN   insider  Jordan Matthew P.            director +8; $65,600 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[23:09:06] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
-[23:09:06] [network] market closed: scored only, no orders
-[23:09:06] [network] run complete
+[23:31:11] [network] run start, mode=live
+[23:31:11] [house] 0 new electronic PTRs in the last 30 days
+[23:31:11] [house] 0 stock trades parsed
+[23:31:11] [senate] home 200, csrf found
+[23:31:11] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[23:31:11] [senate] report list failed: 403
+[23:31:11] [senate] 0 new electronic PTRs
+[23:31:11] [senate] 0 stock trades parsed
+[23:31:13] [insider] 165 recent Form 4 filings, 9 new
+[23:31:16] [insider] 5 open-market trades found (2 buys)
+[23:31:16] [network] 5 new signals saved
+[23:31:17] [network] 14 candidates scored, 12 cleared the bar of 65
+[23:31:17] [network]    83 BBTX   insider  Jeggle Helmut Wolfgang       director +8; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[23:31:17] [network]    80 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[23:31:17] [network]    80 ENPH   insider  Kothandaraman Badrinarayanan senior exec (President & CEO) +20; $267,514 buy +15; fresh (<=3 days) +5
+[23:31:17] [network]    75 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[23:31:17] [network]    75 FCPT   insider  Lenehan William H            senior exec (President and CEO) +20; $226,072 buy +10; fresh (<=3 days) +5
+[23:31:17] [network]    75 ROL    insider  R. Randall Rollins Voting Tr 10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
+[23:31:17] [network]    75 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
+[23:31:17] [network]    70 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5; fresh (<=3 days) +5
+[23:31:17] [network]    68 SEVN   insider  Jordan Matthew P.            director +8; $65,600 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[23:31:17] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
+[23:31:17] [network] market closed: scored only, no orders
+[23:31:17] [network] run complete
