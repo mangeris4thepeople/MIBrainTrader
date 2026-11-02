@@ -1,10 +1,11 @@
 name: MIBrain Network
 
-# GitHub's scheduler drops runs when it is busy, so trading does not depend on it.
-# One session run starts before the open, stays alive through market hours checking
-# every 15 minutes, and starts its own successor before the 6 hour job limit.
-# The extra start times are backups: only one needs to fire for the day to be covered.
-# A backup that arrives while the session is running waits, then exits at the close.
+# GitHub's scheduler can stop firing entirely (it skipped every run on Nov 2), so on a public
+# repo the network does not depend on it: one run stays on around the clock, trades every
+# 15 minutes while the market is open, and hands over to a fresh run before the 6 hour job
+# limit. Pushing .github/kick (or Run workflow) starts the loop. The cron times are backups
+# that restart it if the chain ever breaks; one that arrives while a run is going waits in line.
+# On a private repo (2,000 free minutes) every trigger is a single short run instead.
 on:
   schedule:
     - cron: "41 12 * * 1-5"
@@ -17,6 +18,8 @@ on:
     - cron: "29 17 * * 1-5"
     - cron: "31 18 * * 1-5"
     - cron: "17 23 * * 1-5"   # evening: filings land after the close, scorecard refresh
+  push:
+    paths: [".github/kick"]   # a push of this file starts (or restarts) the always-on loop
   workflow_dispatch:
     inputs:
       mode:
@@ -45,9 +48,9 @@ jobs:
       ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
       ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
       GH_TOKEN: ${{ github.token }}
-      MODE: ${{ github.event_name == 'schedule' && 'live' || inputs.mode }}
+      MODE: ${{ (github.event_name == 'schedule' || github.event_name == 'push') && 'live' || inputs.mode }}
       # all-session looping only on a public repo (unlimited minutes); a private repo gets short runs
-      LOOP: ${{ !github.event.repository.private && ((github.event_name == 'schedule' && github.event.schedule != '17 23 * * 1-5') || (github.event_name == 'workflow_dispatch' && inputs.loop)) && 'true' || 'false' }}
+      LOOP: ${{ !github.event.repository.private && (github.event_name == 'push' || (github.event_name == 'schedule' && github.event.schedule != '17 23 * * 1-5') || (github.event_name == 'workflow_dispatch' && inputs.loop)) && 'true' || 'false' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -69,25 +72,28 @@ jobs:
             for i in 1 2 3; do git pull --rebase -q && git push -q && return 0; sleep 5; done
             return 0
           }
+          was_open=false
           while true; do
             state=$(python -m bots.clock || echo error)
-            echo "market: $state"
+            echo "$(date -u +%H:%M) market: $state"
             if [ "$state" = "error" ]; then
               errors=$((errors + 1))
-              [ $errors -ge 4 ] && { echo "Alpaca unreachable 4 times in a row, stopping"; exit 1; }
+              if [ "$LOOP" != "true" ] && [ $errors -ge 4 ]; then echo "Alpaca unreachable, stopping"; exit 1; fi
             else
               errors=0
             fi
-            if [ "$state" = "open" ] || [ "$LOOP" != "true" ]; then
+            # trade while open; one last pass right after the close picks up late filings
+            if [ "$state" = "open" ] || [ "$LOOP" != "true" ] || { [ "$was_open" = true ] && [ "$state" != "open" ]; }; then
               python -m bots.run_network --mode "$MODE" 2>&1 | tee data/last_run.log || echo "run failed, continuing"
               save
             fi
+            [ "$state" = "open" ] && was_open=true || was_open=false
             [ "$LOOP" != "true" ] && break
-            [ "$state" = "closed" ] && { echo "market closed, session done"; break; }
+            # always on: before GitHub's 6 hour job limit, start the next run and hand over
             if [ $(( $(date +%s) - start )) -gt 20400 ]; then
-              echo "near the 6 hour limit, starting the next session run"
-              gh workflow run network.yml -f mode="$MODE" -f loop=true
-              break
+              echo "handing over to the next run"
+              gh workflow run network.yml -f mode="$MODE" -f loop=true && break
+              echo "handover failed, retrying in 5 minutes"; sleep 300; continue
             fi
             sleep 900
           done
