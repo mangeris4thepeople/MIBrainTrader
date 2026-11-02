@@ -69,3 +69,7 @@
 {"signal": "F4-0001773399-26-000008-buy", "ticker": "ATLO", "person": "Cassabaum Michelle R", "source": "insider", "score": 0, "reasons": ["too small ($1,616)"], "date": "2026-11-02"}
 {"signal": "F4-0002162499-26-000004-buy", "ticker": "BBTX", "person": "Salvia Investment GmbH", "source": "insider", "score": 80, "reasons": ["10% owner +5", "$6,000,000 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-02"}
 {"signal": "F4-0001982614-26-000004-buy", "ticker": "BBTX", "person": "Jeggle Helmut Wolfgang", "source": "insider", "score": 83, "reasons": ["director +8", "$6,000,000 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-02"}
+{"signal": "F4-0002128637-26-000009-buy", "ticker": "RVSB", "person": "Girod Jon Louis", "source": "insider", "score": 0, "reasons": ["too small ($12,080)"], "date": "2026-11-02"}
+{"signal": "F4-0000921895-26-002902-buy", "ticker": "HDSN", "person": "Hartree Partners, LP", "source": "insider", "score": 55, "reasons": ["fund 10% owner -10", "$1,313,588 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-02"}
+{"signal": "F4-0000898243-26-000027-buy", "ticker": "AEYE", "person": "HAWKINS JAMES B", "source": "insider", "score": 58, "reasons": ["director +8", "$52,600 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-02"}
+{"signal": "F4-0002078488-26-000005-buy", "ticker": "PUMP", "person": "Weatherl Caleb Lyle", "source": "insider", "score": 0, "reasons": ["too small ($15,560)"], "date": "2026-11-02"}
