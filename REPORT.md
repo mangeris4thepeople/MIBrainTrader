@@ -1,6 +1,6 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-02 22:42 UTC. Paper account, no real money._
+_Updated 2026-11-02 22:53 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
@@ -28,12 +28,15 @@ _Updated 2026-11-02 22:42 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 76
-- Sells tracked: 231
+- Insider buys: 79
+- Sells tracked: 235
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-02 | ROL | 75 | LOR INC | 10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10 |
+| 2026-11-02 | ECF | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $136,120 buy +10; fresh (<=3 days) +5 |
+| 2026-11-02 | ROL | 75 | R. Randall Rollins Voting Trust U/A dated August 25, 1994 | 10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10 |
 | 2026-11-02 | MXF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $787,183 buy +15; fresh (<=3 days) +5 |
 | 2026-11-02 | FCPT | 75 | Lenehan William H | senior exec (President and CEO) +20; $226,072 buy +10; fresh (<=3 days) +5 |
 | 2026-11-02 | JBLU | 63 | BONEPARTH PETER | director +8; $300,000 buy +15 |
@@ -56,6 +59,3 @@ _Updated 2026-11-02 22:42 UTC. Paper account, no real money._
 | 2026-10-31 | SNES | 0 | GLENBROOK CAPITAL MANAGEMENT | price $1.03 under minimum |
 | 2026-10-30 | GRX | 0 | Saba Capital Management, L.P. | too small ($5,045) |
 | 2026-10-30 | ECF | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $70,923 buy +5; fresh (<=3 days) +5 |
-| 2026-10-30 | CRBG | 70 | NIPPON LIFE INSURANCE CO | 10% owner +5; $8,671,495 buy +20; fresh (<=3 days) +5 |
-| 2026-10-30 | NBIS | 53 | Grimme Arne | director +8; fresh (<=3 days) +5 |
-| 2026-10-30 | VALE | 0 | de Souza Funo Elaine Maria | too small ($3,094) |
