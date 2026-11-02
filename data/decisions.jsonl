@@ -73,3 +73,6 @@
 {"signal": "F4-0000921895-26-002902-buy", "ticker": "HDSN", "person": "Hartree Partners, LP", "source": "insider", "score": 55, "reasons": ["fund 10% owner -10", "$1,313,588 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-02"}
 {"signal": "F4-0000898243-26-000027-buy", "ticker": "AEYE", "person": "HAWKINS JAMES B", "source": "insider", "score": 58, "reasons": ["director +8", "$52,600 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-02"}
 {"signal": "F4-0002078488-26-000005-buy", "ticker": "PUMP", "person": "Weatherl Caleb Lyle", "source": "insider", "score": 0, "reasons": ["too small ($15,560)"], "date": "2026-11-02"}
+{"signal": "F4-0001536588-26-000044-buy", "ticker": "JCTC", "person": "Bradley Melinda Hodges", "source": "insider", "score": 0, "reasons": ["too small ($17,390)"], "date": "2026-11-02"}
+{"signal": "F4-0001510281-26-000398-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$103,285 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-02"}
+{"signal": "F4-0001543777-26-000006-buy", "ticker": "ENPH", "person": "Kothandaraman Badrinarayanan", "source": "insider", "score": 80, "reasons": ["senior exec (President & CEO) +20", "$267,514 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-02"}

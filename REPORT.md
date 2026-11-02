@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-02 21:57 UTC. Paper account, no real money._
+_Updated 2026-11-02 22:19 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,712.69 | $-154.07 | $-287.31 (-0.29%) | $-57.46 | $100 |
+| $99,728.77 | $-137.99 | $-271.23 (-0.27%) | $-54.25 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -19,7 +19,7 @@ _Updated 2026-11-02 21:57 UTC. Paper account, no real money._
 | PNFP | 14 | $101.12 | $104.32 | $+44.80 | insider INGRAM DAVID B (score 68) |
 | SCQCU | 149 | $9.99 | $9.97 | $-2.98 | insider Das Soumen (score 73) |
 | SRRK | 34 | $43.14 | $43.07 | $-2.38 | insider AKKARAJU SRINIVAS (score 73) |
-| TTMI | 24 | $80.81 | $76.58 | $-101.52 | insider Ali Wajid (score 78) |
+| TTMI | 24 | $80.81 | $77.25 | $-85.44 | insider Ali Wajid (score 78) |
 | UTMD | 22 | $68.70 | $70.55 | $+40.70 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -28,12 +28,15 @@ _Updated 2026-11-02 21:57 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 70
-- Sells tracked: 223
+- Insider buys: 73
+- Sells tracked: 230
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-02 | ENPH | 80 | Kothandaraman Badrinarayanan | senior exec (President & CEO) +20; $267,514 buy +15; fresh (<=3 days) +5 |
+| 2026-11-02 | GRX | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $103,285 buy +10; fresh (<=3 days) +5 |
+| 2026-11-02 | JCTC | 0 | Bradley Melinda Hodges | too small ($17,390) |
 | 2026-11-02 | PUMP | 0 | Weatherl Caleb Lyle | too small ($15,560) |
 | 2026-11-02 | AEYE | 58 | HAWKINS JAMES B | director +8; $52,600 buy +5; fresh (<=3 days) +5 |
 | 2026-11-02 | HDSN | 55 | Hartree Partners, LP | fund 10% owner -10; $1,313,588 buy +20; fresh (<=3 days) +5 |
@@ -56,6 +59,3 @@ _Updated 2026-11-02 21:57 UTC. Paper account, no real money._
 | 2026-10-30 | PEBK | 0 | HOWARD DOUGLAS S | too small ($21,878) |
 | 2026-10-30 | PEO | 53 | Nelson Jane Musser | director +8; fresh (<=3 days) +5 |
 | 2026-10-30 | OCFC | 70 | Barrett Patrick Sean | senior exec (Senior EVP & CFO) +20; $89,500 buy +5; fresh (<=3 days) +5 |
-| 2026-10-30 | BFH | 38 | Fawcett John J. | director +8; $123,490 buy +10; fresh (<=3 days) +5; already up 315% since trade -25 |
-| 2026-10-30 | FFIN | 58 | Denny Michael B. | director +8; $99,816 buy +5; fresh (<=3 days) +5 |
-| 2026-10-30 | T | 43 | David J. Taylor | filed in 14d +8 |

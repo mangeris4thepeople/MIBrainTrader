@@ -1,22 +1,23 @@
-[21:55:50] [network] run start, mode=live
-[21:55:51] [house] 0 new electronic PTRs in the last 30 days
-[21:55:51] [house] 0 stock trades parsed
-[21:55:51] [senate] home 200, csrf found
-[21:55:51] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[21:55:51] [senate] report list failed: 403
-[21:55:51] [senate] 0 new electronic PTRs
-[21:55:51] [senate] 0 stock trades parsed
-[21:55:52] [insider] 164 recent Form 4 filings, 164 new
-[21:57:01] [insider] 13 open-market trades found (4 buys)
-[21:57:01] [network] 13 new signals saved
-[21:57:02] [network] 12 candidates scored, 8 cleared the bar of 65
-[21:57:02] [network]    83 BBTX   insider  Jeggle Helmut Wolfgang       director +8; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[21:57:02] [network]    80 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[21:57:02] [network]    75 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[21:57:02] [network]    70 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5; fresh (<=3 days) +5
-[21:57:02] [network]    68 SEVN   insider  Jordan Matthew P.            director +8; $65,600 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[21:57:02] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
-[21:57:02] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
-[21:57:02] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
-[21:57:02] [network] market closed: scored only, no orders
-[21:57:02] [network] run complete
+[22:18:03] [network] run start, mode=live
+[22:18:03] [house] 0 new electronic PTRs in the last 30 days
+[22:18:03] [house] 0 stock trades parsed
+[22:18:04] [senate] home 200, csrf found
+[22:18:04] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[22:18:04] [senate] report list failed: 403
+[22:18:04] [senate] 0 new electronic PTRs
+[22:18:04] [senate] 0 stock trades parsed
+[22:18:05] [insider] 166 recent Form 4 filings, 125 new
+[22:18:59] [insider] 10 open-market trades found (3 buys)
+[22:18:59] [network] 10 new signals saved
+[22:19:00] [network] 11 candidates scored, 9 cleared the bar of 65
+[22:19:00] [network]    83 BBTX   insider  Jeggle Helmut Wolfgang       director +8; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[22:19:00] [network]    80 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[22:19:00] [network]    80 ENPH   insider  Kothandaraman Badrinarayanan senior exec (President & CEO) +20; $267,514 buy +15; fresh (<=3 days) +5
+[22:19:00] [network]    75 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[22:19:00] [network]    70 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5; fresh (<=3 days) +5
+[22:19:00] [network]    68 SEVN   insider  Jordan Matthew P.            director +8; $65,600 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[22:19:00] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
+[22:19:00] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
+[22:19:00] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
+[22:19:00] [network] market closed: scored only, no orders
+[22:19:00] [network] run complete
