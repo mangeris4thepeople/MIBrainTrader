@@ -78,3 +78,4 @@
 {"signal": "F4-0001543777-26-000006-buy", "ticker": "ENPH", "person": "Kothandaraman Badrinarayanan", "source": "insider", "score": 80, "reasons": ["senior exec (President & CEO) +20", "$267,514 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-02"}
 {"signal": "F4-0001078543-26-000003-buy", "ticker": "JBLU", "person": "BONEPARTH PETER", "source": "insider", "score": 63, "reasons": ["director +8", "$300,000 buy +15"], "date": "2026-11-02"}
 {"signal": "F4-0001193125-26-443902-buy", "ticker": "FCPT", "person": "Lenehan William H", "source": "insider", "score": 75, "reasons": ["senior exec (President and CEO) +20", "$226,072 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-02"}
+{"signal": "F4-0001510281-26-000400-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$787,183 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-02"}
