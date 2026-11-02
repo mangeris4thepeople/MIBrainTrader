@@ -1,6 +1,6 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-02 22:19 UTC. Paper account, no real money._
+_Updated 2026-11-02 22:27 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
@@ -28,12 +28,14 @@ _Updated 2026-11-02 22:19 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 73
-- Sells tracked: 230
+- Insider buys: 75
+- Sells tracked: 231
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-02 | FCPT | 75 | Lenehan William H | senior exec (President and CEO) +20; $226,072 buy +10; fresh (<=3 days) +5 |
+| 2026-11-02 | JBLU | 63 | BONEPARTH PETER | director +8; $300,000 buy +15 |
 | 2026-11-02 | ENPH | 80 | Kothandaraman Badrinarayanan | senior exec (President & CEO) +20; $267,514 buy +15; fresh (<=3 days) +5 |
 | 2026-11-02 | GRX | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $103,285 buy +10; fresh (<=3 days) +5 |
 | 2026-11-02 | JCTC | 0 | Bradley Melinda Hodges | too small ($17,390) |
@@ -57,5 +59,3 @@ _Updated 2026-11-02 22:19 UTC. Paper account, no real money._
 | 2026-10-30 | NBIS | 53 | Grimme Arne | director +8; fresh (<=3 days) +5 |
 | 2026-10-30 | VALE | 0 | de Souza Funo Elaine Maria | too small ($3,094) |
 | 2026-10-30 | PEBK | 0 | HOWARD DOUGLAS S | too small ($21,878) |
-| 2026-10-30 | PEO | 53 | Nelson Jane Musser | director +8; fresh (<=3 days) +5 |
-| 2026-10-30 | OCFC | 70 | Barrett Patrick Sean | senior exec (Senior EVP & CFO) +20; $89,500 buy +5; fresh (<=3 days) +5 |
