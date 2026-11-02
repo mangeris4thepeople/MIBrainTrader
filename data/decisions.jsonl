@@ -82,3 +82,4 @@
 {"signal": "F4-0001104659-26-121503-buy", "ticker": "ROL", "person": "R. Randall Rollins Voting Trust U/A dated August 25, 1994", "source": "insider", "score": 75, "reasons": ["10% owner +5", "$49,956,665 buy +20", "1 other buyer(s) in 30d +10"], "date": "2026-11-02"}
 {"signal": "F4-0001510281-26-000401-buy", "ticker": "ECF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$136,120 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-02"}
 {"signal": "F4-0001104659-26-121502-buy", "ticker": "ROL", "person": "LOR INC", "source": "insider", "score": 75, "reasons": ["10% owner +5", "$49,956,665 buy +20", "1 other buyer(s) in 30d +10"], "date": "2026-11-02"}
+{"signal": "F4-0001510281-26-000402-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$701,861 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-02"}

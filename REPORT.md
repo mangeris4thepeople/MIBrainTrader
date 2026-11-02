@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-02 22:53 UTC. Paper account, no real money._
+_Updated 2026-11-02 23:09 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,728.77 | $-137.99 | $-271.23 (-0.27%) | $-54.25 | $100 |
+| $99,728.01 | $-138.75 | $-271.99 (-0.27%) | $-54.40 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -19,7 +19,7 @@ _Updated 2026-11-02 22:53 UTC. Paper account, no real money._
 | PNFP | 14 | $101.12 | $104.32 | $+44.80 | insider INGRAM DAVID B (score 68) |
 | SCQCU | 149 | $9.99 | $9.97 | $-2.98 | insider Das Soumen (score 73) |
 | SRRK | 34 | $43.14 | $43.07 | $-2.38 | insider AKKARAJU SRINIVAS (score 73) |
-| TTMI | 24 | $80.81 | $77.25 | $-85.44 | insider Ali Wajid (score 78) |
+| TTMI | 24 | $80.81 | $77.22 | $-86.20 | insider Ali Wajid (score 78) |
 | UTMD | 22 | $68.70 | $70.55 | $+40.70 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -28,12 +28,13 @@ _Updated 2026-11-02 22:53 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 79
-- Sells tracked: 235
+- Insider buys: 80
+- Sells tracked: 238
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-02 | JOF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $701,861 buy +15; fresh (<=3 days) +5 |
 | 2026-11-02 | ROL | 75 | LOR INC | 10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10 |
 | 2026-11-02 | ECF | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $136,120 buy +10; fresh (<=3 days) +5 |
 | 2026-11-02 | ROL | 75 | R. Randall Rollins Voting Trust U/A dated August 25, 1994 | 10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10 |
@@ -58,4 +59,3 @@ _Updated 2026-11-02 22:53 UTC. Paper account, no real money._
 | 2026-10-31 | RAPP | 48 | HEALY JAMES | director +8; $20,359,080 buy +20; fresh (<=3 days) +5; already up 19% since trade -25 |
 | 2026-10-31 | SNES | 0 | GLENBROOK CAPITAL MANAGEMENT | price $1.03 under minimum |
 | 2026-10-30 | GRX | 0 | Saba Capital Management, L.P. | too small ($5,045) |
-| 2026-10-30 | ECF | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $70,923 buy +5; fresh (<=3 days) +5 |
