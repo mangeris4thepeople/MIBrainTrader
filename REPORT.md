@@ -1,6 +1,6 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-03 00:00 UTC. Paper account, no real money._
+_Updated 2026-11-03 01:11 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
@@ -28,12 +28,13 @@ _Updated 2026-11-03 00:00 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 82
-- Sells tracked: 242
+- Insider buys: 83
+- Sells tracked: 255
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-03 | BHAI | 0 | BHAV Partners II LLC | SPAC or SPAC unit |
 | 2026-11-02 | NTRS | 53 | Moritz Robert Edward Jr. | director +8; fresh (<=3 days) +5 |
 | 2026-11-02 | RSI | 63 | Winter Thomas | director +8; $118,310 buy +10; fresh (<=3 days) +5 |
 | 2026-11-02 | JOF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $701,861 buy +15; fresh (<=3 days) +5 |
@@ -58,4 +59,3 @@ _Updated 2026-11-03 00:00 UTC. Paper account, no real money._
 | 2026-11-02 | CRBG | 65 | NIPPON LIFE INSURANCE CO | 10% owner +5; $8,750,953 buy +20 |
 | 2026-11-02 | BANC | 70 | WOLFF JARED M | senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5; fresh (<=3 days) +5 |
 | 2026-10-31 | LYCA | 50 | Venrock Healthcare Capital Partners III, L.P. | fund 10% owner -10; $644,711 buy +15; fresh (<=3 days) +5 |
-| 2026-10-31 | RAPP | 48 | HEALY JAMES | director +8; $20,359,080 buy +20; fresh (<=3 days) +5; already up 19% since trade -25 |
