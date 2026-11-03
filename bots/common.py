@@ -26,6 +26,7 @@ RISK = {
     "take_profit_pct": 0.20,
     "max_hold_days": 45,
     "reentry_cooldown_days": 7,
+    "max_entry_slippage_pct": 0.015,  # entry limit: pay at most 1.5% over the quote
     "min_price": 3.00,
     "congress_max_signal_age_days": 21,   # filings older than this are logged, not traded
     "insider_max_signal_age_days": 10,

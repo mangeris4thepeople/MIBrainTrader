@@ -81,9 +81,14 @@ class Alpaca:
         return float(bars[0]["c"]) if bars else None
 
     # orders
-    def bracket_buy(self, sym, qty, stop_price, take_price, client_id):
+    def cancel_order(self, order_id):
+        return requests.delete(f"{TRADE}/v2/orders/{order_id}", headers=self.h, timeout=30).status_code
+
+    def bracket_buy(self, sym, qty, stop_price, take_price, client_id, limit=None):
+        """Entry is a limit order capped at `limit`, so a stale quote cannot buy far above it."""
         body = {
-            "symbol": sym, "qty": str(qty), "side": "buy", "type": "market", "time_in_force": "gtc",
+            "symbol": sym, "qty": str(qty), "side": "buy", "time_in_force": "gtc",
+            **({"type": "limit", "limit_price": f"{limit:.2f}"} if limit else {"type": "market"}),
             "order_class": "bracket", "client_order_id": client_id[:48],
             "take_profit": {"limit_price": f"{take_price:.2f}"},
             "stop_loss": {"stop_price": f"{stop_price:.2f}"},

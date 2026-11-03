@@ -1,6 +1,6 @@
 """Bots 27 to 31: Position Sizer, Risk Governor, Executor, Exit Manager, Reconciler (Alpaca paper)."""
 import math
-from datetime import timedelta
+from datetime import datetime, timedelta
 
 from .common import RISK, DATA, load_json, save_json, append_jsonl, read_jsonl, log, now_utc, parse_iso, today_str
 
@@ -37,9 +37,21 @@ def exits(api, live, sell_signals):
     sellers = {}
     for s in sell_signals:
         sellers.setdefault(s["ticker"], set()).add(s.get("person"))
-    pending = {o["symbol"] for o in api.open_orders()}
     events = []
+    # entries are limit orders; one still unfilled after 30 minutes means the price ran away: cancel it
+    for o in api.open_orders():
+        if o.get("side") == "buy" and float(o.get("filled_qty") or 0) == 0 and o.get("symbol") not in held:
+            age_min = (now_utc() - datetime.fromisoformat(o["created_at"].replace("Z", "+00:00"))).total_seconds() / 60
+            if age_min > 30:
+                log(BOT, f"CANCEL unfilled entry {o['symbol']} (limit {o.get('limit_price')}, {age_min:.0f} min old)")
+                if live:
+                    api.cancel_order(o["id"])
+                    meta.pop(o["symbol"], None)
+    pending = {o["symbol"] for o in api.open_orders()}
     for sym, m in list(meta.items()):
+        if sym in held:
+            # P&L from the real fill, not the pre-trade quote
+            m["entry"] = round(float(held[sym]["avg_entry_price"]), 4)
         if sym not in held:
             if sym in pending:
                 continue  # buy not filled yet: still working, not closed
@@ -110,7 +122,8 @@ def enter(api, live, ranked):
         take = price * (1 + RISK["take_profit_pct"])
         msg = f"BUY {qty} {sym} @~${price:.2f} (${qty * price:,.0f}) score {sc}: {sig['source']} {sig.get('person')}"
         if live:
-            status, body = api.bracket_buy(sym, qty, stop, take, f"mib-{sig['id']}")
+            limit = price * (1 + RISK["max_entry_slippage_pct"])
+            status, body = api.bracket_buy(sym, qty, stop, take, f"mib-{sig['id']}", limit=limit)
             if status >= 300:
                 log(BOT, f"order rejected for {sym}: {body.get('message', status)}")
                 continue
