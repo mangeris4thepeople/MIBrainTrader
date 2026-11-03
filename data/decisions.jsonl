@@ -86,3 +86,7 @@
 {"signal": "F4-0001836156-26-000008-buy", "ticker": "RSI", "person": "Winter Thomas", "source": "insider", "score": 63, "reasons": ["director +8", "$118,310 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-02"}
 {"signal": "F4-0002033834-26-000023-buy", "ticker": "NTRS", "person": "Moritz Robert Edward Jr.", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-11-02"}
 {"signal": "F4-0001213900-26-115071-buy", "ticker": "BHAI", "person": "BHAV Partners II LLC", "source": "insider", "score": 0, "reasons": ["SPAC or SPAC unit"], "date": "2026-11-03"}
+{"signal": "F4-0001193125-26-444147-buy", "ticker": "ASPE", "person": "ARCH Venture Fund X, L.P.", "source": "insider", "score": 65, "reasons": ["fund 10% owner -10", "$19,999,995 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-03"}
+{"signal": "F4-0001193125-26-444141-buy", "ticker": "ASPE", "person": "ARCH Venture Partners XIV, L.P.", "source": "insider", "score": 65, "reasons": ["fund 10% owner -10", "$18,000,000 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-03"}
+{"signal": "F4-0001079973-26-001421-buy", "ticker": "DLPN", "person": "O'Dowd William IV", "source": "insider", "score": 0, "reasons": ["too small ($4,965)"], "date": "2026-11-03"}
+{"signal": "F4-0001213900-26-115107-buy", "ticker": "N", "person": "HAMILTON LANE ADVISORS LLC", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$36,524,690 buy +20"], "date": "2026-11-03"}

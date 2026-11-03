@@ -1,6 +1,6 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-03 01:11 UTC. Paper account, no real money._
+_Updated 2026-11-03 03:56 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
@@ -28,12 +28,16 @@ _Updated 2026-11-03 01:11 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 83
+- Insider buys: 87
 - Sells tracked: 255
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-03 | N | 50 | HAMILTON LANE ADVISORS LLC | fund 10% owner -10; $36,524,690 buy +20 |
+| 2026-11-03 | DLPN | 0 | O'Dowd William IV | too small ($4,965) |
+| 2026-11-03 | ASPE | 65 | ARCH Venture Partners XIV, L.P. | fund 10% owner -10; $18,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-03 | ASPE | 65 | ARCH Venture Fund X, L.P. | fund 10% owner -10; $19,999,995 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-03 | BHAI | 0 | BHAV Partners II LLC | SPAC or SPAC unit |
 | 2026-11-02 | NTRS | 53 | Moritz Robert Edward Jr. | director +8; fresh (<=3 days) +5 |
 | 2026-11-02 | RSI | 63 | Winter Thomas | director +8; $118,310 buy +10; fresh (<=3 days) +5 |
@@ -55,7 +59,3 @@ _Updated 2026-11-03 01:11 UTC. Paper account, no real money._
 | 2026-11-02 | BBTX | 80 | Salvia Investment GmbH | 10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-02 | ATLO | 0 | Cassabaum Michelle R | too small ($1,616) |
 | 2026-11-02 | SEVN | 68 | Jordan Matthew P. | director +8; $65,600 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-02 | SEVN | 75 | Lorenzini Thomas J. | senior exec (President and CIO) +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-02 | CRBG | 65 | NIPPON LIFE INSURANCE CO | 10% owner +5; $8,750,953 buy +20 |
-| 2026-11-02 | BANC | 70 | WOLFF JARED M | senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5; fresh (<=3 days) +5 |
-| 2026-10-31 | LYCA | 50 | Venrock Healthcare Capital Partners III, L.P. | fund 10% owner -10; $644,711 buy +15; fresh (<=3 days) +5 |
