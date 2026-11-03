@@ -103,3 +103,6 @@
 {"signal": "F4-0001636468-26-000004-buy", "ticker": "OCFC", "person": "Farris Jack M.", "source": "insider", "score": 0, "reasons": ["too small ($10,008)"], "date": "2026-11-03"}
 {"signal": "F4-0001193125-26-445315-buy", "ticker": "FISI", "person": "DORN ANDREW W JR", "source": "insider", "score": 58, "reasons": ["director +8", "$63,173 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-03"}
 {"signal": "F4-0001381197-26-000158-buy", "ticker": "IBKR", "person": "Conkling Lori A", "source": "insider", "score": 0, "reasons": ["too small ($1,961)"], "date": "2026-11-03"}
+{"signal": "F4-0001856365-26-000111-buy", "ticker": "FINW", "person": "Noone James", "source": "insider", "score": 65, "reasons": ["senior exec (CHIEF EXECUTIVE OFFICER) +20", "$53,440 buy +5"], "date": "2026-11-03"}
+{"signal": "F4-0001011438-26-000643-buy", "ticker": "MGM", "person": "Meister Keith A.", "source": "insider", "score": 73, "reasons": ["director +8", "$51,740,827 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-03"}
+{"signal": "F4-0001268071-26-000011-buy", "ticker": "STRZ", "person": "MACDONALD SCOTT D", "source": "insider", "score": 90, "reasons": ["senior exec (CFO and Treasurer) +20", "$55,550 buy +5", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-11-03"}
