@@ -111,3 +111,9 @@
 {"signal": "F4-0001193125-26-445632-buy", "ticker": "AWRE", "person": "Amlani Ajay K", "source": "insider", "score": 0, "reasons": ["price $0.91 under minimum"], "date": "2026-11-03"}
 {"signal": "F4-0001193125-26-445611-buy", "ticker": "CRBG", "person": "NIPPON LIFE INSURANCE CO", "source": "insider", "score": 65, "reasons": ["10% owner +5", "$7,886,207 buy +20"], "date": "2026-11-03"}
 {"signal": "F4-0001337887-26-000007-buy", "ticker": "ENPH", "person": "Trivedi Shanker", "source": "insider", "score": 63, "reasons": ["director +8", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-03"}
+{"signal": "F4-0001014100-26-000029-buy", "ticker": "FUNC", "person": "Boal Brian R.", "source": "insider", "score": 0, "reasons": ["too small ($3,654)"], "date": "2026-11-03"}
+{"signal": "F4-0001510281-26-000407-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($12,190)"], "date": "2026-11-03"}
+{"signal": "F4-0001231919-26-001533-buy", "ticker": "BBTX", "person": "RA CAPITAL MANAGEMENT, L.P.", "source": "insider", "score": 93, "reasons": ["director +8", "$46,639,957 buy +20", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-11-03"}
+{"signal": "F4-0001510281-26-000406-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($4,102)"], "date": "2026-11-03"}
+{"signal": "F4-0001510281-26-000405-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 35, "reasons": ["fund 10% owner -10", "fresh (<=3 days) +5"], "date": "2026-11-03"}
+{"signal": "F4-0001012975-26-001005-buy", "ticker": "PLBY", "person": "Docler Holding S.a r.l.", "source": "insider", "score": 0, "reasons": ["price $1.33 under minimum"], "date": "2026-11-03"}

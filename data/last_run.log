@@ -1,24 +1,24 @@
-[22:28:04] [network] run start, mode=live
-[22:28:04] [house] 0 new electronic PTRs in the last 30 days
-[22:28:04] [house] 0 stock trades parsed
-[22:28:04] [senate] home 200, csrf found
-[22:28:04] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[22:28:05] [senate] report list failed: 403
-[22:28:05] [senate] 0 new electronic PTRs
-[22:28:05] [senate] 0 stock trades parsed
-[22:28:06] [insider] 176 recent Form 4 filings, 176 new
-[22:29:20] [insider] 26 open-market trades found (5 buys)
-[22:29:20] [network] 26 new signals saved
-[22:29:23] [network] 19 candidates scored, 15 cleared the bar of 65
-[22:29:23] [network]    90 STRZ   insider  MACDONALD SCOTT D            senior exec (CFO and Treasurer) +20; $55,550 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[22:29:23] [network]    80 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[22:29:23] [network]    73 MGM    insider  Meister Keith A.             director +8; $51,740,827 buy +20; fresh (<=3 days) +5
-[22:29:23] [network]    70 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; 1 other buyer(s) in 30d +10
-[22:29:23] [network]    68 TRTX   insider  Smith Michael Bradley        director +8; 2 other buyer(s) in 30d +20
-[22:29:23] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
-[22:29:23] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
-[22:29:23] [network]    65 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5
-[22:29:23] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
-[22:29:23] [network]    65 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10; already up 8% -10
-[22:29:24] [network] market closed: scored only, no orders
-[22:29:24] [network] run complete
+[23:36:34] [network] run start, mode=live
+[23:36:36] [house] 0 new electronic PTRs in the last 30 days
+[23:36:36] [house] 0 stock trades parsed
+[23:36:36] [senate] home 200, csrf found
+[23:36:36] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[23:36:37] [senate] report list failed: 403
+[23:36:37] [senate] 0 new electronic PTRs
+[23:36:37] [senate] 0 stock trades parsed
+[23:36:38] [insider] 142 recent Form 4 filings, 141 new
+[23:37:42] [insider] 38 open-market trades found (6 buys)
+[23:37:42] [network] 38 new signals saved
+[23:37:45] [network] 21 candidates scored, 16 cleared the bar of 65
+[23:37:45] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[23:37:45] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[23:37:45] [network]    90 STRZ   insider  MACDONALD SCOTT D            senior exec (CFO and Treasurer) +20; $55,550 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[23:37:45] [network]    73 MGM    insider  Meister Keith A.             director +8; $51,740,827 buy +20; fresh (<=3 days) +5
+[23:37:45] [network]    70 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; 1 other buyer(s) in 30d +10
+[23:37:45] [network]    68 TRTX   insider  Smith Michael Bradley        director +8; 2 other buyer(s) in 30d +20
+[23:37:45] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
+[23:37:45] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
+[23:37:45] [network]    65 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5
+[23:37:45] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
+[23:37:45] [network] market closed: scored only, no orders
+[23:37:45] [network] run complete
