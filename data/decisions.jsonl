@@ -90,3 +90,13 @@
 {"signal": "F4-0001193125-26-444141-buy", "ticker": "ASPE", "person": "ARCH Venture Partners XIV, L.P.", "source": "insider", "score": 65, "reasons": ["fund 10% owner -10", "$18,000,000 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-03"}
 {"signal": "F4-0001079973-26-001421-buy", "ticker": "DLPN", "person": "O'Dowd William IV", "source": "insider", "score": 0, "reasons": ["too small ($4,965)"], "date": "2026-11-03"}
 {"signal": "F4-0001213900-26-115107-buy", "ticker": "N", "person": "HAMILTON LANE ADVISORS LLC", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$36,524,690 buy +20"], "date": "2026-11-03"}
+{"signal": "F4-0001563411-26-000202-buy", "ticker": "CSTM", "person": "Deslarzes Jean-Christophe", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-11-03"}
+{"signal": "F4-0001493152-26-049721-buy", "ticker": "UXIN", "person": "Dai Kun", "source": "insider", "score": 0, "reasons": ["too small ($1,210)"], "date": "2026-11-03"}
+{"signal": "F4-0001193125-26-444483-buy", "ticker": "TRTX", "person": "SILVERSTEIN WENDY", "source": "insider", "score": 83, "reasons": ["director +8", "$253,239 buy +15", "2 other buyer(s) in 30d +20"], "date": "2026-11-03"}
+{"signal": "F4-0001193125-26-444482-buy", "ticker": "TRTX", "person": "Smith Michael Bradley", "source": "insider", "score": 68, "reasons": ["director +8", "2 other buyer(s) in 30d +20"], "date": "2026-11-03"}
+{"signal": "F4-0001193125-26-444481-buy", "ticker": "TRTX", "person": "Gillmore Michael", "source": "insider", "score": 0, "reasons": ["too small ($12,860)"], "date": "2026-11-03"}
+{"signal": "F4-0002140162-26-000008-buy", "ticker": "STRZ", "person": "Kapenstein James M.", "source": "insider", "score": 0, "reasons": ["too small ($10,506)"], "date": "2026-11-03"}
+{"signal": "F4-0001647660-26-000019-buy", "ticker": "STRZ", "person": "Hirsch Jeffrey", "source": "insider", "score": 85, "reasons": ["senior exec (President and CEO) +20", "$110,650 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-03"}
+{"signal": "F4-0001374339-26-000010-buy", "ticker": "PMN", "person": "Williams Eugene", "source": "insider", "score": 0, "reasons": ["too small ($5,251)"], "date": "2026-11-03"}
+{"signal": "F4-0001374339-26-000009-buy", "ticker": "PMN", "person": "Cashman Neil", "source": "insider", "score": 65, "reasons": ["officer +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-03"}
+{"signal": "F4-0001046179-26-000732-buy", "ticker": "TSM", "person": "Yuan Lipen", "source": "insider", "score": 35, "reasons": ["officer +10", "$71,490 buy +5", "fresh (<=3 days) +5", "already up 469% since trade -25"], "date": "2026-11-03"}

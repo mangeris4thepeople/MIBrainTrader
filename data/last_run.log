@@ -1,24 +1,30 @@
-[03:55:42] [network] run start, mode=live
-[03:55:42] [house] 0 new electronic PTRs in the last 30 days
-[03:55:42] [house] 0 stock trades parsed
-[03:55:42] [senate] home 200, csrf found
-[03:55:42] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[03:55:43] [senate] report list failed: 403
-[03:55:43] [senate] 0 new electronic PTRs
-[03:55:43] [senate] 0 stock trades parsed
-[03:56:00] [insider] 155 recent Form 4 filings, 13 new
-[03:56:05] [insider] 4 open-market trades found (4 buys)
-[03:56:05] [network] 4 new signals saved
-[03:56:05] [network] 15 candidates scored, 13 cleared the bar of 65
-[03:56:05] [network]    83 BBTX   insider  Jeggle Helmut Wolfgang       director +8; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[03:56:05] [network]    80 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[03:56:05] [network]    80 ENPH   insider  Kothandaraman Badrinarayanan senior exec (President & CEO) +20; $267,514 buy +15; fresh (<=3 days) +5
-[03:56:05] [network]    75 FCPT   insider  Lenehan William H            senior exec (President and CEO) +20; $226,072 buy +10; fresh (<=3 days) +5
-[03:56:05] [network]    75 ROL    insider  R. Randall Rollins Voting Tr 10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
-[03:56:05] [network]    75 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
-[03:56:05] [network]    70 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; 1 other buyer(s) in 30d +10
-[03:56:05] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
-[03:56:05] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
-[03:56:05] [network]    65 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5
-[03:56:05] [network] market closed: scored only, no orders
-[03:56:05] [network] run complete
+[14:41:35] [network] run start, mode=live
+[14:41:35] [house] 0 new electronic PTRs in the last 30 days
+[14:41:35] [house] 0 stock trades parsed
+[14:41:36] [senate] home 200, csrf found
+[14:41:36] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[14:41:36] [senate] report list failed: 403
+[14:41:36] [senate] 0 new electronic PTRs
+[14:41:36] [senate] 0 stock trades parsed
+[14:41:37] [insider] 169 recent Form 4 filings, 135 new
+[14:42:12] [insider] 12 open-market trades found (10 buys)
+[14:42:12] [network] 12 new signals saved
+[14:42:15] [network] 23 candidates scored, 17 cleared the bar of 65
+[14:42:15] [network]    85 STRZ   insider  Hirsch Jeffrey               senior exec (President and CEO) +20; $110,650 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[14:42:15] [network]    83 BBTX   insider  Jeggle Helmut Wolfgang       director +8; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[14:42:15] [network]    83 TRTX   insider  SILVERSTEIN WENDY            director +8; $253,239 buy +15; 2 other buyer(s) in 30d +20
+[14:42:15] [network]    80 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[14:42:15] [network]    80 ENPH   insider  Kothandaraman Badrinarayanan senior exec (President & CEO) +20; $267,514 buy +15; fresh (<=3 days) +5
+[14:42:15] [network]    75 FCPT   insider  Lenehan William H            senior exec (President and CEO) +20; $226,072 buy +10; fresh (<=3 days) +5
+[14:42:15] [network]    75 ROL    insider  R. Randall Rollins Voting Tr 10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
+[14:42:15] [network]    75 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
+[14:42:15] [network]    70 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; 1 other buyer(s) in 30d +10
+[14:42:15] [network]    68 TRTX   insider  Smith Michael Bradley        director +8; 2 other buyer(s) in 30d +20
+[14:42:17] [trader] BUY 130 STRZ @~$23.06 ($2,998) score 85: insider Hirsch Jeffrey
+[14:42:17] [trader] BUY 125 BBTX @~$15.92 ($1,990) score 83: insider Jeggle Helmut Wolfgang
+[14:42:18] [trader] BUY 293 TRTX @~$6.80 ($1,992) score 83: insider SILVERSTEIN WENDY
+[14:42:18] [trader] BUY 70 ENPH @~$28.43 ($1,990) score 80: insider Kothandaraman Badrinarayanan
+[14:42:19] [trader] BUY 86 FCPT @~$23.21 ($1,996) score 75: insider Lenehan William H
+[14:42:20] [trader] BUY 54 ROL @~$36.87 ($1,991) score 75: insider R. Randall Rollins Voting Trust U/A dated August 25, 1994
+[14:42:20] [trader] no more buys: max new buys for today reached
+[14:42:20] [network] run complete

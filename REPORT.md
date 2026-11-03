@@ -1,39 +1,53 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-03 03:56 UTC. Paper account, no real money._
+_Updated 2026-11-03 14:42 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,729.63 | $-137.12 | $-270.37 (-0.27%) | $-45.06 | $100 |
+| $99,890.38 | $+190.67 | $-109.62 (-0.11%) | $-18.27 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| BPRE | 121 | $12.36 | $12.47 | $+13.31 | insider KAMFAR RAMIN (score 73) |
-| CRBG | 42 | $35.28 | $35.04 | $-10.08 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| DINO | 26 | $113.97 | $111.66 | $-60.06 | insider MYERS FRANKLIN (score 85) |
-| LRN | 18 | $79.39 | $75.71 | $-66.24 | insider Haggart Dylan G. (score 73) |
-| MSM | 12 | $122.89 | $119.62 | $-39.24 | insider JACOBSON MITCHELL (score 68) |
-| OCFC | 83 | $17.90 | $18.67 | $+63.91 | insider Barrett Patrick Sean (score 70) |
-| PNFP | 14 | $101.12 | $104.32 | $+44.80 | insider INGRAM DAVID B (score 68) |
-| SCQCU | 149 | $9.99 | $9.97 | $-2.98 | insider Das Soumen (score 73) |
-| SRRK | 34 | $43.14 | $43.07 | $-2.38 | insider AKKARAJU SRINIVAS (score 73) |
-| TTMI | 24 | $80.81 | $77.60 | $-77.04 | insider Ali Wajid (score 78) |
+| BBTX | 95 | $17.00 | $16.65 | $-33.25 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.51 | $+18.15 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $35.83 | $+22.89 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| DINO | 26 | $113.97 | $113.77 | $-5.20 | insider MYERS FRANKLIN (score 85) |
+| ENPH | 13 | $28.80 | $28.73 | $-0.91 | insider Kothandaraman Badrinarayanan (score 80) |
+| LRN | 18 | $79.39 | $75.61 | $-68.13 | insider Haggart Dylan G. (score 73) |
+| MSM | 12 | $122.89 | $121.07 | $-21.84 | insider JACOBSON MITCHELL (score 68) |
+| OCFC | 83 | $17.90 | $18.42 | $+43.16 | insider Barrett Patrick Sean (score 70) |
+| PNFP | 14 | $101.12 | $103.31 | $+30.73 | insider INGRAM DAVID B (score 68) |
+| SCQCU | 149 | $9.99 | $9.98 | $-1.49 | insider Das Soumen (score 73) |
+| SRRK | 34 | $43.14 | $43.88 | $+25.09 | insider AKKARAJU SRINIVAS (score 73) |
+| STRZ | 84 | $23.54 | $23.43 | $-9.24 | insider Hirsch Jeffrey (score 85) |
+| TRTX | 293 | $6.78 | $6.75 | $-10.26 | insider SILVERSTEIN WENDY (score 83) |
+| TTMI | 24 | $80.81 | $82.27 | $+35.04 | insider Ali Wajid (score 78) |
 | UTMD | 22 | $68.70 | $70.55 | $+40.70 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
-- Trades opened: 12
+- Trades opened: 18
 - Trades closed: 1 (0 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 87
-- Sells tracked: 255
+- Insider buys: 97
+- Sells tracked: 257
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-03 | TSM | 35 | Yuan Lipen | officer +10; $71,490 buy +5; fresh (<=3 days) +5; already up 469% since trade -25 |
+| 2026-11-03 | PMN | 65 | Cashman Neil | officer +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-03 | PMN | 0 | Williams Eugene | too small ($5,251) |
+| 2026-11-03 | STRZ | 85 | Hirsch Jeffrey | senior exec (President and CEO) +20; $110,650 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-03 | STRZ | 0 | Kapenstein James M. | too small ($10,506) |
+| 2026-11-03 | TRTX | 0 | Gillmore Michael | too small ($12,860) |
+| 2026-11-03 | TRTX | 68 | Smith Michael Bradley | director +8; 2 other buyer(s) in 30d +20 |
+| 2026-11-03 | TRTX | 83 | SILVERSTEIN WENDY | director +8; $253,239 buy +15; 2 other buyer(s) in 30d +20 |
+| 2026-11-03 | UXIN | 0 | Dai Kun | too small ($1,210) |
+| 2026-11-03 | CSTM | 53 | Deslarzes Jean-Christophe | director +8; fresh (<=3 days) +5 |
 | 2026-11-03 | N | 50 | HAMILTON LANE ADVISORS LLC | fund 10% owner -10; $36,524,690 buy +20 |
 | 2026-11-03 | DLPN | 0 | O'Dowd William IV | too small ($4,965) |
 | 2026-11-03 | ASPE | 65 | ARCH Venture Partners XIV, L.P. | fund 10% owner -10; $18,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
@@ -49,13 +63,11 @@ _Updated 2026-11-03 03:56 UTC. Paper account, no real money._
 | 2026-11-02 | FCPT | 75 | Lenehan William H | senior exec (President and CEO) +20; $226,072 buy +10; fresh (<=3 days) +5 |
 | 2026-11-02 | JBLU | 63 | BONEPARTH PETER | director +8; $300,000 buy +15 |
 | 2026-11-02 | ENPH | 80 | Kothandaraman Badrinarayanan | senior exec (President & CEO) +20; $267,514 buy +15; fresh (<=3 days) +5 |
-| 2026-11-02 | GRX | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $103,285 buy +10; fresh (<=3 days) +5 |
-| 2026-11-02 | JCTC | 0 | Bradley Melinda Hodges | too small ($17,390) |
-| 2026-11-02 | PUMP | 0 | Weatherl Caleb Lyle | too small ($15,560) |
-| 2026-11-02 | AEYE | 58 | HAWKINS JAMES B | director +8; $52,600 buy +5; fresh (<=3 days) +5 |
-| 2026-11-02 | HDSN | 55 | Hartree Partners, LP | fund 10% owner -10; $1,313,588 buy +20; fresh (<=3 days) +5 |
-| 2026-11-02 | RVSB | 0 | Girod Jon Louis | too small ($12,080) |
-| 2026-11-02 | BBTX | 83 | Jeggle Helmut Wolfgang | director +8; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-02 | BBTX | 80 | Salvia Investment GmbH | 10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-02 | ATLO | 0 | Cassabaum Michelle R | too small ($1,616) |
-| 2026-11-02 | SEVN | 68 | Jordan Matthew P. | director +8; $65,600 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+
+## This run
+- opened STRZ (score 85)
+- opened BBTX (score 83)
+- opened TRTX (score 83)
+- opened ENPH (score 80)
+- opened FCPT (score 75)
+- opened ROL (score 75)
