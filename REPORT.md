@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-03 20:28 UTC. Paper account, no real money._
+_Updated 2026-11-03 20:38 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,906.74 | $+207.03 | $-93.26 (-0.09%) | $-15.54 | $100 |
+| $99,934.56 | $+234.85 | $-65.44 (-0.07%) | $-10.91 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| BBTX | 125 | $17.00 | $16.35 | $-81.25 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.53 | $+20.23 | insider KAMFAR RAMIN (score 73) |
-| CRBG | 42 | $35.28 | $35.94 | $+27.72 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| DINO | 26 | $113.97 | $114.39 | $+10.92 | insider MYERS FRANKLIN (score 85) |
-| ENPH | 70 | $28.80 | $30.22 | $+99.40 | insider Kothandaraman Badrinarayanan (score 80) |
+| BBTX | 125 | $17.00 | $16.30 | $-87.50 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.52 | $+19.36 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $35.98 | $+29.19 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| DINO | 26 | $113.97 | $114.48 | $+13.26 | insider MYERS FRANKLIN (score 85) |
+| ENPH | 70 | $28.80 | $30.33 | $+107.10 | insider Kothandaraman Badrinarayanan (score 80) |
 | FCPT | 86 | $23.24 | $23.09 | $-12.86 | insider Lenehan William H (score 75) |
-| LRN | 18 | $79.39 | $74.84 | $-81.90 | insider Haggart Dylan G. (score 73) |
-| MSM | 12 | $122.89 | $120.23 | $-31.92 | insider JACOBSON MITCHELL (score 68) |
-| OCFC | 83 | $17.90 | $18.38 | $+39.42 | insider Barrett Patrick Sean (score 70) |
-| PNFP | 14 | $101.12 | $103.31 | $+30.73 | insider INGRAM DAVID B (score 68) |
-| ROL | 54 | $36.88 | $37.55 | $+36.18 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| LRN | 18 | $79.39 | $74.45 | $-88.92 | insider Haggart Dylan G. (score 73) |
+| MSM | 12 | $122.89 | $120.38 | $-30.12 | insider JACOBSON MITCHELL (score 68) |
+| OCFC | 83 | $17.90 | $18.36 | $+37.77 | insider Barrett Patrick Sean (score 70) |
+| PNFP | 14 | $101.12 | $103.09 | $+27.58 | insider INGRAM DAVID B (score 68) |
+| ROL | 54 | $36.88 | $37.53 | $+35.10 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $9.99 | $-0.24 | insider Das Soumen (score 73) |
-| SRRK | 34 | $43.14 | $43.79 | $+22.10 | insider AKKARAJU SRINIVAS (score 73) |
-| STRZ | 130 | $23.54 | $22.82 | $-93.60 | insider Hirsch Jeffrey (score 85) |
-| TRTX | 293 | $6.78 | $6.88 | $+27.84 | insider SILVERSTEIN WENDY (score 83) |
-| TTMI | 24 | $80.81 | $82.33 | $+36.48 | insider Ali Wajid (score 78) |
+| SRRK | 34 | $43.14 | $43.89 | $+25.50 | insider AKKARAJU SRINIVAS (score 73) |
+| STRZ | 130 | $23.54 | $23.02 | $-67.60 | insider Hirsch Jeffrey (score 85) |
+| TRTX | 293 | $6.78 | $6.89 | $+33.70 | insider SILVERSTEIN WENDY (score 83) |
+| TTMI | 24 | $80.81 | $82.30 | $+35.76 | insider Ali Wajid (score 78) |
 | UTMD | 22 | $68.70 | $70.18 | $+32.56 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -35,7 +35,7 @@ _Updated 2026-11-03 20:28 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 9
 - Insider buys: 98
-- Sells tracked: 259
+- Sells tracked: 260
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
