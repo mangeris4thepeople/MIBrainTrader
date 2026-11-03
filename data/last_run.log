@@ -1,24 +1,24 @@
-[19:48:16] [network] run start, mode=live
-[19:48:17] [house] 1 new electronic PTRs in the last 30 days
-[19:48:17] [house] 0 stock trades parsed
-[19:48:17] [senate] home 200, csrf found
-[19:48:17] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[19:48:17] [senate] report list failed: 403
-[19:48:17] [senate] 0 new electronic PTRs
-[19:48:17] [senate] 0 stock trades parsed
-[19:48:28] [insider] 165 recent Form 4 filings, 165 new
-[19:49:47] [insider] 0 open-market trades found (0 buys)
-[19:49:47] [network] 0 new signals saved
-[19:49:48] [network] 11 candidates scored, 11 cleared the bar of 65
-[19:49:48] [network]    80 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[19:49:48] [network]    70 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; 1 other buyer(s) in 30d +10
-[19:49:48] [network]    68 TRTX   insider  Smith Michael Bradley        director +8; 2 other buyer(s) in 30d +20
-[19:49:48] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
-[19:49:48] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
-[19:49:48] [network]    65 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5
-[19:49:48] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
-[19:49:48] [network]    65 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10; already up 9% -10
-[19:49:48] [network]    65 ASPE   insider  ARCH Venture Fund X, L.P.    fund 10% owner -10; $19,999,995 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[19:49:48] [network]    65 ASPE   insider  ARCH Venture Partners XIV, L fund 10% owner -10; $18,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[19:49:49] [trader] no more buys: max new buys for today reached
-[19:49:50] [network] run complete
+[20:04:25] [network] run start, mode=live
+[20:04:25] [house] 0 new electronic PTRs in the last 30 days
+[20:04:25] [house] 0 stock trades parsed
+[20:04:25] [senate] home 200, csrf found
+[20:04:25] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[20:04:25] [senate] report list failed: 403
+[20:04:25] [senate] 0 new electronic PTRs
+[20:04:25] [senate] 0 stock trades parsed
+[20:04:27] [insider] 164 recent Form 4 filings, 56 new
+[20:04:52] [insider] 3 open-market trades found (1 buys)
+[20:04:52] [network] 3 new signals saved
+[20:04:53] [network] 12 candidates scored, 11 cleared the bar of 65
+[20:04:53] [network]    80 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:04:53] [network]    70 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; 1 other buyer(s) in 30d +10
+[20:04:53] [network]    68 TRTX   insider  Smith Michael Bradley        director +8; 2 other buyer(s) in 30d +20
+[20:04:53] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
+[20:04:53] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
+[20:04:53] [network]    65 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5
+[20:04:53] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
+[20:04:53] [network]    65 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10; already up 9% -10
+[20:04:53] [network]    65 ASPE   insider  ARCH Venture Fund X, L.P.    fund 10% owner -10; $19,999,995 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:04:53] [network]    65 ASPE   insider  ARCH Venture Partners XIV, L fund 10% owner -10; $18,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:04:54] [trader] no more buys: max new buys for today reached
+[20:04:55] [network] run complete
