@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-02 23:31 UTC. Paper account, no real money._
+_Updated 2026-11-03 00:00 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,705.05 | $-161.71 | $-294.95 (-0.29%) | $-58.99 | $100 |
+| $99,729.63 | $-137.12 | $-270.37 (-0.27%) | $-45.06 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -19,7 +19,7 @@ _Updated 2026-11-02 23:31 UTC. Paper account, no real money._
 | PNFP | 14 | $101.12 | $104.32 | $+44.80 | insider INGRAM DAVID B (score 68) |
 | SCQCU | 149 | $9.99 | $9.97 | $-2.98 | insider Das Soumen (score 73) |
 | SRRK | 34 | $43.14 | $43.07 | $-2.38 | insider AKKARAJU SRINIVAS (score 73) |
-| TTMI | 24 | $80.81 | $76.58 | $-101.62 | insider Ali Wajid (score 78) |
+| TTMI | 24 | $80.81 | $77.60 | $-77.04 | insider Ali Wajid (score 78) |
 | UTMD | 22 | $68.70 | $70.55 | $+40.70 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -29,7 +29,7 @@ _Updated 2026-11-02 23:31 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 9
 - Insider buys: 82
-- Sells tracked: 241
+- Sells tracked: 242
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |

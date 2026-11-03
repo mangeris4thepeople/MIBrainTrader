@@ -1,24 +1,24 @@
-[23:31:11] [network] run start, mode=live
-[23:31:11] [house] 0 new electronic PTRs in the last 30 days
-[23:31:11] [house] 0 stock trades parsed
-[23:31:11] [senate] home 200, csrf found
-[23:31:11] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[23:31:11] [senate] report list failed: 403
-[23:31:11] [senate] 0 new electronic PTRs
-[23:31:11] [senate] 0 stock trades parsed
-[23:31:13] [insider] 165 recent Form 4 filings, 9 new
-[23:31:16] [insider] 5 open-market trades found (2 buys)
-[23:31:16] [network] 5 new signals saved
-[23:31:17] [network] 14 candidates scored, 12 cleared the bar of 65
-[23:31:17] [network]    83 BBTX   insider  Jeggle Helmut Wolfgang       director +8; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[23:31:17] [network]    80 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[23:31:17] [network]    80 ENPH   insider  Kothandaraman Badrinarayanan senior exec (President & CEO) +20; $267,514 buy +15; fresh (<=3 days) +5
-[23:31:17] [network]    75 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[23:31:17] [network]    75 FCPT   insider  Lenehan William H            senior exec (President and CEO) +20; $226,072 buy +10; fresh (<=3 days) +5
-[23:31:17] [network]    75 ROL    insider  R. Randall Rollins Voting Tr 10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
-[23:31:17] [network]    75 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
-[23:31:17] [network]    70 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5; fresh (<=3 days) +5
-[23:31:17] [network]    68 SEVN   insider  Jordan Matthew P.            director +8; $65,600 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[23:31:17] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
-[23:31:17] [network] market closed: scored only, no orders
-[23:31:17] [network] run complete
+[00:00:14] [network] run start, mode=live
+[00:00:14] [house] 0 new electronic PTRs in the last 30 days
+[00:00:14] [house] 0 stock trades parsed
+[00:00:14] [senate] home 200, csrf found
+[00:00:14] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[00:00:14] [senate] report list failed: 403
+[00:00:14] [senate] 0 new electronic PTRs
+[00:00:14] [senate] 0 stock trades parsed
+[00:00:15] [insider] 165 recent Form 4 filings, 7 new
+[00:00:18] [insider] 1 open-market trades found (0 buys)
+[00:00:18] [network] 1 new signals saved
+[00:00:20] [network] 12 candidates scored, 11 cleared the bar of 65
+[00:00:20] [network]    83 BBTX   insider  Jeggle Helmut Wolfgang       director +8; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[00:00:20] [network]    80 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[00:00:20] [network]    80 ENPH   insider  Kothandaraman Badrinarayanan senior exec (President & CEO) +20; $267,514 buy +15; fresh (<=3 days) +5
+[00:00:20] [network]    75 FCPT   insider  Lenehan William H            senior exec (President and CEO) +20; $226,072 buy +10; fresh (<=3 days) +5
+[00:00:20] [network]    75 ROL    insider  R. Randall Rollins Voting Tr 10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
+[00:00:20] [network]    75 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10
+[00:00:20] [network]    70 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; 1 other buyer(s) in 30d +10
+[00:00:20] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
+[00:00:20] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
+[00:00:20] [network]    65 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5
+[00:00:20] [network] market closed: scored only, no orders
+[00:00:21] [network] run complete
