@@ -125,3 +125,5 @@
 {"signal": "F4-0001014100-26-000032-buy", "ticker": "FUNC", "person": "Rush Jason Barry", "source": "insider", "score": 0, "reasons": ["too small ($3,161)"], "date": "2026-11-04"}
 {"signal": "F4-0001104659-26-122247-buy", "ticker": "SITE", "person": "BLACK DOUG", "source": "insider", "score": 80, "reasons": ["senior exec (CEO) +20", "$1,003,684 buy +20"], "date": "2026-11-04"}
 {"signal": "F4-0001014100-26-000031-buy", "ticker": "FUNC", "person": "Sturm Tonya K.", "source": "insider", "score": 0, "reasons": ["too small ($123)"], "date": "2026-11-04"}
+{"signal": "F4-0001193125-26-446310-buy", "ticker": "API", "person": "Zhao Bin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +20", "$83,006 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-04"}
+{"signal": "F4-0001193125-26-446216-buy", "ticker": "SPTX", "person": "Torres Denice", "source": "insider", "score": 48, "reasons": ["director +8", "$99,325 buy +5", "fresh (<=3 days) +5", "already up 9% -10"], "date": "2026-11-04"}
