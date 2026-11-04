@@ -1,34 +1,34 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-04 21:54 UTC. Paper account, no real money._
+_Updated 2026-11-04 22:49 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,514.40 | $+644.70 | $+514.40 (+0.51%) | $+73.49 | $100 |
+| $100,494.20 | $+624.50 | $+494.20 (+0.49%) | $+70.60 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| API | 354 | $4.25 | $4.37 | $+42.48 | insider Zhao Bin (score 70) |
+| API | 354 | $4.25 | $4.29 | $+14.16 | insider Zhao Bin (score 70) |
 | ASPE | 122 | $12.46 | $12.75 | $+35.38 | insider ARCH Venture Fund X, L.P. (score 65) |
-| BA | 8 | $177.90 | $177.00 | $-7.20 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $177.05 | $-6.80 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $18.56 | $-52.25 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $16.07 | $-116.25 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.56 | $+24.20 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $36.24 | $+40.32 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.69 | $+38.74 | insider Lenehan William H (score 75) |
-| LRN | 18 | $79.39 | $79.24 | $-2.70 | insider Haggart Dylan G. (score 73) |
+| LRN | 18 | $79.39 | $79.69 | $+5.40 | insider Haggart Dylan G. (score 73) |
 | MSM | 12 | $122.89 | $116.13 | $-81.09 | insider JACOBSON MITCHELL (score 68) |
 | OCFC | 83 | $17.90 | $19.01 | $+92.13 | insider Barrett Patrick Sean (score 70) |
-| PNFP | 14 | $101.12 | $104.31 | $+44.67 | insider INGRAM DAVID B (score 68) |
+| PNFP | 14 | $101.12 | $104.00 | $+40.32 | insider INGRAM DAVID B (score 68) |
 | ROL | 54 | $36.88 | $38.38 | $+81.00 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $10.00 | $+1.49 | insider Das Soumen (score 73) |
 | SITE | 17 | $117.79 | $118.16 | $+6.29 | insider BLACK DOUG (score 80) |
 | SRRK | 34 | $43.14 | $46.09 | $+100.30 | insider AKKARAJU SRINIVAS (score 73) |
 | STRZ | 130 | $23.54 | $25.38 | $+239.20 | insider Hirsch Jeffrey (score 85) |
 | TRTX | 293 | $6.78 | $7.26 | $+140.64 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $72.42 | $+81.84 | insider CORNWELL KEVIN L (score 70) |
+| UTMD | 22 | $68.70 | $72.60 | $+85.80 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 24
@@ -36,12 +36,22 @@ _Updated 2026-11-04 21:54 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 138
-- Sells tracked: 474
+- Insider buys: 148
+- Sells tracked: 510
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-04 | HGV | 80 | Wang Mark D | officer +10; $499,224 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-04 | HGV | 73 | Potter Leonard | director +8; $103,875 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-04 | DAKT | 0 | Wendler Brett David | too small ($3,302) |
+| 2026-11-04 | DOLE | 55 | Pale Fire Capital SE | fund 10% owner -10; $12,921,444 buy +20; fresh (<=3 days) +5 |
+| 2026-11-04 | LYCA | 45 | Venrock Healthcare Capital Partners III, L.P. | fund 10% owner -10; $223,820 buy +10; fresh (<=3 days) +5 |
+| 2026-11-04 | LRN | 83 | Shepherd Brian A. | director +8; $1,669,737 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-04 | JBSS | 0 | Finn Michael J | too small ($16,370) |
+| 2026-11-04 | MXF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $283,534 buy +15; fresh (<=3 days) +5 |
+| 2026-11-04 | GRX | 0 | Saba Capital Management, L.P. | too small ($1,018) |
+| 2026-11-04 | CRBG | 70 | NIPPON LIFE INSURANCE CO | 10% owner +5; $6,702,961 buy +20; fresh (<=3 days) +5 |
 | 2026-11-04 | PRLB | 63 | Gawlick Rainer | director +8; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-04 | PRLB | 80 | Krishna Suresh | senior exec (President and CEO) +20; $52,140 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-04 | CACC | 73 | TRYFOROS THOMAS N | director +8; $1,455,600 buy +20; fresh (<=3 days) +5 |
@@ -57,13 +67,3 @@ _Updated 2026-11-04 21:54 UTC. Paper account, no real money._
 | 2026-11-04 | MOALX | 45 | English Christopher T. | fresh (<=3 days) +5 |
 | 2026-11-04 | N | 75 | Partners Group Finance (USD) AG | $19,978,119 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-04 | SPTX | 48 | Torres Denice | director +8; $99,325 buy +5; fresh (<=3 days) +5; already up 9% -10 |
-| 2026-11-04 | API | 70 | Zhao Bin | senior exec (Chief Executive Officer) +20; $83,006 buy +5; fresh (<=3 days) +5 |
-| 2026-11-04 | FUNC | 0 | Sturm Tonya K. | too small ($123) |
-| 2026-11-04 | SITE | 80 | BLACK DOUG | senior exec (CEO) +20; $1,003,684 buy +20 |
-| 2026-11-04 | FUNC | 0 | Rush Jason Barry | too small ($3,161) |
-| 2026-11-04 | BA | 73 | MOLLENKOPF STEVEN M | director +8; $510,427 buy +15; 1 other buyer(s) in 30d +10 |
-| 2026-11-04 | BA | 73 | Buckley Mortimer J | director +8; $998,421 buy +15; 1 other buyer(s) in 30d +10 |
-| 2026-11-04 | NPKI | 63 | MINGE JOHN C | director +8; $138,600 buy +10; fresh (<=3 days) +5 |
-| 2026-11-04 | LRN | 73 | Haggart Dylan G. | director +8; $17,573,121 buy +20; fresh (<=3 days) +5 |
-| 2026-11-04 | SIRI | 70 | BERKSHIRE HATHAWAY INC | 10% owner +5; $26,894,245 buy +20; fresh (<=3 days) +5 |
-| 2026-11-03 | PLBY | 0 | Docler Holding S.a r.l. | price $1.33 under minimum |
