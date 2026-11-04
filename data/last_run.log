@@ -1,24 +1,24 @@
-[23:36:34] [network] run start, mode=live
-[23:36:36] [house] 0 new electronic PTRs in the last 30 days
-[23:36:36] [house] 0 stock trades parsed
-[23:36:36] [senate] home 200, csrf found
-[23:36:36] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[23:36:37] [senate] report list failed: 403
-[23:36:37] [senate] 0 new electronic PTRs
-[23:36:37] [senate] 0 stock trades parsed
-[23:36:38] [insider] 142 recent Form 4 filings, 141 new
-[23:37:42] [insider] 38 open-market trades found (6 buys)
-[23:37:42] [network] 38 new signals saved
-[23:37:45] [network] 21 candidates scored, 16 cleared the bar of 65
-[23:37:45] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[23:37:45] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[23:37:45] [network]    90 STRZ   insider  MACDONALD SCOTT D            senior exec (CFO and Treasurer) +20; $55,550 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[23:37:45] [network]    73 MGM    insider  Meister Keith A.             director +8; $51,740,827 buy +20; fresh (<=3 days) +5
-[23:37:45] [network]    70 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; 1 other buyer(s) in 30d +10
-[23:37:45] [network]    68 TRTX   insider  Smith Michael Bradley        director +8; 2 other buyer(s) in 30d +20
-[23:37:45] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
-[23:37:45] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
-[23:37:45] [network]    65 BANC   insider  WOLFF JARED M                senior exec (CHAIRMAN AND CEO) +20; $99,754 buy +5
-[23:37:45] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
-[23:37:45] [network] market closed: scored only, no orders
-[23:37:45] [network] run complete
+[02:59:59] [network] run start, mode=live
+[02:59:59] [house] 0 new electronic PTRs in the last 30 days
+[02:59:59] [house] 0 stock trades parsed
+[03:00:01] [senate] home 200, csrf found
+[03:00:01] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[03:00:01] [senate] report list failed: 403
+[03:00:01] [senate] 0 new electronic PTRs
+[03:00:01] [senate] 0 stock trades parsed
+[03:00:03] [insider] 138 recent Form 4 filings, 104 new
+[03:00:45] [insider] 33 open-market trades found (8 buys)
+[03:00:45] [network] 33 new signals saved
+[03:00:49] [network] 24 candidates scored, 21 cleared the bar of 65
+[03:00:49] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[03:00:49] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[03:00:49] [network]    90 STRZ   insider  MACDONALD SCOTT D            senior exec (CFO and Treasurer) +20; $55,550 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[03:00:49] [network]    80 SITE   insider  BLACK DOUG                   senior exec (CEO) +20; $1,003,684 buy +20
+[03:00:49] [network]    73 MGM    insider  Meister Keith A.             director +8; $51,740,827 buy +20; fresh (<=3 days) +5
+[03:00:49] [network]    73 LRN    insider  Haggart Dylan G.             director +8; $17,573,121 buy +20; fresh (<=3 days) +5
+[03:00:49] [network]    73 BA     insider  Buckley Mortimer J           director +8; $998,421 buy +15; 1 other buyer(s) in 30d +10
+[03:00:49] [network]    73 BA     insider  MOLLENKOPF STEVEN M          director +8; $510,427 buy +15; 1 other buyer(s) in 30d +10
+[03:00:49] [network]    70 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; 1 other buyer(s) in 30d +10
+[03:00:49] [network]    70 SIRI   insider  BERKSHIRE HATHAWAY INC       10% owner +5; $26,894,245 buy +20; fresh (<=3 days) +5
+[03:00:49] [network] market closed: scored only, no orders
+[03:00:49] [network] run complete

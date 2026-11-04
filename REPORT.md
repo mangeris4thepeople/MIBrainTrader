@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-03 23:37 UTC. Paper account, no real money._
+_Updated 2026-11-04 03:00 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,916.32 | $+216.61 | $-83.68 (-0.08%) | $-13.95 | $100 |
+| $99,821.93 | $+122.22 | $-178.07 (-0.18%) | $-25.44 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| BBTX | 125 | $17.00 | $15.99 | $-126.25 | insider Jeggle Helmut Wolfgang (score 83) |
+| BBTX | 125 | $17.00 | $15.85 | $-143.74 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.53 | $+20.57 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $35.74 | $+19.32 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| DINO | 26 | $113.97 | $113.36 | $-15.86 | insider MYERS FRANKLIN (score 85) |
-| ENPH | 70 | $28.80 | $30.50 | $+119.00 | insider Kothandaraman Badrinarayanan (score 80) |
+| DINO | 26 | $113.97 | $113.70 | $-7.02 | insider MYERS FRANKLIN (score 85) |
+| ENPH | 70 | $28.80 | $30.74 | $+135.80 | insider Kothandaraman Badrinarayanan (score 80) |
 | FCPT | 86 | $23.24 | $23.15 | $-7.70 | insider Lenehan William H (score 75) |
-| LRN | 18 | $79.39 | $75.05 | $-78.12 | insider Haggart Dylan G. (score 73) |
+| LRN | 18 | $79.39 | $75.93 | $-62.28 | insider Haggart Dylan G. (score 73) |
 | MSM | 12 | $122.89 | $120.30 | $-31.08 | insider JACOBSON MITCHELL (score 68) |
 | OCFC | 83 | $17.90 | $18.34 | $+36.52 | insider Barrett Patrick Sean (score 70) |
 | PNFP | 14 | $101.12 | $102.90 | $+24.92 | insider INGRAM DAVID B (score 68) |
-| ROL | 54 | $36.88 | $37.35 | $+25.38 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $37.38 | $+27.00 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $9.99 | $+0.00 | insider Das Soumen (score 73) |
 | SRRK | 34 | $43.14 | $44.85 | $+58.14 | insider AKKARAJU SRINIVAS (score 73) |
 | STRZ | 130 | $23.54 | $23.36 | $-23.40 | insider Hirsch Jeffrey (score 85) |
 | TRTX | 293 | $6.78 | $6.81 | $+8.79 | insider SILVERSTEIN WENDY (score 83) |
-| TTMI | 24 | $80.81 | $84.00 | $+76.56 | insider Ali Wajid (score 78) |
+| TTMI | 24 | $80.81 | $79.00 | $-43.44 | insider Ali Wajid (score 78) |
 | UTMD | 22 | $68.70 | $68.00 | $-15.40 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -34,12 +34,20 @@ _Updated 2026-11-03 23:37 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 114
-- Sells tracked: 353
+- Insider buys: 122
+- Sells tracked: 378
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-04 | FUNC | 0 | Sturm Tonya K. | too small ($123) |
+| 2026-11-04 | SITE | 80 | BLACK DOUG | senior exec (CEO) +20; $1,003,684 buy +20 |
+| 2026-11-04 | FUNC | 0 | Rush Jason Barry | too small ($3,161) |
+| 2026-11-04 | BA | 73 | MOLLENKOPF STEVEN M | director +8; $510,427 buy +15; 1 other buyer(s) in 30d +10 |
+| 2026-11-04 | BA | 73 | Buckley Mortimer J | director +8; $998,421 buy +15; 1 other buyer(s) in 30d +10 |
+| 2026-11-04 | NPKI | 63 | MINGE JOHN C | director +8; $138,600 buy +10; fresh (<=3 days) +5 |
+| 2026-11-04 | LRN | 73 | Haggart Dylan G. | director +8; $17,573,121 buy +20; fresh (<=3 days) +5 |
+| 2026-11-04 | SIRI | 70 | BERKSHIRE HATHAWAY INC | 10% owner +5; $26,894,245 buy +20; fresh (<=3 days) +5 |
 | 2026-11-03 | PLBY | 0 | Docler Holding S.a r.l. | price $1.33 under minimum |
 | 2026-11-03 | JOF | 35 | Saba Capital Management, L.P. | fund 10% owner -10; fresh (<=3 days) +5 |
 | 2026-11-03 | MXF | 0 | Saba Capital Management, L.P. | too small ($4,102) |
@@ -57,11 +65,3 @@ _Updated 2026-11-03 23:37 UTC. Paper account, no real money._
 | 2026-11-03 | IBKR | 0 | Conkling Lori A | too small ($1,961) |
 | 2026-11-03 | FISI | 58 | DORN ANDREW W JR | director +8; $63,173 buy +5; fresh (<=3 days) +5 |
 | 2026-11-03 | OCFC | 0 | Farris Jack M. | too small ($10,008) |
-| 2026-11-03 | TSM | 35 | Yuan Lipen | officer +10; $71,490 buy +5; fresh (<=3 days) +5; already up 469% since trade -25 |
-| 2026-11-03 | PMN | 65 | Cashman Neil | officer +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-03 | PMN | 0 | Williams Eugene | too small ($5,251) |
-| 2026-11-03 | STRZ | 85 | Hirsch Jeffrey | senior exec (President and CEO) +20; $110,650 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-03 | STRZ | 0 | Kapenstein James M. | too small ($10,506) |
-| 2026-11-03 | TRTX | 0 | Gillmore Michael | too small ($12,860) |
-| 2026-11-03 | TRTX | 68 | Smith Michael Bradley | director +8; 2 other buyer(s) in 30d +20 |
-| 2026-11-03 | TRTX | 83 | SILVERSTEIN WENDY | director +8; $253,239 buy +15; 2 other buyer(s) in 30d +20 |

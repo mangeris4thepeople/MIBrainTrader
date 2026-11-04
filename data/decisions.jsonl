@@ -117,3 +117,11 @@
 {"signal": "F4-0001510281-26-000406-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($4,102)"], "date": "2026-11-03"}
 {"signal": "F4-0001510281-26-000405-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 35, "reasons": ["fund 10% owner -10", "fresh (<=3 days) +5"], "date": "2026-11-03"}
 {"signal": "F4-0001012975-26-001005-buy", "ticker": "PLBY", "person": "Docler Holding S.a r.l.", "source": "insider", "score": 0, "reasons": ["price $1.33 under minimum"], "date": "2026-11-03"}
+{"signal": "F4-0001193125-26-445930-buy", "ticker": "SIRI", "person": "BERKSHIRE HATHAWAY INC", "source": "insider", "score": 70, "reasons": ["10% owner +5", "$26,894,245 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-04"}
+{"signal": "F4-0001213900-26-115698-buy", "ticker": "LRN", "person": "Haggart Dylan G.", "source": "insider", "score": 73, "reasons": ["director +8", "$17,573,121 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-04"}
+{"signal": "F4-0001724571-26-000004-buy", "ticker": "NPKI", "person": "MINGE JOHN C", "source": "insider", "score": 63, "reasons": ["director +8", "$138,600 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-04"}
+{"signal": "F4-0001225208-26-008642-buy", "ticker": "BA", "person": "Buckley Mortimer J", "source": "insider", "score": 73, "reasons": ["director +8", "$998,421 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-11-04"}
+{"signal": "F4-0001225208-26-008641-buy", "ticker": "BA", "person": "MOLLENKOPF STEVEN M", "source": "insider", "score": 73, "reasons": ["director +8", "$510,427 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-11-04"}
+{"signal": "F4-0001014100-26-000032-buy", "ticker": "FUNC", "person": "Rush Jason Barry", "source": "insider", "score": 0, "reasons": ["too small ($3,161)"], "date": "2026-11-04"}
+{"signal": "F4-0001104659-26-122247-buy", "ticker": "SITE", "person": "BLACK DOUG", "source": "insider", "score": 80, "reasons": ["senior exec (CEO) +20", "$1,003,684 buy +20"], "date": "2026-11-04"}
+{"signal": "F4-0001014100-26-000031-buy", "ticker": "FUNC", "person": "Sturm Tonya K.", "source": "insider", "score": 0, "reasons": ["too small ($123)"], "date": "2026-11-04"}
