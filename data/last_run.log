@@ -1,24 +1,24 @@
-[22:48:35] [network] run start, mode=live
-[22:48:35] [house] 0 new electronic PTRs in the last 30 days
-[22:48:35] [house] 0 stock trades parsed
-[22:48:35] [senate] home 200, csrf found
-[22:48:35] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[22:48:35] [senate] report list failed: 403
-[22:48:35] [senate] 0 new electronic PTRs
-[22:48:35] [senate] 0 stock trades parsed
-[22:48:36] [insider] 155 recent Form 4 filings, 155 new
-[22:49:25] [insider] 46 open-market trades found (10 buys)
-[22:49:25] [network] 46 new signals saved
-[22:49:26] [network] 30 candidates scored, 23 cleared the bar of 65
-[22:49:26] [network]   100 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $299,990 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[22:49:26] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[22:49:26] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[22:49:26] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[22:49:26] [network]    85 INTC   insider  TAN LIP BU                   senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5
-[22:49:26] [network]    85 AN     insider  EDMUNDS C COLEMAN            officer +10; $100,850 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[22:49:26] [network]    83 LRN    insider  Haggart Dylan G.             director +8; $17,573,121 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[22:49:26] [network]    83 LRN    insider  Shepherd Brian A.            director +8; $1,669,737 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[22:49:26] [network]    80 STRZ   insider  MACDONALD SCOTT D            senior exec (CFO and Treasurer) +20; $55,550 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20; already up 14% -10
-[22:49:26] [network]    80 PRLB   insider  Krishna Suresh               senior exec (President and CEO) +20; $52,140 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[22:49:26] [network] market closed: scored only, no orders
-[22:49:26] [network] run complete
+[23:53:36] [network] run start, mode=live
+[23:53:36] [house] 0 new electronic PTRs in the last 30 days
+[23:53:36] [house] 0 stock trades parsed
+[23:53:37] [senate] home 200, csrf found
+[23:53:37] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[23:53:37] [senate] report list failed: 403
+[23:53:37] [senate] 0 new electronic PTRs
+[23:53:37] [senate] 0 stock trades parsed
+[23:54:40] [insider] 120 recent Form 4 filings, 60 new
+[23:55:02] [insider] 17 open-market trades found (3 buys)
+[23:55:02] [network] 17 new signals saved
+[23:55:05] [network] 27 candidates scored, 25 cleared the bar of 65
+[23:55:05] [network]   100 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $299,990 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[23:55:05] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[23:55:05] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[23:55:05] [network]    93 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[23:55:05] [network]    93 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[23:55:05] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[23:55:05] [network]    85 INTC   insider  TAN LIP BU                   senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5
+[23:55:05] [network]    85 AN     insider  EDMUNDS C COLEMAN            officer +10; $100,850 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[23:55:05] [network]    83 LRN    insider  Haggart Dylan G.             director +8; $17,573,121 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[23:55:05] [network]    83 LRN    insider  Shepherd Brian A.            director +8; $1,669,737 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[23:55:06] [network] market closed: scored only, no orders
+[23:55:06] [network] run complete

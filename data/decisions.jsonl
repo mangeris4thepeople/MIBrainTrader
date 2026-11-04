@@ -151,3 +151,6 @@
 {"signal": "F4-0001628280-26-070264-buy", "ticker": "DAKT", "person": "Wendler Brett David", "source": "insider", "score": 0, "reasons": ["too small ($3,302)"], "date": "2026-11-04"}
 {"signal": "F4-0001674168-26-000112-buy", "ticker": "HGV", "person": "Potter Leonard", "source": "insider", "score": 73, "reasons": ["director +8", "$103,875 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-04"}
 {"signal": "F4-0001674168-26-000111-buy", "ticker": "HGV", "person": "Wang Mark D", "source": "insider", "score": 80, "reasons": ["officer +10", "$499,224 buy +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-04"}
+{"signal": "F4-0000947871-26-000981-buy", "ticker": "ASPE", "person": "Thompson Peter A.", "source": "insider", "score": 93, "reasons": ["director +8", "$15,000,000 buy +20", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-11-04"}
+{"signal": "F4-0000947871-26-000980-buy", "ticker": "ASPE", "person": "ORBIMED ADVISORS LLC", "source": "insider", "score": 93, "reasons": ["director +8", "$15,000,000 buy +20", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-11-04"}
+{"signal": "F4-0001185185-26-005179-buy", "ticker": "SCQCU", "person": "Das Soumen", "source": "insider", "score": 0, "reasons": ["SPAC or SPAC unit"], "date": "2026-11-04"}
