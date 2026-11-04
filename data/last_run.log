@@ -1,24 +1,24 @@
-[20:44:31] [network] run start, mode=live
-[20:44:32] [house] 0 new electronic PTRs in the last 30 days
-[20:44:32] [house] 0 stock trades parsed
-[20:44:32] [senate] home 200, csrf found
-[20:44:32] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[20:44:32] [senate] report list failed: 403
-[20:44:32] [senate] 0 new electronic PTRs
-[20:44:32] [senate] 0 stock trades parsed
-[20:44:35] [insider] 168 recent Form 4 filings, 21 new
-[20:44:43] [insider] 3 open-market trades found (0 buys)
-[20:44:43] [network] 3 new signals saved
-[20:44:45] [network] 14 candidates scored, 13 cleared the bar of 65
-[20:44:45] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[20:44:45] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[20:44:45] [network]    85 INTC   insider  TAN LIP BU                   senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5
-[20:44:45] [network]    73 LRN    insider  Haggart Dylan G.             director +8; $17,573,121 buy +20; fresh (<=3 days) +5
-[20:44:45] [network]    73 BA     insider  MOLLENKOPF STEVEN M          director +8; $510,427 buy +15; 1 other buyer(s) in 30d +10
-[20:44:45] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
-[20:44:45] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
-[20:44:45] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
-[20:44:45] [network]    65 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10; already up 12% -10
-[20:44:45] [network]    65 PMN    insider  Cashman Neil                 officer +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[20:44:46] [trader] no more buys: max new buys for today reached
-[20:44:47] [network] run complete
+[20:56:10] [network] run start, mode=live
+[20:56:10] [house] 0 new electronic PTRs in the last 30 days
+[20:56:10] [house] 0 stock trades parsed
+[20:56:10] [senate] home 200, csrf found
+[20:56:10] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[20:56:11] [senate] report list failed: 403
+[20:56:11] [senate] 0 new electronic PTRs
+[20:56:11] [senate] 0 stock trades parsed
+[20:56:15] [insider] 170 recent Form 4 filings, 11 new
+[20:56:18] [insider] 1 open-market trades found (0 buys)
+[20:56:18] [network] 1 new signals saved
+[20:56:20] [network] 14 candidates scored, 13 cleared the bar of 65
+[20:56:20] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[20:56:20] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[20:56:20] [network]    85 INTC   insider  TAN LIP BU                   senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5
+[20:56:20] [network]    80 STRZ   insider  MACDONALD SCOTT D            senior exec (CFO and Treasurer) +20; $55,550 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20; already up 15% -10
+[20:56:20] [network]    73 LRN    insider  Haggart Dylan G.             director +8; $17,573,121 buy +20; fresh (<=3 days) +5
+[20:56:20] [network]    73 BA     insider  MOLLENKOPF STEVEN M          director +8; $510,427 buy +15; 1 other buyer(s) in 30d +10
+[20:56:20] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
+[20:56:20] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
+[20:56:20] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
+[20:56:20] [network]    65 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10; already up 11% -10
+[20:56:22] [trader] no more buys: max new buys for today reached
+[20:56:23] [network] run complete
