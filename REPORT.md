@@ -1,18 +1,18 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-04 21:23 UTC. Paper account, no real money._
+_Updated 2026-11-04 21:54 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,512.72 | $+643.02 | $+512.72 (+0.51%) | $+73.25 | $100 |
+| $100,514.40 | $+644.70 | $+514.40 (+0.51%) | $+73.49 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | API | 354 | $4.25 | $4.37 | $+42.48 | insider Zhao Bin (score 70) |
 | ASPE | 122 | $12.46 | $12.75 | $+35.38 | insider ARCH Venture Fund X, L.P. (score 65) |
-| BA | 8 | $177.90 | $176.79 | $-8.88 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $177.00 | $-7.20 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $18.56 | $-52.25 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $16.07 | $-116.25 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.56 | $+24.20 | insider KAMFAR RAMIN (score 73) |
@@ -36,12 +36,14 @@ _Updated 2026-11-04 21:23 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 136
-- Sells tracked: 450
+- Insider buys: 138
+- Sells tracked: 474
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-04 | PRLB | 63 | Gawlick Rainer | director +8; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-04 | PRLB | 80 | Krishna Suresh | senior exec (President and CEO) +20; $52,140 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-04 | CACC | 73 | TRYFOROS THOMAS N | director +8; $1,455,600 buy +20; fresh (<=3 days) +5 |
 | 2026-11-04 | AN | 100 | Manley Michael Mark | senior exec (CEO and Director) +20; $1,031,024 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-11-04 | AN | 100 | Szlosek Thomas A | senior exec (EVP & CFO) +20; $299,990 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
@@ -65,5 +67,3 @@ _Updated 2026-11-04 21:23 UTC. Paper account, no real money._
 | 2026-11-04 | LRN | 73 | Haggart Dylan G. | director +8; $17,573,121 buy +20; fresh (<=3 days) +5 |
 | 2026-11-04 | SIRI | 70 | BERKSHIRE HATHAWAY INC | 10% owner +5; $26,894,245 buy +20; fresh (<=3 days) +5 |
 | 2026-11-03 | PLBY | 0 | Docler Holding S.a r.l. | price $1.33 under minimum |
-| 2026-11-03 | JOF | 35 | Saba Capital Management, L.P. | fund 10% owner -10; fresh (<=3 days) +5 |
-| 2026-11-03 | MXF | 0 | Saba Capital Management, L.P. | too small ($4,102) |
