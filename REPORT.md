@@ -1,34 +1,34 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-04 20:02 UTC. Paper account, no real money._
+_Updated 2026-11-04 20:24 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,476.83 | $+607.13 | $+476.83 (+0.48%) | $+68.12 | $100 |
+| $100,465.02 | $+595.32 | $+465.02 (+0.47%) | $+66.43 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| API | 354 | $4.25 | $4.35 | $+35.40 | insider Zhao Bin (score 70) |
-| ASPE | 122 | $12.46 | $12.00 | $-56.12 | insider ARCH Venture Fund X, L.P. (score 65) |
-| BA | 8 | $177.90 | $177.20 | $-5.60 | insider Buckley Mortimer J (score 73) |
-| BANC | 78 | $19.23 | $18.64 | $-46.01 | insider WOLFF JARED M (score 65) |
-| BBTX | 125 | $17.00 | $15.92 | $-135.00 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.74 | $+46.59 | insider KAMFAR RAMIN (score 73) |
-| CRBG | 42 | $35.28 | $36.19 | $+38.01 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| API | 354 | $4.25 | $4.36 | $+38.94 | insider Zhao Bin (score 70) |
+| ASPE | 122 | $12.46 | $12.01 | $-55.51 | insider ARCH Venture Fund X, L.P. (score 65) |
+| BA | 8 | $177.90 | $176.88 | $-8.16 | insider Buckley Mortimer J (score 73) |
+| BANC | 78 | $19.23 | $18.64 | $-46.40 | insider WOLFF JARED M (score 65) |
+| BBTX | 125 | $17.00 | $15.90 | $-137.50 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.66 | $+36.30 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $36.20 | $+38.85 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.65 | $+35.30 | insider Lenehan William H (score 75) |
-| LRN | 18 | $79.39 | $79.31 | $-1.44 | insider Haggart Dylan G. (score 73) |
-| MSM | 12 | $122.89 | $115.82 | $-84.84 | insider JACOBSON MITCHELL (score 68) |
-| OCFC | 83 | $17.90 | $18.83 | $+77.19 | insider Barrett Patrick Sean (score 70) |
-| PNFP | 14 | $101.12 | $104.35 | $+45.22 | insider INGRAM DAVID B (score 68) |
-| ROL | 54 | $36.88 | $38.88 | $+107.73 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| LRN | 18 | $79.39 | $79.00 | $-6.93 | insider Haggart Dylan G. (score 73) |
+| MSM | 12 | $122.89 | $116.17 | $-80.58 | insider JACOBSON MITCHELL (score 68) |
+| OCFC | 83 | $17.90 | $18.95 | $+86.73 | insider Barrett Patrick Sean (score 70) |
+| PNFP | 14 | $101.12 | $104.31 | $+44.73 | insider INGRAM DAVID B (score 68) |
+| ROL | 54 | $36.88 | $38.84 | $+105.57 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $10.00 | $+1.49 | insider Das Soumen (score 73) |
-| SITE | 17 | $117.79 | $119.14 | $+23.04 | insider BLACK DOUG (score 80) |
-| SRRK | 34 | $43.14 | $45.83 | $+91.29 | insider AKKARAJU SRINIVAS (score 73) |
-| STRZ | 130 | $23.54 | $25.90 | $+306.80 | insider Hirsch Jeffrey (score 85) |
-| TRTX | 293 | $6.78 | $7.23 | $+131.85 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $71.46 | $+60.72 | insider CORNWELL KEVIN L (score 70) |
+| SITE | 17 | $117.79 | $118.68 | $+15.09 | insider BLACK DOUG (score 80) |
+| SRRK | 34 | $43.14 | $46.45 | $+112.37 | insider AKKARAJU SRINIVAS (score 73) |
+| STRZ | 130 | $23.54 | $25.75 | $+287.30 | insider Hirsch Jeffrey (score 85) |
+| TRTX | 293 | $6.78 | $7.22 | $+130.38 | insider SILVERSTEIN WENDY (score 83) |
+| UTMD | 22 | $68.70 | $71.51 | $+61.82 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 24
@@ -37,7 +37,7 @@ _Updated 2026-11-04 20:02 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 9
 - Insider buys: 128
-- Sells tracked: 391
+- Sells tracked: 394
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
@@ -67,7 +67,3 @@ _Updated 2026-11-04 20:02 UTC. Paper account, no real money._
 | 2026-11-03 | AWRE | 0 | Amlani Ajay K | price $0.91 under minimum |
 | 2026-11-03 | KWY | 0 | Fitzgerald John Taylor Maloney | too small ($2,499) |
 | 2026-11-03 | KWY | 0 | Hansen Kent A | too small ($1,566) |
-
-## This run
-- closed DINO stop or target hit
-- closed TTMI stop or target hit

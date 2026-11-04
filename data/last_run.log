@@ -1,27 +1,24 @@
-[20:01:37] [network] run start, mode=live
-[20:01:38] [house] 1 new electronic PTRs in the last 30 days
-[20:01:38] [house] 0 stock trades parsed
-[20:01:38] [senate] home 200, csrf found
-[20:01:38] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[20:01:38] [senate] report list failed: 403
-[20:01:38] [senate] 0 new electronic PTRs
-[20:01:38] [senate] 0 stock trades parsed
-[20:01:39] [insider] 172 recent Form 4 filings, 172 new
-[20:02:38] [insider] 14 open-market trades found (4 buys)
-[20:02:38] [network] 14 new signals saved
-[20:02:38] [network] 17 candidates scored, 13 cleared the bar of 65
-[20:02:38] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[20:02:38] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[20:02:38] [network]    85 INTC   insider  TAN LIP BU                   senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5
-[20:02:38] [network]    73 LRN    insider  Haggart Dylan G.             director +8; $17,573,121 buy +20; fresh (<=3 days) +5
-[20:02:38] [network]    73 BA     insider  MOLLENKOPF STEVEN M          director +8; $510,427 buy +15; 1 other buyer(s) in 30d +10
-[20:02:38] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
-[20:02:38] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
-[20:02:38] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
-[20:02:38] [network]    65 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10; already up 12% -10
-[20:02:38] [network]    65 PMN    insider  Cashman Neil                 officer +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[20:02:39] [trader] CANCEL unfilled entry SEVN (limit 6.73, 320 min old)
-[20:02:39] [trader] CLOSED DINO by bracket: exit 104.81, P&L -238.16, order {'type': 'stop', 'stop_price': '104.88', 'limit_price': None, 'filled_qty': '26', 'filled_avg_price': '104.81', 'filled_at': '2026-11-04T15:56:59.299126704Z', 'status': 'filled'}
-[20:02:39] [trader] CLOSED TTMI by bracket: exit 74.25, P&L -157.44, order {'type': 'stop', 'stop_price': '74.35', 'limit_price': None, 'filled_qty': '24', 'filled_avg_price': '74.25', 'filled_at': '2026-11-04T15:35:13.056554759Z', 'status': 'filled'}
-[20:02:39] [trader] no more buys: max new buys for today reached
-[20:02:39] [network] run complete
+[20:23:56] [network] run start, mode=live
+[20:23:56] [house] 0 new electronic PTRs in the last 30 days
+[20:23:56] [house] 0 stock trades parsed
+[20:23:56] [senate] home 200, csrf found
+[20:23:56] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[20:23:57] [senate] report list failed: 403
+[20:23:57] [senate] 0 new electronic PTRs
+[20:23:57] [senate] 0 stock trades parsed
+[20:23:58] [insider] 173 recent Form 4 filings, 55 new
+[20:24:12] [insider] 3 open-market trades found (0 buys)
+[20:24:12] [network] 3 new signals saved
+[20:24:15] [network] 14 candidates scored, 13 cleared the bar of 65
+[20:24:15] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[20:24:15] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[20:24:15] [network]    85 INTC   insider  TAN LIP BU                   senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5
+[20:24:15] [network]    73 LRN    insider  Haggart Dylan G.             director +8; $17,573,121 buy +20; fresh (<=3 days) +5
+[20:24:15] [network]    73 BA     insider  MOLLENKOPF STEVEN M          director +8; $510,427 buy +15; 1 other buyer(s) in 30d +10
+[20:24:15] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
+[20:24:15] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
+[20:24:15] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
+[20:24:15] [network]    65 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10; already up 12% -10
+[20:24:15] [network]    65 PMN    insider  Cashman Neil                 officer +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:24:16] [trader] no more buys: max new buys for today reached
+[20:24:17] [network] run complete
