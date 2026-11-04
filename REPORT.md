@@ -1,34 +1,34 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-04 20:56 UTC. Paper account, no real money._
+_Updated 2026-11-04 21:23 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,504.76 | $+635.06 | $+504.76 (+0.50%) | $+72.11 | $100 |
+| $100,512.72 | $+643.02 | $+512.72 (+0.51%) | $+73.25 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| API | 354 | $4.25 | $4.36 | $+38.94 | insider Zhao Bin (score 70) |
-| ASPE | 122 | $12.46 | $12.47 | $+1.22 | insider ARCH Venture Fund X, L.P. (score 65) |
-| BA | 8 | $177.90 | $177.18 | $-5.80 | insider Buckley Mortimer J (score 73) |
-| BANC | 78 | $19.23 | $18.59 | $-49.91 | insider WOLFF JARED M (score 65) |
-| BBTX | 125 | $17.00 | $16.03 | $-121.25 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.59 | $+27.23 | insider KAMFAR RAMIN (score 73) |
-| CRBG | 42 | $35.28 | $36.23 | $+40.11 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| FCPT | 86 | $23.24 | $23.74 | $+43.04 | insider Lenehan William H (score 75) |
-| LRN | 18 | $79.39 | $79.03 | $-6.48 | insider Haggart Dylan G. (score 73) |
-| MSM | 12 | $122.89 | $116.33 | $-78.72 | insider JACOBSON MITCHELL (score 68) |
-| OCFC | 83 | $17.90 | $19.02 | $+93.38 | insider Barrett Patrick Sean (score 70) |
-| PNFP | 14 | $101.12 | $104.22 | $+43.47 | insider INGRAM DAVID B (score 68) |
-| ROL | 54 | $36.88 | $38.51 | $+87.75 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQCU | 149 | $9.99 | $9.99 | $+0.00 | insider Das Soumen (score 73) |
-| SITE | 17 | $117.79 | $118.53 | $+12.58 | insider BLACK DOUG (score 80) |
-| SRRK | 34 | $43.14 | $45.91 | $+94.35 | insider AKKARAJU SRINIVAS (score 73) |
-| STRZ | 130 | $23.54 | $25.51 | $+256.10 | insider Hirsch Jeffrey (score 85) |
-| TRTX | 293 | $6.78 | $7.27 | $+143.57 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $72.33 | $+79.97 | insider CORNWELL KEVIN L (score 70) |
+| API | 354 | $4.25 | $4.37 | $+42.48 | insider Zhao Bin (score 70) |
+| ASPE | 122 | $12.46 | $12.75 | $+35.38 | insider ARCH Venture Fund X, L.P. (score 65) |
+| BA | 8 | $177.90 | $176.79 | $-8.88 | insider Buckley Mortimer J (score 73) |
+| BANC | 78 | $19.23 | $18.56 | $-52.25 | insider WOLFF JARED M (score 65) |
+| BBTX | 125 | $17.00 | $16.07 | $-116.25 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.56 | $+24.20 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $36.24 | $+40.32 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| FCPT | 86 | $23.24 | $23.69 | $+38.74 | insider Lenehan William H (score 75) |
+| LRN | 18 | $79.39 | $79.24 | $-2.70 | insider Haggart Dylan G. (score 73) |
+| MSM | 12 | $122.89 | $116.13 | $-81.09 | insider JACOBSON MITCHELL (score 68) |
+| OCFC | 83 | $17.90 | $19.01 | $+92.13 | insider Barrett Patrick Sean (score 70) |
+| PNFP | 14 | $101.12 | $104.31 | $+44.67 | insider INGRAM DAVID B (score 68) |
+| ROL | 54 | $36.88 | $38.38 | $+81.00 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQCU | 149 | $9.99 | $10.00 | $+1.49 | insider Das Soumen (score 73) |
+| SITE | 17 | $117.79 | $118.16 | $+6.29 | insider BLACK DOUG (score 80) |
+| SRRK | 34 | $43.14 | $46.09 | $+100.30 | insider AKKARAJU SRINIVAS (score 73) |
+| STRZ | 130 | $23.54 | $25.38 | $+239.20 | insider Hirsch Jeffrey (score 85) |
+| TRTX | 293 | $6.78 | $7.26 | $+140.64 | insider SILVERSTEIN WENDY (score 83) |
+| UTMD | 22 | $68.70 | $72.42 | $+81.84 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 24
@@ -36,12 +36,20 @@ _Updated 2026-11-04 20:56 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 128
-- Sells tracked: 399
+- Insider buys: 136
+- Sells tracked: 450
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-04 | CACC | 73 | TRYFOROS THOMAS N | director +8; $1,455,600 buy +20; fresh (<=3 days) +5 |
+| 2026-11-04 | AN | 100 | Manley Michael Mark | senior exec (CEO and Director) +20; $1,031,024 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
+| 2026-11-04 | AN | 100 | Szlosek Thomas A | senior exec (EVP & CFO) +20; $299,990 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
+| 2026-11-04 | AN | 85 | EDMUNDS C COLEMAN | officer +10; $100,850 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
+| 2026-11-04 | KNOP | 63 | Seglem Trygve | director +8; $43,499,993 buy +20; fresh (<=3 days) +5; down -58% since trade -10 |
+| 2026-11-04 | TBBK | 0 | Canuso Dominic C | too small ($0) |
+| 2026-11-04 | TBBK | 73 | Cohn Matthew | director +8; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
+| 2026-11-04 | TBBK | 0 | TRYNISKI MARK E | too small ($0) |
 | 2026-11-04 | INTC | 85 | TAN LIP BU | senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5 |
 | 2026-11-04 | ATLO | 0 | Snodgrass Adam | too small ($6,826) |
 | 2026-11-04 | MOALX | 45 | English Christopher T. | fresh (<=3 days) +5 |
@@ -59,11 +67,3 @@ _Updated 2026-11-04 20:56 UTC. Paper account, no real money._
 | 2026-11-03 | PLBY | 0 | Docler Holding S.a r.l. | price $1.33 under minimum |
 | 2026-11-03 | JOF | 35 | Saba Capital Management, L.P. | fund 10% owner -10; fresh (<=3 days) +5 |
 | 2026-11-03 | MXF | 0 | Saba Capital Management, L.P. | too small ($4,102) |
-| 2026-11-03 | BBTX | 93 | RA CAPITAL MANAGEMENT, L.P. | director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-03 | GRX | 0 | Saba Capital Management, L.P. | too small ($12,190) |
-| 2026-11-03 | FUNC | 0 | Boal Brian R. | too small ($3,654) |
-| 2026-11-03 | ENPH | 63 | Trivedi Shanker | director +8; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-03 | CRBG | 65 | NIPPON LIFE INSURANCE CO | 10% owner +5; $7,886,207 buy +20 |
-| 2026-11-03 | AWRE | 0 | Amlani Ajay K | price $0.91 under minimum |
-| 2026-11-03 | KWY | 0 | Fitzgerald John Taylor Maloney | too small ($2,499) |
-| 2026-11-03 | KWY | 0 | Hansen Kent A | too small ($1,566) |
