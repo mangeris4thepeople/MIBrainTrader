@@ -1,7 +1,7 @@
 {
  "API": {
   "date": "2026-11-04",
-  "entry": 4.26,
+  "entry": 4.25,
   "person": "Zhao Bin",
   "qty": 354,
   "score": 70,
@@ -10,7 +10,7 @@
  },
  "ASPE": {
   "date": "2026-11-04",
-  "entry": 12.28,
+  "entry": 12.46,
   "person": "ARCH Venture Fund X, L.P.",
   "qty": 122,
   "score": 65,
@@ -19,7 +19,7 @@
  },
  "BA": {
   "date": "2026-11-04",
-  "entry": 177.87,
+  "entry": 177.9,
   "person": "Buckley Mortimer J",
   "qty": 8,
   "score": 73,
@@ -28,7 +28,7 @@
  },
  "BANC": {
   "date": "2026-11-04",
-  "entry": 19.24,
+  "entry": 19.2299,
   "person": "WOLFF JARED M",
   "qty": 78,
   "score": 65,
@@ -60,15 +60,6 @@
   "qty": 42,
   "score": 70,
   "signal": "F4-0001193125-26-436365-buy",
-  "source": "insider"
- },
- "DINO": {
-  "date": "2026-10-30",
-  "entry": 113.97,
-  "person": "MYERS FRANKLIN",
-  "qty": 26,
-  "score": 85,
-  "signal": "F4-0001193125-26-438100-buy",
   "source": "insider"
  },
  "FCPT": {
@@ -134,18 +125,9 @@
   "signal": "F4-0001185185-26-005072-buy",
   "source": "insider"
  },
- "SEVN": {
-  "date": "2026-11-04",
-  "entry": 6.63,
-  "person": "Lorenzini Thomas J.",
-  "qty": 227,
-  "score": 70,
-  "signal": "F4-0001104659-26-121335-buy",
-  "source": "insider"
- },
  "SITE": {
   "date": "2026-11-04",
-  "entry": 117.49,
+  "entry": 117.79,
   "person": "BLACK DOUG",
   "qty": 17,
   "score": 80,
@@ -177,15 +159,6 @@
   "qty": 293,
   "score": 83,
   "signal": "F4-0001193125-26-444483-buy",
-  "source": "insider"
- },
- "TTMI": {
-  "date": "2026-10-30",
-  "entry": 80.81,
-  "person": "Ali Wajid",
-  "qty": 24,
-  "score": 78,
-  "signal": "F4-0001193125-26-436557-buy",
   "source": "insider"
  },
  "UTMD": {

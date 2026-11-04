@@ -1,44 +1,51 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-04 14:42 UTC. Paper account, no real money._
+_Updated 2026-11-04 20:02 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,537.92 | $+668.22 | $+537.92 (+0.54%) | $+76.85 | $100 |
+| $100,476.83 | $+607.13 | $+476.83 (+0.48%) | $+68.12 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| BBTX | 125 | $17.00 | $15.80 | $-150.00 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.70 | $+41.14 | insider KAMFAR RAMIN (score 73) |
-| CRBG | 42 | $35.28 | $36.26 | $+41.16 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| DINO | 26 | $113.97 | $107.96 | $-156.39 | insider MYERS FRANKLIN (score 85) |
-| FCPT | 86 | $23.24 | $23.54 | $+25.84 | insider Lenehan William H (score 75) |
-| LRN | 18 | $79.39 | $79.47 | $+1.44 | insider Haggart Dylan G. (score 73) |
-| MSM | 12 | $122.89 | $119.42 | $-41.64 | insider JACOBSON MITCHELL (score 68) |
-| OCFC | 83 | $17.90 | $19.01 | $+92.13 | insider Barrett Patrick Sean (score 70) |
-| PNFP | 14 | $101.12 | $105.77 | $+65.10 | insider INGRAM DAVID B (score 68) |
-| ROL | 54 | $36.88 | $38.47 | $+85.86 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQCU | 149 | $9.99 | $9.99 | $+0.00 | insider Das Soumen (score 73) |
-| SRRK | 34 | $43.14 | $44.77 | $+55.25 | insider AKKARAJU SRINIVAS (score 73) |
-| STRZ | 130 | $23.54 | $24.77 | $+159.90 | insider Hirsch Jeffrey (score 85) |
-| TRTX | 293 | $6.78 | $7.06 | $+82.33 | insider SILVERSTEIN WENDY (score 83) |
-| TTMI | 24 | $80.81 | $78.11 | $-64.80 | insider Ali Wajid (score 78) |
-| UTMD | 22 | $68.70 | $73.23 | $+99.77 | insider CORNWELL KEVIN L (score 70) |
+| API | 354 | $4.25 | $4.35 | $+35.40 | insider Zhao Bin (score 70) |
+| ASPE | 122 | $12.46 | $12.00 | $-56.12 | insider ARCH Venture Fund X, L.P. (score 65) |
+| BA | 8 | $177.90 | $177.20 | $-5.60 | insider Buckley Mortimer J (score 73) |
+| BANC | 78 | $19.23 | $18.64 | $-46.01 | insider WOLFF JARED M (score 65) |
+| BBTX | 125 | $17.00 | $15.92 | $-135.00 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.74 | $+46.59 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $36.19 | $+38.01 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| FCPT | 86 | $23.24 | $23.65 | $+35.30 | insider Lenehan William H (score 75) |
+| LRN | 18 | $79.39 | $79.31 | $-1.44 | insider Haggart Dylan G. (score 73) |
+| MSM | 12 | $122.89 | $115.82 | $-84.84 | insider JACOBSON MITCHELL (score 68) |
+| OCFC | 83 | $17.90 | $18.83 | $+77.19 | insider Barrett Patrick Sean (score 70) |
+| PNFP | 14 | $101.12 | $104.35 | $+45.22 | insider INGRAM DAVID B (score 68) |
+| ROL | 54 | $36.88 | $38.88 | $+107.73 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQCU | 149 | $9.99 | $10.00 | $+1.49 | insider Das Soumen (score 73) |
+| SITE | 17 | $117.79 | $119.14 | $+23.04 | insider BLACK DOUG (score 80) |
+| SRRK | 34 | $43.14 | $45.83 | $+91.29 | insider AKKARAJU SRINIVAS (score 73) |
+| STRZ | 130 | $23.54 | $25.90 | $+306.80 | insider Hirsch Jeffrey (score 85) |
+| TRTX | 293 | $6.78 | $7.23 | $+131.85 | insider SILVERSTEIN WENDY (score 83) |
+| UTMD | 22 | $68.70 | $71.46 | $+60.72 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 24
-- Trades closed: 2 (1 winners)
+- Trades closed: 4 (1 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 124
-- Sells tracked: 381
+- Insider buys: 128
+- Sells tracked: 391
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-04 | INTC | 85 | TAN LIP BU | senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5 |
+| 2026-11-04 | ATLO | 0 | Snodgrass Adam | too small ($6,826) |
+| 2026-11-04 | MOALX | 45 | English Christopher T. | fresh (<=3 days) +5 |
+| 2026-11-04 | N | 75 | Partners Group Finance (USD) AG | $19,978,119 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-04 | SPTX | 48 | Torres Denice | director +8; $99,325 buy +5; fresh (<=3 days) +5; already up 9% -10 |
 | 2026-11-04 | API | 70 | Zhao Bin | senior exec (Chief Executive Officer) +20; $83,006 buy +5; fresh (<=3 days) +5 |
 | 2026-11-04 | FUNC | 0 | Sturm Tonya K. | too small ($123) |
@@ -60,16 +67,7 @@ _Updated 2026-11-04 14:42 UTC. Paper account, no real money._
 | 2026-11-03 | AWRE | 0 | Amlani Ajay K | price $0.91 under minimum |
 | 2026-11-03 | KWY | 0 | Fitzgerald John Taylor Maloney | too small ($2,499) |
 | 2026-11-03 | KWY | 0 | Hansen Kent A | too small ($1,566) |
-| 2026-11-03 | STRZ | 90 | MACDONALD SCOTT D | senior exec (CFO and Treasurer) +20; $55,550 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-03 | MGM | 73 | Meister Keith A. | director +8; $51,740,827 buy +20; fresh (<=3 days) +5 |
-| 2026-11-03 | FINW | 65 | Noone James | senior exec (CHIEF EXECUTIVE OFFICER) +20; $53,440 buy +5 |
-| 2026-11-03 | IBKR | 0 | Conkling Lori A | too small ($1,961) |
 
 ## This run
-- closed ENPH stop or target hit
-- opened SITE (score 80)
-- opened BA (score 73)
-- opened SEVN (score 70)
-- opened API (score 70)
-- opened BANC (score 65)
-- opened ASPE (score 65)
+- closed DINO stop or target hit
+- closed TTMI stop or target hit

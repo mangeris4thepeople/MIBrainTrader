@@ -127,3 +127,7 @@
 {"signal": "F4-0001014100-26-000031-buy", "ticker": "FUNC", "person": "Sturm Tonya K.", "source": "insider", "score": 0, "reasons": ["too small ($123)"], "date": "2026-11-04"}
 {"signal": "F4-0001193125-26-446310-buy", "ticker": "API", "person": "Zhao Bin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +20", "$83,006 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-04"}
 {"signal": "F4-0001193125-26-446216-buy", "ticker": "SPTX", "person": "Torres Denice", "source": "insider", "score": 48, "reasons": ["director +8", "$99,325 buy +5", "fresh (<=3 days) +5", "already up 9% -10"], "date": "2026-11-04"}
+{"signal": "F4-0002089261-26-000008-buy", "ticker": "N", "person": "Partners Group Finance (USD) AG", "source": "insider", "score": 75, "reasons": ["$19,978,119 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-04"}
+{"signal": "F4-0000930413-26-003208-buy", "ticker": "MOALX", "person": "English Christopher T.", "source": "insider", "score": 45, "reasons": ["fresh (<=3 days) +5"], "date": "2026-11-04"}
+{"signal": "F4-0001805277-26-000002-buy", "ticker": "ATLO", "person": "Snodgrass Adam", "source": "insider", "score": 0, "reasons": ["too small ($6,826)"], "date": "2026-11-04"}
+{"signal": "F4-0000050863-26-000195-buy", "ticker": "INTC", "person": "TAN LIP BU", "source": "insider", "score": 85, "reasons": ["senior exec (CEO) +20", "$9,709,680 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-04"}

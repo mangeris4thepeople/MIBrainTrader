@@ -1,31 +1,27 @@
-[14:41:57] [network] run start, mode=live
-[14:41:57] [house] 0 new electronic PTRs in the last 30 days
-[14:41:57] [house] 0 stock trades parsed
-[14:41:57] [senate] home 200, csrf found
-[14:41:57] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[14:41:57] [senate] report list failed: 403
-[14:41:57] [senate] 0 new electronic PTRs
-[14:41:57] [senate] 0 stock trades parsed
-[14:41:59] [insider] 152 recent Form 4 filings, 88 new
-[14:42:19] [insider] 5 open-market trades found (2 buys)
-[14:42:19] [network] 5 new signals saved
-[14:42:20] [network] 23 candidates scored, 19 cleared the bar of 65
-[14:42:20] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[14:42:20] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[14:42:20] [network]    90 STRZ   insider  MACDONALD SCOTT D            senior exec (CFO and Treasurer) +20; $55,550 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[14:42:20] [network]    80 SITE   insider  BLACK DOUG                   senior exec (CEO) +20; $1,003,684 buy +20
-[14:42:20] [network]    73 LRN    insider  Haggart Dylan G.             director +8; $17,573,121 buy +20; fresh (<=3 days) +5
-[14:42:20] [network]    73 BA     insider  Buckley Mortimer J           director +8; $998,421 buy +15; 1 other buyer(s) in 30d +10
-[14:42:20] [network]    73 BA     insider  MOLLENKOPF STEVEN M          director +8; $510,427 buy +15; 1 other buyer(s) in 30d +10
-[14:42:20] [network]    70 SEVN   insider  Lorenzini Thomas J.          senior exec (President and CIO) +20; 1 other buyer(s) in 30d +10
-[14:42:20] [network]    70 API    insider  Zhao Bin                     senior exec (Chief Executive Officer) +20; $83,006 buy +5; fresh (<=3 days) +5
-[14:42:20] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
-[14:42:21] [trader] CLOSED ENPH by bracket: exit 34.17, P&L 401.8, order {'type': 'limit', 'stop_price': None, 'limit_price': '34.12', 'filled_qty': '70', 'filled_avg_price': '34.17', 'filled_at': '2026-11-04T14:37:21.300153631Z', 'status': 'filled'}
-[14:42:21] [trader] BUY 17 SITE @~$117.49 ($1,997) score 80: insider BLACK DOUG
-[14:42:21] [trader] BUY 8 BA @~$177.87 ($1,423) score 73: insider Buckley Mortimer J
-[14:42:21] [trader] BUY 227 SEVN @~$6.63 ($1,506) score 70: insider Lorenzini Thomas J.
-[14:42:21] [trader] BUY 354 API @~$4.26 ($1,508) score 70: insider Zhao Bin
-[14:42:21] [trader] BUY 78 BANC @~$19.24 ($1,501) score 65: insider WOLFF JARED M
-[14:42:21] [trader] BUY 122 ASPE @~$12.28 ($1,498) score 65: insider ARCH Venture Fund X, L.P.
-[14:42:21] [trader] no more buys: max new buys for today reached
-[14:42:22] [network] run complete
+[20:01:37] [network] run start, mode=live
+[20:01:38] [house] 1 new electronic PTRs in the last 30 days
+[20:01:38] [house] 0 stock trades parsed
+[20:01:38] [senate] home 200, csrf found
+[20:01:38] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[20:01:38] [senate] report list failed: 403
+[20:01:38] [senate] 0 new electronic PTRs
+[20:01:38] [senate] 0 stock trades parsed
+[20:01:39] [insider] 172 recent Form 4 filings, 172 new
+[20:02:38] [insider] 14 open-market trades found (4 buys)
+[20:02:38] [network] 14 new signals saved
+[20:02:38] [network] 17 candidates scored, 13 cleared the bar of 65
+[20:02:38] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[20:02:38] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[20:02:38] [network]    85 INTC   insider  TAN LIP BU                   senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5
+[20:02:38] [network]    73 LRN    insider  Haggart Dylan G.             director +8; $17,573,121 buy +20; fresh (<=3 days) +5
+[20:02:38] [network]    73 BA     insider  MOLLENKOPF STEVEN M          director +8; $510,427 buy +15; 1 other buyer(s) in 30d +10
+[20:02:38] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $6,259,186 buy +20
+[20:02:38] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,671,495 buy +20
+[20:02:38] [network]    65 CRBG   insider  NIPPON LIFE INSURANCE CO     10% owner +5; $8,750,953 buy +20
+[20:02:38] [network]    65 ROL    insider  LOR INC                      10% owner +5; $49,956,665 buy +20; 1 other buyer(s) in 30d +10; already up 12% -10
+[20:02:38] [network]    65 PMN    insider  Cashman Neil                 officer +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:02:39] [trader] CANCEL unfilled entry SEVN (limit 6.73, 320 min old)
+[20:02:39] [trader] CLOSED DINO by bracket: exit 104.81, P&L -238.16, order {'type': 'stop', 'stop_price': '104.88', 'limit_price': None, 'filled_qty': '26', 'filled_avg_price': '104.81', 'filled_at': '2026-11-04T15:56:59.299126704Z', 'status': 'filled'}
+[20:02:39] [trader] CLOSED TTMI by bracket: exit 74.25, P&L -157.44, order {'type': 'stop', 'stop_price': '74.35', 'limit_price': None, 'filled_qty': '24', 'filled_avg_price': '74.25', 'filled_at': '2026-11-04T15:35:13.056554759Z', 'status': 'filled'}
+[20:02:39] [trader] no more buys: max new buys for today reached
+[20:02:39] [network] run complete
