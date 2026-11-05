@@ -169,3 +169,4 @@
 {"signal": "F4-0001182944-26-000007-buy", "ticker": "SCND", "person": "MOORE JOHN A", "source": "insider", "score": 60, "reasons": ["senior exec (Chairman of the Board) +20"], "date": "2026-11-05"}
 {"signal": "H-20035778-0", "ticker": "PG", "person": "Maria Elvira Salazar", "source": "congress", "score": 43, "reasons": ["filed in 13d +8"], "date": "2026-11-05"}
 {"signal": "H-20035778-1", "ticker": "PG", "person": "Maria Elvira Salazar", "source": "congress", "score": 43, "reasons": ["filed in 13d +8"], "date": "2026-11-05"}
+{"signal": "F4-0001580642-26-007549-buy", "ticker": "OACOX", "person": "Siverling John", "source": "insider", "score": 60, "reasons": ["$288,250 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-05"}
