@@ -167,3 +167,5 @@
 {"signal": "F4-0002028916-26-000012-buy", "ticker": "PAM", "person": "Mindlin Damian Miguel", "source": "insider", "score": 95, "reasons": ["senior exec (Vicepresident) +20", "$2,616,098 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-05"}
 {"signal": "F4-0001182944-26-000008-buy", "ticker": "SCND", "person": "MOORE JOHN A", "source": "insider", "score": 0, "reasons": ["too small ($4,260)"], "date": "2026-11-05"}
 {"signal": "F4-0001182944-26-000007-buy", "ticker": "SCND", "person": "MOORE JOHN A", "source": "insider", "score": 60, "reasons": ["senior exec (Chairman of the Board) +20"], "date": "2026-11-05"}
+{"signal": "H-20035778-0", "ticker": "PG", "person": "Maria Elvira Salazar", "source": "congress", "score": 43, "reasons": ["filed in 13d +8"], "date": "2026-11-05"}
+{"signal": "H-20035778-1", "ticker": "PG", "person": "Maria Elvira Salazar", "source": "congress", "score": 43, "reasons": ["filed in 13d +8"], "date": "2026-11-05"}
