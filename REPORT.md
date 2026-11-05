@@ -1,24 +1,24 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-05 21:14 UTC. Paper account, no real money._
+_Updated 2026-11-05 21:31 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $98,997.51 | $-1,511.35 | $-1,002.49 (-1.00%) | $-125.31 | $100 |
+| $99,027.12 | $-1,481.74 | $-972.88 (-0.97%) | $-121.61 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $188.12 | $-86.40 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.02 | $-81.42 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $171.35 | $-52.40 | insider Buckley Mortimer J (score 73) |
-| BANC | 78 | $19.23 | $17.96 | $-99.05 | insider WOLFF JARED M (score 65) |
+| BA | 8 | $177.90 | $171.76 | $-49.12 | insider Buckley Mortimer J (score 73) |
+| BANC | 78 | $19.23 | $18.31 | $-71.75 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $15.85 | $-143.75 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.09 | $-32.67 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $34.24 | $-43.68 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.68 | $+37.88 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $52.21 | $-138.93 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $52.19 | $-139.90 | insider TAN LIP BU (score 85) |
 | LRN | 18 | $79.39 | $74.87 | $-81.36 | insider Haggart Dylan G. (score 73) |
 | OCFC | 83 | $17.90 | $18.34 | $+36.52 | insider Barrett Patrick Sean (score 70) |
 | PAM | 30 | $66.35 | $64.07 | $-68.40 | insider Zuberbuhler Adolfo Fernando (score 75) |
@@ -39,12 +39,19 @@ _Updated 2026-11-05 21:14 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 11
-- Insider buys: 168
-- Sells tracked: 616
+- Insider buys: 175
+- Sells tracked: 625
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-05 | SPXC | 68 | Deck Brian A | director +8; $493,020 buy +15; fresh (<=3 days) +5 |
+| 2026-11-05 | PLSM | 0 | Sonnenschein Elazar | too small ($15,740) |
+| 2026-11-05 | CLX | 68 | Breber Pierre R | director +8; $400,251 buy +15; fresh (<=3 days) +5 |
+| 2026-11-05 | VNDA | 53 | Duncan Charles Cliff | director +8; fresh (<=3 days) +5 |
+| 2026-11-05 | VRNS | 0 | Prishkolnik Rachel | insider trade too old |
+| 2026-11-05 | CBAN | 60 | Canup Edward G | officer +10; $60,645 buy +5; fresh (<=3 days) +5 |
+| 2026-11-05 | SYY | 63 | Ondrof Thomas Gerard | director +8; $191,550 buy +10; fresh (<=3 days) +5 |
 | 2026-11-05 | AOMR | 53 | Parsons Landon | director +8; fresh (<=3 days) +5 |
 | 2026-11-05 | BKR | 68 | RICE JOHN G | director +8; $531,000 buy +15; fresh (<=3 days) +5 |
 | 2026-11-05 | JBSS | 0 | Finn Michael J | too small ($11,216) |
@@ -63,10 +70,3 @@ _Updated 2026-11-05 21:14 UTC. Paper account, no real money._
 | 2026-11-05 | UXIN | 0 | Dai Kun | too small ($10,332) |
 | 2026-11-05 | LBTY | 95 | FRIES MICHAEL T | senior exec (President & CEO) +20; $1,030,172 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-05 | LBTY | 85 | Rodriguez Enrique | officer +10; $1,995,978 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-05 | PAM | 75 | Zuberbuhler Adolfo Fernando | senior exec (Chief Financial Officer) +20; $207,321 buy +10; fresh (<=3 days) +5 |
-| 2026-11-04 | SCQCU | 0 | Das Soumen | SPAC or SPAC unit |
-| 2026-11-04 | ASPE | 93 | ORBIMED ADVISORS LLC | director +8; $15,000,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
-| 2026-11-04 | ASPE | 93 | Thompson Peter A. | director +8; $15,000,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
-| 2026-11-04 | HGV | 80 | Wang Mark D | officer +10; $499,224 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-04 | HGV | 73 | Potter Leonard | director +8; $103,875 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-04 | DAKT | 0 | Wendler Brett David | too small ($3,302) |

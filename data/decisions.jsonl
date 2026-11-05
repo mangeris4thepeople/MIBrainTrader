@@ -173,3 +173,10 @@
 {"signal": "F4-0001193125-26-449849-buy", "ticker": "JBSS", "person": "Finn Michael J", "source": "insider", "score": 0, "reasons": ["too small ($11,216)"], "date": "2026-11-05"}
 {"signal": "F4-0001232377-26-000016-buy", "ticker": "BKR", "person": "RICE JOHN G", "source": "insider", "score": 68, "reasons": ["director +8", "$531,000 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-05"}
 {"signal": "F4-0001766478-26-000070-buy", "ticker": "AOMR", "person": "Parsons Landon", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001685591-26-000006-buy", "ticker": "SYY", "person": "Ondrof Thomas Gerard", "source": "insider", "score": 63, "reasons": ["director +8", "$191,550 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0002051327-26-000020-buy", "ticker": "CBAN", "person": "Canup Edward G", "source": "insider", "score": 60, "reasons": ["officer +10", "$60,645 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001628280-26-071087-buy", "ticker": "VRNS", "person": "Prishkolnik Rachel", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-11-05"}
+{"signal": "F4-0001193125-26-449902-buy", "ticker": "VNDA", "person": "Duncan Charles Cliff", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001225208-26-008735-buy", "ticker": "CLX", "person": "Breber Pierre R", "source": "insider", "score": 68, "reasons": ["director +8", "$400,251 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001493152-26-050241-buy", "ticker": "PLSM", "person": "Sonnenschein Elazar", "source": "insider", "score": 0, "reasons": ["too small ($15,740)"], "date": "2026-11-05"}
+{"signal": "F4-0001490816-26-000002-buy", "ticker": "SPXC", "person": "Deck Brian A", "source": "insider", "score": 68, "reasons": ["director +8", "$493,020 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-05"}
