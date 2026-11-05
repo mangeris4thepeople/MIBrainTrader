@@ -1,24 +1,24 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-05 21:00 UTC. Paper account, no real money._
+_Updated 2026-11-05 21:14 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,071.89 | $-1,436.97 | $-928.11 (-0.93%) | $-116.01 | $100 |
+| $98,997.51 | $-1,511.35 | $-1,002.49 (-1.00%) | $-125.31 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $188.12 | $-86.40 | insider Szlosek Thomas A (score 100) |
-| API | 354 | $4.25 | $4.23 | $-7.08 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $172.50 | $-43.20 | insider Buckley Mortimer J (score 73) |
+| API | 354 | $4.25 | $4.02 | $-81.42 | insider Zhao Bin (score 70) |
+| BA | 8 | $177.90 | $171.35 | $-52.40 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $17.96 | $-99.05 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $15.85 | $-143.75 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.09 | $-32.67 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $34.24 | $-43.68 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.68 | $+37.88 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $52.19 | $-140.03 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $52.21 | $-138.93 | insider TAN LIP BU (score 85) |
 | LRN | 18 | $79.39 | $74.87 | $-81.36 | insider Haggart Dylan G. (score 73) |
 | OCFC | 83 | $17.90 | $18.34 | $+36.52 | insider Barrett Patrick Sean (score 70) |
 | PAM | 30 | $66.35 | $64.07 | $-68.40 | insider Zuberbuhler Adolfo Fernando (score 75) |
@@ -29,7 +29,7 @@ _Updated 2026-11-05 21:00 UTC. Paper account, no real money._
 | SITE | 17 | $117.79 | $113.96 | $-65.11 | insider BLACK DOUG (score 80) |
 | SRRK | 34 | $43.14 | $45.50 | $+80.24 | insider AKKARAJU SRINIVAS (score 73) |
 | STRZ | 130 | $23.54 | $24.32 | $+101.40 | insider Hirsch Jeffrey (score 85) |
-| TBBK | 31 | $47.94 | $47.74 | $-6.20 | insider Cohn Matthew (score 73) |
+| TBBK | 31 | $47.94 | $48.00 | $+1.86 | insider Cohn Matthew (score 73) |
 | TRTX | 293 | $6.78 | $7.02 | $+70.32 | insider SILVERSTEIN WENDY (score 83) |
 | UTMD | 22 | $68.70 | $71.04 | $+51.48 | insider CORNWELL KEVIN L (score 70) |
 
@@ -39,12 +39,15 @@ _Updated 2026-11-05 21:00 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 11
-- Insider buys: 165
-- Sells tracked: 586
+- Insider buys: 168
+- Sells tracked: 616
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-05 | AOMR | 53 | Parsons Landon | director +8; fresh (<=3 days) +5 |
+| 2026-11-05 | BKR | 68 | RICE JOHN G | director +8; $531,000 buy +15; fresh (<=3 days) +5 |
+| 2026-11-05 | JBSS | 0 | Finn Michael J | too small ($11,216) |
 | 2026-11-05 | OACOX | 60 | Siverling John | $288,250 buy +15; fresh (<=3 days) +5 |
 | 2026-11-05 | PG | 43 | Maria Elvira Salazar | filed in 13d +8 |
 | 2026-11-05 | PG | 43 | Maria Elvira Salazar | filed in 13d +8 |
@@ -67,6 +70,3 @@ _Updated 2026-11-05 21:00 UTC. Paper account, no real money._
 | 2026-11-04 | HGV | 80 | Wang Mark D | officer +10; $499,224 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-04 | HGV | 73 | Potter Leonard | director +8; $103,875 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-04 | DAKT | 0 | Wendler Brett David | too small ($3,302) |
-| 2026-11-04 | DOLE | 55 | Pale Fire Capital SE | fund 10% owner -10; $12,921,444 buy +20; fresh (<=3 days) +5 |
-| 2026-11-04 | LYCA | 45 | Venrock Healthcare Capital Partners III, L.P. | fund 10% owner -10; $223,820 buy +10; fresh (<=3 days) +5 |
-| 2026-11-04 | LRN | 83 | Shepherd Brian A. | director +8; $1,669,737 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |

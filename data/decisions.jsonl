@@ -170,3 +170,6 @@
 {"signal": "H-20035778-0", "ticker": "PG", "person": "Maria Elvira Salazar", "source": "congress", "score": 43, "reasons": ["filed in 13d +8"], "date": "2026-11-05"}
 {"signal": "H-20035778-1", "ticker": "PG", "person": "Maria Elvira Salazar", "source": "congress", "score": 43, "reasons": ["filed in 13d +8"], "date": "2026-11-05"}
 {"signal": "F4-0001580642-26-007549-buy", "ticker": "OACOX", "person": "Siverling John", "source": "insider", "score": 60, "reasons": ["$288,250 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001193125-26-449849-buy", "ticker": "JBSS", "person": "Finn Michael J", "source": "insider", "score": 0, "reasons": ["too small ($11,216)"], "date": "2026-11-05"}
+{"signal": "F4-0001232377-26-000016-buy", "ticker": "BKR", "person": "RICE JOHN G", "source": "insider", "score": 68, "reasons": ["director +8", "$531,000 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001766478-26-000070-buy", "ticker": "AOMR", "person": "Parsons Landon", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-11-05"}
