@@ -1,7 +1,7 @@
 {
  "AN": {
   "date": "2026-11-05",
-  "entry": 192.95,
+  "entry": 193.88,
   "person": "Szlosek Thomas A",
   "qty": 15,
   "score": 100,
@@ -15,15 +15,6 @@
   "qty": 354,
   "score": 70,
   "signal": "F4-0001193125-26-446310-buy",
-  "source": "insider"
- },
- "ASPE": {
-  "date": "2026-11-04",
-  "entry": 12.46,
-  "person": "ARCH Venture Fund X, L.P.",
-  "qty": 122,
-  "score": 65,
-  "signal": "F4-0001193125-26-444147-buy",
   "source": "insider"
  },
  "BA": {
@@ -62,15 +53,6 @@
   "signal": "F4-0001398344-26-019008-buy",
   "source": "insider"
  },
- "CACC": {
-  "date": "2026-11-05",
-  "entry": 498.86,
-  "person": "TRYFOROS THOMAS N",
-  "qty": 3,
-  "score": 73,
-  "signal": "F4-0000885550-26-000203-buy",
-  "source": "insider"
- },
  "CRBG": {
   "date": "2026-10-29",
   "entry": 35.28,
@@ -91,7 +73,7 @@
  },
  "INTC": {
   "date": "2026-11-05",
-  "entry": 54.62,
+  "entry": 54.736,
   "person": "TAN LIP BU",
   "qty": 55,
   "score": 85,
@@ -107,15 +89,6 @@
   "signal": "F4-0001213900-26-113031-buy",
   "source": "insider"
  },
- "MSM": {
-  "date": "2026-10-28",
-  "entry": 122.89,
-  "person": "JACOBSON MITCHELL",
-  "qty": 12,
-  "score": 68,
-  "signal": "F4-0000950142-26-002870-buy",
-  "source": "insider"
- },
  "OCFC": {
   "date": "2026-10-30",
   "entry": 17.9,
@@ -127,7 +100,7 @@
  },
  "PAM": {
   "date": "2026-11-05",
-  "entry": 66.08,
+  "entry": 66.35,
   "person": "Zuberbuhler Adolfo Fernando",
   "qty": 30,
   "score": 75,
@@ -145,7 +118,7 @@
  },
  "PRLB": {
   "date": "2026-11-05",
-  "entry": 66.34,
+  "entry": 67.22,
   "person": "Krishna Suresh",
   "qty": 30,
   "score": 80,
@@ -199,7 +172,7 @@
  },
  "TBBK": {
   "date": "2026-11-05",
-  "entry": 47.32,
+  "entry": 47.94,
   "person": "Cohn Matthew",
   "qty": 31,
   "score": 73,

@@ -161,3 +161,9 @@
 {"signal": "F4-0001770071-26-000012-buy", "ticker": "RRBI", "person": "Price Teddy Ray", "source": "insider", "score": 63, "reasons": ["director +8", "$112,606 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-05"}
 {"signal": "F4-0000935596-26-000027-buy", "ticker": "DGICA", "person": "DONEGAL MUTUAL INSURANCE CO", "source": "insider", "score": 65, "reasons": ["10% owner +5", "$282,214 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-05"}
 {"signal": "F4-0000849395-26-000015-buy", "ticker": "CRH", "person": "Talbot Siobhan", "source": "insider", "score": 63, "reasons": ["director +8", "$189,260 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001193125-26-449379-buy", "ticker": "TTMI", "person": "Ali Wajid", "source": "insider", "score": 78, "reasons": ["director +8", "$631,541 buy +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-05"}
+{"signal": "F4-0001974623-26-000006-buy", "ticker": "CIVB", "person": "Macioce Mark J.", "source": "insider", "score": 0, "reasons": ["too small ($6,057)"], "date": "2026-11-05"}
+{"signal": "F4-0002004397-26-000009-buy", "ticker": "XIVYX", "person": "Ghodoosi Arash", "source": "insider", "score": 0, "reasons": ["too small ($101)"], "date": "2026-11-05"}
+{"signal": "F4-0002028916-26-000012-buy", "ticker": "PAM", "person": "Mindlin Damian Miguel", "source": "insider", "score": 95, "reasons": ["senior exec (Vicepresident) +20", "$2,616,098 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-05"}
+{"signal": "F4-0001182944-26-000008-buy", "ticker": "SCND", "person": "MOORE JOHN A", "source": "insider", "score": 0, "reasons": ["too small ($4,260)"], "date": "2026-11-05"}
+{"signal": "F4-0001182944-26-000007-buy", "ticker": "SCND", "person": "MOORE JOHN A", "source": "insider", "score": 60, "reasons": ["senior exec (Chairman of the Board) +20"], "date": "2026-11-05"}

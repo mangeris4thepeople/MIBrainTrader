@@ -1,51 +1,56 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-05 14:42 UTC. Paper account, no real money._
+_Updated 2026-11-05 20:17 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,521.13 | $+12.27 | $+521.13 (+0.52%) | $+65.14 | $100 |
+| $99,034.72 | $-1,474.14 | $-965.28 (-0.97%) | $-120.66 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 3 | $193.88 | $193.06 | $-2.46 | insider Szlosek Thomas A (score 100) |
-| API | 354 | $4.25 | $4.37 | $+42.48 | insider Zhao Bin (score 70) |
-| ASPE | 122 | $12.46 | $12.54 | $+9.76 | insider ARCH Venture Fund X, L.P. (score 65) |
-| BA | 8 | $177.90 | $174.92 | $-23.84 | insider Buckley Mortimer J (score 73) |
-| BANC | 78 | $19.23 | $18.81 | $-32.75 | insider WOLFF JARED M (score 65) |
-| BBTX | 125 | $17.00 | $16.09 | $-113.12 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.52 | $+19.36 | insider KAMFAR RAMIN (score 73) |
-| CRBG | 42 | $35.28 | $36.31 | $+43.26 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| FCPT | 86 | $23.24 | $23.91 | $+57.66 | insider Lenehan William H (score 75) |
-| INTC | 33 | $54.74 | $54.73 | $-0.36 | insider TAN LIP BU (score 85) |
-| LRN | 18 | $79.39 | $77.94 | $-26.01 | insider Haggart Dylan G. (score 73) |
-| MSM | 12 | $122.89 | $116.14 | $-81.00 | insider JACOBSON MITCHELL (score 68) |
-| OCFC | 83 | $17.90 | $19.25 | $+112.05 | insider Barrett Patrick Sean (score 70) |
-| PAM | 4 | $66.35 | $65.94 | $-1.64 | insider Zuberbuhler Adolfo Fernando (score 75) |
-| PNFP | 14 | $101.12 | $106.31 | $+72.66 | insider INGRAM DAVID B (score 68) |
-| PRLB | 30 | $67.22 | $66.47 | $-22.50 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $38.83 | $+105.30 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQCU | 149 | $9.99 | $10.00 | $+1.49 | insider Das Soumen (score 73) |
-| SITE | 17 | $117.79 | $117.61 | $-3.06 | insider BLACK DOUG (score 80) |
-| SRRK | 34 | $43.14 | $45.08 | $+65.79 | insider AKKARAJU SRINIVAS (score 73) |
-| STRZ | 130 | $23.54 | $25.39 | $+240.50 | insider Hirsch Jeffrey (score 85) |
-| TRTX | 293 | $6.78 | $7.34 | $+164.08 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $72.71 | $+88.22 | insider CORNWELL KEVIN L (score 70) |
+| AN | 15 | $193.88 | $184.66 | $-138.30 | insider Szlosek Thomas A (score 100) |
+| API | 354 | $4.25 | $4.23 | $-7.08 | insider Zhao Bin (score 70) |
+| BA | 8 | $177.90 | $171.53 | $-50.96 | insider Buckley Mortimer J (score 73) |
+| BANC | 78 | $19.23 | $17.98 | $-97.49 | insider WOLFF JARED M (score 65) |
+| BBTX | 125 | $17.00 | $15.60 | $-175.00 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.22 | $-16.94 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $34.16 | $-46.83 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| FCPT | 86 | $23.24 | $23.50 | $+21.97 | insider Lenehan William H (score 75) |
+| INTC | 55 | $54.74 | $53.76 | $-53.95 | insider TAN LIP BU (score 85) |
+| LRN | 18 | $79.39 | $74.22 | $-93.06 | insider Haggart Dylan G. (score 73) |
+| OCFC | 83 | $17.90 | $18.30 | $+33.20 | insider Barrett Patrick Sean (score 70) |
+| PAM | 30 | $66.35 | $64.01 | $-70.20 | insider Zuberbuhler Adolfo Fernando (score 75) |
+| PNFP | 14 | $101.12 | $101.30 | $+2.45 | insider INGRAM DAVID B (score 68) |
+| PRLB | 30 | $67.22 | $63.29 | $-117.90 | insider Krishna Suresh (score 80) |
+| ROL | 54 | $36.88 | $38.63 | $+94.50 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQCU | 149 | $9.99 | $9.99 | $+0.00 | insider Das Soumen (score 73) |
+| SITE | 17 | $117.79 | $112.40 | $-91.63 | insider BLACK DOUG (score 80) |
+| SRRK | 34 | $43.14 | $45.43 | $+77.86 | insider AKKARAJU SRINIVAS (score 73) |
+| STRZ | 130 | $23.54 | $24.57 | $+133.90 | insider Hirsch Jeffrey (score 85) |
+| TBBK | 31 | $47.94 | $47.69 | $-7.91 | insider Cohn Matthew (score 73) |
+| TRTX | 293 | $6.78 | $6.99 | $+60.06 | insider SILVERSTEIN WENDY (score 83) |
+| UTMD | 22 | $68.70 | $70.85 | $+47.30 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 30
-- Trades closed: 4 (1 winners)
+- Trades closed: 6 (1 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 158
-- Sells tracked: 577
+- Insider buys: 164
+- Sells tracked: 584
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-05 | SCND | 60 | MOORE JOHN A | senior exec (Chairman of the Board) +20 |
+| 2026-11-05 | SCND | 0 | MOORE JOHN A | too small ($4,260) |
+| 2026-11-05 | PAM | 95 | Mindlin Damian Miguel | senior exec (Vicepresident) +20; $2,616,098 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-05 | XIVYX | 0 | Ghodoosi Arash | too small ($101) |
+| 2026-11-05 | CIVB | 0 | Macioce Mark J. | too small ($6,057) |
+| 2026-11-05 | TTMI | 78 | Ali Wajid | director +8; $631,541 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-05 | CRH | 63 | Talbot Siobhan | director +8; $189,260 buy +10; fresh (<=3 days) +5 |
 | 2026-11-05 | DGICA | 65 | DONEGAL MUTUAL INSURANCE CO | 10% owner +5; $282,214 buy +15; fresh (<=3 days) +5 |
 | 2026-11-05 | RRBI | 63 | Price Teddy Ray | director +8; $112,606 buy +10; fresh (<=3 days) +5 |
@@ -65,17 +70,7 @@ _Updated 2026-11-05 14:42 UTC. Paper account, no real money._
 | 2026-11-04 | JBSS | 0 | Finn Michael J | too small ($16,370) |
 | 2026-11-04 | MXF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $283,534 buy +15; fresh (<=3 days) +5 |
 | 2026-11-04 | GRX | 0 | Saba Capital Management, L.P. | too small ($1,018) |
-| 2026-11-04 | CRBG | 70 | NIPPON LIFE INSURANCE CO | 10% owner +5; $6,702,961 buy +20; fresh (<=3 days) +5 |
-| 2026-11-04 | PRLB | 63 | Gawlick Rainer | director +8; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-04 | PRLB | 80 | Krishna Suresh | senior exec (President and CEO) +20; $52,140 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-04 | CACC | 73 | TRYFOROS THOMAS N | director +8; $1,455,600 buy +20; fresh (<=3 days) +5 |
-| 2026-11-04 | AN | 100 | Manley Michael Mark | senior exec (CEO and Director) +20; $1,031,024 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-04 | AN | 100 | Szlosek Thomas A | senior exec (EVP & CFO) +20; $299,990 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 
 ## This run
-- opened AN (score 100)
-- opened INTC (score 85)
-- opened PRLB (score 80)
-- opened PAM (score 75)
-- opened TBBK (score 73)
-- opened CACC (score 73)
+- closed ASPE stop or target hit
+- closed MSM stop or target hit

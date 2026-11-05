@@ -1,30 +1,27 @@
-[14:41:51] [network] run start, mode=live
-[14:41:52] [house] 0 new electronic PTRs in the last 30 days
-[14:41:52] [house] 0 stock trades parsed
-[14:41:52] [senate] home 200, csrf found
-[14:41:52] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[14:41:52] [senate] report list failed: 403
-[14:41:52] [senate] 0 new electronic PTRs
-[14:41:52] [senate] 0 stock trades parsed
-[14:41:53] [insider] 174 recent Form 4 filings, 104 new
-[14:42:29] [insider] 10 open-market trades found (6 buys)
-[14:42:29] [network] 10 new signals saved
-[14:42:34] [network] 33 candidates scored, 27 cleared the bar of 65
-[14:42:34] [network]   100 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $299,990 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[14:42:34] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[14:42:34] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[14:42:34] [network]    93 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[14:42:34] [network]    93 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[14:42:34] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[14:42:34] [network]    85 INTC   insider  TAN LIP BU                   senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5
-[14:42:34] [network]    85 AN     insider  EDMUNDS C COLEMAN            officer +10; $100,850 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[14:42:34] [network]    83 LRN    insider  Haggart Dylan G.             director +8; $17,573,121 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[14:42:34] [network]    83 LRN    insider  Shepherd Brian A.            director +8; $1,669,737 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[14:42:36] [trader] BUY 15 AN @~$192.95 ($2,894) score 100: insider Szlosek Thomas A
-[14:42:36] [trader] BUY 55 INTC @~$54.62 ($3,004) score 85: insider TAN LIP BU
-[14:42:37] [trader] BUY 30 PRLB @~$66.34 ($1,990) score 80: insider Krishna Suresh
-[14:42:37] [trader] BUY 30 PAM @~$66.08 ($1,983) score 75: insider Zuberbuhler Adolfo Fernando
-[14:42:37] [trader] BUY 31 TBBK @~$47.32 ($1,467) score 73: insider Cohn Matthew
-[14:42:38] [trader] BUY 3 CACC @~$498.86 ($1,497) score 73: insider TRYFOROS THOMAS N
-[14:42:38] [trader] no more buys: max open positions reached
-[14:42:38] [network] run complete
+[20:16:20] [network] run start, mode=live
+[20:16:21] [house] 0 new electronic PTRs in the last 30 days
+[20:16:21] [house] 0 stock trades parsed
+[20:16:21] [senate] home 200, csrf found
+[20:16:21] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[20:16:21] [senate] report list failed: 403
+[20:16:21] [senate] 0 new electronic PTRs
+[20:16:21] [senate] 0 stock trades parsed
+[20:16:23] [insider] 176 recent Form 4 filings, 176 new
+[20:17:17] [insider] 13 open-market trades found (6 buys)
+[20:17:17] [network] 13 new signals saved
+[20:17:20] [network] 30 candidates scored, 23 cleared the bar of 65
+[20:17:20] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[20:17:20] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:17:20] [network]    93 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[20:17:20] [network]    90 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[20:17:20] [network]    85 AN     insider  EDMUNDS C COLEMAN            officer +10; $100,850 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[20:17:20] [network]    83 LRN    insider  Haggart Dylan G.             director +8; $17,573,121 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:17:20] [network]    83 LRN    insider  Shepherd Brian A.            director +8; $1,669,737 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:17:20] [network]    83 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20; down -22% since trade -10
+[20:17:20] [network]    83 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20; down -22% since trade -10
+[20:17:20] [network]    80 STRZ   insider  MACDONALD SCOTT D            senior exec (CFO and Treasurer) +20; $55,550 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20; already up 10% -10
+[20:17:20] [trader] CANCEL unfilled entry CACC (limit 506.34, 335 min old)
+[20:17:21] [trader] CLOSED ASPE by bracket: exit 11.25, P&L -147.62, order {'type': 'stop', 'stop_price': '11.3', 'limit_price': None, 'filled_qty': '122', 'filled_avg_price': '11.25', 'filled_at': '2026-11-05T20:05:59.880005238Z', 'status': 'filled'}
+[20:17:21] [trader] CLOSED MSM by bracket: exit 112.33, P&L -126.72, order {'type': 'stop', 'stop_price': '112.63', 'limit_price': None, 'filled_qty': '12', 'filled_avg_price': '112.33', 'filled_at': '2026-11-05T17:50:17.657488272Z', 'status': 'filled'}
+[20:17:21] [trader] no more buys: max new buys for today reached
+[20:17:22] [network] run complete
