@@ -180,3 +180,11 @@
 {"signal": "F4-0001225208-26-008735-buy", "ticker": "CLX", "person": "Breber Pierre R", "source": "insider", "score": 68, "reasons": ["director +8", "$400,251 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-05"}
 {"signal": "F4-0001493152-26-050241-buy", "ticker": "PLSM", "person": "Sonnenschein Elazar", "source": "insider", "score": 0, "reasons": ["too small ($15,740)"], "date": "2026-11-05"}
 {"signal": "F4-0001490816-26-000002-buy", "ticker": "SPXC", "person": "Deck Brian A", "source": "insider", "score": 68, "reasons": ["director +8", "$493,020 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001193125-26-450060-buy", "ticker": "AWRE", "person": "Amlani Ajay K", "source": "insider", "score": 0, "reasons": ["price $1.01 under minimum"], "date": "2026-11-05"}
+{"signal": "F4-0001380615-26-000013-buy", "ticker": "GLXY", "person": "Novogratz Michael", "source": "insider", "score": 85, "reasons": ["senior exec (Chief Executive Officer) +20", "$9,864,346 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001070235-26-000145-buy", "ticker": "BB", "person": "Chaikof David", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001104659-26-123375-buy", "ticker": "FBRT", "person": "Byrne Richard J", "source": "insider", "score": 80, "reasons": ["senior exec (Chairman and CEO) +20", "$998,364 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001193125-26-449978-buy", "ticker": "CRBG", "person": "NIPPON LIFE INSURANCE CO", "source": "insider", "score": 70, "reasons": ["10% owner +5", "$12,865,524 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-05"}
+{"signal": "F4-0001193125-26-449973-buy", "ticker": "UPBD", "person": "Karam Fahmi", "source": "insider", "score": 65, "reasons": ["senior exec (Chief Executive Officer) +20", "$100,083 buy +10", "fresh (<=3 days) +5", "already up 10% -10"], "date": "2026-11-05"}
+{"signal": "F4-0001494886-26-000003-buy", "ticker": "SHEN", "person": "McKay Edward H", "source": "insider", "score": 0, "reasons": ["too small ($9,842)"], "date": "2026-11-05"}
+{"signal": "F4-0002030837-26-000003-buy", "ticker": "SHEN", "person": "Lytle Glenn E Jr", "source": "insider", "score": 0, "reasons": ["too small ($5,050)"], "date": "2026-11-05"}

@@ -1,29 +1,29 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-05 21:31 UTC. Paper account, no real money._
+_Updated 2026-11-05 22:00 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,027.12 | $-1,481.74 | $-972.88 (-0.97%) | $-121.61 | $100 |
+| $99,018.25 | $-1,490.61 | $-981.75 (-0.98%) | $-122.72 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $188.12 | $-86.40 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.02 | $-81.42 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $171.76 | $-49.12 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $171.54 | $-50.90 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $18.31 | $-71.75 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $15.85 | $-143.75 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.09 | $-32.67 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $34.24 | $-43.68 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.68 | $+37.88 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $52.19 | $-139.90 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $52.08 | $-146.08 | insider TAN LIP BU (score 85) |
 | LRN | 18 | $79.39 | $74.87 | $-81.36 | insider Haggart Dylan G. (score 73) |
 | OCFC | 83 | $17.90 | $18.34 | $+36.52 | insider Barrett Patrick Sean (score 70) |
 | PAM | 30 | $66.35 | $64.07 | $-68.40 | insider Zuberbuhler Adolfo Fernando (score 75) |
 | PNFP | 14 | $101.12 | $101.49 | $+5.18 | insider INGRAM DAVID B (score 68) |
-| PRLB | 30 | $67.22 | $63.03 | $-125.70 | insider Krishna Suresh (score 80) |
+| PRLB | 30 | $67.22 | $63.00 | $-126.60 | insider Krishna Suresh (score 80) |
 | ROL | 54 | $36.88 | $38.76 | $+101.52 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $9.98 | $-0.74 | insider Das Soumen (score 73) |
 | SITE | 17 | $117.79 | $113.96 | $-65.11 | insider BLACK DOUG (score 80) |
@@ -39,12 +39,20 @@ _Updated 2026-11-05 21:31 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 11
-- Insider buys: 175
-- Sells tracked: 625
+- Insider buys: 183
+- Sells tracked: 650
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-05 | SHEN | 0 | Lytle Glenn E Jr | too small ($5,050) |
+| 2026-11-05 | SHEN | 0 | McKay Edward H | too small ($9,842) |
+| 2026-11-05 | UPBD | 65 | Karam Fahmi | senior exec (Chief Executive Officer) +20; $100,083 buy +10; fresh (<=3 days) +5; already up 10% -10 |
+| 2026-11-05 | CRBG | 70 | NIPPON LIFE INSURANCE CO | 10% owner +5; $12,865,524 buy +20; fresh (<=3 days) +5 |
+| 2026-11-05 | FBRT | 80 | Byrne Richard J | senior exec (Chairman and CEO) +20; $998,364 buy +15; fresh (<=3 days) +5 |
+| 2026-11-05 | BB | 53 | Chaikof David | director +8; fresh (<=3 days) +5 |
+| 2026-11-05 | GLXY | 85 | Novogratz Michael | senior exec (Chief Executive Officer) +20; $9,864,346 buy +20; fresh (<=3 days) +5 |
+| 2026-11-05 | AWRE | 0 | Amlani Ajay K | price $1.01 under minimum |
 | 2026-11-05 | SPXC | 68 | Deck Brian A | director +8; $493,020 buy +15; fresh (<=3 days) +5 |
 | 2026-11-05 | PLSM | 0 | Sonnenschein Elazar | too small ($15,740) |
 | 2026-11-05 | CLX | 68 | Breber Pierre R | director +8; $400,251 buy +15; fresh (<=3 days) +5 |
@@ -62,11 +70,3 @@ _Updated 2026-11-05 21:31 UTC. Paper account, no real money._
 | 2026-11-05 | SCND | 0 | MOORE JOHN A | too small ($4,260) |
 | 2026-11-05 | PAM | 95 | Mindlin Damian Miguel | senior exec (Vicepresident) +20; $2,616,098 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-05 | XIVYX | 0 | Ghodoosi Arash | too small ($101) |
-| 2026-11-05 | CIVB | 0 | Macioce Mark J. | too small ($6,057) |
-| 2026-11-05 | TTMI | 78 | Ali Wajid | director +8; $631,541 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-05 | CRH | 63 | Talbot Siobhan | director +8; $189,260 buy +10; fresh (<=3 days) +5 |
-| 2026-11-05 | DGICA | 65 | DONEGAL MUTUAL INSURANCE CO | 10% owner +5; $282,214 buy +15; fresh (<=3 days) +5 |
-| 2026-11-05 | RRBI | 63 | Price Teddy Ray | director +8; $112,606 buy +10; fresh (<=3 days) +5 |
-| 2026-11-05 | UXIN | 0 | Dai Kun | too small ($10,332) |
-| 2026-11-05 | LBTY | 95 | FRIES MICHAEL T | senior exec (President & CEO) +20; $1,030,172 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-05 | LBTY | 85 | Rodriguez Enrique | officer +10; $1,995,978 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
