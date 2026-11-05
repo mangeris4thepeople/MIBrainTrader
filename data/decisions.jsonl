@@ -201,3 +201,5 @@
 {"signal": "F4-0001510281-26-000414-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$314,480 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-05"}
 {"signal": "F4-0001182944-26-000009-buy", "ticker": "SCND", "person": "MOORE JOHN A", "source": "insider", "score": 0, "reasons": ["too small ($6,000)"], "date": "2026-11-05"}
 {"signal": "F4-0001140361-26-042135-buy", "ticker": "N", "person": "Pershing Square Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($0)"], "date": "2026-11-05"}
+{"signal": "F4-0001178579-26-000023-buy", "ticker": "BOLD", "person": "TANG KEVIN", "source": "insider", "score": 0, "reasons": ["price $2.41 under minimum"], "date": "2026-11-05"}
+{"signal": "F4-0000947871-26-000986-buy", "ticker": "ETRA", "person": "GORDON CARL L", "source": "insider", "score": 83, "reasons": ["director +8", "$3,605,116 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-05"}
