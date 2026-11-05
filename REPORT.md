@@ -1,37 +1,37 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-05 20:49 UTC. Paper account, no real money._
+_Updated 2026-11-05 21:00 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,142.90 | $-1,365.96 | $-857.10 (-0.86%) | $-107.14 | $100 |
+| $99,071.89 | $-1,436.97 | $-928.11 (-0.93%) | $-116.01 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 15 | $193.88 | $186.13 | $-116.17 | insider Szlosek Thomas A (score 100) |
-| API | 354 | $4.25 | $4.24 | $-4.96 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $172.31 | $-44.68 | insider Buckley Mortimer J (score 73) |
-| BANC | 78 | $19.23 | $18.09 | $-89.30 | insider WOLFF JARED M (score 65) |
-| BBTX | 125 | $17.00 | $15.80 | $-149.38 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.17 | $-22.99 | insider KAMFAR RAMIN (score 73) |
-| CRBG | 42 | $35.28 | $34.10 | $-49.35 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| FCPT | 86 | $23.24 | $23.56 | $+27.56 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $53.72 | $-56.16 | insider TAN LIP BU (score 85) |
-| LRN | 18 | $79.39 | $74.78 | $-82.89 | insider Haggart Dylan G. (score 73) |
-| OCFC | 83 | $17.90 | $18.40 | $+41.50 | insider Barrett Patrick Sean (score 70) |
-| PAM | 30 | $66.35 | $63.90 | $-73.65 | insider Zuberbuhler Adolfo Fernando (score 75) |
-| PNFP | 14 | $101.12 | $101.64 | $+7.28 | insider INGRAM DAVID B (score 68) |
-| PRLB | 30 | $67.22 | $63.26 | $-118.80 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $38.69 | $+97.47 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQCU | 149 | $9.99 | $9.99 | $+0.00 | insider Das Soumen (score 73) |
-| SITE | 17 | $117.79 | $113.23 | $-77.52 | insider BLACK DOUG (score 80) |
-| SRRK | 34 | $43.14 | $45.48 | $+79.73 | insider AKKARAJU SRINIVAS (score 73) |
-| STRZ | 130 | $23.54 | $24.43 | $+116.35 | insider Hirsch Jeffrey (score 85) |
-| TBBK | 31 | $47.94 | $47.96 | $+0.62 | insider Cohn Matthew (score 73) |
-| TRTX | 293 | $6.78 | $7.04 | $+74.72 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $71.10 | $+52.80 | insider CORNWELL KEVIN L (score 70) |
+| AN | 15 | $193.88 | $188.12 | $-86.40 | insider Szlosek Thomas A (score 100) |
+| API | 354 | $4.25 | $4.23 | $-7.08 | insider Zhao Bin (score 70) |
+| BA | 8 | $177.90 | $172.50 | $-43.20 | insider Buckley Mortimer J (score 73) |
+| BANC | 78 | $19.23 | $17.96 | $-99.05 | insider WOLFF JARED M (score 65) |
+| BBTX | 125 | $17.00 | $15.85 | $-143.75 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.09 | $-32.67 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $34.24 | $-43.68 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| FCPT | 86 | $23.24 | $23.68 | $+37.88 | insider Lenehan William H (score 75) |
+| INTC | 55 | $54.74 | $52.19 | $-140.03 | insider TAN LIP BU (score 85) |
+| LRN | 18 | $79.39 | $74.87 | $-81.36 | insider Haggart Dylan G. (score 73) |
+| OCFC | 83 | $17.90 | $18.34 | $+36.52 | insider Barrett Patrick Sean (score 70) |
+| PAM | 30 | $66.35 | $64.07 | $-68.40 | insider Zuberbuhler Adolfo Fernando (score 75) |
+| PNFP | 14 | $101.12 | $101.49 | $+5.18 | insider INGRAM DAVID B (score 68) |
+| PRLB | 30 | $67.22 | $63.03 | $-125.70 | insider Krishna Suresh (score 80) |
+| ROL | 54 | $36.88 | $38.76 | $+101.52 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQCU | 149 | $9.99 | $9.98 | $-0.74 | insider Das Soumen (score 73) |
+| SITE | 17 | $117.79 | $113.96 | $-65.11 | insider BLACK DOUG (score 80) |
+| SRRK | 34 | $43.14 | $45.50 | $+80.24 | insider AKKARAJU SRINIVAS (score 73) |
+| STRZ | 130 | $23.54 | $24.32 | $+101.40 | insider Hirsch Jeffrey (score 85) |
+| TBBK | 31 | $47.94 | $47.74 | $-6.20 | insider Cohn Matthew (score 73) |
+| TRTX | 293 | $6.78 | $7.02 | $+70.32 | insider SILVERSTEIN WENDY (score 83) |
+| UTMD | 22 | $68.70 | $71.04 | $+51.48 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 30
@@ -40,7 +40,7 @@ _Updated 2026-11-05 20:49 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 11
 - Insider buys: 165
-- Sells tracked: 585
+- Sells tracked: 586
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
