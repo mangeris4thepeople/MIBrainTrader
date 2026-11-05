@@ -1,47 +1,57 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-05 03:29 UTC. Paper account, no real money._
+_Updated 2026-11-05 14:42 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,443.89 | $+574.19 | $+443.89 (+0.44%) | $+55.49 | $100 |
+| $100,521.13 | $+12.27 | $+521.13 (+0.52%) | $+65.14 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| API | 354 | $4.25 | $4.29 | $+14.16 | insider Zhao Bin (score 70) |
-| ASPE | 122 | $12.46 | $12.75 | $+35.38 | insider ARCH Venture Fund X, L.P. (score 65) |
-| BA | 8 | $177.90 | $177.06 | $-6.72 | insider Buckley Mortimer J (score 73) |
-| BANC | 78 | $19.23 | $18.56 | $-52.25 | insider WOLFF JARED M (score 65) |
-| BBTX | 125 | $17.00 | $16.07 | $-116.25 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.56 | $+24.20 | insider KAMFAR RAMIN (score 73) |
-| CRBG | 42 | $35.28 | $36.24 | $+40.32 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| FCPT | 86 | $23.24 | $23.69 | $+38.74 | insider Lenehan William H (score 75) |
-| LRN | 18 | $79.39 | $79.24 | $-2.70 | insider Haggart Dylan G. (score 73) |
-| MSM | 12 | $122.89 | $116.06 | $-81.96 | insider JACOBSON MITCHELL (score 68) |
-| OCFC | 83 | $17.90 | $19.01 | $+92.13 | insider Barrett Patrick Sean (score 70) |
-| PNFP | 14 | $101.12 | $104.26 | $+43.96 | insider INGRAM DAVID B (score 68) |
-| ROL | 54 | $36.88 | $38.32 | $+77.76 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 3 | $193.88 | $193.06 | $-2.46 | insider Szlosek Thomas A (score 100) |
+| API | 354 | $4.25 | $4.37 | $+42.48 | insider Zhao Bin (score 70) |
+| ASPE | 122 | $12.46 | $12.54 | $+9.76 | insider ARCH Venture Fund X, L.P. (score 65) |
+| BA | 8 | $177.90 | $174.92 | $-23.84 | insider Buckley Mortimer J (score 73) |
+| BANC | 78 | $19.23 | $18.81 | $-32.75 | insider WOLFF JARED M (score 65) |
+| BBTX | 125 | $17.00 | $16.09 | $-113.12 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.52 | $+19.36 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $36.31 | $+43.26 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| FCPT | 86 | $23.24 | $23.91 | $+57.66 | insider Lenehan William H (score 75) |
+| INTC | 33 | $54.74 | $54.73 | $-0.36 | insider TAN LIP BU (score 85) |
+| LRN | 18 | $79.39 | $77.94 | $-26.01 | insider Haggart Dylan G. (score 73) |
+| MSM | 12 | $122.89 | $116.14 | $-81.00 | insider JACOBSON MITCHELL (score 68) |
+| OCFC | 83 | $17.90 | $19.25 | $+112.05 | insider Barrett Patrick Sean (score 70) |
+| PAM | 4 | $66.35 | $65.94 | $-1.64 | insider Zuberbuhler Adolfo Fernando (score 75) |
+| PNFP | 14 | $101.12 | $106.31 | $+72.66 | insider INGRAM DAVID B (score 68) |
+| PRLB | 30 | $67.22 | $66.47 | $-22.50 | insider Krishna Suresh (score 80) |
+| ROL | 54 | $36.88 | $38.83 | $+105.30 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $10.00 | $+1.49 | insider Das Soumen (score 73) |
-| SITE | 17 | $117.79 | $118.16 | $+6.29 | insider BLACK DOUG (score 80) |
-| SRRK | 34 | $43.14 | $44.86 | $+58.48 | insider AKKARAJU SRINIVAS (score 73) |
-| STRZ | 130 | $23.54 | $25.38 | $+239.20 | insider Hirsch Jeffrey (score 85) |
-| TRTX | 293 | $6.78 | $7.26 | $+140.64 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $72.60 | $+85.80 | insider CORNWELL KEVIN L (score 70) |
+| SITE | 17 | $117.79 | $117.61 | $-3.06 | insider BLACK DOUG (score 80) |
+| SRRK | 34 | $43.14 | $45.08 | $+65.79 | insider AKKARAJU SRINIVAS (score 73) |
+| STRZ | 130 | $23.54 | $25.39 | $+240.50 | insider Hirsch Jeffrey (score 85) |
+| TRTX | 293 | $6.78 | $7.34 | $+164.08 | insider SILVERSTEIN WENDY (score 83) |
+| UTMD | 22 | $68.70 | $72.71 | $+88.22 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
-- Trades opened: 24
+- Trades opened: 30
 - Trades closed: 4 (1 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 152
-- Sells tracked: 573
+- Insider buys: 158
+- Sells tracked: 577
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-05 | CRH | 63 | Talbot Siobhan | director +8; $189,260 buy +10; fresh (<=3 days) +5 |
+| 2026-11-05 | DGICA | 65 | DONEGAL MUTUAL INSURANCE CO | 10% owner +5; $282,214 buy +15; fresh (<=3 days) +5 |
+| 2026-11-05 | RRBI | 63 | Price Teddy Ray | director +8; $112,606 buy +10; fresh (<=3 days) +5 |
+| 2026-11-05 | UXIN | 0 | Dai Kun | too small ($10,332) |
+| 2026-11-05 | LBTY | 95 | FRIES MICHAEL T | senior exec (President & CEO) +20; $1,030,172 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-05 | LBTY | 85 | Rodriguez Enrique | officer +10; $1,995,978 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-05 | PAM | 75 | Zuberbuhler Adolfo Fernando | senior exec (Chief Financial Officer) +20; $207,321 buy +10; fresh (<=3 days) +5 |
 | 2026-11-04 | SCQCU | 0 | Das Soumen | SPAC or SPAC unit |
 | 2026-11-04 | ASPE | 93 | ORBIMED ADVISORS LLC | director +8; $15,000,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
@@ -61,9 +71,11 @@ _Updated 2026-11-05 03:29 UTC. Paper account, no real money._
 | 2026-11-04 | CACC | 73 | TRYFOROS THOMAS N | director +8; $1,455,600 buy +20; fresh (<=3 days) +5 |
 | 2026-11-04 | AN | 100 | Manley Michael Mark | senior exec (CEO and Director) +20; $1,031,024 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-11-04 | AN | 100 | Szlosek Thomas A | senior exec (EVP & CFO) +20; $299,990 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-04 | AN | 85 | EDMUNDS C COLEMAN | officer +10; $100,850 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-04 | KNOP | 63 | Seglem Trygve | director +8; $43,499,993 buy +20; fresh (<=3 days) +5; down -58% since trade -10 |
-| 2026-11-04 | TBBK | 0 | Canuso Dominic C | too small ($0) |
-| 2026-11-04 | TBBK | 73 | Cohn Matthew | director +8; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-04 | TBBK | 0 | TRYNISKI MARK E | too small ($0) |
-| 2026-11-04 | INTC | 85 | TAN LIP BU | senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5 |
+
+## This run
+- opened AN (score 100)
+- opened INTC (score 85)
+- opened PRLB (score 80)
+- opened PAM (score 75)
+- opened TBBK (score 73)
+- opened CACC (score 73)
