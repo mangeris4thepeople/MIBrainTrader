@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-04 23:55 UTC. Paper account, no real money._
+_Updated 2026-11-05 03:29 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,521.07 | $+651.37 | $+521.07 (+0.52%) | $+74.44 | $100 |
+| $100,443.89 | $+574.19 | $+443.89 (+0.44%) | $+55.49 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | API | 354 | $4.25 | $4.29 | $+14.16 | insider Zhao Bin (score 70) |
 | ASPE | 122 | $12.46 | $12.75 | $+35.38 | insider ARCH Venture Fund X, L.P. (score 65) |
-| BA | 8 | $177.90 | $177.14 | $-6.08 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $177.06 | $-6.72 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $18.56 | $-52.25 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $16.07 | $-116.25 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.56 | $+24.20 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $36.24 | $+40.32 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.69 | $+38.74 | insider Lenehan William H (score 75) |
-| LRN | 18 | $79.39 | $80.00 | $+10.98 | insider Haggart Dylan G. (score 73) |
-| MSM | 12 | $122.89 | $118.45 | $-53.28 | insider JACOBSON MITCHELL (score 68) |
+| LRN | 18 | $79.39 | $79.24 | $-2.70 | insider Haggart Dylan G. (score 73) |
+| MSM | 12 | $122.89 | $116.06 | $-81.96 | insider JACOBSON MITCHELL (score 68) |
 | OCFC | 83 | $17.90 | $19.01 | $+92.13 | insider Barrett Patrick Sean (score 70) |
 | PNFP | 14 | $101.12 | $104.26 | $+43.96 | insider INGRAM DAVID B (score 68) |
-| ROL | 54 | $36.88 | $38.38 | $+81.00 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $38.32 | $+77.76 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $10.00 | $+1.49 | insider Das Soumen (score 73) |
 | SITE | 17 | $117.79 | $118.16 | $+6.29 | insider BLACK DOUG (score 80) |
-| SRRK | 34 | $43.14 | $45.77 | $+89.42 | insider AKKARAJU SRINIVAS (score 73) |
+| SRRK | 34 | $43.14 | $44.86 | $+58.48 | insider AKKARAJU SRINIVAS (score 73) |
 | STRZ | 130 | $23.54 | $25.38 | $+239.20 | insider Hirsch Jeffrey (score 85) |
 | TRTX | 293 | $6.78 | $7.26 | $+140.64 | insider SILVERSTEIN WENDY (score 83) |
 | UTMD | 22 | $68.70 | $72.60 | $+85.80 | insider CORNWELL KEVIN L (score 70) |
@@ -36,12 +36,13 @@ _Updated 2026-11-04 23:55 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 9
-- Insider buys: 151
-- Sells tracked: 524
+- Insider buys: 152
+- Sells tracked: 573
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-05 | PAM | 75 | Zuberbuhler Adolfo Fernando | senior exec (Chief Financial Officer) +20; $207,321 buy +10; fresh (<=3 days) +5 |
 | 2026-11-04 | SCQCU | 0 | Das Soumen | SPAC or SPAC unit |
 | 2026-11-04 | ASPE | 93 | ORBIMED ADVISORS LLC | director +8; $15,000,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-04 | ASPE | 93 | Thompson Peter A. | director +8; $15,000,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
@@ -66,4 +67,3 @@ _Updated 2026-11-04 23:55 UTC. Paper account, no real money._
 | 2026-11-04 | TBBK | 73 | Cohn Matthew | director +8; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-11-04 | TBBK | 0 | TRYNISKI MARK E | too small ($0) |
 | 2026-11-04 | INTC | 85 | TAN LIP BU | senior exec (CEO) +20; $9,709,680 buy +20; fresh (<=3 days) +5 |
-| 2026-11-04 | ATLO | 0 | Snodgrass Adam | too small ($6,826) |

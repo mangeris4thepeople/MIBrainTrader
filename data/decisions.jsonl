@@ -154,3 +154,4 @@
 {"signal": "F4-0000947871-26-000981-buy", "ticker": "ASPE", "person": "Thompson Peter A.", "source": "insider", "score": 93, "reasons": ["director +8", "$15,000,000 buy +20", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-11-04"}
 {"signal": "F4-0000947871-26-000980-buy", "ticker": "ASPE", "person": "ORBIMED ADVISORS LLC", "source": "insider", "score": 93, "reasons": ["director +8", "$15,000,000 buy +20", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-11-04"}
 {"signal": "F4-0001185185-26-005179-buy", "ticker": "SCQCU", "person": "Das Soumen", "source": "insider", "score": 0, "reasons": ["SPAC or SPAC unit"], "date": "2026-11-04"}
+{"signal": "F4-0002123147-26-000003-buy", "ticker": "PAM", "person": "Zuberbuhler Adolfo Fernando", "source": "insider", "score": 75, "reasons": ["senior exec (Chief Financial Officer) +20", "$207,321 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-05"}
