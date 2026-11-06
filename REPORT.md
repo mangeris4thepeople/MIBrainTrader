@@ -1,40 +1,40 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-06 19:56 UTC. Paper account, no real money._
+_Updated 2026-11-06 20:04 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,440.66 | $+364.80 | $-559.34 (-0.56%) | $-62.15 | $100 |
+| $99,426.53 | $+350.67 | $-573.47 (-0.57%) | $-63.72 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 15 | $193.88 | $183.99 | $-148.35 | insider Szlosek Thomas A (score 100) |
-| API | 354 | $4.25 | $4.21 | $-14.16 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $173.02 | $-39.04 | insider Buckley Mortimer J (score 73) |
-| BANC | 78 | $19.23 | $18.00 | $-95.93 | insider WOLFF JARED M (score 65) |
-| BBTX | 125 | $17.00 | $15.74 | $-157.50 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.21 | $-18.75 | insider KAMFAR RAMIN (score 73) |
+| AN | 15 | $193.88 | $183.98 | $-148.50 | insider Szlosek Thomas A (score 100) |
+| API | 354 | $4.25 | $4.20 | $-19.47 | insider Zhao Bin (score 70) |
+| BA | 8 | $177.90 | $173.04 | $-38.88 | insider Buckley Mortimer J (score 73) |
+| BANC | 78 | $19.23 | $18.00 | $-95.54 | insider WOLFF JARED M (score 65) |
+| BBTX | 125 | $17.00 | $15.69 | $-163.75 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.16 | $-23.67 | insider KAMFAR RAMIN (score 73) |
 | BXMT | 261 | $11.36 | $11.21 | $-40.45 | insider Johnson Timothy Steven (score 95) |
-| CRBG | 42 | $35.28 | $34.41 | $-36.54 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| ETRA | 264 | $7.58 | $7.80 | $+58.08 | insider ORBIMED ADVISORS LLC (score 83) |
-| FCPT | 86 | $23.24 | $23.48 | $+20.25 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $56.65 | $+105.27 | insider TAN LIP BU (score 85) |
-| LRN | 18 | $79.39 | $75.91 | $-62.73 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $50.56 | $+14.16 | insider Calvert Christopher P (score 95) |
-| OCFC | 83 | $17.90 | $18.17 | $+22.41 | insider Barrett Patrick Sean (score 70) |
-| PAM | 30 | $66.35 | $63.99 | $-70.65 | insider Zuberbuhler Adolfo Fernando (score 75) |
-| PNFP | 14 | $101.12 | $100.75 | $-5.18 | insider INGRAM DAVID B (score 68) |
-| PRLB | 30 | $67.22 | $66.70 | $-15.60 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $37.92 | $+56.43 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| CRBG | 42 | $35.28 | $34.39 | $-37.38 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| ETRA | 264 | $7.58 | $7.73 | $+39.60 | insider ORBIMED ADVISORS LLC (score 83) |
+| FCPT | 86 | $23.24 | $23.50 | $+22.40 | insider Lenehan William H (score 75) |
+| INTC | 55 | $54.74 | $56.71 | $+108.57 | insider TAN LIP BU (score 85) |
+| LRN | 18 | $79.39 | $75.84 | $-63.81 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $50.60 | $+16.52 | insider Calvert Christopher P (score 95) |
+| OCFC | 83 | $17.90 | $18.18 | $+22.82 | insider Barrett Patrick Sean (score 70) |
+| PAM | 30 | $66.35 | $64.14 | $-66.15 | insider Zuberbuhler Adolfo Fernando (score 75) |
+| PNFP | 14 | $101.12 | $100.76 | $-5.04 | insider INGRAM DAVID B (score 68) |
+| PRLB | 30 | $67.22 | $66.73 | $-14.70 | insider Krishna Suresh (score 80) |
+| ROL | 54 | $36.88 | $37.84 | $+51.57 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $10.00 | $+1.49 | insider Das Soumen (score 73) |
-| SITE | 17 | $117.79 | $112.49 | $-90.10 | insider BLACK DOUG (score 80) |
-| SRRK | 34 | $43.14 | $47.11 | $+134.98 | insider AKKARAJU SRINIVAS (score 73) |
-| STRZ | 130 | $23.54 | $25.14 | $+208.00 | insider Hirsch Jeffrey (score 85) |
-| TBBK | 31 | $47.94 | $48.24 | $+9.30 | insider Cohn Matthew (score 73) |
-| TRTX | 293 | $6.78 | $6.85 | $+20.51 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $71.16 | $+54.12 | insider CORNWELL KEVIN L (score 70) |
+| SITE | 17 | $117.79 | $112.60 | $-88.23 | insider BLACK DOUG (score 80) |
+| SRRK | 34 | $43.14 | $46.91 | $+128.35 | insider AKKARAJU SRINIVAS (score 73) |
+| STRZ | 130 | $23.54 | $25.16 | $+210.60 | insider Hirsch Jeffrey (score 85) |
+| TBBK | 31 | $47.94 | $48.36 | $+13.02 | insider Cohn Matthew (score 73) |
+| TRTX | 293 | $6.78 | $6.87 | $+24.91 | insider SILVERSTEIN WENDY (score 83) |
+| UTMD | 22 | $68.70 | $71.50 | $+61.60 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 33
