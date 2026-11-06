@@ -1,36 +1,36 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-05 23:48 UTC. Paper account, no real money._
+_Updated 2026-11-06 03:26 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $98,875.58 | $-1,633.28 | $-1,124.42 (-1.12%) | $-140.55 | $100 |
+| $99,129.70 | $-1,379.16 | $-870.30 (-0.87%) | $-96.70 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $188.12 | $-86.40 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.02 | $-81.42 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $170.20 | $-61.61 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $171.56 | $-50.72 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $17.96 | $-99.05 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $15.85 | $-143.75 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.09 | $-32.67 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $34.24 | $-43.68 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| FCPT | 86 | $23.24 | $23.68 | $+37.88 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $51.07 | $-201.50 | insider TAN LIP BU (score 85) |
+| FCPT | 86 | $23.24 | $23.86 | $+53.36 | insider Lenehan William H (score 75) |
+| INTC | 55 | $54.74 | $53.69 | $-57.53 | insider TAN LIP BU (score 85) |
 | LRN | 18 | $79.39 | $74.87 | $-81.36 | insider Haggart Dylan G. (score 73) |
 | OCFC | 83 | $17.90 | $18.34 | $+36.52 | insider Barrett Patrick Sean (score 70) |
 | PAM | 30 | $66.35 | $64.07 | $-68.40 | insider Zuberbuhler Adolfo Fernando (score 75) |
 | PNFP | 14 | $101.12 | $101.49 | $+5.18 | insider INGRAM DAVID B (score 68) |
 | PRLB | 30 | $67.22 | $63.03 | $-125.70 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $38.57 | $+91.26 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $38.76 | $+101.52 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $9.98 | $-0.74 | insider Das Soumen (score 73) |
 | SITE | 17 | $117.79 | $113.96 | $-65.11 | insider BLACK DOUG (score 80) |
 | SRRK | 34 | $43.14 | $45.00 | $+63.24 | insider AKKARAJU SRINIVAS (score 73) |
 | STRZ | 130 | $23.54 | $24.32 | $+101.40 | insider Hirsch Jeffrey (score 85) |
 | TBBK | 31 | $47.94 | $48.00 | $+1.86 | insider Cohn Matthew (score 73) |
-| TRTX | 293 | $6.78 | $7.02 | $+70.32 | insider SILVERSTEIN WENDY (score 83) |
+| TRTX | 293 | $6.78 | $7.27 | $+143.83 | insider SILVERSTEIN WENDY (score 83) |
 | UTMD | 22 | $68.70 | $70.00 | $+28.60 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -39,12 +39,21 @@ _Updated 2026-11-05 23:48 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 11
-- Insider buys: 198
-- Sells tracked: 706
+- Insider buys: 207
+- Sells tracked: 726
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-06 | MTDR | 85 | Calvert Christopher P | senior exec (EVP and CFO) +20; $105,140 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-06 | MTDR | 65 | Colodney Benjamin T | officer +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-06 | FLOC | 68 | Fairbanks Jonathan B. | director +8; $292,924 buy +15; fresh (<=3 days) +5 |
+| 2026-11-06 | TRAD | 0 | Liu Shaoren | SPAC or SPAC unit |
+| 2026-11-06 | TRAD | 0 | Liu Shaoren | SPAC or SPAC unit |
+| 2026-11-06 | MTUS | 63 | RICE RONALD A | director +8; $166,100 buy +10; fresh (<=3 days) +5 |
+| 2026-11-06 | GRCE | 0 | Opaleye Management Inc. | price $1.80 under minimum |
+| 2026-11-06 | BCBP | 0 | Kim Denny | too small ($501) |
+| 2026-11-06 | BCBP | 0 | Gallotta Steven E. | too small ($502) |
 | 2026-11-05 | ETRA | 83 | GORDON CARL L | director +8; $3,605,116 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-05 | BOLD | 0 | TANG KEVIN | price $2.41 under minimum |
 | 2026-11-05 | N | 0 | Pershing Square Capital Management, L.P. | too small ($0) |
@@ -61,12 +70,3 @@ _Updated 2026-11-05 23:48 UTC. Paper account, no real money._
 | 2026-11-05 | BXMT | 95 | Johnson Timothy Steven | senior exec (Chief Executive Officer) +20; $1,035,351 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-05 | BXMT | 73 | NASSAU HENRY N | director +8; $114,291 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-05 | SHEN | 0 | Lytle Glenn E Jr | too small ($5,050) |
-| 2026-11-05 | SHEN | 0 | McKay Edward H | too small ($9,842) |
-| 2026-11-05 | UPBD | 65 | Karam Fahmi | senior exec (Chief Executive Officer) +20; $100,083 buy +10; fresh (<=3 days) +5; already up 10% -10 |
-| 2026-11-05 | CRBG | 70 | NIPPON LIFE INSURANCE CO | 10% owner +5; $12,865,524 buy +20; fresh (<=3 days) +5 |
-| 2026-11-05 | FBRT | 80 | Byrne Richard J | senior exec (Chairman and CEO) +20; $998,364 buy +15; fresh (<=3 days) +5 |
-| 2026-11-05 | BB | 53 | Chaikof David | director +8; fresh (<=3 days) +5 |
-| 2026-11-05 | GLXY | 85 | Novogratz Michael | senior exec (Chief Executive Officer) +20; $9,864,346 buy +20; fresh (<=3 days) +5 |
-| 2026-11-05 | AWRE | 0 | Amlani Ajay K | price $1.01 under minimum |
-| 2026-11-05 | SPXC | 68 | Deck Brian A | director +8; $493,020 buy +15; fresh (<=3 days) +5 |
-| 2026-11-05 | PLSM | 0 | Sonnenschein Elazar | too small ($15,740) |

@@ -203,3 +203,12 @@
 {"signal": "F4-0001140361-26-042135-buy", "ticker": "N", "person": "Pershing Square Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($0)"], "date": "2026-11-05"}
 {"signal": "F4-0001178579-26-000023-buy", "ticker": "BOLD", "person": "TANG KEVIN", "source": "insider", "score": 0, "reasons": ["price $2.41 under minimum"], "date": "2026-11-05"}
 {"signal": "F4-0000947871-26-000986-buy", "ticker": "ETRA", "person": "GORDON CARL L", "source": "insider", "score": 83, "reasons": ["director +8", "$3,605,116 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-05"}
+{"signal": "F4-0001193125-26-450499-buy", "ticker": "BCBP", "person": "Gallotta Steven E.", "source": "insider", "score": 0, "reasons": ["too small ($502)"], "date": "2026-11-06"}
+{"signal": "F4-0001193125-26-450490-buy", "ticker": "BCBP", "person": "Kim Denny", "source": "insider", "score": 0, "reasons": ["too small ($501)"], "date": "2026-11-06"}
+{"signal": "F4-0001493152-26-050313-buy", "ticker": "GRCE", "person": "Opaleye Management Inc.", "source": "insider", "score": 0, "reasons": ["price $1.80 under minimum"], "date": "2026-11-06"}
+{"signal": "F4-0001193125-26-450443-buy", "ticker": "MTUS", "person": "RICE RONALD A", "source": "insider", "score": 63, "reasons": ["director +8", "$166,100 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-06"}
+{"signal": "F4-0001477932-26-006732-buy", "ticker": "TRAD", "person": "Liu Shaoren", "source": "insider", "score": 0, "reasons": ["SPAC or SPAC unit"], "date": "2026-11-06"}
+{"signal": "F4-0001477932-26-006731-buy", "ticker": "TRAD", "person": "Liu Shaoren", "source": "insider", "score": 0, "reasons": ["SPAC or SPAC unit"], "date": "2026-11-06"}
+{"signal": "F4-0001193125-26-450429-buy", "ticker": "FLOC", "person": "Fairbanks Jonathan B.", "source": "insider", "score": 68, "reasons": ["director +8", "$292,924 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-06"}
+{"signal": "F4-0002074755-26-000008-buy", "ticker": "MTDR", "person": "Colodney Benjamin T", "source": "insider", "score": 65, "reasons": ["officer +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-06"}
+{"signal": "F4-0002020286-26-000011-buy", "ticker": "MTDR", "person": "Calvert Christopher P", "source": "insider", "score": 85, "reasons": ["senior exec (EVP and CFO) +20", "$105,140 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-06"}
