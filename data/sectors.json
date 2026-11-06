@@ -1,0 +1,130 @@
+{
+ "AN": {
+  "sector": "Retail and distribution",
+  "sic": "5500"
+ },
+ "API": {
+  "sector": "Technology",
+  "sic": "7372"
+ },
+ "ASPE": {
+  "sector": "Health care and biotech",
+  "sic": "2834"
+ },
+ "BA": {
+  "sector": "Transport and autos",
+  "sic": "3721"
+ },
+ "BANC": {
+  "sector": "Banks and lenders",
+  "sic": "6021"
+ },
+ "BBTX": {
+  "sector": "Health care and biotech",
+  "sic": "2836"
+ },
+ "BPRE": {
+  "sector": "Unknown",
+  "sic": ""
+ },
+ "BXMT": {
+  "sector": "Real estate and REITs",
+  "sic": "6798"
+ },
+ "CACC": {
+  "sector": "Banks and lenders",
+  "sic": "6141"
+ },
+ "CRBG": {
+  "sector": "Insurance",
+  "sic": "6311"
+ },
+ "DINO": {
+  "sector": "Energy",
+  "sic": "4610"
+ },
+ "ENPH": {
+  "sector": "Technology",
+  "sic": "3674"
+ },
+ "ETRA": {
+  "sector": "Health care and biotech",
+  "sic": "2836"
+ },
+ "FCPT": {
+  "sector": "Real estate and REITs",
+  "sic": "6798"
+ },
+ "INTC": {
+  "sector": "Technology",
+  "sic": "3674"
+ },
+ "LRN": {
+  "sector": "Services and other",
+  "sic": "8200"
+ },
+ "MSM": {
+  "sector": "Retail and distribution",
+  "sic": "5084"
+ },
+ "MTDR": {
+  "sector": "Energy",
+  "sic": "1311"
+ },
+ "OCFC": {
+  "sector": "Banks and lenders",
+  "sic": "6021"
+ },
+ "PAM": {
+  "sector": "Utilities",
+  "sic": "4911"
+ },
+ "PNFP": {
+  "sector": "Banks and lenders",
+  "sic": "6021"
+ },
+ "PRLB": {
+  "sector": "Industrials and manufacturing",
+  "sic": "3440"
+ },
+ "ROL": {
+  "sector": "Services and other",
+  "sic": "7340"
+ },
+ "SCQCU": {
+  "sector": "Brokers and asset managers",
+  "sic": "6770"
+ },
+ "SEVN": {
+  "sector": "Real estate and REITs",
+  "sic": "6798"
+ },
+ "SITE": {
+  "sector": "Retail and distribution",
+  "sic": "5040"
+ },
+ "SRRK": {
+  "sector": "Health care and biotech",
+  "sic": "2836"
+ },
+ "STRZ": {
+  "sector": "Media and telecom",
+  "sic": "7812"
+ },
+ "TBBK": {
+  "sector": "Banks and lenders",
+  "sic": "6021"
+ },
+ "TRTX": {
+  "sector": "Real estate and REITs",
+  "sic": "6798"
+ },
+ "TTMI": {
+  "sector": "Technology",
+  "sic": "3672"
+ },
+ "UTMD": {
+  "sector": "Health care and biotech",
+  "sic": "3841"
+ }
+}

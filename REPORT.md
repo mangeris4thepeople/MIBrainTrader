@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-06 21:43 UTC. Paper account, no real money._
+_Updated 2026-11-06 21:45 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,347.12 | $+271.26 | $-652.88 (-0.65%) | $-81.61 | $100 |
+| $99,346.02 | $+270.16 | $-653.98 (-0.65%) | $-81.75 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -20,7 +20,7 @@ _Updated 2026-11-06 21:43 UTC. Paper account, no real money._
 | CRBG | 42 | $35.28 | $34.09 | $-49.98 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | ETRA | 264 | $7.58 | $7.80 | $+58.08 | insider ORBIMED ADVISORS LLC (score 83) |
 | FCPT | 86 | $23.24 | $23.41 | $+14.66 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $56.62 | $+103.62 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $56.60 | $+102.52 | insider TAN LIP BU (score 85) |
 | LRN | 18 | $79.39 | $75.00 | $-79.02 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $50.41 | $+5.31 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $18.13 | $+19.09 | insider Barrett Patrick Sean (score 70) |
@@ -43,7 +43,7 @@ _Updated 2026-11-06 21:43 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 11
 - Insider buys: 229
-- Sells tracked: 795
+- Sells tracked: 796
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |

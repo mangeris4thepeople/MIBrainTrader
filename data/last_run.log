@@ -1,24 +1,56 @@
-[21:43:18] [network] run start, mode=live
-[21:43:18] [house] 0 new electronic PTRs in the last 30 days
-[21:43:18] [house] 0 stock trades parsed
-[21:43:18] [senate] home 200, csrf found
-[21:43:18] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[21:43:18] [senate] report list failed: 403
-[21:43:18] [senate] 0 new electronic PTRs
-[21:43:18] [senate] 0 stock trades parsed
-[21:43:20] [insider] 185 recent Form 4 filings, 73 new
-[21:43:50] [insider] 36 open-market trades found (4 buys)
-[21:43:50] [network] 36 new signals saved
-[21:43:52] [network] 47 candidates scored, 42 cleared the bar of 65
-[21:43:52] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 2 other buyer(s) in 30d +20
-[21:43:52] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[21:43:52] [network]    90 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[21:43:52] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
-[21:43:52] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[21:43:52] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[21:43:52] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
-[21:43:52] [network]    85 AN     insider  EDMUNDS C COLEMAN            officer +10; $100,850 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[21:43:52] [network]    85 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +20; $9,864,346 buy +20; fresh (<=3 days) +5
-[21:43:52] [network]    85 MTDR   insider  Erman Bryan A                senior exec (President) +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[21:43:52] [network] market closed: scored only, no orders
-[21:43:52] [network] run complete
+[21:44:55] [network] run start, mode=live
+[21:44:55] [house] 0 new electronic PTRs in the last 30 days
+[21:44:55] [house] 0 stock trades parsed
+[21:44:55] [senate] home 200, csrf found
+[21:44:55] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[21:44:56] [senate] report list failed: 403
+[21:44:56] [senate] 0 new electronic PTRs
+[21:44:56] [senate] 0 stock trades parsed
+[21:44:57] [insider] 186 recent Form 4 filings, 4 new
+[21:44:59] [insider] 1 open-market trades found (0 buys)
+[21:44:59] [network] 1 new signals saved
+[21:45:05] [network] 45 candidates scored, 42 cleared the bar of 65
+[21:45:05] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 2 other buyer(s) in 30d +20
+[21:45:05] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[21:45:05] [network]    90 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[21:45:05] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
+[21:45:05] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[21:45:05] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[21:45:05] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
+[21:45:05] [network]    85 AN     insider  EDMUNDS C COLEMAN            officer +10; $100,850 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[21:45:05] [network]    85 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +20; $9,864,346 buy +20; fresh (<=3 days) +5
+[21:45:05] [network]    85 MTDR   insider  Erman Bryan A                senior exec (President) +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[21:45:05] [network] market closed: scored only, no orders
+[21:45:06] [sectors] CACC: SIC 6141 -> Banks and lenders
+[21:45:06] [sectors] SRRK: SIC 2836 -> Health care and biotech
+[21:45:06] [sectors] INTC: SIC 3674 -> Technology
+[21:45:06] [sectors] BXMT: SIC 6798 -> Real estate and REITs
+[21:45:07] [sectors] ASPE: SIC 2834 -> Health care and biotech
+[21:45:07] [sectors] PNFP: SIC 6021 -> Banks and lenders
+[21:45:07] [sectors] MSM: SIC 5084 -> Retail and distribution
+[21:45:07] [sectors] CRBG: SIC 6311 -> Insurance
+[21:45:08] [sectors] AN: SIC 5500 -> Retail and distribution
+[21:45:08] [sectors] BANC: SIC 6021 -> Banks and lenders
+[21:45:08] [sectors] PAM: SIC 4911 -> Utilities
+[21:45:08] [sectors] PRLB: SIC 3440 -> Industrials and manufacturing
+[21:45:08] [sectors] BA: SIC 3721 -> Transport and autos
+[21:45:09] [sectors] SITE: SIC 5040 -> Retail and distribution
+[21:45:09] [sectors] MTDR: SIC 1311 -> Energy
+[21:45:09] [sectors] TTMI: SIC 3672 -> Technology
+[21:45:09] [sectors] LRN: SIC 8200 -> Services and other
+[21:45:09] [sectors] TRTX: SIC 6798 -> Real estate and REITs
+[21:45:10] [sectors] BBTX: SIC 2836 -> Health care and biotech
+[21:45:10] [sectors] SEVN: SIC 6798 -> Real estate and REITs
+[21:45:10] [sectors] ENPH: SIC 3674 -> Technology
+[21:45:10] [sectors] UTMD: SIC 3841 -> Health care and biotech
+[21:45:11] [sectors] BPRE: SIC  -> Unknown
+[21:45:11] [sectors] API: SIC 7372 -> Technology
+[21:45:11] [sectors] STRZ: SIC 7812 -> Media and telecom
+[21:45:11] [sectors] DINO: SIC 4610 -> Energy
+[21:45:12] [sectors] TBBK: SIC 6021 -> Banks and lenders
+[21:45:12] [sectors] ETRA: SIC 2836 -> Health care and biotech
+[21:45:12] [sectors] FCPT: SIC 6798 -> Real estate and REITs
+[21:45:12] [sectors] SCQCU: SIC 6770 -> Brokers and asset managers
+[21:45:12] [sectors] ROL: SIC 7340 -> Services and other
+[21:45:13] [sectors] OCFC: SIC 6021 -> Banks and lenders
+[21:45:13] [network] run complete
