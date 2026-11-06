@@ -53,6 +53,15 @@
   "signal": "F4-0001398344-26-019008-buy",
   "source": "insider"
  },
+ "BXMT": {
+  "date": "2026-11-06",
+  "entry": 11.35,
+  "person": "Johnson Timothy Steven",
+  "qty": 261,
+  "score": 95,
+  "signal": "F4-0001061630-26-000102-buy",
+  "source": "insider"
+ },
  "CRBG": {
   "date": "2026-10-29",
   "entry": 35.28,
@@ -60,6 +69,15 @@
   "qty": 42,
   "score": 70,
   "signal": "F4-0001193125-26-436365-buy",
+  "source": "insider"
+ },
+ "ETRA": {
+  "date": "2026-11-06",
+  "entry": 7.5,
+  "person": "ORBIMED ADVISORS LLC",
+  "qty": 264,
+  "score": 83,
+  "signal": "F4-0000947871-26-000985-buy",
   "source": "insider"
  },
  "FCPT": {
@@ -87,6 +105,15 @@
   "qty": 18,
   "score": 73,
   "signal": "F4-0001213900-26-113031-buy",
+  "source": "insider"
+ },
+ "MTDR": {
+  "date": "2026-11-06",
+  "entry": 50.12,
+  "person": "Calvert Christopher P",
+  "qty": 59,
+  "score": 95,
+  "signal": "F4-0002020286-26-000011-buy",
   "source": "insider"
  },
  "OCFC": {

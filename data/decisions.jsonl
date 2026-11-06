@@ -212,3 +212,13 @@
 {"signal": "F4-0001193125-26-450429-buy", "ticker": "FLOC", "person": "Fairbanks Jonathan B.", "source": "insider", "score": 68, "reasons": ["director +8", "$292,924 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-06"}
 {"signal": "F4-0002074755-26-000008-buy", "ticker": "MTDR", "person": "Colodney Benjamin T", "source": "insider", "score": 65, "reasons": ["officer +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-06"}
 {"signal": "F4-0002020286-26-000011-buy", "ticker": "MTDR", "person": "Calvert Christopher P", "source": "insider", "score": 85, "reasons": ["senior exec (EVP and CFO) +20", "$105,140 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-06"}
+{"signal": "F4-0001692983-26-000012-buy", "ticker": "APOG", "person": "Alvord Christina M", "source": "insider", "score": 0, "reasons": ["too small ($2,416)"], "date": "2026-11-06"}
+{"signal": "F4-0001493152-26-050359-buy", "ticker": "UXIN", "person": "Dai Kun", "source": "insider", "score": 0, "reasons": ["too small ($7,216)"], "date": "2026-11-06"}
+{"signal": "F4-0001374339-26-000011-buy", "ticker": "PMN", "person": "Williams Eugene", "source": "insider", "score": 68, "reasons": ["director +8", "$90,895 buy +5", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-06"}
+{"signal": "F4-0001934692-26-000008-buy", "ticker": "MTDR", "person": "Elsener William Thomas", "source": "insider", "score": 75, "reasons": ["officer +10", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-11-06"}
+{"signal": "F4-0002015754-26-000003-buy", "ticker": "MTDR", "person": "Erman Bryan A", "source": "insider", "score": 85, "reasons": ["senior exec (President) +20", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-11-06"}
+{"signal": "F4-0002109337-26-000014-buy", "ticker": "OWLS", "person": "WANG CHUN KAI", "source": "insider", "score": 0, "reasons": ["too small ($942)"], "date": "2026-11-06"}
+{"signal": "F4-0001445826-26-000018-buy", "ticker": "AGMB", "person": "Epstein David R", "source": "insider", "score": 63, "reasons": ["director +8", "$103,500 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-06"}
+{"signal": "F4-0001493152-26-050346-buy", "ticker": "VISM", "person": "Adler Bo Niclas", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-11-06"}
+{"signal": "F4-0001213900-26-116554-buy", "ticker": "SYNX", "person": "Klein Gal Nir", "source": "insider", "score": 0, "reasons": ["too small ($19,707)"], "date": "2026-11-06"}
+{"signal": "F4-0001213900-26-116552-buy", "ticker": "SYNX", "person": "Klein Nir", "source": "insider", "score": 0, "reasons": ["too small ($19,707)"], "date": "2026-11-06"}
