@@ -2,6 +2,7 @@
 import math
 from datetime import datetime, timedelta
 
+from .sectors import sectors_for
 from .common import RISK, DATA, load_json, save_json, append_jsonl, read_jsonl, log, now_utc, parse_iso, today_str
 
 BOT = "trader"
@@ -47,6 +48,8 @@ def exits(api, live, sell_signals):
                 if live:
                     api.cancel_order(o["id"])
                     meta.pop(o["symbol"], None)
+                events.append({"event": "cancelled", "ticker": o["symbol"], "date": today_str(),
+                               "limit": o.get("limit_price"), "age_min": round(age_min), "dry_run": not live})
     pending = {o["symbol"] for o in api.open_orders()}
     for sym, m in list(meta.items()):
         if sym in held:
@@ -98,8 +101,36 @@ def enter(api, live, ranked):
     cutoff = (now_utc().date() - timedelta(days=RISK["reentry_cooldown_days"])).isoformat()
     cooling = {t["ticker"] for t in read_jsonl("trades.jsonl")
                if t.get("event") == "closed" and (t.get("pnl") or 0) < 0 and t.get("date", "") >= cutoff}
-    events = []
+    events, blocks = [], []
     equity = float(acct["equity"])
+
+    def blocked(sig, sc, why):
+        log(BOT, f"skip {sig['ticker']}: {why}")
+        blocks.append({"date": today_str(), "ticker": sig["ticker"], "score": sc, "source": sig["source"],
+                       "person": sig.get("person"), "reason": why})
+
+    # Red-day brake: no new buys while the S&P 500 (SPY) is down 1% or more on the day
+    spy = api.day_change("SPY")
+    market = load_json("market.json", {})
+    if spy is not None:
+        market[today_str()] = round(spy, 4)
+        if live:
+            save_json("market.json", market)
+    if spy is not None and spy <= -RISK["red_day_brake_pct"]:
+        log(BOT, f"red-day brake: SPY {spy:+.2%}, no new buys today")
+        for sig, sc, _, _ in ranked:
+            blocked(sig, sc, f"red-day brake (SPY {spy:+.2%})")
+        if live:
+            append_jsonl("blocks.jsonl", blocks)
+        return events
+
+    # Sector cap: at most N positions per sector, counting what is held and what is bought today
+    sector_of = sectors_for([p["symbol"] for p in positions] + [s["ticker"] for s, *_ in ranked])
+    in_sector = {}
+    for sym in held:
+        sec = sector_of.get(sym, "Unknown")
+        in_sector[sec] = in_sector.get(sec, 0) + 1
+
     for sig, sc, reasons, price in ranked:
         block = governor_blocks(acct, positions, len(trades_today))
         if block:
@@ -109,7 +140,11 @@ def enter(api, live, ranked):
         if sym in held:
             continue
         if sym in cooling:
-            log(BOT, f"skip {sym}: stopped out at a loss in the last {RISK['reentry_cooldown_days']} days")
+            blocked(sig, sc, f"cooldown: lost money on it in the last {RISK['reentry_cooldown_days']} days")
+            continue
+        sec = sector_of.get(sym, "Unknown")
+        if sec != "Unknown" and in_sector.get(sec, 0) >= RISK["max_per_sector"]:
+            blocked(sig, sc, f"sector cap: already {in_sector[sec]} in {sec}")
             continue
         asset = api.asset(sym)
         if not asset or not asset.get("tradable"):
@@ -129,14 +164,17 @@ def enter(api, live, ranked):
                 continue
         log(BOT, msg + ("" if live else " (dry run)"))
         held.add(sym)
+        in_sector[sec] = in_sector.get(sec, 0) + 1
         trades_today.append(sym)
         positions.append({"symbol": sym})
         meta[sym] = {"date": today_str(), "person": sig.get("person"), "source": sig["source"],
                      "score": sc, "signal": sig["id"], "entry": round(price, 2), "qty": qty}
         events.append({"event": "opened", "ticker": sym, "qty": qty, "price": round(price, 2), "score": sc,
                        "reasons": reasons, "person": sig.get("person"), "source": sig["source"],
-                       "signal": sig["id"], "date": today_str(), "dry_run": not live})
+                       "role": sig.get("role"), "sector": sec, "signal": sig["id"], "date": today_str(),
+                       "spy_day": round(spy, 4) if spy is not None else None, "dry_run": not live})
     if live:
+        append_jsonl("blocks.jsonl", blocks)
         save_json("positions_meta.json", meta)
         days = load_json("buys_by_day.json", {})
         days[today_str()] = trades_today

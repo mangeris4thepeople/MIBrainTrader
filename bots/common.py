@@ -26,6 +26,8 @@ RISK = {
     "take_profit_pct": 0.20,
     "max_hold_days": 45,
     "reentry_cooldown_days": 7,
+    "red_day_brake_pct": 0.01,        # no new buys while SPY is down 1% or more on the day
+    "max_per_sector": 2,              # at most 2 positions in one sector (held + bought today)
     "max_entry_slippage_pct": 0.015,  # entry limit: pay at most 1.5% over the quote
     "min_price": 3.00,
     "congress_max_signal_age_days": 21,   # filings older than this are logged, not traded

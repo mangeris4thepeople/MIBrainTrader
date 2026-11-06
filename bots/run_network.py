@@ -9,7 +9,7 @@ import argparse
 import os
 from datetime import timedelta
 
-from . import house_watcher, senate_watcher, insider_watcher, scorer, trader, report
+from . import house_watcher, senate_watcher, insider_watcher, scorer, trader, report, weekly
 from .common import RISK, append_jsonl, read_jsonl, load_json, save_json, log, now_utc, parse_iso
 
 BOT = "network"
@@ -103,6 +103,10 @@ def main():
         append_jsonl("decisions.jsonl", [d for d in decisions if d["signal"] not in logged])
 
     report.write(api, recent, events)
+    try:
+        weekly.write(api)
+    except Exception as e:  # noqa: BLE001  the tally must never stop trading
+        log(BOT, f"weekly tally failed: {e}")
     log(BOT, "run complete")
 
 

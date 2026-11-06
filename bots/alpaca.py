@@ -69,6 +69,16 @@ class Alpaca:
         except (requests.HTTPError, KeyError, TypeError, ValueError):
             return None
 
+    def day_change(self, sym="SPY"):
+        """Today's move vs the previous close, e.g. -0.012 for down 1.2%. None if unavailable."""
+        try:
+            s = self._get(DATA, f"/v2/stocks/{sym}/snapshot", feed="iex")
+            now = float(s["latestTrade"]["p"])
+            prev = float(s["prevDailyBar"]["c"])
+            return now / prev - 1 if prev else None
+        except (requests.HTTPError, KeyError, TypeError, ValueError):
+            return None
+
     def close_on(self, sym, day):
         """Closing price on (or the first trading day after) a date."""
         start = day.isoformat()

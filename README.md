@@ -22,6 +22,9 @@ GitHub Actions starts one session run each weekday morning. It stays alive throu
 - Every buy is a bracket order: 8% stop loss, 20% take profit.
 - Max 25 open positions, max 6 new buys a day, no new buys after a 3% down day.
 - Exits after 45 days, or when the same insider or member files a sale.
+- Red-day brake: no new buys while the S&P 500 (SPY) is down 1% or more on the day.
+- Sector cap: at most 2 positions per sector (SEC industry code), held plus bought today.
+- 7-day cooldown before re-buying a stock that just lost money. Entries are limit orders capped 1.5% over the quote; unfilled after 30 minutes, cancelled.
 - Kill switch: create a file named `data/KILL` and all new buys stop.
 - `bots/alpaca.py` refuses to run against anything but the paper endpoint.
 
@@ -30,7 +33,9 @@ GitHub Actions starts one session run each weekday morning. It stays alive throu
 - `REPORT.md`: live scorecard (equity, P&L vs $100/day target, positions, latest decisions with reasons)
 - `data/signals.jsonl`: every filing parsed
 - `data/decisions.jsonl`: every score and why
-- `data/trades.jsonl`: every open and close
+- `data/trades.jsonl`: every open, close and cancelled entry
+- `data/blocks.jsonl`: every buy the rules stopped, and why
+- `WEEKLY.md` and `data/weekly/<week>.json`: the weekly tally (by score, source, insider type, sector; wins, losses, exits, blocks, market move) that the Saturday review uses to retune the rules
 
 ## Run by hand
 
