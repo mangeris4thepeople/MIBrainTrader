@@ -1,18 +1,18 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-06 22:17 UTC. Paper account, no real money._
+_Updated 2026-11-06 23:27 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,377.12 | $+301.26 | $-622.88 (-0.62%) | $-77.86 | $100 |
+| $99,366.52 | $+290.66 | $-633.48 (-0.63%) | $-79.18 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $184.00 | $-148.20 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.20 | $-17.70 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $173.40 | $-36.00 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $173.30 | $-36.80 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $17.98 | $-97.49 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $15.73 | $-158.75 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.22 | $-16.94 | insider KAMFAR RAMIN (score 73) |
@@ -20,8 +20,8 @@ _Updated 2026-11-06 22:17 UTC. Paper account, no real money._
 | CRBG | 42 | $35.28 | $34.09 | $-49.98 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | ETRA | 264 | $7.58 | $7.80 | $+58.08 | insider ORBIMED ADVISORS LLC (score 83) |
 | FCPT | 86 | $23.24 | $23.41 | $+14.66 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $56.92 | $+120.12 | insider TAN LIP BU (score 85) |
-| LRN | 18 | $79.39 | $75.00 | $-79.02 | insider Haggart Dylan G. (score 73) |
+| INTC | 55 | $54.74 | $56.66 | $+105.82 | insider TAN LIP BU (score 85) |
+| LRN | 18 | $79.39 | $75.25 | $-74.52 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $50.41 | $+5.31 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $18.13 | $+19.09 | insider Barrett Patrick Sean (score 70) |
 | PAM | 30 | $66.35 | $63.58 | $-83.10 | insider Zuberbuhler Adolfo Fernando (score 75) |
@@ -42,12 +42,15 @@ _Updated 2026-11-06 22:17 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 11
-- Insider buys: 234
-- Sells tracked: 815
+- Insider buys: 237
+- Sells tracked: 835
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-06 | DSM | 0 | Saba Capital Management, L.P. | too small ($555) |
+| 2026-11-06 | MDGL | 73 | BAKER BROS. ADVISORS LP | director +8; $35,023,032 buy +20; fresh (<=3 days) +5 |
+| 2026-11-06 | GFS | 58 | MOORTHY GANESH | director +8; $93,688 buy +5; fresh (<=3 days) +5 |
 | 2026-11-06 | MXF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $499,663 buy +15; fresh (<=3 days) +5 |
 | 2026-11-06 | DFH | 0 | Sturm Len | too small ($10,530) |
 | 2026-11-06 | KOD | 73 | BAKER BROS. ADVISORS LP | director +8; $24,340,836 buy +20; fresh (<=3 days) +5 |
@@ -70,6 +73,3 @@ _Updated 2026-11-06 22:17 UTC. Paper account, no real money._
 | 2026-11-06 | VISM | 0 | Adler Bo Niclas | insider trade too old |
 | 2026-11-06 | AGMB | 63 | Epstein David R | director +8; $103,500 buy +10; fresh (<=3 days) +5 |
 | 2026-11-06 | OWLS | 0 | WANG CHUN KAI | too small ($942) |
-| 2026-11-06 | MTDR | 85 | Erman Bryan A | senior exec (President) +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
-| 2026-11-06 | MTDR | 75 | Elsener William Thomas | officer +10; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
-| 2026-11-06 | PMN | 68 | Williams Eugene | director +8; $90,895 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |

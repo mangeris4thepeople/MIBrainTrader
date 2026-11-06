@@ -1,24 +1,24 @@
-[22:16:41] [network] run start, mode=live
-[22:16:41] [house] 0 new electronic PTRs in the last 30 days
-[22:16:41] [house] 0 stock trades parsed
-[22:16:41] [senate] home 200, csrf found
-[22:16:41] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[22:16:42] [senate] report list failed: 403
-[22:16:42] [senate] 0 new electronic PTRs
-[22:16:42] [senate] 0 stock trades parsed
-[22:16:43] [insider] 163 recent Form 4 filings, 109 new
-[22:17:32] [insider] 24 open-market trades found (5 buys)
-[22:17:32] [network] 24 new signals saved
-[22:17:39] [network] 50 candidates scored, 43 cleared the bar of 65
-[22:17:39] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 2 other buyer(s) in 30d +20
-[22:17:39] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[22:17:39] [network]    90 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[22:17:39] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
-[22:17:39] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[22:17:39] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[22:17:39] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
-[22:17:39] [network]    85 AN     insider  EDMUNDS C COLEMAN            officer +10; $100,850 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[22:17:39] [network]    85 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +20; $9,864,346 buy +20; fresh (<=3 days) +5
-[22:17:39] [network]    85 MTDR   insider  Erman Bryan A                senior exec (President) +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[22:17:39] [network] market closed: scored only, no orders
-[22:17:40] [network] run complete
+[23:25:59] [network] run start, mode=live
+[23:25:59] [house] 1 new electronic PTRs in the last 30 days
+[23:25:59] [house] 0 stock trades parsed
+[23:26:00] [senate] home 200, csrf found
+[23:26:00] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[23:26:00] [senate] report list failed: 403
+[23:26:00] [senate] 0 new electronic PTRs
+[23:26:00] [senate] 0 stock trades parsed
+[23:26:41] [insider] 161 recent Form 4 filings, 84 new
+[23:27:50] [insider] 23 open-market trades found (3 buys)
+[23:27:50] [network] 23 new signals saved
+[23:27:59] [network] 49 candidates scored, 44 cleared the bar of 65
+[23:27:59] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 2 other buyer(s) in 30d +20
+[23:27:59] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[23:27:59] [network]    90 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[23:27:59] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
+[23:27:59] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[23:27:59] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[23:27:59] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
+[23:27:59] [network]    85 AN     insider  EDMUNDS C COLEMAN            officer +10; $100,850 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[23:27:59] [network]    85 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +20; $9,864,346 buy +20; fresh (<=3 days) +5
+[23:27:59] [network]    85 MTDR   insider  Erman Bryan A                senior exec (President) +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[23:27:59] [network] market closed: scored only, no orders
+[23:27:59] [network] run complete

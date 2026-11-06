@@ -239,3 +239,6 @@
 {"signal": "F4-0001193125-26-451994-buy", "ticker": "KOD", "person": "BAKER BROS. ADVISORS LP", "source": "insider", "score": 73, "reasons": ["director +8", "$24,340,836 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-06"}
 {"signal": "F4-0000897069-26-001897-buy", "ticker": "DFH", "person": "Sturm Len", "source": "insider", "score": 0, "reasons": ["too small ($10,530)"], "date": "2026-11-06"}
 {"signal": "F4-0001510281-26-000419-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$499,663 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-06"}
+{"signal": "F4-0001628280-26-071813-buy", "ticker": "GFS", "person": "MOORTHY GANESH", "source": "insider", "score": 58, "reasons": ["director +8", "$93,688 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-06"}
+{"signal": "F4-0001193125-26-452132-buy", "ticker": "MDGL", "person": "BAKER BROS. ADVISORS LP", "source": "insider", "score": 73, "reasons": ["director +8", "$35,023,032 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-06"}
+{"signal": "F4-0001510281-26-000421-buy", "ticker": "DSM", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($555)"], "date": "2026-11-06"}
