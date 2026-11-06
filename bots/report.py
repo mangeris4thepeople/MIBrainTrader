@@ -1,5 +1,7 @@
 """Bot 35 (Overseer, reporting half): writes REPORT.md and the run summary."""
 import os
+from datetime import date
+from zoneinfo import ZoneInfo
 
 from .common import ROOT, load_json, save_json, read_jsonl, now_utc
 
@@ -19,7 +21,11 @@ def write(api, recent, events):
         if acct:
             eq, last = float(acct["equity"]), float(acct["last_equity"])
             hist = load_json("equity.json", {})
-            hist[now_utc().date().isoformat()] = eq
+            # key by the New York trading date, so an evening run after midnight UTC does not add a weekend day
+            ny = now_utc().astimezone(ZoneInfo("America/New_York")).date()
+            if ny.weekday() < 5:
+                hist[ny.isoformat()] = eq
+            hist = {k: v for k, v in hist.items() if date.fromisoformat(k).weekday() < 5}
             save_json("equity.json", hist)
             days_live = max(1, len(hist))
             total = eq - START_EQUITY
