@@ -230,3 +230,7 @@
 {"signal": "F4-0001510281-26-000417-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$93,083 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-06"}
 {"signal": "F4-0001628280-26-071701-buy", "ticker": "ROAD", "person": "Skelly Noreen E", "source": "insider", "score": 0, "reasons": ["too small ($7,970)"], "date": "2026-11-06"}
 {"signal": "F4-0002039852-26-000136-buy", "ticker": "TBBK", "person": "Mudick Stephanie B", "source": "insider", "score": 73, "reasons": ["director +8", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-11-06"}
+{"signal": "F4-0000064803-26-000112-buy", "ticker": "CVS", "person": "Shah Prem S", "source": "insider", "score": 85, "reasons": ["senior exec (EVP and Group President) +20", "$2,001,315 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-06"}
+{"signal": "F4-0001510281-26-000418-buy", "ticker": "ECF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$87,851 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-06"}
+{"signal": "F4-0001104659-26-123905-buy", "ticker": "ANVS", "person": "Hoffman Michael B", "source": "insider", "score": 0, "reasons": ["price $1.02 under minimum"], "date": "2026-11-06"}
+{"signal": "F4-0000891839-26-000478-buy", "ticker": "TRNS", "person": "IRICK JAIME A", "source": "insider", "score": 75, "reasons": ["senior exec (President and CEO) +20", "$230,366 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-06"}

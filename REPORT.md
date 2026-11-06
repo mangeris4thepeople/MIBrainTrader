@@ -1,26 +1,26 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-06 21:31 UTC. Paper account, no real money._
+_Updated 2026-11-06 21:43 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,249.75 | $+173.89 | $-750.25 (-0.75%) | $-93.78 | $100 |
+| $99,347.12 | $+271.26 | $-652.88 (-0.65%) | $-81.61 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $184.00 | $-148.20 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.20 | $-17.70 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $173.49 | $-35.28 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $173.40 | $-36.00 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $17.98 | $-97.49 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $15.73 | $-158.75 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.22 | $-16.94 | insider KAMFAR RAMIN (score 73) |
-| BXMT | 261 | $11.36 | $11.16 | $-52.20 | insider Johnson Timothy Steven (score 95) |
+| BXMT | 261 | $11.36 | $11.50 | $+36.54 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $34.09 | $-49.98 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | ETRA | 264 | $7.58 | $7.80 | $+58.08 | insider ORBIMED ADVISORS LLC (score 83) |
 | FCPT | 86 | $23.24 | $23.41 | $+14.66 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $56.45 | $+94.27 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $56.62 | $+103.62 | insider TAN LIP BU (score 85) |
 | LRN | 18 | $79.39 | $75.00 | $-79.02 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $50.41 | $+5.31 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $18.13 | $+19.09 | insider Barrett Patrick Sean (score 70) |
@@ -42,12 +42,16 @@ _Updated 2026-11-06 21:31 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 11
-- Insider buys: 225
-- Sells tracked: 763
+- Insider buys: 229
+- Sells tracked: 795
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-06 | TRNS | 75 | IRICK JAIME A | senior exec (President and CEO) +20; $230,366 buy +10; fresh (<=3 days) +5 |
+| 2026-11-06 | ANVS | 0 | Hoffman Michael B | price $1.02 under minimum |
+| 2026-11-06 | ECF | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $87,851 buy +5; fresh (<=3 days) +5 |
+| 2026-11-06 | CVS | 85 | Shah Prem S | senior exec (EVP and Group President) +20; $2,001,315 buy +20; fresh (<=3 days) +5 |
 | 2026-11-06 | TBBK | 73 | Mudick Stephanie B | director +8; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-06 | ROAD | 0 | Skelly Noreen E | too small ($7,970) |
 | 2026-11-06 | GRX | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $93,083 buy +5; fresh (<=3 days) +5 |
@@ -69,7 +73,3 @@ _Updated 2026-11-06 21:31 UTC. Paper account, no real money._
 | 2026-11-06 | MTDR | 85 | Calvert Christopher P | senior exec (EVP and CFO) +20; $105,140 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-06 | MTDR | 65 | Colodney Benjamin T | officer +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-06 | FLOC | 68 | Fairbanks Jonathan B. | director +8; $292,924 buy +15; fresh (<=3 days) +5 |
-| 2026-11-06 | TRAD | 0 | Liu Shaoren | SPAC or SPAC unit |
-| 2026-11-06 | TRAD | 0 | Liu Shaoren | SPAC or SPAC unit |
-| 2026-11-06 | MTUS | 63 | RICE RONALD A | director +8; $166,100 buy +10; fresh (<=3 days) +5 |
-| 2026-11-06 | GRCE | 0 | Opaleye Management Inc. | price $1.80 under minimum |
