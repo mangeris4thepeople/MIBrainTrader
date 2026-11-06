@@ -234,3 +234,8 @@
 {"signal": "F4-0001510281-26-000418-buy", "ticker": "ECF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$87,851 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-06"}
 {"signal": "F4-0001104659-26-123905-buy", "ticker": "ANVS", "person": "Hoffman Michael B", "source": "insider", "score": 0, "reasons": ["price $1.02 under minimum"], "date": "2026-11-06"}
 {"signal": "F4-0000891839-26-000478-buy", "ticker": "TRNS", "person": "IRICK JAIME A", "source": "insider", "score": 75, "reasons": ["senior exec (President and CEO) +20", "$230,366 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-06"}
+{"signal": "F4-0001510281-26-000420-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$299,287 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-06"}
+{"signal": "F4-0001213900-26-116957-buy", "ticker": "FFAI", "person": "Wang Jiawei", "source": "insider", "score": 0, "reasons": ["too small ($100)"], "date": "2026-11-06"}
+{"signal": "F4-0001193125-26-451994-buy", "ticker": "KOD", "person": "BAKER BROS. ADVISORS LP", "source": "insider", "score": 73, "reasons": ["director +8", "$24,340,836 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-06"}
+{"signal": "F4-0000897069-26-001897-buy", "ticker": "DFH", "person": "Sturm Len", "source": "insider", "score": 0, "reasons": ["too small ($10,530)"], "date": "2026-11-06"}
+{"signal": "F4-0001510281-26-000419-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$499,663 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-06"}

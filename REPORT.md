@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-06 21:45 UTC. Paper account, no real money._
+_Updated 2026-11-06 22:17 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,346.02 | $+270.16 | $-653.98 (-0.65%) | $-81.75 | $100 |
+| $99,377.12 | $+301.26 | $-622.88 (-0.62%) | $-77.86 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -20,14 +20,14 @@ _Updated 2026-11-06 21:45 UTC. Paper account, no real money._
 | CRBG | 42 | $35.28 | $34.09 | $-49.98 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | ETRA | 264 | $7.58 | $7.80 | $+58.08 | insider ORBIMED ADVISORS LLC (score 83) |
 | FCPT | 86 | $23.24 | $23.41 | $+14.66 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $56.60 | $+102.52 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $56.92 | $+120.12 | insider TAN LIP BU (score 85) |
 | LRN | 18 | $79.39 | $75.00 | $-79.02 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $50.41 | $+5.31 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $18.13 | $+19.09 | insider Barrett Patrick Sean (score 70) |
 | PAM | 30 | $66.35 | $63.58 | $-83.10 | insider Zuberbuhler Adolfo Fernando (score 75) |
 | PNFP | 14 | $101.12 | $100.64 | $-6.72 | insider INGRAM DAVID B (score 68) |
 | PRLB | 30 | $67.22 | $65.69 | $-45.90 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $37.95 | $+57.78 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $38.20 | $+71.28 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $10.00 | $+1.49 | insider Das Soumen (score 73) |
 | SITE | 17 | $117.79 | $112.71 | $-86.36 | insider BLACK DOUG (score 80) |
 | SRRK | 34 | $43.14 | $46.94 | $+129.20 | insider AKKARAJU SRINIVAS (score 73) |
@@ -42,12 +42,17 @@ _Updated 2026-11-06 21:45 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 11
-- Insider buys: 229
-- Sells tracked: 796
+- Insider buys: 234
+- Sells tracked: 815
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-06 | MXF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $499,663 buy +15; fresh (<=3 days) +5 |
+| 2026-11-06 | DFH | 0 | Sturm Len | too small ($10,530) |
+| 2026-11-06 | KOD | 73 | BAKER BROS. ADVISORS LP | director +8; $24,340,836 buy +20; fresh (<=3 days) +5 |
+| 2026-11-06 | FFAI | 0 | Wang Jiawei | too small ($100) |
+| 2026-11-06 | JOF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $299,287 buy +15; fresh (<=3 days) +5 |
 | 2026-11-06 | TRNS | 75 | IRICK JAIME A | senior exec (President and CEO) +20; $230,366 buy +10; fresh (<=3 days) +5 |
 | 2026-11-06 | ANVS | 0 | Hoffman Michael B | price $1.02 under minimum |
 | 2026-11-06 | ECF | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $87,851 buy +5; fresh (<=3 days) +5 |
@@ -68,8 +73,3 @@ _Updated 2026-11-06 21:45 UTC. Paper account, no real money._
 | 2026-11-06 | MTDR | 85 | Erman Bryan A | senior exec (President) +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-06 | MTDR | 75 | Elsener William Thomas | officer +10; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-06 | PMN | 68 | Williams Eugene | director +8; $90,895 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-06 | UXIN | 0 | Dai Kun | too small ($7,216) |
-| 2026-11-06 | APOG | 0 | Alvord Christina M | too small ($2,416) |
-| 2026-11-06 | MTDR | 85 | Calvert Christopher P | senior exec (EVP and CFO) +20; $105,140 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-06 | MTDR | 65 | Colodney Benjamin T | officer +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-06 | FLOC | 68 | Fairbanks Jonathan B. | director +8; $292,924 buy +15; fresh (<=3 days) +5 |
