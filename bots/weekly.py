@@ -8,6 +8,7 @@ from collections import defaultdict
 from datetime import date, timedelta
 from zoneinfo import ZoneInfo
 
+from .sectors import sectors_for
 from .common import ROOT, DATA, RISK, load_json, read_jsonl, now_utc
 
 DAILY_TARGET = 100.0
@@ -109,7 +110,6 @@ def write(api=None):
     blocks = read_jsonl("blocks.jsonl")
     equity = load_json("equity.json", {})
     market = load_json("market.json", {})
-    sectors = load_json("sectors.json", {})
     open_pos = {}
     if api is not None:
         try:
@@ -117,6 +117,9 @@ def write(api=None):
         except Exception:  # noqa: BLE001
             pass
 
+    # look up any sector not yet cached (SEC EDGAR, once per ticker), then fill older opened events
+    sectors_for([t["ticker"] for t in trades if t.get("event") == "opened"])
+    sectors = load_json("sectors.json", {})
     # opened events written before sectors and roles were tracked get them from the cache and the signal log
     roles = {s["id"]: s.get("role") for s in read_jsonl("signals.jsonl") if s.get("role")}
     for t in trades:
