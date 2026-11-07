@@ -1,27 +1,27 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-06 23:27 UTC. Paper account, no real money._
+_Updated 2026-11-07 02:48 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,366.52 | $+290.66 | $-633.48 (-0.63%) | $-79.18 | $100 |
+| $99,283.46 | $+207.60 | $-716.54 (-0.72%) | $-89.57 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $184.00 | $-148.20 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.20 | $-17.70 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $173.30 | $-36.80 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $173.46 | $-35.53 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $17.98 | $-97.49 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $15.73 | $-158.75 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.22 | $-16.94 | insider KAMFAR RAMIN (score 73) |
-| BXMT | 261 | $11.36 | $11.50 | $+36.54 | insider Johnson Timothy Steven (score 95) |
+| BXMT | 261 | $11.36 | $11.16 | $-52.20 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $34.09 | $-49.98 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | ETRA | 264 | $7.58 | $7.80 | $+58.08 | insider ORBIMED ADVISORS LLC (score 83) |
 | FCPT | 86 | $23.24 | $23.41 | $+14.66 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $56.66 | $+105.82 | insider TAN LIP BU (score 85) |
-| LRN | 18 | $79.39 | $75.25 | $-74.52 | insider Haggart Dylan G. (score 73) |
+| INTC | 55 | $54.74 | $56.83 | $+115.17 | insider TAN LIP BU (score 85) |
+| LRN | 18 | $79.39 | $75.00 | $-79.02 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $50.41 | $+5.31 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $18.13 | $+19.09 | insider Barrett Patrick Sean (score 70) |
 | PAM | 30 | $66.35 | $63.58 | $-83.10 | insider Zuberbuhler Adolfo Fernando (score 75) |
@@ -34,7 +34,7 @@ _Updated 2026-11-06 23:27 UTC. Paper account, no real money._
 | STRZ | 130 | $23.54 | $24.64 | $+143.00 | insider Hirsch Jeffrey (score 85) |
 | TBBK | 31 | $47.94 | $48.25 | $+9.61 | insider Cohn Matthew (score 73) |
 | TRTX | 293 | $6.78 | $6.75 | $-8.79 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $72.02 | $+73.04 | insider CORNWELL KEVIN L (score 70) |
+| UTMD | 22 | $68.70 | $72.00 | $+72.60 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 33
@@ -42,12 +42,16 @@ _Updated 2026-11-06 23:27 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 11
-- Insider buys: 237
-- Sells tracked: 835
+- Insider buys: 241
+- Sells tracked: 848
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-07 | KMI | 85 | KINDER RICHARD D | senior exec (Executive Chairman) +20; $14,994,200 buy +20; fresh (<=3 days) +5 |
+| 2026-11-07 | JCTC | 0 | AJB Investment Fund II, LP | too small ($21,477) |
+| 2026-11-07 | FICO | 0 | Rey David A | insider trade too old |
+| 2026-11-07 | OWLS | 0 | Lu Ying | too small ($7) |
 | 2026-11-06 | DSM | 0 | Saba Capital Management, L.P. | too small ($555) |
 | 2026-11-06 | MDGL | 73 | BAKER BROS. ADVISORS LP | director +8; $35,023,032 buy +20; fresh (<=3 days) +5 |
 | 2026-11-06 | GFS | 58 | MOORTHY GANESH | director +8; $93,688 buy +5; fresh (<=3 days) +5 |
@@ -69,7 +73,3 @@ _Updated 2026-11-06 23:27 UTC. Paper account, no real money._
 | 2026-11-06 | AIM | 0 | Equels Thomas K | too small ($3,167) |
 | 2026-11-06 | MED | 0 | Kiai Parsa | too small ($8,610) |
 | 2026-11-06 | SYNX | 0 | Klein Nir | too small ($19,707) |
-| 2026-11-06 | SYNX | 0 | Klein Gal Nir | too small ($19,707) |
-| 2026-11-06 | VISM | 0 | Adler Bo Niclas | insider trade too old |
-| 2026-11-06 | AGMB | 63 | Epstein David R | director +8; $103,500 buy +10; fresh (<=3 days) +5 |
-| 2026-11-06 | OWLS | 0 | WANG CHUN KAI | too small ($942) |
