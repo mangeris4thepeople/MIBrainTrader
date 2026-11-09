@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-09 23:35 UTC. Paper account, no real money._
+_Updated 2026-11-09 23:49 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,548.67 | $+1,304.38 | $+548.67 (+0.55%) | $+60.96 | $100 |
+| $100,553.62 | $+1,309.33 | $+553.62 (+0.55%) | $+61.51 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -20,7 +20,7 @@ _Updated 2026-11-09 23:35 UTC. Paper account, no real money._
 | CRBG | 42 | $35.28 | $35.89 | $+25.62 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | ETRA | 264 | $7.58 | $8.22 | $+168.96 | insider ORBIMED ADVISORS LLC (score 83) |
 | FCPT | 86 | $23.24 | $23.55 | $+26.70 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $59.60 | $+267.52 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $59.69 | $+272.47 | insider TAN LIP BU (score 85) |
 | LRN | 18 | $79.39 | $75.72 | $-66.06 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $49.97 | $-20.65 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $18.26 | $+29.88 | insider Barrett Patrick Sean (score 70) |
@@ -41,12 +41,14 @@ _Updated 2026-11-09 23:35 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 21
-- Insider buys: 282
-- Sells tracked: 959
+- Insider buys: 284
+- Sells tracked: 965
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-09 | EP | 0 | Energy Evolution Master Fund, Ltd. | price $2.43 under minimum |
+| 2026-11-09 | LUCK | 58 | Young John Alan | director +8; $56,990 buy +5; fresh (<=3 days) +5 |
 | 2026-11-09 | ECHO | 43 | Wall William P | director +8; $90,410 buy +5; already up 12% -10 |
 | 2026-11-09 | UFCS | 63 | MILLIGAN GEORGE D | director +8; $237,050 buy +10; fresh (<=3 days) +5 |
 | 2026-11-09 | ROK | 85 | Moret Blake D. | senior exec (President and CEO) +20; $1,545,450 buy +20; fresh (<=3 days) +5 |
@@ -70,5 +72,3 @@ _Updated 2026-11-09 23:35 UTC. Paper account, no real money._
 | 2026-11-09 | AN | 73 | TRAVISANO JACQUELINE A | director +8; $98,204 buy +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-09 | AN | 95 | Szlosek Thomas A | senior exec (EVP & CFO) +20; $199,800 buy +10; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-09 | DKNG | 80 | Ellingson Alan Wayne | senior exec (Chief Financial Officer) +20; $349,987 buy +15; fresh (<=3 days) +5 |
-| 2026-11-09 | CPS | 0 | Banas Jonathan P | too small ($17,250) |
-| 2026-11-09 | NLY | 68 | Wede Scott | director +8; $940,000 buy +15; fresh (<=3 days) +5 |

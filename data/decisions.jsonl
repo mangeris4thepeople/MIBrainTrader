@@ -297,3 +297,5 @@
 {"signal": "F4-0001515154-26-000003-buy", "ticker": "ROK", "person": "Moret Blake D.", "source": "insider", "score": 85, "reasons": ["senior exec (President and CEO) +20", "$1,545,450 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-09"}
 {"signal": "F4-0001023710-26-000004-buy", "ticker": "UFCS", "person": "MILLIGAN GEORGE D", "source": "insider", "score": 63, "reasons": ["director +8", "$237,050 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-09"}
 {"signal": "F4-0001393025-26-000007-buy", "ticker": "ECHO", "person": "Wall William P", "source": "insider", "score": 43, "reasons": ["director +8", "$90,410 buy +5", "already up 12% -10"], "date": "2026-11-09"}
+{"signal": "F4-0001628280-26-072428-buy", "ticker": "LUCK", "person": "Young John Alan", "source": "insider", "score": 58, "reasons": ["director +8", "$56,990 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-09"}
+{"signal": "F4-0001072613-26-000861-buy", "ticker": "EP", "person": "Energy Evolution Master Fund, Ltd.", "source": "insider", "score": 0, "reasons": ["price $2.43 under minimum"], "date": "2026-11-09"}
