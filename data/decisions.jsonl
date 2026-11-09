@@ -295,3 +295,4 @@
 {"signal": "F4-0001193125-26-453812-buy", "ticker": "WCC", "person": "Dev Indraneel", "source": "insider", "score": 75, "reasons": ["senior exec (EVP & CFO) +20", "$503,528 buy +15", "1 other buyer(s) in 30d +10", "already up 8% -10"], "date": "2026-11-09"}
 {"signal": "F4-0000891103-26-000164-buy", "ticker": "MTCH", "person": "Schiffman Glenn", "source": "insider", "score": 53, "reasons": ["director +8", "$97,084 buy +5"], "date": "2026-11-09"}
 {"signal": "F4-0001515154-26-000003-buy", "ticker": "ROK", "person": "Moret Blake D.", "source": "insider", "score": 85, "reasons": ["senior exec (President and CEO) +20", "$1,545,450 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-09"}
+{"signal": "F4-0001023710-26-000004-buy", "ticker": "UFCS", "person": "MILLIGAN GEORGE D", "source": "insider", "score": 63, "reasons": ["director +8", "$237,050 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-09"}
