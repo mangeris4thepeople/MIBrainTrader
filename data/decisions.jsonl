@@ -246,3 +246,25 @@
 {"signal": "F4-0001214659-26-013844-buy", "ticker": "FICO", "person": "Rey David A", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-11-07"}
 {"signal": "F4-0001536588-26-000046-buy", "ticker": "JCTC", "person": "AJB Investment Fund II, LP", "source": "insider", "score": 0, "reasons": ["too small ($21,477)"], "date": "2026-11-07"}
 {"signal": "F4-0001506307-26-000139-buy", "ticker": "KMI", "person": "KINDER RICHARD D", "source": "insider", "score": 85, "reasons": ["senior exec (Executive Chairman) +20", "$14,994,200 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-07"}
+{"signal": "S-94c5f7b9-cdbc-40b4-aeba-de920da58588-0", "ticker": "CSCO", "person": "John Boozman", "source": "congress", "score": 35, "reasons": [], "date": "2026-11-09"}
+{"signal": "S-94c5f7b9-cdbc-40b4-aeba-de920da58588-1", "ticker": "O", "person": "John Boozman", "source": "congress", "score": 35, "reasons": [], "date": "2026-11-09"}
+{"signal": "S-94c5f7b9-cdbc-40b4-aeba-de920da58588-2", "ticker": "XTWO", "person": "John Boozman", "source": "congress", "score": 35, "reasons": [], "date": "2026-11-09"}
+{"signal": "S-94c5f7b9-cdbc-40b4-aeba-de920da58588-3", "ticker": "GIGB", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-11-09"}
+{"signal": "S-94c5f7b9-cdbc-40b4-aeba-de920da58588-4", "ticker": "JMBS", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-11-09"}
+{"signal": "S-94c5f7b9-cdbc-40b4-aeba-de920da58588-5", "ticker": "XFIV", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-11-09"}
+{"signal": "S-94c5f7b9-cdbc-40b4-aeba-de920da58588-6", "ticker": "MBB", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-11-09"}
+{"signal": "S-94c5f7b9-cdbc-40b4-aeba-de920da58588-7", "ticker": "IEF", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-11-09"}
+{"signal": "S-94c5f7b9-cdbc-40b4-aeba-de920da58588-8", "ticker": "TLH", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-11-09"}
+{"signal": "S-94c5f7b9-cdbc-40b4-aeba-de920da58588-9", "ticker": "CMBS", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-11-09"}
+{"signal": "F4-0001609253-26-000161-buy", "ticker": "CRC", "person": "Leon Francisco", "source": "insider", "score": 65, "reasons": ["senior exec (President and CEO) +20", "fresh (<=3 days) +5"], "date": "2026-11-09"}
+{"signal": "F4-0001493152-26-050649-buy", "ticker": "UXIN", "person": "Dai Kun", "source": "insider", "score": 0, "reasons": ["too small ($6,312)"], "date": "2026-11-09"}
+{"signal": "F4-0001628280-26-071913-buy", "ticker": "SRTA", "person": "LAUCK ANDREW", "source": "insider", "score": 0, "reasons": ["too small ($9,998)"], "date": "2026-11-09"}
+{"signal": "F4-0000935596-26-000028-buy", "ticker": "DGICA", "person": "DONEGAL MUTUAL INSURANCE CO", "source": "insider", "score": 65, "reasons": ["10% owner +5", "$621,506 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-09"}
+{"signal": "F4-0001062822-26-000130-buy", "ticker": "LXRX", "person": "Exton Michael", "source": "insider", "score": 0, "reasons": ["price $1.88 under minimum"], "date": "2026-11-09"}
+{"signal": "F4-0001193125-26-452690-buy", "ticker": "API", "person": "Zhao Bin", "source": "insider", "score": 75, "reasons": ["senior exec (Chief Executive Officer) +20", "$123,109 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-09"}
+{"signal": "F4-0001976408-26-000933-buy", "ticker": "AUDC", "person": "ADLERSBERG SHABTAI", "source": "insider", "score": 75, "reasons": ["senior exec (President and CEO) +20", "$126,140 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-09"}
+{"signal": "F4-0002054635-26-000006-buy", "ticker": "MTDR", "person": "Harvey Paul W", "source": "insider", "score": 68, "reasons": ["director +8", "5 other buyer(s) in 30d +20"], "date": "2026-11-09"}
+{"signal": "F4-0001540655-26-000027-buy", "ticker": "MTDR", "person": "Foran Joseph Wm", "source": "insider", "score": 95, "reasons": ["senior exec (Chairman and CEO) +20", "$256,800 buy +15", "5 other buyer(s) in 30d +20"], "date": "2026-11-09"}
+{"signal": "F4-0001193125-26-452558-buy", "ticker": "MSC", "person": "HO LAWRENCE YAU LUNG", "source": "insider", "score": 0, "reasons": ["too small ($19,928)"], "date": "2026-11-09"}
+{"signal": "F4-0001046179-26-000734-buy", "ticker": "TSM", "person": "SPLINTER MICHAEL R", "source": "insider", "score": 73, "reasons": ["director +8", "$299,880 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-11-09"}
+{"signal": "F4-0001213900-26-117150-buy", "ticker": "NTHI", "person": "Heshmatpour Amir F", "source": "insider", "score": 65, "reasons": ["senior exec (CEO, President) +20", "$230,510 buy +10", "fresh (<=3 days) +5", "already up 9% -10"], "date": "2026-11-09"}

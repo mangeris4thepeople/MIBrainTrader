@@ -1,75 +1,75 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-07 02:48 UTC. Paper account, no real money._
+_Updated 2026-11-09 14:42 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,283.46 | $+207.60 | $-716.54 (-0.72%) | $-89.57 | $100 |
+| $99,888.19 | $+643.90 | $-111.81 (-0.11%) | $-12.42 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 15 | $193.88 | $184.00 | $-148.20 | insider Szlosek Thomas A (score 100) |
-| API | 354 | $4.25 | $4.20 | $-17.70 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $173.46 | $-35.53 | insider Buckley Mortimer J (score 73) |
-| BANC | 78 | $19.23 | $17.98 | $-97.49 | insider WOLFF JARED M (score 65) |
-| BBTX | 125 | $17.00 | $15.73 | $-158.75 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.22 | $-16.94 | insider KAMFAR RAMIN (score 73) |
-| BXMT | 261 | $11.36 | $11.16 | $-52.20 | insider Johnson Timothy Steven (score 95) |
-| CRBG | 42 | $35.28 | $34.09 | $-49.98 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| ETRA | 264 | $7.58 | $7.80 | $+58.08 | insider ORBIMED ADVISORS LLC (score 83) |
-| FCPT | 86 | $23.24 | $23.41 | $+14.66 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $56.83 | $+115.17 | insider TAN LIP BU (score 85) |
-| LRN | 18 | $79.39 | $75.00 | $-79.02 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $50.41 | $+5.31 | insider Calvert Christopher P (score 95) |
-| OCFC | 83 | $17.90 | $18.13 | $+19.09 | insider Barrett Patrick Sean (score 70) |
-| PAM | 30 | $66.35 | $63.58 | $-83.10 | insider Zuberbuhler Adolfo Fernando (score 75) |
-| PNFP | 14 | $101.12 | $100.64 | $-6.72 | insider INGRAM DAVID B (score 68) |
-| PRLB | 30 | $67.22 | $65.69 | $-45.90 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $38.20 | $+71.28 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQCU | 149 | $9.99 | $10.00 | $+1.49 | insider Das Soumen (score 73) |
-| SITE | 17 | $117.79 | $112.71 | $-86.36 | insider BLACK DOUG (score 80) |
-| SRRK | 34 | $43.14 | $46.94 | $+129.20 | insider AKKARAJU SRINIVAS (score 73) |
-| STRZ | 130 | $23.54 | $24.64 | $+143.00 | insider Hirsch Jeffrey (score 85) |
-| TBBK | 31 | $47.94 | $48.25 | $+9.61 | insider Cohn Matthew (score 73) |
-| TRTX | 293 | $6.78 | $6.75 | $-8.79 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $72.00 | $+72.60 | insider CORNWELL KEVIN L (score 70) |
+| AN | 15 | $193.88 | $185.90 | $-119.70 | insider Szlosek Thomas A (score 100) |
+| API | 354 | $4.25 | $4.38 | $+44.25 | insider Zhao Bin (score 70) |
+| BA | 8 | $177.90 | $176.11 | $-14.32 | insider Buckley Mortimer J (score 73) |
+| BANC | 78 | $19.23 | $18.25 | $-76.43 | insider WOLFF JARED M (score 65) |
+| BBTX | 125 | $17.00 | $15.98 | $-127.50 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.30 | $-7.26 | insider KAMFAR RAMIN (score 73) |
+| BXMT | 261 | $11.36 | $11.13 | $-60.03 | insider Johnson Timothy Steven (score 95) |
+| CRBG | 42 | $35.28 | $35.20 | $-3.36 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| ETRA | 264 | $7.58 | $7.96 | $+100.32 | insider ORBIMED ADVISORS LLC (score 83) |
+| FCPT | 86 | $23.24 | $23.61 | $+31.86 | insider Lenehan William H (score 75) |
+| INTC | 55 | $54.74 | $56.96 | $+122.32 | insider TAN LIP BU (score 85) |
+| LRN | 18 | $79.39 | $76.56 | $-51.01 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $49.61 | $-41.89 | insider Calvert Christopher P (score 95) |
+| OCFC | 83 | $17.90 | $18.18 | $+22.82 | insider Barrett Patrick Sean (score 70) |
+| PAM | 30 | $66.35 | $63.34 | $-90.45 | insider Zuberbuhler Adolfo Fernando (score 75) |
+| PNFP | 14 | $101.12 | $102.89 | $+24.78 | insider INGRAM DAVID B (score 68) |
+| PRLB | 30 | $67.22 | $68.13 | $+27.30 | insider Krishna Suresh (score 80) |
+| ROL | 54 | $36.88 | $38.63 | $+94.50 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQCU | 149 | $9.99 | $10.02 | $+4.84 | insider Das Soumen (score 73) |
+| SITE | 17 | $117.79 | $116.30 | $-25.33 | insider BLACK DOUG (score 80) |
+| SRRK | 34 | $43.14 | $47.60 | $+151.64 | insider AKKARAJU SRINIVAS (score 73) |
+| STRZ | 130 | $23.54 | $25.61 | $+268.71 | insider Hirsch Jeffrey (score 85) |
+| TBBK | 31 | $47.94 | $48.27 | $+10.38 | insider Cohn Matthew (score 73) |
+| TRTX | 293 | $6.78 | $6.77 | $-2.93 | insider SILVERSTEIN WENDY (score 83) |
+| UTMD | 22 | $68.70 | $72.06 | $+74.03 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 33
 - Trades closed: 6 (1 winners)
 
 ## Signal intake (last 60 days)
-- Congress buys: 11
-- Insider buys: 241
-- Sells tracked: 848
+- Congress buys: 21
+- Insider buys: 253
+- Sells tracked: 884
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-09 | NTHI | 65 | Heshmatpour Amir F | senior exec (CEO, President) +20; $230,510 buy +10; fresh (<=3 days) +5; already up 9% -10 |
+| 2026-11-09 | TSM | 73 | SPLINTER MICHAEL R | director +8; $299,880 buy +15; 1 other buyer(s) in 30d +10 |
+| 2026-11-09 | MSC | 0 | HO LAWRENCE YAU LUNG | too small ($19,928) |
+| 2026-11-09 | MTDR | 95 | Foran Joseph Wm | senior exec (Chairman and CEO) +20; $256,800 buy +15; 5 other buyer(s) in 30d +20 |
+| 2026-11-09 | MTDR | 68 | Harvey Paul W | director +8; 5 other buyer(s) in 30d +20 |
+| 2026-11-09 | AUDC | 75 | ADLERSBERG SHABTAI | senior exec (President and CEO) +20; $126,140 buy +10; fresh (<=3 days) +5 |
+| 2026-11-09 | API | 75 | Zhao Bin | senior exec (Chief Executive Officer) +20; $123,109 buy +10; fresh (<=3 days) +5 |
+| 2026-11-09 | LXRX | 0 | Exton Michael | price $1.88 under minimum |
+| 2026-11-09 | DGICA | 65 | DONEGAL MUTUAL INSURANCE CO | 10% owner +5; $621,506 buy +15; fresh (<=3 days) +5 |
+| 2026-11-09 | SRTA | 0 | LAUCK ANDREW | too small ($9,998) |
+| 2026-11-09 | UXIN | 0 | Dai Kun | too small ($6,312) |
+| 2026-11-09 | CRC | 65 | Leon Francisco | senior exec (President and CEO) +20; fresh (<=3 days) +5 |
+| 2026-11-09 | CMBS | 25 | John Boozman | slow filer (42d) -10 |
+| 2026-11-09 | TLH | 25 | John Boozman | slow filer (42d) -10 |
+| 2026-11-09 | IEF | 25 | John Boozman | slow filer (42d) -10 |
+| 2026-11-09 | MBB | 25 | John Boozman | slow filer (42d) -10 |
+| 2026-11-09 | XFIV | 25 | John Boozman | slow filer (42d) -10 |
+| 2026-11-09 | JMBS | 25 | John Boozman | slow filer (42d) -10 |
+| 2026-11-09 | GIGB | 25 | John Boozman | slow filer (42d) -10 |
+| 2026-11-09 | XTWO | 35 | John Boozman |  |
+| 2026-11-09 | O | 35 | John Boozman |  |
+| 2026-11-09 | CSCO | 35 | John Boozman |  |
 | 2026-11-07 | KMI | 85 | KINDER RICHARD D | senior exec (Executive Chairman) +20; $14,994,200 buy +20; fresh (<=3 days) +5 |
 | 2026-11-07 | JCTC | 0 | AJB Investment Fund II, LP | too small ($21,477) |
 | 2026-11-07 | FICO | 0 | Rey David A | insider trade too old |
-| 2026-11-07 | OWLS | 0 | Lu Ying | too small ($7) |
-| 2026-11-06 | DSM | 0 | Saba Capital Management, L.P. | too small ($555) |
-| 2026-11-06 | MDGL | 73 | BAKER BROS. ADVISORS LP | director +8; $35,023,032 buy +20; fresh (<=3 days) +5 |
-| 2026-11-06 | GFS | 58 | MOORTHY GANESH | director +8; $93,688 buy +5; fresh (<=3 days) +5 |
-| 2026-11-06 | MXF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $499,663 buy +15; fresh (<=3 days) +5 |
-| 2026-11-06 | DFH | 0 | Sturm Len | too small ($10,530) |
-| 2026-11-06 | KOD | 73 | BAKER BROS. ADVISORS LP | director +8; $24,340,836 buy +20; fresh (<=3 days) +5 |
-| 2026-11-06 | FFAI | 0 | Wang Jiawei | too small ($100) |
-| 2026-11-06 | JOF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $299,287 buy +15; fresh (<=3 days) +5 |
-| 2026-11-06 | TRNS | 75 | IRICK JAIME A | senior exec (President and CEO) +20; $230,366 buy +10; fresh (<=3 days) +5 |
-| 2026-11-06 | ANVS | 0 | Hoffman Michael B | price $1.02 under minimum |
-| 2026-11-06 | ECF | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $87,851 buy +5; fresh (<=3 days) +5 |
-| 2026-11-06 | CVS | 85 | Shah Prem S | senior exec (EVP and Group President) +20; $2,001,315 buy +20; fresh (<=3 days) +5 |
-| 2026-11-06 | TBBK | 73 | Mudick Stephanie B | director +8; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
-| 2026-11-06 | ROAD | 0 | Skelly Noreen E | too small ($7,970) |
-| 2026-11-06 | GRX | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $93,083 buy +5; fresh (<=3 days) +5 |
-| 2026-11-06 | KMT | 75 | Chowbey Sanjay | senior exec (President and CEO) +20; $165,368 buy +10; fresh (<=3 days) +5 |
-| 2026-11-06 | KYN | 90 | Baker James C | senior exec (President) +20; $331,085 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-06 | KYN | 80 | Little Harrison James | senior exec (Executive Vice President) +20; $51,538 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-06 | AIM | 0 | Equels Thomas K | too small ($3,167) |
-| 2026-11-06 | MED | 0 | Kiai Parsa | too small ($8,610) |
-| 2026-11-06 | SYNX | 0 | Klein Nir | too small ($19,707) |

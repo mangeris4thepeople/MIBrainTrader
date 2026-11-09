@@ -1,24 +1,40 @@
-[02:47:29] [network] run start, mode=live
-[02:47:29] [house] 0 new electronic PTRs in the last 30 days
-[02:47:29] [house] 0 stock trades parsed
-[02:47:30] [senate] home 200, csrf found
-[02:47:30] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[02:47:30] [senate] report list failed: 403
-[02:47:30] [senate] 0 new electronic PTRs
-[02:47:30] [senate] 0 stock trades parsed
-[02:47:31] [insider] 148 recent Form 4 filings, 68 new
-[02:47:59] [insider] 17 open-market trades found (4 buys)
-[02:47:59] [network] 17 new signals saved
-[02:48:06] [network] 51 candidates scored, 42 cleared the bar of 65
-[02:48:06] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 2 other buyer(s) in 30d +20
-[02:48:06] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[02:48:06] [network]    90 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[02:48:06] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
-[02:48:06] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[02:48:06] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[02:48:06] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
-[02:48:06] [network]    85 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +20; $9,864,346 buy +20; fresh (<=3 days) +5
-[02:48:06] [network]    85 MTDR   insider  Erman Bryan A                senior exec (President) +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[02:48:06] [network]    85 CVS    insider  Shah Prem S                  senior exec (EVP and Group President) +20; $2,001,315 buy +20; fresh (<=3 days) +5
-[02:48:06] [network] market closed: scored only, no orders
-[02:48:07] [network] run complete
+[14:42:01] [network] run start, mode=live
+[14:42:01] [house] 0 new electronic PTRs in the last 30 days
+[14:42:01] [house] 0 stock trades parsed
+[14:42:01] [senate] home 200, csrf found
+[14:42:02] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[14:42:02] [senate] 7 new electronic PTRs
+[14:42:04] [senate] 36 stock trades parsed
+[14:42:06] [insider] 155 recent Form 4 filings, 110 new
+[14:42:32] [insider] 22 open-market trades found (12 buys)
+[14:42:32] [network] 58 new signals saved
+[14:42:48] [network] 67 candidates scored, 42 cleared the bar of 65
+[14:42:48] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 2 other buyer(s) in 30d +20
+[14:42:48] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 5 other buyer(s) in 30d +20
+[14:42:48] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
+[14:42:48] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
+[14:42:48] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[14:42:48] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[14:42:48] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
+[14:42:48] [network]    85 LBRT   insider  Gusek Ron                    senior exec (CEO and President) +20; $377,335 buy +15; 1 other buyer(s) in 30d +10
+[14:42:48] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
+[14:42:48] [network]    85 CVS    insider  Shah Prem S                  senior exec (EVP and Group President) +20; $2,001,315 buy +20; fresh (<=3 days) +5
+[14:42:50] [sectors] CVS: SIC 5912 -> Retail and distribution
+[14:42:51] [sectors] TRNS: SIC 3825 -> Industrials and manufacturing
+[14:42:51] [sectors] MDGL: SIC 2834 -> Health care and biotech
+[14:42:51] [sectors] NTHI: SIC 2834 -> Health care and biotech
+[14:42:51] [sectors] KMI: SIC 4922 -> Utilities
+[14:42:51] [sectors] KYN: SIC  -> Unknown
+[14:42:52] [sectors] FINW: SIC 6022 -> Banks and lenders
+[14:42:52] [sectors] TSM: SIC 3674 -> Technology
+[14:42:52] [sectors] CRC: SIC 1311 -> Energy
+[14:42:53] [sectors] HGV: SIC 7000 -> Services and other
+[14:42:53] [sectors] GLXY: SIC 6211 -> Brokers and asset managers
+[14:42:53] [sectors] KMT: SIC 3541 -> Industrials and manufacturing
+[14:42:53] [sectors] LBRT: SIC 1389 -> Energy
+[14:42:53] [sectors] KOD: SIC 2836 -> Health care and biotech
+[14:42:54] [sectors] DGICA: SIC 6331 -> Insurance
+[14:42:54] [sectors] FBRT: SIC 6798 -> Real estate and REITs
+[14:42:54] [sectors] AUDC: SIC 3661 -> Technology
+[14:42:54] [trader] no more buys: max open positions reached
+[14:42:55] [network] run complete

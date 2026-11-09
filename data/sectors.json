@@ -11,6 +11,10 @@
   "sector": "Health care and biotech",
   "sic": "2834"
  },
+ "AUDC": {
+  "sector": "Technology",
+  "sic": "3661"
+ },
  "BA": {
   "sector": "Transport and autos",
   "sic": "3721"
@@ -39,6 +43,18 @@
   "sector": "Insurance",
   "sic": "6311"
  },
+ "CRC": {
+  "sector": "Energy",
+  "sic": "1311"
+ },
+ "CVS": {
+  "sector": "Retail and distribution",
+  "sic": "5912"
+ },
+ "DGICA": {
+  "sector": "Insurance",
+  "sic": "6331"
+ },
  "DINO": {
   "sector": "Energy",
   "sic": "4610"
@@ -51,17 +67,57 @@
   "sector": "Health care and biotech",
   "sic": "2836"
  },
+ "FBRT": {
+  "sector": "Real estate and REITs",
+  "sic": "6798"
+ },
  "FCPT": {
   "sector": "Real estate and REITs",
   "sic": "6798"
+ },
+ "FINW": {
+  "sector": "Banks and lenders",
+  "sic": "6022"
+ },
+ "GLXY": {
+  "sector": "Brokers and asset managers",
+  "sic": "6211"
+ },
+ "HGV": {
+  "sector": "Services and other",
+  "sic": "7000"
  },
  "INTC": {
   "sector": "Technology",
   "sic": "3674"
  },
+ "KMI": {
+  "sector": "Utilities",
+  "sic": "4922"
+ },
+ "KMT": {
+  "sector": "Industrials and manufacturing",
+  "sic": "3541"
+ },
+ "KOD": {
+  "sector": "Health care and biotech",
+  "sic": "2836"
+ },
+ "KYN": {
+  "sector": "Unknown",
+  "sic": ""
+ },
+ "LBRT": {
+  "sector": "Energy",
+  "sic": "1389"
+ },
  "LRN": {
   "sector": "Services and other",
   "sic": "8200"
+ },
+ "MDGL": {
+  "sector": "Health care and biotech",
+  "sic": "2834"
  },
  "MSM": {
   "sector": "Retail and distribution",
@@ -70,6 +126,10 @@
  "MTDR": {
   "sector": "Energy",
   "sic": "1311"
+ },
+ "NTHI": {
+  "sector": "Health care and biotech",
+  "sic": "2834"
  },
  "OCFC": {
   "sector": "Banks and lenders",
@@ -115,9 +175,17 @@
   "sector": "Banks and lenders",
   "sic": "6021"
  },
+ "TRNS": {
+  "sector": "Industrials and manufacturing",
+  "sic": "3825"
+ },
  "TRTX": {
   "sector": "Real estate and REITs",
   "sic": "6798"
+ },
+ "TSM": {
+  "sector": "Technology",
+  "sic": "3674"
  },
  "TTMI": {
   "sector": "Technology",
