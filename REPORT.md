@@ -1,18 +1,18 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-09 22:43 UTC. Paper account, no real money._
+_Updated 2026-11-09 22:58 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,589.79 | $+1,345.50 | $+589.79 (+0.59%) | $+65.53 | $100 |
+| $100,597.97 | $+1,353.68 | $+597.97 (+0.60%) | $+66.44 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $188.00 | $-88.20 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.28 | $+12.18 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $172.75 | $-41.20 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $172.65 | $-42.00 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $18.12 | $-86.57 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $16.94 | $-7.50 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.47 | $+13.31 | insider KAMFAR RAMIN (score 73) |
@@ -20,8 +20,8 @@ _Updated 2026-11-09 22:43 UTC. Paper account, no real money._
 | CRBG | 42 | $35.28 | $35.89 | $+25.62 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | ETRA | 264 | $7.58 | $8.22 | $+168.96 | insider ORBIMED ADVISORS LLC (score 83) |
 | FCPT | 86 | $23.24 | $23.55 | $+26.70 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $59.40 | $+256.52 | insider TAN LIP BU (score 85) |
-| LRN | 18 | $79.39 | $75.72 | $-66.06 | insider Haggart Dylan G. (score 73) |
+| INTC | 55 | $54.74 | $59.47 | $+260.46 | insider TAN LIP BU (score 85) |
+| LRN | 18 | $79.39 | $76.00 | $-61.02 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $50.34 | $+1.18 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $18.26 | $+29.88 | insider Barrett Patrick Sean (score 70) |
 | PAM | 30 | $66.35 | $64.95 | $-42.00 | insider Zuberbuhler Adolfo Fernando (score 75) |
@@ -41,12 +41,13 @@ _Updated 2026-11-09 22:43 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 21
-- Insider buys: 279
-- Sells tracked: 945
+- Insider buys: 280
+- Sells tracked: 950
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-09 | ROK | 85 | Moret Blake D. | senior exec (President and CEO) +20; $1,545,450 buy +20; fresh (<=3 days) +5 |
 | 2026-11-09 | MTCH | 53 | Schiffman Glenn | director +8; $97,084 buy +5 |
 | 2026-11-09 | WCC | 75 | Dev Indraneel | senior exec (EVP & CFO) +20; $503,528 buy +15; 1 other buyer(s) in 30d +10; already up 8% -10 |
 | 2026-11-09 | ADM | 58 | McAtee David R II | director +8; $196,756 buy +10 |
@@ -71,4 +72,3 @@ _Updated 2026-11-09 22:43 UTC. Paper account, no real money._
 | 2026-11-09 | NLY | 68 | Wede Scott | director +8; $940,000 buy +15; fresh (<=3 days) +5 |
 | 2026-11-09 | TDUP | 0 | Friedman Ian | too small ($13,375) |
 | 2026-11-09 | LUMN | 58 | GOLDBERG MICHELLE J | director +8; $97,715 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10; already up 11% -10 |
-| 2026-11-09 | NXTC | 0 | ADAR1 Capital Management, LLC | too small ($23,899) |
