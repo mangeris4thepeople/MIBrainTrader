@@ -349,3 +349,4 @@
 {"signal": "F4-0001945821-26-000004-buy", "ticker": "STRA", "person": "Thawley Michael", "source": "insider", "score": 68, "reasons": ["director +8", "$98,368 buy +5", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-10"}
 {"signal": "F4-0001829064-26-000012-buy", "ticker": "OSBC", "person": "Lyons Billy J Jr.", "source": "insider", "score": 0, "reasons": ["too small ($572)"], "date": "2026-11-10"}
 {"signal": "F4-0001964052-26-000002-buy", "ticker": "N", "person": "Nest William", "source": "insider", "score": 90, "reasons": ["senior exec (Vice President) +20", "$120,000 buy +10", "3 other buyer(s) in 30d +20"], "date": "2026-11-10"}
+{"signal": "F4-0001798792-26-000007-buy", "ticker": "KLNG", "person": "Intelligent Fanatics Capital Management LLC", "source": "insider", "score": 35, "reasons": ["fund 10% owner -10", "fresh (<=3 days) +5"], "date": "2026-11-10"}
