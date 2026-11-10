@@ -1,23 +1,23 @@
-[00:15:27] [network] run start, mode=live
-[00:15:27] [house] 0 new electronic PTRs in the last 30 days
-[00:15:27] [house] 0 stock trades parsed
-[00:15:27] [senate] home 200, csrf found
-[00:15:28] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[00:15:28] [senate] 0 new electronic PTRs
-[00:15:28] [senate] 0 stock trades parsed
-[00:15:29] [insider] 142 recent Form 4 filings, 13 new
-[00:15:35] [insider] 8 open-market trades found (3 buys)
-[00:15:35] [network] 8 new signals saved
-[00:15:42] [network] 57 candidates scored, 47 cleared the bar of 65
-[00:15:42] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 3 other buyer(s) in 30d +20
-[00:15:42] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 7 other buyer(s) in 30d +20
-[00:15:42] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
-[00:15:42] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
-[00:15:42] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
-[00:15:42] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[00:15:42] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[00:15:42] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
-[00:15:42] [network]    85 LBRT   insider  Gusek Ron                    senior exec (CEO and President) +20; $377,335 buy +15; 1 other buyer(s) in 30d +10
-[00:15:42] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
-[00:15:43] [network] market closed: scored only, no orders
-[00:15:43] [network] run complete
+[00:50:01] [network] run start, mode=live
+[00:50:01] [house] 0 new electronic PTRs in the last 30 days
+[00:50:01] [house] 0 stock trades parsed
+[00:50:02] [senate] home 200, csrf found
+[00:50:02] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[00:50:02] [senate] 0 new electronic PTRs
+[00:50:02] [senate] 0 stock trades parsed
+[00:50:04] [insider] 141 recent Form 4 filings, 8 new
+[00:50:08] [insider] 1 open-market trades found (0 buys)
+[00:50:08] [network] 1 new signals saved
+[00:50:14] [network] 50 candidates scored, 47 cleared the bar of 65
+[00:50:14] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 3 other buyer(s) in 30d +20
+[00:50:14] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 7 other buyer(s) in 30d +20
+[00:50:14] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
+[00:50:14] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
+[00:50:14] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
+[00:50:14] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[00:50:14] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[00:50:14] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
+[00:50:14] [network]    85 LBRT   insider  Gusek Ron                    senior exec (CEO and President) +20; $377,335 buy +15; 1 other buyer(s) in 30d +10
+[00:50:14] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
+[00:50:14] [network] market closed: scored only, no orders
+[00:50:15] [network] run complete

@@ -1,18 +1,18 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-10 00:15 UTC. Paper account, no real money._
+_Updated 2026-11-10 00:50 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,568.38 | $+1,324.09 | $+568.38 (+0.57%) | $+63.15 | $100 |
+| $100,532.63 | $+1,288.34 | $+532.63 (+0.53%) | $+59.18 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $186.06 | $-117.30 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.28 | $+12.18 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $172.40 | $-44.00 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $172.24 | $-45.28 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $18.12 | $-86.57 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $16.94 | $-7.50 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.48 | $+14.52 | insider KAMFAR RAMIN (score 73) |
@@ -20,14 +20,14 @@ _Updated 2026-11-10 00:15 UTC. Paper account, no real money._
 | CRBG | 42 | $35.28 | $35.89 | $+25.62 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | ETRA | 264 | $7.58 | $8.22 | $+168.96 | insider ORBIMED ADVISORS LLC (score 83) |
 | FCPT | 86 | $23.24 | $23.55 | $+26.70 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $59.83 | $+280.17 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $59.40 | $+256.52 | insider TAN LIP BU (score 85) |
 | LRN | 18 | $79.39 | $75.72 | $-66.06 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $49.97 | $-20.65 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $18.26 | $+29.88 | insider Barrett Patrick Sean (score 70) |
 | PAM | 30 | $66.35 | $64.95 | $-42.00 | insider Zuberbuhler Adolfo Fernando (score 75) |
 | PNFP | 14 | $101.12 | $102.91 | $+25.06 | insider INGRAM DAVID B (score 68) |
-| PRLB | 30 | $67.22 | $69.25 | $+60.86 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $38.74 | $+100.44 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| PRLB | 30 | $67.22 | $69.50 | $+68.40 | insider Krishna Suresh (score 80) |
+| ROL | 54 | $36.88 | $38.40 | $+82.08 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $10.02 | $+4.47 | insider Das Soumen (score 73) |
 | SITE | 17 | $117.79 | $117.44 | $-5.95 | insider BLACK DOUG (score 80) |
 | STRZ | 130 | $23.54 | $26.02 | $+322.40 | insider Hirsch Jeffrey (score 85) |
@@ -42,7 +42,7 @@ _Updated 2026-11-10 00:15 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 21
 - Insider buys: 287
-- Sells tracked: 970
+- Sells tracked: 971
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
