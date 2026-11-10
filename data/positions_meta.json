@@ -98,6 +98,15 @@
   "signal": "F4-0000050863-26-000195-buy",
   "source": "insider"
  },
+ "LBRT": {
+  "date": "2026-11-10",
+  "entry": 12.42,
+  "person": "Gusek Ron",
+  "qty": 242,
+  "score": 85,
+  "signal": "F4-0001628280-26-071186-buy",
+  "source": "insider"
+ },
  "LRN": {
   "date": "2026-10-28",
   "entry": 79.39,
@@ -177,15 +186,6 @@
   "qty": 17,
   "score": 80,
   "signal": "F4-0001104659-26-122247-buy",
-  "source": "insider"
- },
- "SRRK": {
-  "date": "2026-10-28",
-  "entry": 43.14,
-  "person": "AKKARAJU SRINIVAS",
-  "qty": 34,
-  "score": 73,
-  "signal": "F4-0001253170-26-000014-buy",
   "source": "insider"
  },
  "STRZ": {

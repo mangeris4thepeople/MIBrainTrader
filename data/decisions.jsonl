@@ -305,3 +305,33 @@
 {"signal": "F4-0001213900-26-117672-buy", "ticker": "KRT", "person": "Guo Jian", "source": "insider", "score": 0, "reasons": ["too small ($6,004)"], "date": "2026-11-10"}
 {"signal": "F4-0001940272-26-000031-buy", "ticker": "MTRI", "person": "ADAR1 Capital Management, LLC", "source": "insider", "score": 30, "reasons": ["fund 10% owner -10"], "date": "2026-11-10"}
 {"signal": "F4-0001625641-26-000195-buy", "ticker": "LAW", "person": "Friedrichsen Eric", "source": "insider", "score": 0, "reasons": ["too small ($24,470)"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-454576-buy", "ticker": "FLOC", "person": "EDWARDS JOSEPH R", "source": "insider", "score": 85, "reasons": ["senior exec (President and CEO) +20", "$389,732 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-11-10"}
+{"signal": "F4-0001786877-26-000007-buy", "ticker": "MTDR", "person": "Ehrman Monika U", "source": "insider", "score": 0, "reasons": ["too small ($16,984)"], "date": "2026-11-10"}
+{"signal": "F4-0000849395-26-000017-buy", "ticker": "CRH", "person": "FEARON RICHARD H", "source": "insider", "score": 73, "reasons": ["director +8", "$569,700 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-11-10"}
+{"signal": "F4-0001140361-26-042891-buy", "ticker": "TROX", "person": "Johnston Peter", "source": "insider", "score": 0, "reasons": ["price $2.70 under minimum"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000794-buy", "ticker": "TSM", "person": "Wu Shien-Yang", "source": "insider", "score": 0, "reasons": ["too small ($4,160)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000793-buy", "ticker": "TSM", "person": "Yoo Chue-San", "source": "insider", "score": 0, "reasons": ["too small ($3,807)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000792-buy", "ticker": "TSM", "person": "Yeap Choh Fei", "source": "insider", "score": 0, "reasons": ["too small ($4,018)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000791-buy", "ticker": "TSM", "person": "Zhang Kevin Xiaoqiang", "source": "insider", "score": 0, "reasons": ["too small ($4,582)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000790-buy", "ticker": "TSM", "person": "Wu Yi-Huang", "source": "insider", "score": 0, "reasons": ["too small ($2,890)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000789-buy", "ticker": "TSM", "person": "Yuan Lipen", "source": "insider", "score": 0, "reasons": ["too small ($3,032)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000782-buy", "ticker": "TSM", "person": "Tien Bor-Zen", "source": "insider", "score": 0, "reasons": ["too small ($3,454)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000781-buy", "ticker": "TSM", "person": "Lin Chris Horng-Dar", "source": "insider", "score": 0, "reasons": ["too small ($3,525)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000780-buy", "ticker": "TSM", "person": "Hwang Yuan-Ko", "source": "insider", "score": 0, "reasons": ["too small ($2,890)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000779-buy", "ticker": "TSM", "person": "Wei Che-Chia", "source": "insider", "score": 0, "reasons": ["too small ($10,928)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000778-buy", "ticker": "TSM", "person": "Jang Syun-Ming", "source": "insider", "score": 0, "reasons": ["too small ($3,596)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000777-buy", "ticker": "TSM", "person": "Ku Yao-Ching", "source": "insider", "score": 0, "reasons": ["too small ($3,384)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000776-buy", "ticker": "TSM", "person": "Lu Chin-Sheng", "source": "insider", "score": 0, "reasons": ["too small ($2,820)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000775-buy", "ticker": "TSM", "person": "Wang Ying-Lang", "source": "insider", "score": 0, "reasons": ["too small ($3,948)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000774-buy", "ticker": "TSM", "person": "Lin Shyue-Shyh", "source": "insider", "score": 0, "reasons": ["too small ($3,314)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000773-buy", "ticker": "TSM", "person": "Lu Lee-Chung", "source": "insider", "score": 0, "reasons": ["too small ($3,736)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000772-buy", "ticker": "TSM", "person": "Lee Chun-Hsien", "source": "insider", "score": 0, "reasons": ["too small ($3,807)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000771-buy", "ticker": "TSM", "person": "Mii Yuh-Jier", "source": "insider", "score": 0, "reasons": ["too small ($5,146)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000758-buy", "ticker": "TSM", "person": "Huang Jen-Chau", "source": "insider", "score": 0, "reasons": ["too small ($2,115)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000757-buy", "ticker": "TSM", "person": "Chuang Tzu-Sou", "source": "insider", "score": 0, "reasons": ["too small ($3,384)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000756-buy", "ticker": "TSM", "person": "Hsu Kuo-Chin", "source": "insider", "score": 0, "reasons": ["too small ($3,948)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000755-buy", "ticker": "TSM", "person": "Fang Shu-Hua", "source": "insider", "score": 0, "reasons": ["too small ($4,089)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000754-buy", "ticker": "TSM", "person": "Hou Yung-Chin", "source": "insider", "score": 0, "reasons": ["too small ($4,512)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000753-buy", "ticker": "TSM", "person": "He Jun", "source": "insider", "score": 0, "reasons": ["too small ($3,314)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000746-buy", "ticker": "TSM", "person": "Chuang Juiping", "source": "insider", "score": 0, "reasons": ["too small ($3,525)"], "date": "2026-11-10"}
+{"signal": "F4-0001046179-26-000745-buy", "ticker": "TSM", "person": "Chen Pei-Hung", "source": "insider", "score": 0, "reasons": ["too small ($3,384)"], "date": "2026-11-10"}
