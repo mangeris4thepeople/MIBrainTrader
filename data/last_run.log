@@ -1,37 +1,25 @@
-[14:41:35] [network] run start, mode=live
-[14:41:35] [house] 2 new electronic PTRs in the last 30 days
-[14:41:36] [house] 0 stock trades parsed
-[14:41:36] [senate] home 200, csrf found
-[14:41:36] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[14:41:36] [senate] 0 new electronic PTRs
-[14:41:36] [senate] 0 stock trades parsed
-[14:41:37] [insider] 162 recent Form 4 filings, 105 new
-[14:42:08] [insider] 40 open-market trades found (36 buys)
-[14:42:08] [network] 40 new signals saved
-[14:42:10] [network] 86 candidates scored, 49 cleared the bar of 65
-[14:42:10] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 3 other buyer(s) in 30d +20
-[14:42:10] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
-[14:42:10] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
-[14:42:10] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
-[14:42:10] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
-[14:42:10] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[14:42:10] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[14:42:10] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
-[14:42:10] [network]    85 LBRT   insider  Gusek Ron                    senior exec (CEO and President) +20; $377,335 buy +15; 1 other buyer(s) in 30d +10
-[14:42:10] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
-[14:42:10] [trader] CLOSED SRRK by bracket: exit 51.53, P&L 285.26, order {'type': 'limit', 'stop_price': None, 'limit_price': '51.49', 'filled_qty': '34', 'filled_avg_price': '51.53', 'filled_at': '2026-11-09T20:52:50.098201Z', 'status': 'filled'}
-[14:42:10] [sectors] WCC: SIC 5063 -> Retail and distribution
-[14:42:10] [sectors] CRH: SIC 3241 -> Materials and construction
-[14:42:11] [sectors] LUMN: SIC 4813 -> Media and telecom
-[14:42:11] [sectors] ADTN: SIC 3661 -> Technology
-[14:42:11] [sectors] SOPH: SIC 7374 -> Technology
-[14:42:11] [sectors] ROK: SIC 3829 -> Industrials and manufacturing
-[14:42:12] [sectors] FLOC: SIC 3533 -> Industrials and manufacturing
-[14:42:12] [sectors] AFCG: SIC  -> Unknown
-[14:42:12] [sectors] DKNG: SIC 7990 -> Services and other
-[14:42:12] [sectors] GFS: SIC 3674 -> Technology
-[14:42:12] [trader] skip ASPE: cooldown: lost money on it in the last 7 days
-[14:42:12] [trader] skip ASPE: cooldown: lost money on it in the last 7 days
-[14:42:12] [trader] BUY 242 LBRT @~$12.42 ($3,006) score 85: insider Gusek Ron
-[14:42:12] [trader] no more buys: max open positions reached
-[14:42:12] [network] run complete
+[19:59:53] [network] run start, mode=live
+[19:59:53] [house] 0 new electronic PTRs in the last 30 days
+[19:59:53] [house] 0 stock trades parsed
+[19:59:53] [senate] home 200, csrf found
+[19:59:53] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[19:59:53] [senate] 0 new electronic PTRs
+[19:59:53] [senate] 0 stock trades parsed
+[19:59:55] [insider] 181 recent Form 4 filings, 181 new
+[20:00:58] [insider] 12 open-market trades found (7 buys)
+[20:00:58] [network] 12 new signals saved
+[20:01:00] [network] 64 candidates scored, 48 cleared the bar of 65
+[20:01:00] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 3 other buyer(s) in 30d +20
+[20:01:00] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
+[20:01:00] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
+[20:01:00] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
+[20:01:00] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[20:01:00] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[20:01:00] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
+[20:01:00] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
+[20:01:00] [network]    85 MTDR   insider  Stetson Glenn W              senior exec (EVP and COO) +20; $50,800 buy +5; 8 other buyer(s) in 30d +20
+[20:01:00] [network]    85 ROK    insider  Moret Blake D.               senior exec (President and CEO) +20; $1,545,450 buy +20; fresh (<=3 days) +5
+[20:01:04] [sectors] PRTA: SIC 2834 -> Health care and biotech
+[20:01:05] [sectors] STRA: SIC 8200 -> Services and other
+[20:01:05] [trader] no more buys: max open positions reached
+[20:01:05] [network] run complete

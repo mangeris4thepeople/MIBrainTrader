@@ -175,6 +175,10 @@
   "sector": "Industrials and manufacturing",
   "sic": "3440"
  },
+ "PRTA": {
+  "sector": "Health care and biotech",
+  "sic": "2834"
+ },
  "ROK": {
   "sector": "Industrials and manufacturing",
   "sic": "3829"
@@ -202,6 +206,10 @@
  "SRRK": {
   "sector": "Health care and biotech",
   "sic": "2836"
+ },
+ "STRA": {
+  "sector": "Services and other",
+  "sic": "8200"
  },
  "STRZ": {
   "sector": "Media and telecom",
