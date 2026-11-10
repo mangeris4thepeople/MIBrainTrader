@@ -299,3 +299,6 @@
 {"signal": "F4-0001393025-26-000007-buy", "ticker": "ECHO", "person": "Wall William P", "source": "insider", "score": 43, "reasons": ["director +8", "$90,410 buy +5", "already up 12% -10"], "date": "2026-11-09"}
 {"signal": "F4-0001628280-26-072428-buy", "ticker": "LUCK", "person": "Young John Alan", "source": "insider", "score": 58, "reasons": ["director +8", "$56,990 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-09"}
 {"signal": "F4-0001072613-26-000861-buy", "ticker": "EP", "person": "Energy Evolution Master Fund, Ltd.", "source": "insider", "score": 0, "reasons": ["price $2.43 under minimum"], "date": "2026-11-09"}
+{"signal": "F4-0001213900-26-117660-buy", "ticker": "NTHI", "person": "Heshmatpour Amir F", "source": "insider", "score": 65, "reasons": ["senior exec (CEO, President) +20", "fresh (<=3 days) +5"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-454020-buy", "ticker": "ADTN", "person": "Santo Timothy P", "source": "insider", "score": 75, "reasons": ["senior exec (SVP of Finance; CFO) +20", "$74,188 buy +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-454019-buy", "ticker": "ADTN", "person": "STANTON THOMAS R", "source": "insider", "score": 85, "reasons": ["senior exec (Chairman & CEO) +20", "$600,900 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-11-10"}
