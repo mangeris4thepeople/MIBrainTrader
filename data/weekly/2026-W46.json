@@ -5,11 +5,11 @@
   "to": "2026-11-13",
   "trading_days": 1,
   "start_equity": 99283.46,
-  "end_equity": 100516.35,
-  "pnl": 1232.89,
+  "end_equity": 100495.81,
+  "pnl": 1212.35,
   "target": 100.0,
   "daily_equity": {
-   "2026-11-09": 100516.35
+   "2026-11-09": 100495.81
   },
   "spy_daily": {
    "2026-11-09": 0.0141
@@ -72,7 +72,7 @@
   "avg_win": 401.8,
   "avg_loss": -168.66,
   "realized": -441.52,
-  "unrealized_open": 700.45,
+  "unrealized_open": 679.91,
   "exits": {
    "stop loss": 5,
    "take profit": 1
@@ -83,14 +83,14 @@
     "closed": 2,
     "wins": 0,
     "realized": -274.34,
-    "open_pnl": 43.44
+    "open_pnl": 49.85
    },
    "85+": {
     "opened": 7,
     "closed": 1,
     "wins": 0,
     "realized": -238.16,
-    "open_pnl": 378.04
+    "open_pnl": 351.09
    },
    "75-84": {
     "opened": 10,
@@ -106,7 +106,7 @@
     "closed": 6,
     "wins": 1,
     "realized": -441.52,
-    "open_pnl": 700.45
+    "open_pnl": 679.91
    }
   },
   "by_role": {
@@ -115,14 +115,14 @@
     "closed": 3,
     "wins": 0,
     "realized": -457.54,
-    "open_pnl": 139.47
+    "open_pnl": 145.88
    },
    "Senior exec": {
     "opened": 17,
     "closed": 2,
     "wins": 1,
     "realized": 163.64,
-    "open_pnl": 453.28
+    "open_pnl": 426.33
    },
    "10% owner": {
     "opened": 3,
@@ -159,7 +159,7 @@
     "closed": 3,
     "wins": 1,
     "realized": 70.98,
-    "open_pnl": 252.75
+    "open_pnl": 225.8
    },
    "Unknown": {
     "opened": 1,
@@ -215,7 +215,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -45.61
+    "open_pnl": -39.2
    },
    "Industrials and manufacturing": {
     "opened": 1,
@@ -233,7 +233,7 @@
    }
   },
   "blocked": {},
-  "pnl": 516.35,
+  "pnl": 495.81,
   "trading_days": 9
  }
 }

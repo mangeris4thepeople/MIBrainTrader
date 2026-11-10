@@ -304,3 +304,4 @@
 {"signal": "F4-0001193125-26-454019-buy", "ticker": "ADTN", "person": "STANTON THOMAS R", "source": "insider", "score": 85, "reasons": ["senior exec (Chairman & CEO) +20", "$600,900 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-11-10"}
 {"signal": "F4-0001213900-26-117672-buy", "ticker": "KRT", "person": "Guo Jian", "source": "insider", "score": 0, "reasons": ["too small ($6,004)"], "date": "2026-11-10"}
 {"signal": "F4-0001940272-26-000031-buy", "ticker": "MTRI", "person": "ADAR1 Capital Management, LLC", "source": "insider", "score": 30, "reasons": ["fund 10% owner -10"], "date": "2026-11-10"}
+{"signal": "F4-0001625641-26-000195-buy", "ticker": "LAW", "person": "Friedrichsen Eric", "source": "insider", "score": 0, "reasons": ["too small ($24,470)"], "date": "2026-11-10"}

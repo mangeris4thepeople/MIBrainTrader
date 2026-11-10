@@ -1,18 +1,18 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-10 01:45 UTC. Paper account, no real money._
+_Updated 2026-11-10 04:37 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,516.35 | $+1,272.06 | $+516.35 (+0.52%) | $+57.37 | $100 |
+| $100,495.81 | $+1,251.52 | $+495.81 (+0.50%) | $+55.09 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $186.06 | $-117.30 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.28 | $+12.18 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $172.20 | $-45.61 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $173.00 | $-39.20 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $18.12 | $-86.57 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $16.94 | $-7.50 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.48 | $+14.52 | insider KAMFAR RAMIN (score 73) |
@@ -20,7 +20,7 @@ _Updated 2026-11-10 01:45 UTC. Paper account, no real money._
 | CRBG | 42 | $35.28 | $35.89 | $+25.62 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | ETRA | 264 | $7.58 | $8.22 | $+168.96 | insider ORBIMED ADVISORS LLC (score 83) |
 | FCPT | 86 | $23.24 | $23.55 | $+26.70 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $59.11 | $+240.57 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $58.62 | $+213.62 | insider TAN LIP BU (score 85) |
 | LRN | 18 | $79.39 | $75.72 | $-66.06 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $49.97 | $-20.65 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $18.26 | $+29.88 | insider Barrett Patrick Sean (score 70) |
@@ -41,12 +41,13 @@ _Updated 2026-11-10 01:45 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 21
-- Insider buys: 289
-- Sells tracked: 977
+- Insider buys: 290
+- Sells tracked: 983
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-10 | LAW | 0 | Friedrichsen Eric | too small ($24,470) |
 | 2026-11-10 | MTRI | 30 | ADAR1 Capital Management, LLC | fund 10% owner -10 |
 | 2026-11-10 | KRT | 0 | Guo Jian | too small ($6,004) |
 | 2026-11-10 | ADTN | 85 | STANTON THOMAS R | senior exec (Chairman & CEO) +20; $600,900 buy +15; 1 other buyer(s) in 30d +10 |
@@ -71,4 +72,3 @@ _Updated 2026-11-10 01:45 UTC. Paper account, no real money._
 | 2026-11-09 | LRN | 78 | Haggart Dylan G. | director +8; $8,102,077 buy +20; 1 other buyer(s) in 30d +10 |
 | 2026-11-09 | AIM | 0 | Equels Thomas K | too small ($2,015) |
 | 2026-11-09 | CMCO | 50 | Wilson David J. | senior exec (President & CEO) +20; $551,349 buy +15; already up 17% since trade -25 |
-| 2026-11-09 | SOPH | 75 | Muken Ross | senior exec (Chief Executive Officer) +20; $137,188 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10; already up 9% -10 |
