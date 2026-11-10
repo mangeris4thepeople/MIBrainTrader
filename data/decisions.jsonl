@@ -357,3 +357,16 @@
 {"signal": "F4-0001877939-26-000102-buy", "ticker": "CTM", "person": "Merriman Andrew", "source": "insider", "score": 0, "reasons": ["too small ($21,855)"], "date": "2026-11-10"}
 {"signal": "F4-0000915389-26-000174-buy", "ticker": "EMN", "person": "McAlindon Julie A.", "source": "insider", "score": 60, "reasons": ["officer +10", "$159,989 buy +10"], "date": "2026-11-10"}
 {"signal": "F4-0001294357-26-000018-buy", "ticker": "PSEC", "person": "Barry John F", "source": "insider", "score": 0, "reasons": ["price $1.51 under minimum"], "date": "2026-11-10"}
+{"signal": "F4-0001999001-26-000111-buy", "ticker": "FUN", "person": "HADDRILL RICHARD M", "source": "insider", "score": 65, "reasons": ["senior exec (Executive Chair) +20", "$90,720 buy +5"], "date": "2026-11-10"}
+{"signal": "F4-0001794783-26-000094-buy", "ticker": "SLQT", "person": "Weldon Raymond F", "source": "insider", "score": 0, "reasons": ["price $0.46 under minimum"], "date": "2026-11-10"}
+{"signal": "F4-0001794783-26-000093-buy", "ticker": "SLQT", "person": "Grant William Thomas III", "source": "insider", "score": 0, "reasons": ["price $0.46 under minimum"], "date": "2026-11-10"}
+{"signal": "F4-0001794783-26-000092-buy", "ticker": "SLQT", "person": "Hawks Donald L III", "source": "insider", "score": 0, "reasons": ["price $0.46 under minimum"], "date": "2026-11-10"}
+{"signal": "F4-0001794783-26-000091-buy", "ticker": "SLQT", "person": "Danker Timothy Robert", "source": "insider", "score": 0, "reasons": ["price $0.46 under minimum"], "date": "2026-11-10"}
+{"signal": "F4-0001794783-26-000090-buy", "ticker": "SLQT", "person": "Grant Robert Clay", "source": "insider", "score": 0, "reasons": ["price $0.46 under minimum"], "date": "2026-11-10"}
+{"signal": "F4-0002063388-26-000006-buy", "ticker": "SMCI", "person": "Angel Scott", "source": "insider", "score": 48, "reasons": ["director +8"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-455581-buy", "ticker": "UPBD", "person": "Young Scott A.", "source": "insider", "score": 85, "reasons": ["senior exec (EVP, Chief Operating Officer) +20", "$150,074 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-10"}
+{"signal": "F4-0001104659-26-125243-buy", "ticker": "WD", "person": "Pinkus Gary S", "source": "insider", "score": 63, "reasons": ["director +8", "$200,526 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-455578-buy", "ticker": "MCY", "person": "Braunegg George Gwyer", "source": "insider", "score": 48, "reasons": ["director +8"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-455579-buy", "ticker": "STVN", "person": "MOREL DONALD E JR", "source": "insider", "score": 63, "reasons": ["director +8", "$326,750 buy +15"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-455576-buy", "ticker": "SUNC", "person": "Skidmore David K", "source": "insider", "score": 53, "reasons": ["director +8", "$94,132 buy +5"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-455575-buy", "ticker": "SUN", "person": "Skidmore David K", "source": "insider", "score": 53, "reasons": ["director +8", "$92,290 buy +5"], "date": "2026-11-10"}

@@ -1,26 +1,26 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-10 21:22 UTC. Paper account, no real money._
+_Updated 2026-11-10 21:50 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,205.13 | $-350.56 | $+205.13 (+0.21%) | $+20.51 | $100 |
+| $100,142.12 | $-413.57 | $+142.12 (+0.14%) | $+14.21 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $184.14 | $-146.10 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.30 | $+17.70 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $173.55 | $-34.77 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $173.38 | $-36.16 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $18.00 | $-95.93 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $17.05 | $+6.25 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.20 | $-19.36 | insider KAMFAR RAMIN (score 73) |
-| BXMT | 261 | $11.36 | $11.10 | $-67.86 | insider Johnson Timothy Steven (score 95) |
+| BXMT | 261 | $11.36 | $10.82 | $-140.94 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $35.91 | $+26.46 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | ETRA | 264 | $7.58 | $7.99 | $+108.24 | insider ORBIMED ADVISORS LLC (score 83) |
 | FCPT | 86 | $23.24 | $23.53 | $+24.98 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $58.13 | $+186.79 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $58.37 | $+199.87 | insider TAN LIP BU (score 85) |
 | LBRT | 242 | $12.51 | $12.49 | $-4.84 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.82 | $-46.26 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $50.46 | $+8.26 | insider Calvert Christopher P (score 95) |
@@ -28,7 +28,7 @@ _Updated 2026-11-10 21:22 UTC. Paper account, no real money._
 | PAM | 30 | $66.35 | $63.75 | $-78.00 | insider Zuberbuhler Adolfo Fernando (score 75) |
 | PNFP | 14 | $101.12 | $102.80 | $+23.52 | insider INGRAM DAVID B (score 68) |
 | PRLB | 30 | $67.22 | $67.93 | $+21.30 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $38.45 | $+84.78 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $38.42 | $+83.16 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQCU | 149 | $9.99 | $10.02 | $+4.47 | insider Das Soumen (score 73) |
 | SITE | 17 | $117.79 | $116.16 | $-27.71 | insider BLACK DOUG (score 80) |
 | STRZ | 130 | $23.54 | $26.06 | $+327.60 | insider Hirsch Jeffrey (score 85) |
@@ -42,12 +42,25 @@ _Updated 2026-11-10 21:22 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 21
-- Insider buys: 342
-- Sells tracked: 1026
+- Insider buys: 355
+- Sells tracked: 1053
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-10 | SUN | 53 | Skidmore David K | director +8; $92,290 buy +5 |
+| 2026-11-10 | SUNC | 53 | Skidmore David K | director +8; $94,132 buy +5 |
+| 2026-11-10 | STVN | 63 | MOREL DONALD E JR | director +8; $326,750 buy +15 |
+| 2026-11-10 | MCY | 48 | Braunegg George Gwyer | director +8 |
+| 2026-11-10 | WD | 63 | Pinkus Gary S | director +8; $200,526 buy +10; fresh (<=3 days) +5 |
+| 2026-11-10 | UPBD | 85 | Young Scott A. | senior exec (EVP, Chief Operating Officer) +20; $150,074 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-10 | SMCI | 48 | Angel Scott | director +8 |
+| 2026-11-10 | SLQT | 0 | Grant Robert Clay | price $0.46 under minimum |
+| 2026-11-10 | SLQT | 0 | Danker Timothy Robert | price $0.46 under minimum |
+| 2026-11-10 | SLQT | 0 | Hawks Donald L III | price $0.46 under minimum |
+| 2026-11-10 | SLQT | 0 | Grant William Thomas III | price $0.46 under minimum |
+| 2026-11-10 | SLQT | 0 | Weldon Raymond F | price $0.46 under minimum |
+| 2026-11-10 | FUN | 65 | HADDRILL RICHARD M | senior exec (Executive Chair) +20; $90,720 buy +5 |
 | 2026-11-10 | PSEC | 0 | Barry John F | price $1.51 under minimum |
 | 2026-11-10 | EMN | 60 | McAlindon Julie A. | officer +10; $159,989 buy +10 |
 | 2026-11-10 | CTM | 0 | Merriman Andrew | too small ($21,855) |
@@ -60,16 +73,3 @@ _Updated 2026-11-10 21:22 UTC. Paper account, no real money._
 | 2026-11-10 | OSBC | 0 | Lyons Billy J Jr. | too small ($572) |
 | 2026-11-10 | STRA | 68 | Thawley Michael | director +8; $98,368 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-10 | STRA | 68 | Slocum William J | director +8; $64,750 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-10 | NFRX | 50 | Harrison Street Real Assets Fund LLC | fund 10% owner -10; $24,462,564 buy +20 |
-| 2026-11-10 | OBK | 60 | Crotwell Jim | officer +10; $107,160 buy +10 |
-| 2026-11-10 | PRTA | 70 | SCULLY WILLIAM P | 10% owner +5; $1,194,158 buy +20; fresh (<=3 days) +5 |
-| 2026-11-10 | BOLT | 50 | Coastlands Capital LP | fund 10% owner -10; $319,000 buy +15; fresh (<=3 days) +5 |
-| 2026-11-10 | LBTY | 90 | MALONE JOHN C | 10% owner +5; $1,460,150 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-10 | TSM | 0 | Cao Min | too small ($4,018) |
-| 2026-11-10 | TSM | 0 | Chin Yung-Pei | too small ($5,146) |
-| 2026-11-10 | MX | 0 | LEE CHAE | price $2.50 under minimum |
-| 2026-11-10 | TSM | 0 | Chang Tzonz-Sheng | too small ($3,878) |
-| 2026-11-10 | TSM | 0 | Chen Chih-Ho | too small ($2,326) |
-| 2026-11-10 | TSM | 0 | Chen Pei-Hung | too small ($3,384) |
-| 2026-11-10 | TSM | 0 | Chuang Juiping | too small ($3,525) |
-| 2026-11-10 | TSM | 0 | He Jun | too small ($3,314) |

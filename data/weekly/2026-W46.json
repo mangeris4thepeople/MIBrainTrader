@@ -5,12 +5,12 @@
   "to": "2026-11-13",
   "trading_days": 2,
   "start_equity": 99283.46,
-  "end_equity": 100205.13,
-  "pnl": 921.67,
+  "end_equity": 100142.12,
+  "pnl": 858.66,
   "target": 200.0,
   "daily_equity": {
    "2026-11-09": 100495.81,
-   "2026-11-10": 100205.13
+   "2026-11-10": 100142.12
   },
   "spy_daily": {
    "2026-11-09": 0.0141,
@@ -131,7 +131,7 @@
   "avg_win": 343.53,
   "avg_loss": -168.66,
   "realized": -156.26,
-  "unrealized_open": 389.28,
+  "unrealized_open": 326.27,
   "exits": {
    "stop loss": 5,
    "take profit": 2
@@ -142,21 +142,21 @@
     "closed": 3,
     "wins": 1,
     "realized": 10.92,
-    "open_pnl": 12.98
+    "open_pnl": 11.59
    },
    "85+": {
     "opened": 8,
     "closed": 1,
     "wins": 0,
     "realized": -238.16,
-    "open_pnl": 303.85
+    "open_pnl": 243.85
    },
    "75-84": {
     "opened": 10,
     "closed": 3,
     "wins": 1,
     "realized": 70.98,
-    "open_pnl": 72.45
+    "open_pnl": 70.83
    }
   },
   "by_source": {
@@ -165,7 +165,7 @@
     "closed": 7,
     "wins": 2,
     "realized": -156.26,
-    "open_pnl": 389.28
+    "open_pnl": 326.27
    }
   },
   "by_role": {
@@ -174,21 +174,21 @@
     "closed": 4,
     "wins": 1,
     "realized": -172.28,
-    "open_pnl": 5.39
+    "open_pnl": 4.0
    },
    "Senior exec": {
     "opened": 18,
     "closed": 2,
     "wins": 1,
     "realized": 163.64,
-    "open_pnl": 272.65
+    "open_pnl": 212.65
    },
    "10% owner": {
     "opened": 3,
     "closed": 1,
     "wins": 0,
     "realized": -147.62,
-    "open_pnl": 111.24
+    "open_pnl": 109.62
    }
   },
   "by_sector": {
@@ -197,7 +197,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 38.52
+    "open_pnl": 36.9
    },
    "Health care and biotech": {
     "opened": 5,
@@ -218,7 +218,7 @@
     "closed": 3,
     "wins": 1,
     "realized": 70.98,
-    "open_pnl": 204.49
+    "open_pnl": 217.57
    },
    "Unknown": {
     "opened": 1,
@@ -267,14 +267,14 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -110.27
+    "open_pnl": -183.35
    },
    "Transport and autos": {
     "opened": 1,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -34.77
+    "open_pnl": -36.16
    },
    "Industrials and manufacturing": {
     "opened": 1,
@@ -294,7 +294,7 @@
   "blocked": {
    "cooldown": 2
   },
-  "pnl": 205.13,
+  "pnl": 142.12,
   "trading_days": 10
  }
 }
