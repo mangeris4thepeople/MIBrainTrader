@@ -370,3 +370,15 @@
 {"signal": "F4-0001193125-26-455579-buy", "ticker": "STVN", "person": "MOREL DONALD E JR", "source": "insider", "score": 63, "reasons": ["director +8", "$326,750 buy +15"], "date": "2026-11-10"}
 {"signal": "F4-0001193125-26-455576-buy", "ticker": "SUNC", "person": "Skidmore David K", "source": "insider", "score": 53, "reasons": ["director +8", "$94,132 buy +5"], "date": "2026-11-10"}
 {"signal": "F4-0001193125-26-455575-buy", "ticker": "SUN", "person": "Skidmore David K", "source": "insider", "score": 53, "reasons": ["director +8", "$92,290 buy +5"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-455776-buy", "ticker": "AWRE", "person": "Amlani Ajay K", "source": "insider", "score": 0, "reasons": ["too small ($4,000)"], "date": "2026-11-10"}
+{"signal": "F4-0000897069-26-001915-buy", "ticker": "OESX", "person": "BRODIN J PER", "source": "insider", "score": 65, "reasons": ["senior exec (EVP, CFO, CAO & Treasurer) +20", "fresh (<=3 days) +5"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-455760-buy", "ticker": "DTI", "person": "Johnson David Richard", "source": "insider", "score": 0, "reasons": ["price $1.49 under minimum"], "date": "2026-11-10"}
+{"signal": "F4-0001079500-26-000011-buy", "ticker": "GLXY", "person": "DEASON DOUGLAS R", "source": "insider", "score": 63, "reasons": ["director +8", "$69,900 buy +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-10"}
+{"signal": "F4-0001319960-26-000014-buy", "ticker": "BSM", "person": "Carter Thomas L Jr", "source": "insider", "score": 80, "reasons": ["senior exec (Executive Chairman) +20", "$686,290 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-10"}
+{"signal": "F4-0000897069-26-001913-buy", "ticker": "NVT", "person": "Parker Herbert K", "source": "insider", "score": 68, "reasons": ["director +8", "$339,435 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-455731-buy", "ticker": "DTI", "person": "Green Ira Harris Jr", "source": "insider", "score": 0, "reasons": ["price $1.49 under minimum"], "date": "2026-11-10"}
+{"signal": "F4-0001628280-26-072835-buy", "ticker": "FIP", "person": "Fletcher Carl Russell IV", "source": "insider", "score": 0, "reasons": ["too small ($18,950)"], "date": "2026-11-10"}
+{"signal": "F4-0001178579-26-000024-buy", "ticker": "BOLD", "person": "TANG KEVIN", "source": "insider", "score": 0, "reasons": ["too small ($4,678)"], "date": "2026-11-10"}
+{"signal": "F4-0001523145-26-000009-buy", "ticker": "EGBN", "person": "Newell Eric R", "source": "insider", "score": 65, "reasons": ["senior exec (Senior EVP, CFO) +20", "fresh (<=3 days) +5"], "date": "2026-11-10"}
+{"signal": "F4-0001193125-26-455713-buy", "ticker": "DTI", "person": "Prejean Robert Wayne", "source": "insider", "score": 0, "reasons": ["price $1.49 under minimum"], "date": "2026-11-10"}
+{"signal": "F4-0001182684-26-000022-buy", "ticker": "TXO", "person": "SIMPSON BOB R", "source": "insider", "score": 73, "reasons": ["director +8", "$3,078,749 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-10"}

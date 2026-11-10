@@ -5,12 +5,12 @@
   "to": "2026-11-13",
   "trading_days": 2,
   "start_equity": 99283.46,
-  "end_equity": 100142.12,
-  "pnl": 858.66,
+  "end_equity": 100101.73,
+  "pnl": 818.27,
   "target": 200.0,
   "daily_equity": {
    "2026-11-09": 100495.81,
-   "2026-11-10": 100142.12
+   "2026-11-10": 100101.73
   },
   "spy_daily": {
    "2026-11-09": 0.0141,
@@ -131,7 +131,7 @@
   "avg_win": 343.53,
   "avg_loss": -168.66,
   "realized": -156.26,
-  "unrealized_open": 326.27,
+  "unrealized_open": 285.88,
   "exits": {
    "stop loss": 5,
    "take profit": 2
@@ -142,21 +142,21 @@
     "closed": 3,
     "wins": 1,
     "realized": 10.92,
-    "open_pnl": 11.59
+    "open_pnl": 8.95
    },
    "85+": {
     "opened": 8,
     "closed": 1,
     "wins": 0,
     "realized": -238.16,
-    "open_pnl": 243.85
+    "open_pnl": 220.75
    },
    "75-84": {
     "opened": 10,
     "closed": 3,
     "wins": 1,
     "realized": 70.98,
-    "open_pnl": 70.83
+    "open_pnl": 56.18
    }
   },
   "by_source": {
@@ -165,7 +165,7 @@
     "closed": 7,
     "wins": 2,
     "realized": -156.26,
-    "open_pnl": 326.27
+    "open_pnl": 285.88
    }
   },
   "by_role": {
@@ -174,14 +174,14 @@
     "closed": 4,
     "wins": 1,
     "realized": -172.28,
-    "open_pnl": 4.0
+    "open_pnl": -13.29
    },
    "Senior exec": {
     "opened": 18,
     "closed": 2,
     "wins": 1,
     "realized": 163.64,
-    "open_pnl": 212.65
+    "open_pnl": 189.55
    },
    "10% owner": {
     "opened": 3,
@@ -218,7 +218,7 @@
     "closed": 3,
     "wins": 1,
     "realized": 70.98,
-    "open_pnl": 217.57
+    "open_pnl": 194.47
    },
    "Unknown": {
     "opened": 1,
@@ -267,14 +267,14 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -183.35
+    "open_pnl": -198.0
    },
    "Transport and autos": {
     "opened": 1,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -36.16
+    "open_pnl": -38.8
    },
    "Industrials and manufacturing": {
     "opened": 1,
@@ -294,7 +294,7 @@
   "blocked": {
    "cooldown": 2
   },
-  "pnl": 142.12,
+  "pnl": 101.73,
   "trading_days": 10
  }
 }
