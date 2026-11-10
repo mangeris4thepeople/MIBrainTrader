@@ -302,3 +302,5 @@
 {"signal": "F4-0001213900-26-117660-buy", "ticker": "NTHI", "person": "Heshmatpour Amir F", "source": "insider", "score": 65, "reasons": ["senior exec (CEO, President) +20", "fresh (<=3 days) +5"], "date": "2026-11-10"}
 {"signal": "F4-0001193125-26-454020-buy", "ticker": "ADTN", "person": "Santo Timothy P", "source": "insider", "score": 75, "reasons": ["senior exec (SVP of Finance; CFO) +20", "$74,188 buy +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-10"}
 {"signal": "F4-0001193125-26-454019-buy", "ticker": "ADTN", "person": "STANTON THOMAS R", "source": "insider", "score": 85, "reasons": ["senior exec (Chairman & CEO) +20", "$600,900 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-11-10"}
+{"signal": "F4-0001213900-26-117672-buy", "ticker": "KRT", "person": "Guo Jian", "source": "insider", "score": 0, "reasons": ["too small ($6,004)"], "date": "2026-11-10"}
+{"signal": "F4-0001940272-26-000031-buy", "ticker": "MTRI", "person": "ADAR1 Capital Management, LLC", "source": "insider", "score": 30, "reasons": ["fund 10% owner -10"], "date": "2026-11-10"}
