@@ -350,3 +350,10 @@
 {"signal": "F4-0001829064-26-000012-buy", "ticker": "OSBC", "person": "Lyons Billy J Jr.", "source": "insider", "score": 0, "reasons": ["too small ($572)"], "date": "2026-11-10"}
 {"signal": "F4-0001964052-26-000002-buy", "ticker": "N", "person": "Nest William", "source": "insider", "score": 90, "reasons": ["senior exec (Vice President) +20", "$120,000 buy +10", "3 other buyer(s) in 30d +20"], "date": "2026-11-10"}
 {"signal": "F4-0001798792-26-000007-buy", "ticker": "KLNG", "person": "Intelligent Fanatics Capital Management LLC", "source": "insider", "score": 35, "reasons": ["fund 10% owner -10", "fresh (<=3 days) +5"], "date": "2026-11-10"}
+{"signal": "F4-0000937797-26-000039-buy", "ticker": "LILA", "person": "MALONE JOHN C", "source": "insider", "score": 45, "reasons": ["10% owner +5", "$221,216 buy +10", "down -50% since trade -10"], "date": "2026-11-10"}
+{"signal": "F4-0001812477-26-000046-buy", "ticker": "KEEL", "person": "Hofmeister Edith", "source": "insider", "score": 0, "reasons": ["price $1.92 under minimum"], "date": "2026-11-10"}
+{"signal": "F4-0001490816-26-000004-buy", "ticker": "SPXC", "person": "Deck Brian A", "source": "insider", "score": 58, "reasons": ["director +8", "$140,750 buy +10"], "date": "2026-11-10"}
+{"signal": "F4-0002160413-26-000005-buy", "ticker": "CNXN", "person": "Zafirovski Matthew David", "source": "insider", "score": 75, "reasons": ["senior exec (President & COO) +20", "$199,698 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-10"}
+{"signal": "F4-0001877939-26-000102-buy", "ticker": "CTM", "person": "Merriman Andrew", "source": "insider", "score": 0, "reasons": ["too small ($21,855)"], "date": "2026-11-10"}
+{"signal": "F4-0000915389-26-000174-buy", "ticker": "EMN", "person": "McAlindon Julie A.", "source": "insider", "score": 60, "reasons": ["officer +10", "$159,989 buy +10"], "date": "2026-11-10"}
+{"signal": "F4-0001294357-26-000018-buy", "ticker": "PSEC", "person": "Barry John F", "source": "insider", "score": 0, "reasons": ["price $1.51 under minimum"], "date": "2026-11-10"}

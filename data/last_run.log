@@ -1,23 +1,24 @@
-[21:00:25] [network] run start, mode=live
-[21:00:26] [house] 0 new electronic PTRs in the last 30 days
-[21:00:26] [house] 0 stock trades parsed
-[21:00:26] [senate] home 200, csrf found
-[21:00:27] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[21:00:27] [senate] 0 new electronic PTRs
-[21:00:27] [senate] 0 stock trades parsed
-[21:00:30] [insider] 200 recent Form 4 filings, 47 new
-[21:00:45] [insider] 0 open-market trades found (0 buys)
-[21:00:45] [network] 0 new signals saved
-[21:00:52] [network] 53 candidates scored, 48 cleared the bar of 65
-[21:00:52] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 3 other buyer(s) in 30d +20
-[21:00:52] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
-[21:00:52] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
-[21:00:52] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
-[21:00:52] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
-[21:00:52] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[21:00:52] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[21:00:52] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
-[21:00:52] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
-[21:00:52] [network]    85 MTDR   insider  Stetson Glenn W              senior exec (EVP and COO) +20; $50,800 buy +5; 8 other buyer(s) in 30d +20
-[21:00:52] [network] market closed: scored only, no orders
-[21:00:53] [network] run complete
+[21:21:13] [network] run start, mode=live
+[21:21:14] [house] 0 new electronic PTRs in the last 30 days
+[21:21:14] [house] 0 stock trades parsed
+[21:21:14] [senate] home 403, csrf missing
+[21:21:14] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[21:21:14] [senate] report list failed: 403
+[21:21:14] [senate] 0 new electronic PTRs
+[21:21:14] [senate] 0 stock trades parsed
+[21:21:15] [insider] 162 recent Form 4 filings, 127 new
+[21:22:04] [insider] 39 open-market trades found (7 buys)
+[21:22:04] [network] 39 new signals saved
+[21:22:06] [network] 60 candidates scored, 49 cleared the bar of 65
+[21:22:06] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 3 other buyer(s) in 30d +20
+[21:22:06] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
+[21:22:06] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
+[21:22:06] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
+[21:22:06] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
+[21:22:06] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[21:22:06] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[21:22:06] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
+[21:22:06] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
+[21:22:06] [network]    85 MTDR   insider  Stetson Glenn W              senior exec (EVP and COO) +20; $50,800 buy +5; 8 other buyer(s) in 30d +20
+[21:22:06] [network] market closed: scored only, no orders
+[21:22:06] [network] run complete
