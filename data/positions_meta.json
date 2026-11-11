@@ -71,15 +71,6 @@
   "signal": "F4-0001193125-26-436365-buy",
   "source": "insider"
  },
- "ETRA": {
-  "date": "2026-11-06",
-  "entry": 7.58,
-  "person": "ORBIMED ADVISORS LLC",
-  "qty": 264,
-  "score": 83,
-  "signal": "F4-0000947871-26-000985-buy",
-  "source": "insider"
- },
  "FCPT": {
   "date": "2026-11-03",
   "entry": 23.2395,

@@ -39,6 +39,10 @@
   "sector": "Unknown",
   "sic": ""
  },
+ "BSM": {
+  "sector": "Energy",
+  "sic": "1311"
+ },
  "BXMT": {
   "sector": "Real estate and REITs",
   "sic": "6798"
@@ -46,6 +50,10 @@
  "CACC": {
   "sector": "Banks and lenders",
   "sic": "6141"
+ },
+ "CNXN": {
+  "sector": "Retail and distribution",
+  "sic": "5045"
  },
  "CRBG": {
   "sector": "Insurance",
@@ -75,6 +83,10 @@
   "sector": "Services and other",
   "sic": "7990"
  },
+ "EGBN": {
+  "sector": "Banks and lenders",
+  "sic": "6022"
+ },
  "ENPH": {
   "sector": "Technology",
   "sic": "3674"
@@ -98,6 +110,10 @@
  "FLOC": {
   "sector": "Industrials and manufacturing",
   "sic": "3533"
+ },
+ "FUN": {
+  "sector": "Services and other",
+  "sic": "7900"
  },
  "GFS": {
   "sector": "Technology",
@@ -159,6 +175,10 @@
   "sector": "Health care and biotech",
   "sic": "2834"
  },
+ "NVT": {
+  "sector": "Industrials and manufacturing",
+  "sic": "3550"
+ },
  "OCFC": {
   "sector": "Banks and lenders",
   "sic": "6021"
@@ -187,7 +207,15 @@
   "sector": "Services and other",
   "sic": "7340"
  },
+ "SCQC": {
+  "sector": "Brokers and asset managers",
+  "sic": "6770"
+ },
  "SCQCU": {
+  "sector": "Brokers and asset managers",
+  "sic": "6770"
+ },
+ "SCQCW": {
   "sector": "Brokers and asset managers",
   "sic": "6770"
  },
@@ -234,6 +262,14 @@
  "TTMI": {
   "sector": "Technology",
   "sic": "3672"
+ },
+ "TXO": {
+  "sector": "Energy",
+  "sic": "1311"
+ },
+ "UPBD": {
+  "sector": "Services and other",
+  "sic": "7359"
  },
  "UTMD": {
   "sector": "Health care and biotech",
