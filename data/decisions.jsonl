@@ -394,3 +394,4 @@
 {"signal": "F4-0000921895-26-003021-buy", "ticker": "XGN", "person": "Chernett Jorey", "source": "insider", "score": 55, "reasons": ["10% owner +5", "$91,242 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-11"}
 {"signal": "F4-0001193125-26-455945-buy", "ticker": "ENOV", "person": "Wienbar Sharon L", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-11-11"}
 {"signal": "F4-0001289408-26-000006-buy", "ticker": "ATEC", "person": "Valentine Keith", "source": "insider", "score": 63, "reasons": ["director +8", "$242,550 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-11"}
+{"signal": "H-20035788-5", "ticker": "SNEJF", "person": "Gilbert Cisneros", "source": "congress", "score": 35, "reasons": [], "date": "2026-11-11"}
