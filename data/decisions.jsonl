@@ -443,3 +443,14 @@
 {"signal": "F4-0001630805-26-000085-buy", "ticker": "BW", "person": "Howe Alan B", "source": "insider", "score": 0, "reasons": ["too small ($5,140)"], "date": "2026-11-12"}
 {"signal": "F4-0001666120-26-000033-buy", "ticker": "TEAM", "person": "Cannon-Brookes Michael", "source": "insider", "score": 85, "reasons": ["senior exec (CEO, Co-Founder) +20", "$2,013,990 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-12"}
 {"signal": "F4-0001193125-26-458723-buy", "ticker": "HXL", "person": "KEATING NEAL J.", "source": "insider", "score": 58, "reasons": ["director +8", "$80,830 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0000950103-26-017397-buy", "ticker": "EQPT", "person": "Schlacks Jabbok", "source": "insider", "score": 85, "reasons": ["senior exec (Founder & CEO) +20", "$249,989 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-12"}
+{"signal": "F4-0001332349-26-000074-buy", "ticker": "BKD", "person": "WINKLE C CHRISTIAN", "source": "insider", "score": 68, "reasons": ["director +8", "$358,068 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001719998-26-000016-buy", "ticker": "BLMN", "person": "Spanos Mike", "source": "insider", "score": 80, "reasons": ["senior exec (CEO) +20", "$502,000 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001540655-26-000029-buy", "ticker": "MTDR", "person": "Foran Joseph Wm", "source": "insider", "score": 95, "reasons": ["senior exec (Chairman and CEO) +20", "$123,225 buy +10", "fresh (<=3 days) +5", "8 other buyer(s) in 30d +20"], "date": "2026-11-12"}
+{"signal": "F4-0001193125-26-458853-buy", "ticker": "LRMR", "person": "BEN-MAIMON CAROLE", "source": "insider", "score": 0, "reasons": ["price $2.69 under minimum"], "date": "2026-11-12"}
+{"signal": "F4-0001193125-26-458848-buy", "ticker": "LRMR", "person": "THOMAS FRANK E", "source": "insider", "score": 0, "reasons": ["too small ($21,800)"], "date": "2026-11-12"}
+{"signal": "F4-0001193125-26-458847-buy", "ticker": "LRMR", "person": "Truitt Joseph", "source": "insider", "score": 0, "reasons": ["too small ($9,792)"], "date": "2026-11-12"}
+{"signal": "F4-0001193125-26-458845-buy", "ticker": "LRMR", "person": "Harlow John B. Jr.", "source": "insider", "score": 0, "reasons": ["price $2.69 under minimum"], "date": "2026-11-12"}
+{"signal": "F4-0001214659-26-014038-buy", "ticker": "JYNT", "person": "JOBSON CHARLES E", "source": "insider", "score": 70, "reasons": ["10% owner +5", "$1,570,171 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001193125-26-458834-buy", "ticker": "LRMR", "person": "Celano Michael", "source": "insider", "score": 0, "reasons": ["price $2.69 under minimum"], "date": "2026-11-12"}
+{"signal": "F4-0001510281-26-000433-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($14,040)"], "date": "2026-11-12"}
