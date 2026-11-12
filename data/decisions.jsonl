@@ -425,3 +425,13 @@
 {"signal": "F4-0001562356-26-000004-buy", "ticker": "BOOT", "person": "Watkins James M", "source": "insider", "score": 80, "reasons": ["senior exec (CFO & SECRETARY) +20", "$270,740 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-12"}
 {"signal": "F4-0001628280-26-073457-buy", "ticker": "ECL", "person": "MacLennan David", "source": "insider", "score": 63, "reasons": ["director +8", "$184,875 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-12"}
 {"signal": "F4-0001104659-26-126287-buy", "ticker": "ILPT", "person": "PHELAN KEVIN C", "source": "insider", "score": 0, "reasons": ["too small ($12,012)"], "date": "2026-11-12"}
+{"signal": "F4-0001687898-26-000012-buy", "ticker": "NFRX", "person": "Harrison Street Real Assets Fund LLC", "source": "insider", "score": 55, "reasons": ["fund 10% owner -10", "$44,499,989 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001654954-26-009739-buy", "ticker": "URG", "person": "Walle Jade", "source": "insider", "score": 0, "reasons": ["price $0.62 under minimum"], "date": "2026-11-12"}
+{"signal": "F4-0001654954-26-009738-buy", "ticker": "URG", "person": "SMITH ROGER L.", "source": "insider", "score": 0, "reasons": ["too small ($19,530)"], "date": "2026-11-12"}
+{"signal": "F4-0001628280-26-073491-buy", "ticker": "EQPT", "person": "HILL W BRYAN", "source": "insider", "score": 58, "reasons": ["director +8", "$554,116 buy +15", "fresh (<=3 days) +5", "already up 11% -10"], "date": "2026-11-12"}
+{"signal": "F4-0001193125-26-458707-buy", "ticker": "DAR", "person": "Adair Charles L", "source": "insider", "score": 43, "reasons": ["director +8", "fresh (<=3 days) +5", "already up 8% -10"], "date": "2026-11-12"}
+{"signal": "F4-0001193125-26-458686-buy", "ticker": "BX", "person": "Porat Ruth", "source": "insider", "score": 58, "reasons": ["director +8", "$54,721 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001323101-26-000007-buy", "ticker": "FLG", "person": "Otting Joseph M", "source": "insider", "score": 80, "reasons": ["senior exec (Exec Chairman and CEO) +20", "$496,429 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001870940-26-000060-buy", "ticker": "AIRS", "person": "Jashnani Yogesh", "source": "insider", "score": 0, "reasons": ["too small ($24,047)"], "date": "2026-11-12"}
+{"signal": "F4-0001140361-26-043461-buy", "ticker": "FMC", "person": "Tack Luc Jules R", "source": "insider", "score": 0, "reasons": ["too small ($14,078)"], "date": "2026-11-12"}
+{"signal": "F4-0000950142-26-003013-buy", "ticker": "CSQR", "person": "Kelley Philip M", "source": "insider", "score": 63, "reasons": ["director +8", "$172,400 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-12"}
