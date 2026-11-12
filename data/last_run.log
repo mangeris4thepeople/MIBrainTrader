@@ -1,23 +1,23 @@
-[21:04:18] [network] run start, mode=live
-[21:04:18] [house] 0 new electronic PTRs in the last 30 days
-[21:04:18] [house] 0 stock trades parsed
-[21:04:18] [senate] home 200, csrf found
-[21:04:19] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[21:04:19] [senate] 0 new electronic PTRs
-[21:04:19] [senate] 0 stock trades parsed
-[21:04:21] [insider] 170 recent Form 4 filings, 68 new
-[21:04:53] [insider] 17 open-market trades found (3 buys)
-[21:04:53] [network] 17 new signals saved
-[21:04:57] [network] 59 candidates scored, 54 cleared the bar of 65
-[21:04:57] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 3 other buyer(s) in 30d +20
-[21:04:57] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
-[21:04:57] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[21:04:57] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
-[21:04:57] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
-[21:04:57] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
-[21:04:57] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[21:04:57] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[21:04:57] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
-[21:04:57] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
-[21:04:58] [network] market closed: scored only, no orders
-[21:04:58] [network] run complete
+[21:25:15] [network] run start, mode=live
+[21:25:16] [house] 0 new electronic PTRs in the last 30 days
+[21:25:16] [house] 0 stock trades parsed
+[21:25:16] [senate] home 200, csrf found
+[21:25:16] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[21:25:16] [senate] 0 new electronic PTRs
+[21:25:16] [senate] 0 stock trades parsed
+[21:25:19] [insider] 161 recent Form 4 filings, 161 new
+[21:26:39] [insider] 74 open-market trades found (9 buys)
+[21:26:39] [network] 74 new signals saved
+[21:26:42] [network] 67 candidates scored, 59 cleared the bar of 65
+[21:26:42] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 3 other buyer(s) in 30d +20
+[21:26:42] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
+[21:26:42] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[21:26:42] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
+[21:26:42] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
+[21:26:42] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
+[21:26:42] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[21:26:42] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[21:26:42] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
+[21:26:42] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
+[21:26:42] [network] market closed: scored only, no orders
+[21:26:42] [network] run complete
