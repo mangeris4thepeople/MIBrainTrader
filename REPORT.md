@@ -1,25 +1,25 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-11 23:38 UTC. Paper account, no real money._
+_Updated 2026-11-12 00:56 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,943.24 | $+776.06 | $+943.24 (+0.94%) | $+85.75 | $100 |
+| $100,934.04 | $+766.86 | $+934.04 (+0.93%) | $+84.91 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $187.21 | $-100.05 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.32 | $+23.01 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $173.75 | $-33.20 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $173.25 | $-37.20 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $17.94 | $-100.61 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $17.16 | $+20.00 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.26 | $-12.10 | insider KAMFAR RAMIN (score 73) |
-| BXMT | 261 | $11.36 | $11.01 | $-91.35 | insider Johnson Timothy Steven (score 95) |
+| BXMT | 261 | $11.36 | $10.91 | $-117.45 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $36.12 | $+35.28 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.39 | $+12.94 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $60.63 | $+324.17 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $61.01 | $+345.07 | insider TAN LIP BU (score 85) |
 | LBRT | 242 | $12.51 | $12.90 | $+94.38 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $77.12 | $-40.86 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $52.08 | $+103.84 | insider Calvert Christopher P (score 95) |
