@@ -5,14 +5,14 @@
   "to": "2026-11-13",
   "trading_days": 4,
   "start_equity": 99283.46,
-  "end_equity": 100347.05,
-  "pnl": 1063.59,
+  "end_equity": 100388.69,
+  "pnl": 1105.23,
   "target": 400.0,
   "daily_equity": {
    "2026-11-09": 100495.81,
    "2026-11-10": 100272.88,
    "2026-11-11": 100915.57,
-   "2026-11-12": 100347.05
+   "2026-11-12": 100388.69
   },
   "spy_daily": {
    "2026-11-09": 0.0141,
@@ -142,7 +142,7 @@
   "avg_win": 357.5,
   "avg_loss": -168.66,
   "realized": 229.18,
-  "unrealized_open": 159.24,
+  "unrealized_open": 200.88,
   "exits": {
    "stop loss": 5,
    "take profit": 3
@@ -153,14 +153,14 @@
     "closed": 3,
     "wins": 1,
     "realized": 10.92,
-    "open_pnl": -237.11
+    "open_pnl": -213.07
    },
    "85+": {
     "opened": 8,
     "closed": 1,
     "wins": 0,
     "realized": -238.16,
-    "open_pnl": 606.04
+    "open_pnl": 623.64
    },
    "75-84": {
     "opened": 10,
@@ -176,7 +176,7 @@
     "closed": 8,
     "wins": 3,
     "realized": 229.18,
-    "open_pnl": 159.24
+    "open_pnl": 200.88
    }
   },
   "by_role": {
@@ -185,14 +185,14 @@
     "closed": 5,
     "wins": 2,
     "realized": 213.16,
-    "open_pnl": -276.82
+    "open_pnl": -276.98
    },
    "Senior exec": {
     "opened": 18,
     "closed": 2,
     "wins": 1,
     "realized": 163.64,
-    "open_pnl": 346.6
+    "open_pnl": 388.4
    },
    "10% owner": {
     "opened": 3,
@@ -215,7 +215,7 @@
     "closed": 3,
     "wins": 2,
     "realized": 523.08,
-    "open_pnl": 70.1
+    "open_pnl": 94.3
    },
    "Retail and distribution": {
     "opened": 3,
@@ -229,7 +229,7 @@
     "closed": 3,
     "wins": 1,
     "realized": 70.98,
-    "open_pnl": 280.01
+    "open_pnl": 297.61
    },
    "Unknown": {
     "opened": 1,
@@ -285,7 +285,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -49.52
+    "open_pnl": -49.68
    },
    "Industrials and manufacturing": {
     "opened": 1,
@@ -305,7 +305,7 @@
   "blocked": {
    "cooldown": 2
   },
-  "pnl": 347.05,
+  "pnl": 388.69,
   "trading_days": 12
  }
 }

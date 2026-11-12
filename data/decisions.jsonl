@@ -435,3 +435,11 @@
 {"signal": "F4-0001870940-26-000060-buy", "ticker": "AIRS", "person": "Jashnani Yogesh", "source": "insider", "score": 0, "reasons": ["too small ($24,047)"], "date": "2026-11-12"}
 {"signal": "F4-0001140361-26-043461-buy", "ticker": "FMC", "person": "Tack Luc Jules R", "source": "insider", "score": 0, "reasons": ["too small ($14,078)"], "date": "2026-11-12"}
 {"signal": "F4-0000950142-26-003013-buy", "ticker": "CSQR", "person": "Kelley Philip M", "source": "insider", "score": 63, "reasons": ["director +8", "$172,400 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001510281-26-000432-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$755,308 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001193125-26-458807-buy", "ticker": "KGS", "person": "Montana Margaret C", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001794034-26-000008-buy", "ticker": "OFIX", "person": "Juniper Investment Company, LLC", "source": "insider", "score": 55, "reasons": ["fund 10% owner -10", "$5,106,709 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001072613-26-000862-buy", "ticker": "EP", "person": "Energy Evolution Master Fund, Ltd.", "source": "insider", "score": 0, "reasons": ["price $2.44 under minimum"], "date": "2026-11-12"}
+{"signal": "F4-0001510281-26-000431-buy", "ticker": "DSM", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$78,037 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001630805-26-000085-buy", "ticker": "BW", "person": "Howe Alan B", "source": "insider", "score": 0, "reasons": ["too small ($5,140)"], "date": "2026-11-12"}
+{"signal": "F4-0001666120-26-000033-buy", "ticker": "TEAM", "person": "Cannon-Brookes Michael", "source": "insider", "score": 85, "reasons": ["senior exec (CEO, Co-Founder) +20", "$2,013,990 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001193125-26-458723-buy", "ticker": "HXL", "person": "KEATING NEAL J.", "source": "insider", "score": 58, "reasons": ["director +8", "$80,830 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-12"}

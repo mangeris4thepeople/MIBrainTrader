@@ -1,25 +1,25 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-12 22:15 UTC. Paper account, no real money._
+_Updated 2026-11-12 22:50 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,347.05 | $-709.28 | $+347.05 (+0.35%) | $+28.92 | $100 |
+| $100,388.69 | $-667.64 | $+388.69 (+0.39%) | $+32.39 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $180.51 | $-200.55 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.06 | $-67.26 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $171.71 | $-49.52 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $171.69 | $-49.68 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $17.75 | $-115.43 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $16.98 | $-2.50 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.05 | $-37.51 | insider KAMFAR RAMIN (score 73) |
 | BXMT | 261 | $11.36 | $10.81 | $-144.31 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $35.97 | $+28.98 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.07 | $-14.58 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $61.05 | $+347.27 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $61.37 | $+364.87 | insider TAN LIP BU (score 85) |
 | LBRT | 242 | $12.51 | $12.92 | $+99.22 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $75.29 | $-73.80 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $52.81 | $+146.91 | insider Calvert Christopher P (score 95) |
@@ -34,7 +34,7 @@ _Updated 2026-11-12 22:15 UTC. Paper account, no real money._
 | STRZ | 130 | $23.54 | $26.29 | $+357.50 | insider Hirsch Jeffrey (score 85) |
 | TBBK | 31 | $47.94 | $48.40 | $+14.26 | insider Cohn Matthew (score 73) |
 | TRTX | 293 | $6.78 | $6.43 | $-102.55 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $72.00 | $+72.60 | insider CORNWELL KEVIN L (score 70) |
+| UTMD | 22 | $68.70 | $73.10 | $+96.80 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 34
@@ -42,12 +42,20 @@ _Updated 2026-11-12 22:15 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 23
-- Insider buys: 418
-- Sells tracked: 1303
+- Insider buys: 426
+- Sells tracked: 1321
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-12 | HXL | 58 | KEATING NEAL J. | director +8; $80,830 buy +5; fresh (<=3 days) +5 |
+| 2026-11-12 | TEAM | 85 | Cannon-Brookes Michael | senior exec (CEO, Co-Founder) +20; $2,013,990 buy +20; fresh (<=3 days) +5 |
+| 2026-11-12 | BW | 0 | Howe Alan B | too small ($5,140) |
+| 2026-11-12 | DSM | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $78,037 buy +5; fresh (<=3 days) +5 |
+| 2026-11-12 | EP | 0 | Energy Evolution Master Fund, Ltd. | price $2.44 under minimum |
+| 2026-11-12 | OFIX | 55 | Juniper Investment Company, LLC | fund 10% owner -10; $5,106,709 buy +20; fresh (<=3 days) +5 |
+| 2026-11-12 | KGS | 53 | Montana Margaret C | director +8; fresh (<=3 days) +5 |
+| 2026-11-12 | MXF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $755,308 buy +15; fresh (<=3 days) +5 |
 | 2026-11-12 | CSQR | 63 | Kelley Philip M | director +8; $172,400 buy +10; fresh (<=3 days) +5 |
 | 2026-11-12 | FMC | 0 | Tack Luc Jules R | too small ($14,078) |
 | 2026-11-12 | AIRS | 0 | Jashnani Yogesh | too small ($24,047) |
@@ -65,11 +73,3 @@ _Updated 2026-11-12 22:15 UTC. Paper account, no real money._
 | 2026-11-12 | BRT | 65 | GOULD MATTHEW J | senior exec (CHAIRMAN OF THE BOARD) +20; fresh (<=3 days) +5 |
 | 2026-11-12 | OBIO | 30 | RTW INVESTMENTS, LP | fund 10% owner -10; $6,000,000 buy +20; fresh (<=3 days) +5; already up 23% since trade -25 |
 | 2026-11-12 | SEI | 53 | TEAGUE AJ | director +8; fresh (<=3 days) +5 |
-| 2026-11-12 | STVN | 78 | FEDERICI WILLIAM J | director +8; $274,400 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-12 | LEE | 58 | Hoffmann David Henry | director +8; $99,306 buy +5; fresh (<=3 days) +5 |
-| 2026-11-12 | CTEV | 55 | ARES MANAGEMENT LLC | fund 10% owner -10; $2,935,629 buy +20; fresh (<=3 days) +5 |
-| 2026-11-12 | GAM | 0 | Stark Eugene S | too small ($21,950) |
-| 2026-11-12 | CTEV | 55 | ARES MANAGEMENT LLC | fund 10% owner -10; $2,935,629 buy +20; fresh (<=3 days) +5 |
-| 2026-11-12 | FRPH | 70 | Baker John D. III | senior exec (CEO) +20; $99,141 buy +5; fresh (<=3 days) +5 |
-| 2026-11-12 | RWAY | 65 | Rovner Michael | senior exec (Co-CEO) +20; fresh (<=3 days) +5 |
-| 2026-11-12 | ALNY | 73 | Sigal Charles Elliott | director +8; $243,600 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
