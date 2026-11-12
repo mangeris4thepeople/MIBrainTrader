@@ -1,25 +1,25 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-12 21:26 UTC. Paper account, no real money._
+_Updated 2026-11-12 21:37 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,415.41 | $-640.92 | $+415.41 (+0.42%) | $+34.62 | $100 |
+| $100,417.99 | $-638.34 | $+417.99 (+0.42%) | $+34.83 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $180.51 | $-200.55 | insider Szlosek Thomas A (score 100) |
-| API | 354 | $4.25 | $4.09 | $-56.64 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $171.69 | $-49.68 | insider Buckley Mortimer J (score 73) |
+| API | 354 | $4.25 | $4.06 | $-67.26 | insider Zhao Bin (score 70) |
+| BA | 8 | $177.90 | $171.76 | $-49.11 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $17.75 | $-115.43 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $16.98 | $-2.50 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.05 | $-37.51 | insider KAMFAR RAMIN (score 73) |
 | BXMT | 261 | $11.36 | $10.81 | $-144.31 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $35.97 | $+28.98 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.07 | $-14.58 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $61.37 | $+364.87 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $61.60 | $+377.50 | insider TAN LIP BU (score 85) |
 | LBRT | 242 | $12.51 | $12.92 | $+99.22 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $75.29 | $-73.80 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $52.81 | $+146.91 | insider Calvert Christopher P (score 95) |
@@ -42,12 +42,21 @@ _Updated 2026-11-12 21:26 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 23
-- Insider buys: 395
-- Sells tracked: 1244
+- Insider buys: 404
+- Sells tracked: 1263
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-12 | BRT | 65 | GOULD MATTHEW J | senior exec (CHAIRMAN OF THE BOARD) +20; fresh (<=3 days) +5 |
+| 2026-11-12 | OBIO | 30 | RTW INVESTMENTS, LP | fund 10% owner -10; $6,000,000 buy +20; fresh (<=3 days) +5; already up 23% since trade -25 |
+| 2026-11-12 | SEI | 53 | TEAGUE AJ | director +8; fresh (<=3 days) +5 |
+| 2026-11-12 | STVN | 78 | FEDERICI WILLIAM J | director +8; $274,400 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-12 | LEE | 58 | Hoffmann David Henry | director +8; $99,306 buy +5; fresh (<=3 days) +5 |
+| 2026-11-12 | CTEV | 55 | ARES MANAGEMENT LLC | fund 10% owner -10; $2,935,629 buy +20; fresh (<=3 days) +5 |
+| 2026-11-12 | GAM | 0 | Stark Eugene S | too small ($21,950) |
+| 2026-11-12 | CTEV | 55 | ARES MANAGEMENT LLC | fund 10% owner -10; $2,935,629 buy +20; fresh (<=3 days) +5 |
+| 2026-11-12 | FRPH | 70 | Baker John D. III | senior exec (CEO) +20; $99,141 buy +5; fresh (<=3 days) +5 |
 | 2026-11-12 | RWAY | 65 | Rovner Michael | senior exec (Co-CEO) +20; fresh (<=3 days) +5 |
 | 2026-11-12 | ALNY | 73 | Sigal Charles Elliott | director +8; $243,600 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-12 | ZVIA | 0 | Ruberti Alexandre | price $1.05 under minimum |
@@ -64,12 +73,3 @@ _Updated 2026-11-12 21:26 UTC. Paper account, no real money._
 | 2026-11-12 | ABCL | 50 | Thermopylae Holdings Ltd. | fund 10% owner -10; $698,920 buy +15; fresh (<=3 days) +5 |
 | 2026-11-12 | JCTC | 0 | AJB Investment Fund II, LP | too small ($10,847) |
 | 2026-11-12 | PAM | 95 | Mindlin Damian Miguel | senior exec (Vicepresident) +20; $1,300,012 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-12 | EGBN | 85 | Curley Stephen Russell | senior exec (President/CEO) +20; $149,582 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-11 | SNEJF | 35 | Gilbert Cisneros |  |
-| 2026-11-11 | ATEC | 63 | Valentine Keith | director +8; $242,550 buy +10; fresh (<=3 days) +5 |
-| 2026-11-11 | ENOV | 53 | Wienbar Sharon L | director +8; fresh (<=3 days) +5 |
-| 2026-11-11 | XGN | 55 | Chernett Jorey | 10% owner +5; $91,242 buy +5; fresh (<=3 days) +5 |
-| 2026-11-11 | ETRA | 78 | ORBIMED ADVISORS LLC | director +8; $744,531 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-11 | ETRA | 78 | GORDON CARL L | director +8; $744,531 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-11 | MX | 0 | Amoruso Cristiano | price $2.53 under minimum |
-| 2026-11-10 | FUN | 83 | JAFFER REHAN | director +8; $14,929,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
