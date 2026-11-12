@@ -1,23 +1,23 @@
-[03:48:43] [network] run start, mode=live
-[03:48:43] [house] 0 new electronic PTRs in the last 30 days
-[03:48:43] [house] 0 stock trades parsed
-[03:48:44] [senate] home 200, csrf found
-[03:48:44] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[03:48:45] [senate] 0 new electronic PTRs
-[03:48:45] [senate] 0 stock trades parsed
-[03:48:51] [insider] 146 recent Form 4 filings, 0 new
-[03:48:51] [insider] 0 open-market trades found (0 buys)
-[03:48:51] [network] 0 new signals saved
-[03:48:58] [network] 55 candidates scored, 51 cleared the bar of 65
-[03:48:58] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 3 other buyer(s) in 30d +20
-[03:48:58] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
-[03:48:58] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
-[03:48:58] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
-[03:48:58] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[03:48:58] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[03:48:58] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
-[03:48:58] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
-[03:48:58] [network]    85 MTDR   insider  Stetson Glenn W              senior exec (EVP and COO) +20; $50,800 buy +5; 8 other buyer(s) in 30d +20
-[03:48:58] [network]    85 ROK    insider  Moret Blake D.               senior exec (President and CEO) +20; $1,545,450 buy +20; fresh (<=3 days) +5
-[03:48:58] [network] market closed: scored only, no orders
-[03:48:59] [network] run complete
+[20:26:04] [network] run start, mode=live
+[20:26:04] [house] 0 new electronic PTRs in the last 30 days
+[20:26:04] [house] 0 stock trades parsed
+[20:26:04] [senate] home 200, csrf found
+[20:26:04] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[20:26:04] [senate] 0 new electronic PTRs
+[20:26:04] [senate] 0 stock trades parsed
+[20:26:06] [insider] 191 recent Form 4 filings, 191 new
+[20:28:04] [insider] 15 open-market trades found (4 buys)
+[20:28:04] [network] 15 new signals saved
+[20:28:07] [network] 59 candidates scored, 52 cleared the bar of 65
+[20:28:07] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 3 other buyer(s) in 30d +20
+[20:28:07] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
+[20:28:07] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:28:07] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
+[20:28:07] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
+[20:28:07] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[20:28:07] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
+[20:28:07] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
+[20:28:07] [network]    85 MTDR   insider  Stetson Glenn W              senior exec (EVP and COO) +20; $50,800 buy +5; 8 other buyer(s) in 30d +20
+[20:28:07] [network]    85 ROK    insider  Moret Blake D.               senior exec (President and CEO) +20; $1,545,450 buy +20; fresh (<=3 days) +5
+[20:28:07] [trader] no more buys: max open positions reached
+[20:28:07] [network] run complete
