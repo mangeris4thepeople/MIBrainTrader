@@ -399,3 +399,4 @@
 {"signal": "F4-0002028916-26-000014-buy", "ticker": "PAM", "person": "Mindlin Damian Miguel", "source": "insider", "score": 95, "reasons": ["senior exec (Vicepresident) +20", "$1,300,012 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-12"}
 {"signal": "F4-0001536588-26-000047-buy", "ticker": "JCTC", "person": "AJB Investment Fund II, LP", "source": "insider", "score": 0, "reasons": ["too small ($10,847)"], "date": "2026-11-12"}
 {"signal": "F4-0001834449-26-000009-buy", "ticker": "ABCL", "person": "Thermopylae Holdings Ltd.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$698,920 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "H-20035826-0", "ticker": "KO", "person": "Lloyd Doggett", "source": "congress", "score": 15, "reasons": ["slow filer (41d) -10", "already up 13% -10"], "date": "2026-11-12"}
