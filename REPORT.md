@@ -1,25 +1,25 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-12 21:37 UTC. Paper account, no real money._
+_Updated 2026-11-12 21:52 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,417.99 | $-638.34 | $+417.99 (+0.42%) | $+34.83 | $100 |
+| $100,383.42 | $-672.91 | $+383.42 (+0.38%) | $+31.95 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $180.51 | $-200.55 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.06 | $-67.26 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $171.76 | $-49.11 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $171.70 | $-49.60 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $17.75 | $-115.43 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $16.98 | $-2.50 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.05 | $-37.51 | insider KAMFAR RAMIN (score 73) |
 | BXMT | 261 | $11.36 | $10.81 | $-144.31 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $35.97 | $+28.98 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.07 | $-14.58 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $61.60 | $+377.50 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $60.98 | $+343.42 | insider TAN LIP BU (score 85) |
 | LBRT | 242 | $12.51 | $12.92 | $+99.22 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $75.29 | $-73.80 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $52.81 | $+146.91 | insider Calvert Christopher P (score 95) |
@@ -42,12 +42,16 @@ _Updated 2026-11-12 21:37 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 23
-- Insider buys: 404
-- Sells tracked: 1263
+- Insider buys: 408
+- Sells tracked: 1284
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-12 | ILPT | 0 | PHELAN KEVIN C | too small ($12,012) |
+| 2026-11-12 | ECL | 63 | MacLennan David | director +8; $184,875 buy +10; fresh (<=3 days) +5 |
+| 2026-11-12 | BOOT | 80 | Watkins James M | senior exec (CFO & SECRETARY) +20; $270,740 buy +15; fresh (<=3 days) +5 |
+| 2026-11-12 | HLLY | 0 | WEAVER JESSE | too small ($22,770) |
 | 2026-11-12 | BRT | 65 | GOULD MATTHEW J | senior exec (CHAIRMAN OF THE BOARD) +20; fresh (<=3 days) +5 |
 | 2026-11-12 | OBIO | 30 | RTW INVESTMENTS, LP | fund 10% owner -10; $6,000,000 buy +20; fresh (<=3 days) +5; already up 23% since trade -25 |
 | 2026-11-12 | SEI | 53 | TEAGUE AJ | director +8; fresh (<=3 days) +5 |
@@ -69,7 +73,3 @@ _Updated 2026-11-12 21:37 UTC. Paper account, no real money._
 | 2026-11-12 | DTI | 0 | FURST JACK D | too small ($23,842) |
 | 2026-11-12 | ALNY | 68 | SCHULMAN AMY W | director +8; $299,526 buy +15; fresh (<=3 days) +5 |
 | 2026-11-12 | ADTN | 75 | STANTON THOMAS R | senior exec (Chairman & CEO) +20; $171,920 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10; already up 13% -10 |
-| 2026-11-12 | KO | 15 | Lloyd Doggett | slow filer (41d) -10; already up 13% -10 |
-| 2026-11-12 | ABCL | 50 | Thermopylae Holdings Ltd. | fund 10% owner -10; $698,920 buy +15; fresh (<=3 days) +5 |
-| 2026-11-12 | JCTC | 0 | AJB Investment Fund II, LP | too small ($10,847) |
-| 2026-11-12 | PAM | 95 | Mindlin Damian Miguel | senior exec (Vicepresident) +20; $1,300,012 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |

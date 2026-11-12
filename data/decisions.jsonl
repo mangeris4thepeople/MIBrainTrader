@@ -421,3 +421,7 @@
 {"signal": "F4-0001628280-26-073438-buy", "ticker": "SEI", "person": "TEAGUE AJ", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-11-12"}
 {"signal": "F4-0001231919-26-001568-buy", "ticker": "OBIO", "person": "RTW INVESTMENTS, LP", "source": "insider", "score": 30, "reasons": ["fund 10% owner -10", "$6,000,000 buy +20", "fresh (<=3 days) +5", "already up 23% since trade -25"], "date": "2026-11-12"}
 {"signal": "F4-0001214659-26-014022-buy", "ticker": "BRT", "person": "GOULD MATTHEW J", "source": "insider", "score": 65, "reasons": ["senior exec (CHAIRMAN OF THE BOARD) +20", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001822928-26-000091-buy", "ticker": "HLLY", "person": "WEAVER JESSE", "source": "insider", "score": 0, "reasons": ["too small ($22,770)"], "date": "2026-11-12"}
+{"signal": "F4-0001562356-26-000004-buy", "ticker": "BOOT", "person": "Watkins James M", "source": "insider", "score": 80, "reasons": ["senior exec (CFO & SECRETARY) +20", "$270,740 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001628280-26-073457-buy", "ticker": "ECL", "person": "MacLennan David", "source": "insider", "score": 63, "reasons": ["director +8", "$184,875 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-12"}
+{"signal": "F4-0001104659-26-126287-buy", "ticker": "ILPT", "person": "PHELAN KEVIN C", "source": "insider", "score": 0, "reasons": ["too small ($12,012)"], "date": "2026-11-12"}
