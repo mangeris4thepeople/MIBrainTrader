@@ -1,23 +1,23 @@
-[20:50:35] [network] run start, mode=live
-[20:50:35] [house] 0 new electronic PTRs in the last 30 days
-[20:50:35] [house] 0 stock trades parsed
-[20:50:36] [senate] home 200, csrf found
-[20:50:36] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[20:50:36] [senate] 0 new electronic PTRs
-[20:50:36] [senate] 0 stock trades parsed
-[20:50:40] [insider] 150 recent Form 4 filings, 16 new
-[20:50:46] [insider] 1 open-market trades found (1 buys)
-[20:50:46] [network] 1 new signals saved
-[20:50:53] [network] 63 candidates scored, 58 cleared the bar of 65
-[20:50:53] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
-[20:50:53] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[20:50:53] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
-[20:50:53] [network]    85 MTDR   insider  Stetson Glenn W              senior exec (EVP and COO) +20; $50,800 buy +5; 8 other buyer(s) in 30d +20
-[20:50:53] [network]    85 EGBN   insider  Curley Stephen Russell       senior exec (President/CEO) +20; $149,582 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[20:50:53] [network]    85 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO) +20; $249,989 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[20:50:53] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; fresh (<=3 days) +5; 8 other buyer(s) in 30d +20; already up 8% -10
-[20:50:53] [network]    85 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[20:50:53] [network]    83 AFCG   insider  TANNENBAUM LEONARD M         director +8; $100,827 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[20:50:53] [network]    80 AN     insider  EDMUNDS C COLEMAN            officer +10; $100,850 buy +10; 3 other buyer(s) in 30d +20
-[20:50:54] [trader] no more buys: max open positions reached
-[20:50:54] [network] run complete
+[20:59:05] [network] run start, mode=live
+[20:59:05] [house] 0 new electronic PTRs in the last 30 days
+[20:59:05] [house] 0 stock trades parsed
+[20:59:05] [senate] home 200, csrf found
+[20:59:05] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[20:59:05] [senate] 0 new electronic PTRs
+[20:59:05] [senate] 0 stock trades parsed
+[20:59:14] [insider] 157 recent Form 4 filings, 10 new
+[20:59:19] [insider] 0 open-market trades found (0 buys)
+[20:59:19] [network] 0 new signals saved
+[20:59:21] [network] 62 candidates scored, 58 cleared the bar of 65
+[20:59:21] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
+[20:59:21] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:59:21] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
+[20:59:21] [network]    85 MTDR   insider  Stetson Glenn W              senior exec (EVP and COO) +20; $50,800 buy +5; 8 other buyer(s) in 30d +20
+[20:59:21] [network]    85 EGBN   insider  Curley Stephen Russell       senior exec (President/CEO) +20; $149,582 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:59:21] [network]    85 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO) +20; $249,989 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:59:21] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; fresh (<=3 days) +5; 8 other buyer(s) in 30d +20; already up 8% -10
+[20:59:21] [network]    85 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:59:21] [network]    83 AFCG   insider  TANNENBAUM LEONARD M         director +8; $100,827 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[20:59:21] [network]    80 AN     insider  EDMUNDS C COLEMAN            officer +10; $100,850 buy +10; 3 other buyer(s) in 30d +20
+[20:59:21] [trader] no more buys: max open positions reached
+[20:59:22] [network] run complete
