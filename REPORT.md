@@ -1,25 +1,25 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-13 22:00 UTC. Paper account, no real money._
+_Updated 2026-11-13 22:48 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,123.95 | $-259.14 | $+123.95 (+0.12%) | $+9.53 | $100 |
+| $100,061.25 | $-321.84 | $+61.25 (+0.06%) | $+4.71 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 16 | $177.97 | $177.75 | $-3.52 | insider Szlosek Thomas A (score 90) |
-| BA | 8 | $177.90 | $171.17 | $-53.84 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $170.51 | $-59.12 | insider Buckley Mortimer J (score 73) |
 | BBTX | 125 | $17.00 | $16.00 | $-125.00 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.19 | $-20.57 | insider KAMFAR RAMIN (score 73) |
+| BPRE | 121 | $12.36 | $12.30 | $-7.26 | insider KAMFAR RAMIN (score 73) |
 | BXMT | 261 | $11.36 | $10.67 | $-180.09 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $36.35 | $+44.94 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.47 | $+19.82 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $59.05 | $+237.54 | insider TAN LIP BU (score 85) |
-| KYN | 215 | $13.94 | $13.93 | $-2.15 | insider Baker James C (score 85) |
-| LBRT | 242 | $12.51 | $13.06 | $+133.10 | insider Gusek Ron (score 85) |
+| INTC | 55 | $54.74 | $58.83 | $+225.17 | insider TAN LIP BU (score 85) |
+| KYN | 215 | $13.94 | $13.94 | $+0.00 | insider Baker James C (score 85) |
+| LBRT | 242 | $12.51 | $12.81 | $+72.60 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $75.82 | $-64.26 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $53.47 | $+185.85 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $18.02 | $+9.96 | insider Barrett Patrick Sean (score 70) |
@@ -42,12 +42,17 @@ _Updated 2026-11-13 22:00 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 25
-- Insider buys: 481
-- Sells tracked: 1459
+- Insider buys: 486
+- Sells tracked: 1485
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-13 | MRBK | 0 | Warriner Kenneth Thomas | too small ($16,185) |
+| 2026-11-13 | GLP | 60 | Global GP LLC | $442,475 buy +15; fresh (<=3 days) +5 |
+| 2026-11-13 | NTHI | 75 | Heshmatpour Amir F | senior exec (CEO, President) +20; $150,501 buy +10; fresh (<=3 days) +5 |
+| 2026-11-13 | UPST | 85 | Gu Paul | senior exec (Chief Executive Officer) +20; $1,028,400 buy +20; fresh (<=3 days) +5 |
+| 2026-11-13 | CTEV | 85 | Dalton Travis | senior exec (Pres., CEO & Executive Chair) +20; $149,927 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-13 | BW | 78 | Tato Joseph A | director +8; $52,692 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-13 | ALDX | 0 | Alfieri Michael | too small ($6,500) |
 | 2026-11-13 | BW | 0 | Moeller Philip D | too small ($13,950) |
@@ -68,8 +73,3 @@ _Updated 2026-11-13 22:00 UTC. Paper account, no real money._
 | 2026-11-13 | TEAM | 85 | Cannon-Brookes Michael | senior exec (CEO, Co-Founder) +20; $2,004,422 buy +20; fresh (<=3 days) +5 |
 | 2026-11-13 | KEEL | 0 | Freedman Amy | price $1.85 under minimum |
 | 2026-11-13 | CAT | 63 | MacLennan David | director +8; $208,635 buy +10; fresh (<=3 days) +5 |
-| 2026-11-13 | AKAM | 85 | LEIGHTON F THOMSON | senior exec (Chief Executive Officer) +20; $2,552,400 buy +20; fresh (<=3 days) +5 |
-| 2026-11-13 | ALT | 0 | Durso Jerome Benedict | price $1.64 under minimum |
-| 2026-11-13 | ALDX | 0 | DOUGLAS RICHARD | price $0.65 under minimum |
-| 2026-11-13 | ALT | 0 | Pisano Wayne | too small ($16,350) |
-| 2026-11-13 | XBIT | 0 | SIMARD JOHN | price $1.95 under minimum |

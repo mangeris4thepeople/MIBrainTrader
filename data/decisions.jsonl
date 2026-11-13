@@ -500,3 +500,8 @@
 {"signal": "F4-0001630805-26-000091-buy", "ticker": "BW", "person": "Moeller Philip D", "source": "insider", "score": 0, "reasons": ["too small ($13,950)"], "date": "2026-11-13"}
 {"signal": "F4-0001193125-26-460801-buy", "ticker": "ALDX", "person": "Alfieri Michael", "source": "insider", "score": 0, "reasons": ["too small ($6,500)"], "date": "2026-11-13"}
 {"signal": "F4-0001630805-26-000089-buy", "ticker": "BW", "person": "Tato Joseph A", "source": "insider", "score": 78, "reasons": ["director +8", "$52,692 buy +5", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-11-13"}
+{"signal": "F4-0001628280-26-073944-buy", "ticker": "CTEV", "person": "Dalton Travis", "source": "insider", "score": 85, "reasons": ["senior exec (Pres., CEO & Executive Chair) +20", "$149,927 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-13"}
+{"signal": "F4-0001832812-26-000012-buy", "ticker": "UPST", "person": "Gu Paul", "source": "insider", "score": 85, "reasons": ["senior exec (Chief Executive Officer) +20", "$1,028,400 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-13"}
+{"signal": "F4-0001213900-26-119920-buy", "ticker": "NTHI", "person": "Heshmatpour Amir F", "source": "insider", "score": 75, "reasons": ["senior exec (CEO, President) +20", "$150,501 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-13"}
+{"signal": "F4-0001339396-26-000088-buy", "ticker": "GLP", "person": "Global GP LLC", "source": "insider", "score": 60, "reasons": ["$442,475 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-13"}
+{"signal": "F4-0002131880-26-000008-buy", "ticker": "MRBK", "person": "Warriner Kenneth Thomas", "source": "insider", "score": 0, "reasons": ["too small ($16,185)"], "date": "2026-11-13"}
