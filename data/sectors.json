@@ -7,6 +7,10 @@
   "sector": "Unknown",
   "sic": ""
  },
+ "ALNY": {
+  "sector": "Health care and biotech",
+  "sic": "2834"
+ },
  "AN": {
   "sector": "Retail and distribution",
   "sic": "5500"
@@ -35,6 +39,18 @@
   "sector": "Health care and biotech",
   "sic": "2836"
  },
+ "BKD": {
+  "sector": "Health care and biotech",
+  "sic": "8050"
+ },
+ "BLMN": {
+  "sector": "Retail and distribution",
+  "sic": "5812"
+ },
+ "BOOT": {
+  "sector": "Retail and distribution",
+  "sic": "5661"
+ },
  "BPRE": {
   "sector": "Unknown",
   "sic": ""
@@ -42,6 +58,10 @@
  "BSM": {
   "sector": "Energy",
   "sic": "1311"
+ },
+ "BW": {
+  "sector": "Industrials and manufacturing",
+  "sic": "3433"
  },
  "BXMT": {
   "sector": "Real estate and REITs",
@@ -87,9 +107,17 @@
   "sector": "Banks and lenders",
   "sic": "6022"
  },
+ "ENOV": {
+  "sector": "Health care and biotech",
+  "sic": "3842"
+ },
  "ENPH": {
   "sector": "Technology",
   "sic": "3674"
+ },
+ "EQPT": {
+  "sector": "Services and other",
+  "sic": "7359"
  },
  "ETRA": {
   "sector": "Health care and biotech",
@@ -107,9 +135,17 @@
   "sector": "Banks and lenders",
   "sic": "6022"
  },
+ "FLG": {
+  "sector": "Banks and lenders",
+  "sic": "6036"
+ },
  "FLOC": {
   "sector": "Industrials and manufacturing",
   "sic": "3533"
+ },
+ "FRPH": {
+  "sector": "Real estate and REITs",
+  "sic": "6500"
  },
  "FUN": {
   "sector": "Services and other",
@@ -127,9 +163,17 @@
   "sector": "Services and other",
   "sic": "7000"
  },
+ "HPP": {
+  "sector": "Real estate and REITs",
+  "sic": "6500"
+ },
  "INTC": {
   "sector": "Technology",
   "sic": "3674"
+ },
+ "JYNT": {
+  "sector": "Brokers and asset managers",
+  "sic": "6794"
  },
  "KMI": {
   "sector": "Utilities",
@@ -151,6 +195,10 @@
   "sector": "Energy",
   "sic": "1389"
  },
+ "LILA": {
+  "sector": "Media and telecom",
+  "sic": "4841"
+ },
  "LRN": {
   "sector": "Services and other",
   "sic": "8200"
@@ -170,6 +218,10 @@
  "MTDR": {
   "sector": "Energy",
   "sic": "1311"
+ },
+ "NOMD": {
+  "sector": "Food and beverage",
+  "sic": "2000"
  },
  "NTHI": {
   "sector": "Health care and biotech",
@@ -206,6 +258,10 @@
  "ROL": {
   "sector": "Services and other",
   "sic": "7340"
+ },
+ "RWAY": {
+  "sector": "Unknown",
+  "sic": ""
  },
  "SCQC": {
   "sector": "Brokers and asset managers",
@@ -246,6 +302,10 @@
  "TBBK": {
   "sector": "Banks and lenders",
   "sic": "6021"
+ },
+ "TEAM": {
+  "sector": "Technology",
+  "sic": "7372"
  },
  "TRNS": {
   "sector": "Industrials and manufacturing",

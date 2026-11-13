@@ -461,3 +461,13 @@
 {"signal": "F4-0001191420-26-000014-buy", "ticker": "HPP", "person": "COLEMAN VICTOR J", "source": "insider", "score": 85, "reasons": ["senior exec (Chief Executive Officer) +20", "$182,000 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-13"}
 {"signal": "F4-0001193125-26-458974-buy", "ticker": "VISN", "person": "Watts Claudius E. IV", "source": "insider", "score": 63, "reasons": ["director +8", "$198,195 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-13"}
 {"signal": "F4-0001193125-26-458972-buy", "ticker": "VISN", "person": "Watts Claudius E. IV", "source": "insider", "score": 63, "reasons": ["director +8", "$831,060 buy +15"], "date": "2026-11-13"}
+{"signal": "F4-0001193125-26-458961-buy", "ticker": "ENOV", "person": "Wienbar Sharon L", "source": "insider", "score": 63, "reasons": ["director +8", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-13"}
+{"signal": "F4-0001193125-26-458960-buy", "ticker": "ENOV", "person": "Lalor Angela S", "source": "insider", "score": 68, "reasons": ["director +8", "$50,193 buy +5", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-13"}
+{"signal": "F4-0001193125-26-458918-buy", "ticker": "IOSP", "person": "PARRETTE LESLIE J", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-11-13"}
+{"signal": "F4-0000912282-26-001461-buy", "ticker": "BGDE", "person": "Endeavor Blockchain, LLC", "source": "insider", "score": 0, "reasons": ["price $2.63 under minimum"], "date": "2026-11-13"}
+{"signal": "F4-0000929638-26-004269-buy", "ticker": "EXFY", "person": "McLaughlin Steven J.", "source": "insider", "score": 0, "reasons": ["price $1.83 under minimum"], "date": "2026-11-13"}
+{"signal": "F4-0001581001-26-000010-buy", "ticker": "STKS", "person": "Segal Jonathan", "source": "insider", "score": 0, "reasons": ["price $1.01 under minimum"], "date": "2026-11-13"}
+{"signal": "H-20035831-0", "ticker": "T", "person": "David J. Taylor", "source": "congress", "score": 43, "reasons": ["filed in 9d +8"], "date": "2026-11-13"}
+{"signal": "H-20035831-1", "ticker": "T", "person": "David J. Taylor", "source": "congress", "score": 43, "reasons": ["filed in 9d +8"], "date": "2026-11-13"}
+{"signal": "F4-0001409722-26-000015-buy", "ticker": "CCNE", "person": "Peduzzi Michael D", "source": "insider", "score": 0, "reasons": ["too small ($17,817)"], "date": "2026-11-13"}
+{"signal": "F4-0001630805-26-000087-buy", "ticker": "BW", "person": "Young Kenneth M", "source": "insider", "score": 75, "reasons": ["senior exec (Chief Executive Officer) +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-13"}

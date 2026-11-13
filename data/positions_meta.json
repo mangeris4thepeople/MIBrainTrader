@@ -8,15 +8,6 @@
   "signal": "F4-0001293167-26-000006-buy",
   "source": "insider"
  },
- "API": {
-  "date": "2026-11-04",
-  "entry": 4.25,
-  "person": "Zhao Bin",
-  "qty": 354,
-  "score": 70,
-  "signal": "F4-0001193125-26-446310-buy",
-  "source": "insider"
- },
  "BA": {
   "date": "2026-11-04",
   "entry": 177.9,
@@ -24,15 +15,6 @@
   "qty": 8,
   "score": 73,
   "signal": "F4-0001225208-26-008642-buy",
-  "source": "insider"
- },
- "BANC": {
-  "date": "2026-11-04",
-  "entry": 19.2299,
-  "person": "WOLFF JARED M",
-  "qty": 78,
-  "score": 65,
-  "signal": "F4-0001200277-26-000006-buy",
   "source": "insider"
  },
  "BBTX": {
@@ -87,6 +69,15 @@
   "qty": 55,
   "score": 85,
   "signal": "F4-0000050863-26-000195-buy",
+  "source": "insider"
+ },
+ "KYN": {
+  "date": "2026-11-13",
+  "entry": 13.91,
+  "person": "Baker James C",
+  "qty": 215,
+  "score": 85,
+  "signal": "F4-0001331674-26-000005-buy",
   "source": "insider"
  },
  "LBRT": {
@@ -195,6 +186,15 @@
   "qty": 31,
   "score": 73,
   "signal": "F4-0002039852-26-000132-buy",
+  "source": "insider"
+ },
+ "TEAM": {
+  "date": "2026-11-13",
+  "entry": 150.95,
+  "person": "Cannon-Brookes Michael",
+  "qty": 19,
+  "score": 85,
+  "signal": "F4-0001666120-26-000033-buy",
   "source": "insider"
  },
  "TRTX": {
