@@ -475,3 +475,4 @@
 {"signal": "F4-0001493152-26-051673-buy", "ticker": "LPCN", "person": "Patel Mahesh V.", "source": "insider", "score": 0, "reasons": ["price $1.66 under minimum"], "date": "2026-11-13"}
 {"signal": "F4-0001236849-26-000015-buy", "ticker": "NGS", "person": "JACKSON JOHN EARL", "source": "insider", "score": 58, "reasons": ["director +8", "$57,790 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-13"}
 {"signal": "F4-0001062993-26-006003-buy", "ticker": "GROW", "person": "Gator Capital Management, LLC", "source": "insider", "score": 0, "reasons": ["price $2.56 under minimum"], "date": "2026-11-13"}
+{"signal": "F4-0001193125-26-460514-buy", "ticker": "XBIT", "person": "SIMARD JOHN", "source": "insider", "score": 0, "reasons": ["price $1.95 under minimum"], "date": "2026-11-13"}
