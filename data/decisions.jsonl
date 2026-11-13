@@ -454,3 +454,10 @@
 {"signal": "F4-0001214659-26-014038-buy", "ticker": "JYNT", "person": "JOBSON CHARLES E", "source": "insider", "score": 70, "reasons": ["10% owner +5", "$1,570,171 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-12"}
 {"signal": "F4-0001193125-26-458834-buy", "ticker": "LRMR", "person": "Celano Michael", "source": "insider", "score": 0, "reasons": ["price $2.69 under minimum"], "date": "2026-11-12"}
 {"signal": "F4-0001510281-26-000433-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($14,040)"], "date": "2026-11-12"}
+{"signal": "F4-0001193125-26-458830-buy", "ticker": "LRMR", "person": "Shankar Gopi", "source": "insider", "score": 0, "reasons": ["too small ($13,549)"], "date": "2026-11-13"}
+{"signal": "F4-0001104659-26-126429-buy", "ticker": "ASR", "person": "Perez Anton Jose Antonio", "source": "insider", "score": 63, "reasons": ["director +8", "$497,650 buy +15"], "date": "2026-11-13"}
+{"signal": "F4-0001193125-26-459008-buy", "ticker": "LRMR", "person": "Hamilton Thomas Edward", "source": "insider", "score": 0, "reasons": ["price $2.69 under minimum"], "date": "2026-11-13"}
+{"signal": "F4-0001229310-26-000014-buy", "ticker": "HPP", "person": "BORTZ JON E", "source": "insider", "score": 78, "reasons": ["director +8", "$680,112 buy +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-13"}
+{"signal": "F4-0001191420-26-000014-buy", "ticker": "HPP", "person": "COLEMAN VICTOR J", "source": "insider", "score": 85, "reasons": ["senior exec (Chief Executive Officer) +20", "$182,000 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-13"}
+{"signal": "F4-0001193125-26-458974-buy", "ticker": "VISN", "person": "Watts Claudius E. IV", "source": "insider", "score": 63, "reasons": ["director +8", "$198,195 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-13"}
+{"signal": "F4-0001193125-26-458972-buy", "ticker": "VISN", "person": "Watts Claudius E. IV", "source": "insider", "score": 63, "reasons": ["director +8", "$831,060 buy +15"], "date": "2026-11-13"}

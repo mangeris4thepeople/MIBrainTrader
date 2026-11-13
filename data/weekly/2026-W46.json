@@ -5,14 +5,14 @@
   "to": "2026-11-13",
   "trading_days": 4,
   "start_equity": 99283.46,
-  "end_equity": 100445.11,
-  "pnl": 1161.65,
+  "end_equity": 100370.6,
+  "pnl": 1087.14,
   "target": 400.0,
   "daily_equity": {
    "2026-11-09": 100495.81,
    "2026-11-10": 100272.88,
    "2026-11-11": 100915.57,
-   "2026-11-12": 100445.11
+   "2026-11-12": 100370.6
   },
   "spy_daily": {
    "2026-11-09": 0.0141,
@@ -142,7 +142,7 @@
   "avg_win": 357.5,
   "avg_loss": -168.66,
   "realized": 229.18,
-  "unrealized_open": 257.3,
+  "unrealized_open": 182.79,
   "exits": {
    "stop loss": 5,
    "take profit": 3
@@ -153,14 +153,14 @@
     "closed": 3,
     "wins": 1,
     "realized": 10.92,
-    "open_pnl": -201.86
+    "open_pnl": -202.76
    },
    "85+": {
     "opened": 8,
     "closed": 1,
     "wins": 0,
     "realized": -238.16,
-    "open_pnl": 664.41
+    "open_pnl": 590.8
    },
    "75-84": {
     "opened": 10,
@@ -176,7 +176,7 @@
     "closed": 8,
     "wins": 3,
     "realized": 229.18,
-    "open_pnl": 257.3
+    "open_pnl": 182.79
    }
   },
   "by_role": {
@@ -185,14 +185,14 @@
     "closed": 5,
     "wins": 2,
     "realized": 213.16,
-    "open_pnl": -274.51
+    "open_pnl": -275.41
    },
    "Senior exec": {
     "opened": 18,
     "closed": 2,
     "wins": 1,
     "realized": 163.64,
-    "open_pnl": 447.21
+    "open_pnl": 373.6
    },
    "10% owner": {
     "opened": 3,
@@ -229,7 +229,7 @@
     "closed": 3,
     "wins": 1,
     "realized": 70.98,
-    "open_pnl": 335.01
+    "open_pnl": 281.11
    },
    "Unknown": {
     "opened": 1,
@@ -278,14 +278,14 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -258.07
+    "open_pnl": -277.78
    },
    "Transport and autos": {
     "opened": 1,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -47.21
+    "open_pnl": -48.11
    },
    "Industrials and manufacturing": {
     "opened": 1,
@@ -305,7 +305,7 @@
   "blocked": {
    "cooldown": 2
   },
-  "pnl": 445.11,
+  "pnl": 370.6,
   "trading_days": 12
  }
 }

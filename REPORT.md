@@ -1,25 +1,25 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-12 23:48 UTC. Paper account, no real money._
+_Updated 2026-11-13 03:26 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,445.11 | $-611.22 | $+445.11 (+0.45%) | $+37.09 | $100 |
+| $100,370.60 | $-685.73 | $+370.60 (+0.37%) | $+30.88 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 15 | $193.88 | $180.51 | $-200.55 | insider Szlosek Thomas A (score 100) |
 | API | 354 | $4.25 | $4.06 | $-67.26 | insider Zhao Bin (score 70) |
-| BA | 8 | $177.90 | $172.00 | $-47.21 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $171.89 | $-48.11 | insider Buckley Mortimer J (score 73) |
 | BANC | 78 | $19.23 | $17.80 | $-111.53 | insider WOLFF JARED M (score 65) |
 | BBTX | 125 | $17.00 | $16.98 | $-2.50 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.05 | $-37.51 | insider KAMFAR RAMIN (score 73) |
-| BXMT | 261 | $11.36 | $10.82 | $-140.94 | insider Johnson Timothy Steven (score 95) |
+| BXMT | 261 | $11.36 | $10.74 | $-160.65 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $35.97 | $+28.98 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.07 | $-14.58 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $62.05 | $+402.27 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $61.07 | $+348.37 | insider TAN LIP BU (score 85) |
 | LBRT | 242 | $12.51 | $12.92 | $+99.22 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $75.29 | $-73.80 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $52.81 | $+146.91 | insider Calvert Christopher P (score 95) |
@@ -42,12 +42,19 @@ _Updated 2026-11-12 23:48 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 23
-- Insider buys: 438
-- Sells tracked: 1351
+- Insider buys: 450
+- Sells tracked: 1381
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-13 | VISN | 63 | Watts Claudius E. IV | director +8; $831,060 buy +15 |
+| 2026-11-13 | VISN | 63 | Watts Claudius E. IV | director +8; $198,195 buy +10; fresh (<=3 days) +5 |
+| 2026-11-13 | HPP | 85 | COLEMAN VICTOR J | senior exec (Chief Executive Officer) +20; $182,000 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-13 | HPP | 78 | BORTZ JON E | director +8; $680,112 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-13 | LRMR | 0 | Hamilton Thomas Edward | price $2.69 under minimum |
+| 2026-11-13 | ASR | 63 | Perez Anton Jose Antonio | director +8; $497,650 buy +15 |
+| 2026-11-13 | LRMR | 0 | Shankar Gopi | too small ($13,549) |
 | 2026-11-12 | JOF | 0 | Saba Capital Management, L.P. | too small ($14,040) |
 | 2026-11-12 | LRMR | 0 | Celano Michael | price $2.69 under minimum |
 | 2026-11-12 | JYNT | 70 | JOBSON CHARLES E | 10% owner +5; $1,570,171 buy +20; fresh (<=3 days) +5 |
@@ -66,10 +73,3 @@ _Updated 2026-11-12 23:48 UTC. Paper account, no real money._
 | 2026-11-12 | EP | 0 | Energy Evolution Master Fund, Ltd. | price $2.44 under minimum |
 | 2026-11-12 | OFIX | 55 | Juniper Investment Company, LLC | fund 10% owner -10; $5,106,709 buy +20; fresh (<=3 days) +5 |
 | 2026-11-12 | KGS | 53 | Montana Margaret C | director +8; fresh (<=3 days) +5 |
-| 2026-11-12 | MXF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $755,308 buy +15; fresh (<=3 days) +5 |
-| 2026-11-12 | CSQR | 63 | Kelley Philip M | director +8; $172,400 buy +10; fresh (<=3 days) +5 |
-| 2026-11-12 | FMC | 0 | Tack Luc Jules R | too small ($14,078) |
-| 2026-11-12 | AIRS | 0 | Jashnani Yogesh | too small ($24,047) |
-| 2026-11-12 | FLG | 80 | Otting Joseph M | senior exec (Exec Chairman and CEO) +20; $496,429 buy +15; fresh (<=3 days) +5 |
-| 2026-11-12 | BX | 58 | Porat Ruth | director +8; $54,721 buy +5; fresh (<=3 days) +5 |
-| 2026-11-12 | DAR | 43 | Adair Charles L | director +8; fresh (<=3 days) +5; already up 8% -10 |

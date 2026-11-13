@@ -1,23 +1,23 @@
-[23:48:05] [network] run start, mode=live
-[23:48:05] [house] 0 new electronic PTRs in the last 30 days
-[23:48:05] [house] 0 stock trades parsed
-[23:48:06] [senate] home 200, csrf found
-[23:48:06] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[23:48:07] [senate] 0 new electronic PTRs
-[23:48:07] [senate] 0 stock trades parsed
-[23:48:08] [insider] 155 recent Form 4 filings, 77 new
-[23:48:39] [insider] 42 open-market trades found (12 buys)
-[23:48:39] [network] 42 new signals saved
-[23:48:51] [network] 81 candidates scored, 70 cleared the bar of 65
-[23:48:51] [network]   100 AN     insider  Manley Michael Mark          senior exec (CEO and Director) +20; $1,031,024 buy +20; 3 other buyer(s) in 30d +20
-[23:48:51] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
-[23:48:51] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[23:48:51] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; fresh (<=3 days) +5; 8 other buyer(s) in 30d +20
-[23:48:51] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
-[23:48:51] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
-[23:48:51] [network]    88 BBTX   insider  RA CAPITAL MANAGEMENT, L.P.  director +8; $46,639,957 buy +20; 2 other buyer(s) in 30d +20
-[23:48:51] [network]    88 ASPE   insider  Thompson Peter A.            director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[23:48:51] [network]    88 ASPE   insider  ORBIMED ADVISORS LLC         director +8; $15,000,000 buy +20; 3 other buyer(s) in 30d +20
-[23:48:51] [network]    85 BBTX   insider  Salvia Investment GmbH       10% owner +5; $6,000,000 buy +20; 2 other buyer(s) in 30d +20
-[23:48:51] [network] market closed: scored only, no orders
-[23:48:51] [network] run complete
+[03:25:19] [network] run start, mode=live
+[03:25:19] [house] 0 new electronic PTRs in the last 30 days
+[03:25:19] [house] 0 stock trades parsed
+[03:25:19] [senate] home 200, csrf found
+[03:25:19] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[03:25:20] [senate] 0 new electronic PTRs
+[03:25:20] [senate] 0 stock trades parsed
+[03:25:21] [insider] 145 recent Form 4 filings, 89 new
+[03:25:58] [insider] 42 open-market trades found (12 buys)
+[03:25:58] [network] 42 new signals saved
+[03:26:12] [network] 86 candidates scored, 62 cleared the bar of 65
+[03:26:12] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $256,800 buy +15; 8 other buyer(s) in 30d +20
+[03:26:12] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[03:26:12] [network]    95 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; fresh (<=3 days) +5; 8 other buyer(s) in 30d +20
+[03:26:12] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $2,616,098 buy +20; 1 other buyer(s) in 30d +10
+[03:26:12] [network]    90 AN     insider  Szlosek Thomas A             senior exec (EVP & CFO) +20; $199,800 buy +10; 3 other buyer(s) in 30d +20
+[03:26:12] [network]    85 KYN    insider  Baker James C                senior exec (President) +20; $331,085 buy +15; 1 other buyer(s) in 30d +10
+[03:26:12] [network]    85 MTDR   insider  Stetson Glenn W              senior exec (EVP and COO) +20; $50,800 buy +5; 8 other buyer(s) in 30d +20
+[03:26:12] [network]    85 EGBN   insider  Curley Stephen Russell       senior exec (President/CEO) +20; $149,582 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[03:26:12] [network]    85 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +20; $2,013,990 buy +20; fresh (<=3 days) +5
+[03:26:12] [network]    85 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO) +20; $249,989 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[03:26:12] [network] market closed: scored only, no orders
+[03:26:13] [network] run complete
