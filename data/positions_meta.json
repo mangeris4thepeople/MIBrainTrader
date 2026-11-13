@@ -1,11 +1,11 @@
 {
  "AN": {
-  "date": "2026-11-05",
-  "entry": 193.88,
+  "date": "2026-11-13",
+  "entry": 177.5,
   "person": "Szlosek Thomas A",
-  "qty": 15,
-  "score": 100,
-  "signal": "F4-0001293167-26-000006-buy",
+  "qty": 16,
+  "score": 90,
+  "signal": "F4-0001293167-26-000008-buy",
   "source": "insider"
  },
  "BA": {
@@ -73,7 +73,7 @@
  },
  "KYN": {
   "date": "2026-11-13",
-  "entry": 13.91,
+  "entry": 13.94,
   "person": "Baker James C",
   "qty": 215,
   "score": 85,
@@ -190,7 +190,7 @@
  },
  "TEAM": {
   "date": "2026-11-13",
-  "entry": 150.95,
+  "entry": 151.02,
   "person": "Cannon-Brookes Michael",
   "qty": 19,
   "score": 85,

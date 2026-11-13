@@ -471,3 +471,7 @@
 {"signal": "H-20035831-1", "ticker": "T", "person": "David J. Taylor", "source": "congress", "score": 43, "reasons": ["filed in 9d +8"], "date": "2026-11-13"}
 {"signal": "F4-0001409722-26-000015-buy", "ticker": "CCNE", "person": "Peduzzi Michael D", "source": "insider", "score": 0, "reasons": ["too small ($17,817)"], "date": "2026-11-13"}
 {"signal": "F4-0001630805-26-000087-buy", "ticker": "BW", "person": "Young Kenneth M", "source": "insider", "score": 75, "reasons": ["senior exec (Chief Executive Officer) +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-13"}
+{"signal": "F4-0001197193-26-000008-buy", "ticker": "WY", "person": "BECKWITT RICHARD", "source": "insider", "score": 68, "reasons": ["director +8", "$306,600 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-13"}
+{"signal": "F4-0001493152-26-051673-buy", "ticker": "LPCN", "person": "Patel Mahesh V.", "source": "insider", "score": 0, "reasons": ["price $1.66 under minimum"], "date": "2026-11-13"}
+{"signal": "F4-0001236849-26-000015-buy", "ticker": "NGS", "person": "JACKSON JOHN EARL", "source": "insider", "score": 58, "reasons": ["director +8", "$57,790 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-13"}
+{"signal": "F4-0001062993-26-006003-buy", "ticker": "GROW", "person": "Gator Capital Management, LLC", "source": "insider", "score": 0, "reasons": ["price $2.56 under minimum"], "date": "2026-11-13"}

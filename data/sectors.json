@@ -338,5 +338,9 @@
  "WCC": {
   "sector": "Retail and distribution",
   "sic": "5063"
+ },
+ "WY": {
+  "sector": "Real estate and REITs",
+  "sic": "6798"
  }
 }

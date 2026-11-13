@@ -1,51 +1,56 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-13 20:03 UTC. Paper account, no real money._
+_Updated 2026-11-13 20:28 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,139.78 | $-243.31 | $+139.78 (+0.14%) | $+10.75 | $100 |
+| $100,158.24 | $-224.85 | $+158.24 (+0.16%) | $+12.17 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 15 | $193.88 | $178.09 | $-236.85 | insider Szlosek Thomas A (score 100) |
-| BA | 8 | $177.90 | $171.19 | $-53.64 | insider Buckley Mortimer J (score 73) |
-| BBTX | 125 | $17.00 | $16.34 | $-82.50 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.12 | $-29.05 | insider KAMFAR RAMIN (score 73) |
-| BXMT | 261 | $11.36 | $10.73 | $-164.43 | insider Johnson Timothy Steven (score 95) |
-| CRBG | 42 | $35.28 | $36.19 | $+38.01 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| FCPT | 86 | $23.24 | $23.14 | $-8.56 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $59.36 | $+254.32 | insider TAN LIP BU (score 85) |
-| LBRT | 242 | $12.51 | $12.88 | $+89.54 | insider Gusek Ron (score 85) |
-| LRN | 18 | $79.39 | $75.95 | $-61.92 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $53.18 | $+168.74 | insider Calvert Christopher P (score 95) |
-| OCFC | 83 | $17.90 | $18.05 | $+12.46 | insider Barrett Patrick Sean (score 70) |
-| PAM | 30 | $66.35 | $64.78 | $-47.10 | insider Zuberbuhler Adolfo Fernando (score 75) |
-| PNFP | 14 | $101.12 | $100.55 | $-7.98 | insider INGRAM DAVID B (score 68) |
-| PRLB | 30 | $67.22 | $67.48 | $+7.95 | insider Krishna Suresh (score 80) |
+| BA | 8 | $177.90 | $171.19 | $-53.68 | insider Buckley Mortimer J (score 73) |
+| BBTX | 125 | $17.00 | $16.35 | $-81.25 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.11 | $-30.25 | insider KAMFAR RAMIN (score 73) |
+| BXMT | 261 | $11.36 | $10.70 | $-173.56 | insider Johnson Timothy Steven (score 95) |
+| CRBG | 42 | $35.28 | $36.23 | $+40.11 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| FCPT | 86 | $23.24 | $23.13 | $-9.42 | insider Lenehan William H (score 75) |
+| INTC | 55 | $54.74 | $59.45 | $+259.27 | insider TAN LIP BU (score 85) |
+| KYN | 215 | $13.94 | $13.93 | $-2.15 | insider Baker James C (score 85) |
+| LBRT | 242 | $12.51 | $12.96 | $+107.69 | insider Gusek Ron (score 85) |
+| LRN | 18 | $79.39 | $75.90 | $-62.82 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $53.35 | $+178.77 | insider Calvert Christopher P (score 95) |
+| OCFC | 83 | $17.90 | $18.05 | $+12.87 | insider Barrett Patrick Sean (score 70) |
+| PAM | 30 | $66.35 | $64.91 | $-43.20 | insider Zuberbuhler Adolfo Fernando (score 75) |
+| PNFP | 14 | $101.12 | $100.75 | $-5.18 | insider INGRAM DAVID B (score 68) |
+| PRLB | 30 | $67.22 | $67.41 | $+5.76 | insider Krishna Suresh (score 80) |
 | ROL | 54 | $36.88 | $38.84 | $+105.57 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.86 | $-19.00 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| SITE | 17 | $117.79 | $112.81 | $-84.58 | insider BLACK DOUG (score 80) |
-| STRZ | 130 | $23.54 | $25.82 | $+297.05 | insider Hirsch Jeffrey (score 85) |
-| TBBK | 31 | $47.94 | $48.07 | $+4.03 | insider Cohn Matthew (score 73) |
-| TRTX | 293 | $6.78 | $6.49 | $-86.44 | insider SILVERSTEIN WENDY (score 83) |
+| SITE | 17 | $117.79 | $112.75 | $-85.77 | insider BLACK DOUG (score 80) |
+| STRZ | 130 | $23.54 | $25.85 | $+300.30 | insider Hirsch Jeffrey (score 85) |
+| TBBK | 31 | $47.94 | $48.34 | $+12.40 | insider Cohn Matthew (score 73) |
+| TEAM | 19 | $151.02 | $151.03 | $+0.19 | insider Cannon-Brookes Michael (score 85) |
+| TRTX | 293 | $6.78 | $6.47 | $-90.83 | insider SILVERSTEIN WENDY (score 83) |
 | UTMD | 22 | $68.70 | $72.40 | $+81.42 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
-- Trades opened: 36
-- Trades closed: 10 (3 winners)
+- Trades opened: 37
+- Trades closed: 11 (3 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 25
-- Insider buys: 452
-- Sells tracked: 1389
+- Insider buys: 456
+- Sells tracked: 1393
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-13 | GROW | 0 | Gator Capital Management, LLC | price $2.56 under minimum |
+| 2026-11-13 | NGS | 58 | JACKSON JOHN EARL | director +8; $57,790 buy +5; fresh (<=3 days) +5 |
+| 2026-11-13 | LPCN | 0 | Patel Mahesh V. | price $1.66 under minimum |
+| 2026-11-13 | WY | 68 | BECKWITT RICHARD | director +8; $306,600 buy +15; fresh (<=3 days) +5 |
 | 2026-11-13 | BW | 75 | Young Kenneth M | senior exec (Chief Executive Officer) +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-13 | CCNE | 0 | Peduzzi Michael D | too small ($17,817) |
 | 2026-11-13 | T | 43 | David J. Taylor | filed in 9d +8 |
@@ -67,13 +72,7 @@ _Updated 2026-11-13 20:03 UTC. Paper account, no real money._
 | 2026-11-12 | LRMR | 0 | Celano Michael | price $2.69 under minimum |
 | 2026-11-12 | JYNT | 70 | JOBSON CHARLES E | 10% owner +5; $1,570,171 buy +20; fresh (<=3 days) +5 |
 | 2026-11-12 | LRMR | 0 | Harlow John B. Jr. | price $2.69 under minimum |
-| 2026-11-12 | LRMR | 0 | Truitt Joseph | too small ($9,792) |
-| 2026-11-12 | LRMR | 0 | THOMAS FRANK E | too small ($21,800) |
-| 2026-11-12 | LRMR | 0 | BEN-MAIMON CAROLE | price $2.69 under minimum |
-| 2026-11-12 | MTDR | 95 | Foran Joseph Wm | senior exec (Chairman and CEO) +20; $123,225 buy +10; fresh (<=3 days) +5; 8 other buyer(s) in 30d +20 |
 
 ## This run
-- closed API stop or target hit
-- closed BANC stop or target hit
-- opened KYN (score 85)
-- opened TEAM (score 85)
+- closed AN stop or target hit
+- opened AN (score 90)
