@@ -87,8 +87,9 @@ def main():
     events = []
     if market_is_open(api):
         sells = [s for s in recent if s.get("side") == "sell"]
-        events += trader.exits(api, live, sells)
-        events += trader.enter(api, live, ranked)
+        closed_now = trader.exits(api, live, sells)
+        events += closed_now
+        events += trader.enter(api, live, ranked, just_closed=closed_now)
     else:
         log(BOT, "market closed: scored only, no orders")
 

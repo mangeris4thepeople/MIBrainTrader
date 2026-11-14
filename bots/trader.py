@@ -90,8 +90,12 @@ def exits(api, live, sell_signals):
     return events
 
 
-def enter(api, live, ranked):
-    """Executor: place bracket buys for the top-scored signals the Risk Governor allows."""
+def enter(api, live, ranked, just_closed=None):
+    """Executor: place bracket buys for the top-scored signals the Risk Governor allows.
+
+    just_closed: close events from this same run (from exits()). They are not in trades.jsonl
+    yet, so without them a stock stopped out minutes ago could be bought straight back.
+    """
     acct = api.account()
     positions = api.positions()
     held = {p["symbol"] for p in positions} | {o["symbol"] for o in api.open_orders()}
@@ -101,6 +105,8 @@ def enter(api, live, ranked):
     cutoff = (now_utc().date() - timedelta(days=RISK["reentry_cooldown_days"])).isoformat()
     cooling = {t["ticker"] for t in read_jsonl("trades.jsonl")
                if t.get("event") == "closed" and (t.get("pnl") or 0) < 0 and t.get("date", "") >= cutoff}
+    cooling |= {t["ticker"] for t in (just_closed or [])
+                if t.get("event") == "closed" and (t.get("pnl") or 0) < 0}
     events, blocks = [], []
     equity = float(acct["equity"])
 

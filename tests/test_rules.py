@@ -58,3 +58,23 @@ def test_weekly_runs_on_real_ledger():
     files = sorted((DATA / "weekly").glob("*.json"))
     d = json.loads(files[-1].read_text())
     assert "week" in d and "lifetime" in d and d["lifetime"]["opened"] >= 1
+
+
+def test_cooldown_covers_stop_out_in_same_run(monkeypatch, tmp_path):
+    # Nov 13: AN stopped out for $-251 and was bought straight back in the same run,
+    # because the close was only written to trades.jsonl after the buy step ran.
+    setup(monkeypatch, tmp_path, {})
+    api = FakeAPI(-0.004, [])
+    closed = [{"event": "closed", "ticker": "AN", "pnl": -251.45},
+              {"event": "closed", "ticker": "WIN", "pnl": 120.0}]
+    ev = trader.enter(api, True, [sig("AN", 1), sig("WIN", 2)], just_closed=closed)
+    assert api.orders == ["WIN"] and [e["ticker"] for e in ev] == ["WIN"]
+
+
+def test_cooldown_still_reads_ledger(monkeypatch, tmp_path):
+    setup(monkeypatch, tmp_path, {})
+    monkeypatch.setattr(trader, "read_jsonl", lambda n: [
+        {"event": "closed", "ticker": "OLD", "pnl": -50.0, "date": trader.today_str()}])
+    api = FakeAPI(-0.004, [])
+    trader.enter(api, True, [sig("OLD", 1), sig("NEW", 2)])
+    assert api.orders == ["NEW"]

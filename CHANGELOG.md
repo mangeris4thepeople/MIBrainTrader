@@ -2,6 +2,26 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2026-11-14 (week 2026-W46, Nov 9 to Nov 13)
+
+**One fix, no strategy changes.**
+
+The numbers:
+- Week P&L $+908.59 vs a $500 target (5 trading days), about $182 a day vs $100. Since start $+192.05 over 13 days vs $1,300.
+- Account +0.92% for the week vs S&P 500 (SPY) about +1.53%. A rising market carried most of the week; the network trailed it by about 0.6 points.
+- Closed 5 this week (2 wins, 3 losses, 40%). Lifetime closed 11 (3 wins, 8 losses, 27%). Average win $+357.50 vs average loss $-167.25, so wins are about 2.1 times losses and the break-even win rate is about 32%.
+- Exits this week: 2 take profits (SRRK $+285.26, ETRA $+385.44), 3 stop losses (API $-123.90, BANC $-119.33, AN $-251.45).
+- Blocks: cooldown 2 (both ASPE on Nov 10, one stock), sector cap 1 (EGBN Nov 13, already 3 banks held). Red-day brake did not fire (SPY never fell 1% on a day). Public price data was not reachable from the review, so whether those blocks helped is not checked.
+
+Change 1 (bug fix, makes an existing rule work as written): the 7-day re-buy cooldown now also counts losing closes from the same run.
+- On Nov 13 AN hit its stop for $-251.45 and the same run bought 16 AN straight back at $177.50 (score 90, a new filing by the same CFO). The close was only written to trades.jsonl after the buy step had already read it, so the cooldown never saw it.
+- trader.enter() now takes the run's exit events (just_closed) and adds any losing close to the cooldown list. run_network passes them in. Two new tests cover this.
+- The AN position bought on Nov 13 is left alone; its normal stop and target still apply.
+
+Why nothing else changed:
+- 11 closed trades in total. No score band, insider type or sector has 10 or more closed trades. Directors are now 2 of 5 ($+213) and senior execs 1 of 5 ($-331), a reversal from last week, which shows how noisy these small slices are.
+- 85+ band is 0 of 2 closed ($-489.61) but holds $+690.34 of open gains. Not enough to resize.
+
 ## 2026-11-07 (week 2026-W45, Nov 2 to Nov 6)
 
 **No rule changes this week.**
