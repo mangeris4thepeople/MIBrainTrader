@@ -508,3 +508,6 @@
 {"signal": "F4-0001193125-26-461218-buy", "ticker": "GLXZ", "person": "BOUSHY JOHN M", "source": "insider", "score": 0, "reasons": ["too small ($17,775)"], "date": "2026-11-13"}
 {"signal": "F4-0001104659-26-127276-buy", "ticker": "FISN", "person": "Muller Elizabeth", "source": "insider", "score": 0, "reasons": ["too small ($21,612)"], "date": "2026-11-13"}
 {"signal": "F4-0001214659-26-014168-buy", "ticker": "JYNT", "person": "JOBSON CHARLES E", "source": "insider", "score": 0, "reasons": ["too small ($18,786)"], "date": "2026-11-13"}
+{"signal": "F4-0001610717-26-000454-buy", "ticker": "CRVS", "person": "Arcara Jeffrey", "source": "insider", "score": 60, "reasons": ["officer +10", "$50,475 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-14"}
+{"signal": "F4-0000905148-26-004801-buy", "ticker": "ZLAB", "person": "GAYNOR RICHARD", "source": "insider", "score": 48, "reasons": ["director +8"], "date": "2026-11-14"}
+{"signal": "F4-0001493152-26-051920-buy", "ticker": "NXGL", "person": "Kieser Brian Joseph", "source": "insider", "score": 75, "reasons": ["senior exec (Interim CEO) +20", "$732,688 buy +15", "1 other buyer(s) in 30d +10", "down -30% since trade -10"], "date": "2026-11-14"}
