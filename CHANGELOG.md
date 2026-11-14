@@ -2,6 +2,23 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2026-11-14, later the same day (Doug's request: full trade review and a $40,000 money cap)
+
+Change: new rule max_invested_dollars = $40,000. A buy that would push the money in stocks (held plus buys still waiting to fill) past $40,000 is skipped and logged as "money cap". This only tightens the rules; no limit was loosened.
+- About $51,000 is in stocks today across 24 positions, so no new buys happen until stops, targets or time exits bring it under $40,000. Nothing is force sold.
+- Blocked buys are now written once per day per stock and rule, so the cap does not flood blocks.jsonl. Three new tests.
+
+Review of all 35 filled buys (public daily prices through Nov 13):
+- Total result +$592 on $72,896 bought. Money tied up averaged about $31,000 a day, so about 0.75% a week on the money in stocks. Week W46 alone was about 1.8%, in a week the S&P 500 closed up about 2.6% (the tally's +1.53% is measured at run times, not at the close).
+- Take profits: all 3 (ENPH, SRRK, ETRA) fell after the sale (now -24%, -16%, -2% from the exit). The 20% target earned its keep. Replayed with no cap or a 30% cap the book makes about $0 instead of +$604.
+- Stop losses: of 8, two bounced after the stop (ASPE +12%, MSM +6%), two kept falling (TTMI -10%, DINO -3%), four are flat. Stops at 5% or 6% replay about the same as 8% (+$695, +$719).
+- By score: 65 to 74 lost $157 on 14 buys (-0.8%), 75 to 84 made $599 on 10 (+3.0%), 85+ made $151 on 11 (+0.5%).
+- Seven positions were up 9% to 19% at their peak and gave most of it back while waiting for 20%.
+
+Two ideas proposed to Doug, NOT applied (13 trading days, replayed on the same trades that suggested them):
+1. Buy only scores of 75+. Replay: +$716 with about $18,000 tied up instead of $31,000, about 1.5% a week on the money in stocks.
+2. Sell any stock still under +2% after 5 trading days. Replay: +$848 instead of +$604, about 1.3% a week. Both together: about 1.8% a week.
+
 ## 2026-11-14 (week 2026-W46, Nov 9 to Nov 13)
 
 **One fix, no strategy changes.**

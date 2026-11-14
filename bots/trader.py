@@ -90,6 +90,18 @@ def exits(api, live, sell_signals):
     return events
 
 
+def _log_blocks(blocks):
+    """Write each blocked buy once per day per stock and rule, however many runs see it."""
+    key = lambda b: (b["date"], b["ticker"], b["reason"].split(":")[0].split(" (")[0])
+    seen = {key(b) for b in read_jsonl("blocks.jsonl") if b.get("reason") and b.get("date") == today_str()}
+    fresh = []
+    for b in blocks:
+        if key(b) not in seen:
+            seen.add(key(b))
+            fresh.append(b)
+    append_jsonl("blocks.jsonl", fresh)
+
+
 def enter(api, live, ranked, just_closed=None):
     """Executor: place bracket buys for the top-scored signals the Risk Governor allows.
 
@@ -109,6 +121,10 @@ def enter(api, live, ranked, just_closed=None):
                 if t.get("event") == "closed" and (t.get("pnl") or 0) < 0}
     events, blocks = [], []
     equity = float(acct["equity"])
+    # Money cap: what is already in stocks, plus buy orders still waiting to fill
+    invested = sum(abs(float(p.get("market_value") or 0)) for p in positions)
+    invested += sum(float(o.get("qty") or 0) * float(o.get("limit_price") or 0)
+                    for o in api.open_orders() if o.get("side") == "buy")
 
     def blocked(sig, sc, why):
         log(BOT, f"skip {sig['ticker']}: {why}")
@@ -127,7 +143,7 @@ def enter(api, live, ranked, just_closed=None):
         for sig, sc, _, _ in ranked:
             blocked(sig, sc, f"red-day brake (SPY {spy:+.2%})")
         if live:
-            append_jsonl("blocks.jsonl", blocks)
+            _log_blocks(blocks)
         return events
 
     # Sector cap: at most N positions per sector, counting what is held and what is bought today
@@ -159,6 +175,9 @@ def enter(api, live, ranked, just_closed=None):
         qty = math.floor(dollars / price)
         if qty < 1:
             continue
+        if invested + qty * price > RISK["max_invested_dollars"]:
+            blocked(sig, sc, f"money cap: ${invested:,.0f} in stocks, limit ${RISK['max_invested_dollars']:,.0f}")
+            continue
         stop = price * (1 - RISK["stop_loss_pct"])
         take = price * (1 + RISK["take_profit_pct"])
         msg = f"BUY {qty} {sym} @~${price:.2f} (${qty * price:,.0f}) score {sc}: {sig['source']} {sig.get('person')}"
@@ -170,6 +189,7 @@ def enter(api, live, ranked, just_closed=None):
                 continue
         log(BOT, msg + ("" if live else " (dry run)"))
         held.add(sym)
+        invested += qty * price
         in_sector[sec] = in_sector.get(sec, 0) + 1
         trades_today.append(sym)
         positions.append({"symbol": sym})
@@ -180,7 +200,7 @@ def enter(api, live, ranked, just_closed=None):
                        "role": sig.get("role"), "sector": sec, "signal": sig["id"], "date": today_str(),
                        "spy_day": round(spy, 4) if spy is not None else None, "dry_run": not live})
     if live:
-        append_jsonl("blocks.jsonl", blocks)
+        _log_blocks(blocks)
         save_json("positions_meta.json", meta)
         days = load_json("buys_by_day.json", {})
         days[today_str()] = trades_today

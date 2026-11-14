@@ -78,3 +78,34 @@ def test_cooldown_still_reads_ledger(monkeypatch, tmp_path):
     api = FakeAPI(-0.004, [])
     trader.enter(api, True, [sig("OLD", 1), sig("NEW", 2)])
     assert api.orders == ["NEW"]
+
+
+def test_money_cap_blocks_buys_past_40k(monkeypatch, tmp_path):
+    from bots.common import RISK
+    assert RISK["max_invested_dollars"] == 40000
+    setup(monkeypatch, tmp_path, {})
+    api = FakeAPI(-0.004, ["H1"])
+    api.positions = lambda: [{"symbol": "H1", "market_value": "37500"}]
+    # each buy is 2% of 100k = $2,000: the first fits (39,500), the second would pass 40,000
+    ev = trader.enter(api, True, [sig("A1", 1), sig("A2", 2)])
+    assert api.orders == ["A1"] and [e["ticker"] for e in ev] == ["A1"]
+
+
+def test_money_cap_counts_unfilled_buy_orders(monkeypatch, tmp_path):
+    setup(monkeypatch, tmp_path, {})
+    api = FakeAPI(-0.004, [])
+    api.positions = lambda: [{"symbol": "H1", "market_value": "36000"}]
+    api.open_orders = lambda: [{"symbol": "W1", "side": "buy", "qty": "100", "limit_price": "30"}]
+    assert trader.enter(api, True, [sig("A1", 1)]) == [] and api.orders == []
+
+
+def test_blocks_logged_once_per_day(monkeypatch, tmp_path):
+    setup(monkeypatch, tmp_path, {})
+    written = []
+    monkeypatch.setattr(trader, "append_jsonl", lambda n, r: written.extend(r))
+    monkeypatch.setattr(trader, "read_jsonl", lambda n: list(written) if n == "blocks.jsonl" else [])
+    for _ in range(3):
+        api = FakeAPI(-0.004, ["H1"])
+        api.positions = lambda: [{"symbol": "H1", "market_value": "39900"}]
+        trader.enter(api, True, [sig("A1", 1)])
+    assert len(written) == 1 and written[0]["reason"].startswith("money cap")

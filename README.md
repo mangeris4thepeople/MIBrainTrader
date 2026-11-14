@@ -21,6 +21,7 @@ GitHub Actions starts one session run each weekday morning. It stays alive throu
 - Buys only signals scoring 65+ out of 100. Size 1.5% to 3% of equity by score.
 - Every buy is a bracket order: 8% stop loss, 20% take profit.
 - Max 25 open positions, max 6 new buys a day, no new buys after a 3% down day.
+- Money cap: at most $40,000 in stocks at once (held plus buys still waiting to fill). A buy that would pass it is skipped and logged.
 - Exits after 45 days, or when the same insider or member files a sale.
 - Red-day brake: no new buys while the S&P 500 (SPY) is down 1% or more on the day.
 - Sector cap: at most 2 positions per sector (SEC industry code), held plus bought today.
