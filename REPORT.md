@@ -1,23 +1,23 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-16 22:31 UTC. Paper account, no real money._
+_Updated 2026-11-16 22:53 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,429.80 | $-762.12 | $-570.20 (-0.57%) | $-40.73 | $100 |
+| $99,422.18 | $-769.74 | $-577.82 (-0.58%) | $-41.27 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 16 | $177.97 | $178.07 | $+1.60 | insider Szlosek Thomas A (score 90) |
-| BA | 8 | $177.90 | $165.40 | $-100.00 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $165.44 | $-99.68 | insider Buckley Mortimer J (score 73) |
 | BBTX | 125 | $17.00 | $15.98 | $-127.50 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.16 | $-24.20 | insider KAMFAR RAMIN (score 73) |
 | BXMT | 261 | $11.36 | $10.75 | $-159.21 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $35.71 | $+18.06 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.18 | $-5.12 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $53.55 | $-65.23 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $53.52 | $-66.88 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.65 | $-62.35 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.66 | $+36.30 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.55 | $-51.12 | insider Haggart Dylan G. (score 73) |
@@ -29,7 +29,7 @@ _Updated 2026-11-16 22:31 UTC. Paper account, no real money._
 | ROL | 54 | $36.88 | $39.11 | $+120.42 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| SITE | 17 | $117.79 | $117.88 | $+1.53 | insider BLACK DOUG (score 80) |
+| SITE | 17 | $117.79 | $117.51 | $-4.76 | insider BLACK DOUG (score 80) |
 | STRZ | 130 | $23.54 | $25.81 | $+295.10 | insider Hirsch Jeffrey (score 85) |
 | TBBK | 31 | $47.94 | $48.13 | $+5.89 | insider Cohn Matthew (score 73) |
 | TEAM | 19 | $151.02 | $149.50 | $-28.88 | insider Cannon-Brookes Michael (score 85) |
