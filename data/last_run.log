@@ -1,24 +1,23 @@
-[23:19:00] [network] run start, mode=live
-[23:19:00] [house] 4 new electronic PTRs in the last 30 days
-[23:19:01] [house] 1 stock trades parsed
-[23:19:01] [senate] home 200, csrf found
-[23:19:01] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[23:19:01] [senate] 0 new electronic PTRs
-[23:19:01] [senate] 0 stock trades parsed
-[23:20:43] [insider] feed page 0 failed: no response
-[23:20:43] [insider] 0 recent Form 4 filings, 0 new
-[23:20:43] [insider] 0 open-market trades found (0 buys)
-[23:20:43] [network] 1 new signals saved
-[23:20:45] [network] 49 candidates scored, 48 cleared the bar of 65
-[23:20:45] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 1 other buyer(s) in 30d +10
-[23:20:45] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
-[23:20:45] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
-[23:20:45] [network]    90 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 1 other buyer(s) in 30d +10
-[23:20:45] [network]    85 MTDR   insider  Stetson Glenn W              senior exec (EVP and COO) +20; $50,800 buy +5; 8 other buyer(s) in 30d +20
-[23:20:45] [network]    85 BW     insider  Young Kenneth M              senior exec (Chief Executive Officer) +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[23:20:45] [network]    85 AKAM   insider  LEIGHTON F THOMSON           senior exec (Chief Executive Officer) +20; $2,552,400 buy +20; fresh (<=3 days) +5
-[23:20:45] [network]    83 HPP    insider  BORTZ JON E                  director +8; $680,112 buy +15; 2 other buyer(s) in 30d +20
-[23:20:45] [network]    83 KGS    insider  Darden Alexander Newsom      director +8; $449,900 buy +15; 2 other buyer(s) in 30d +20
-[23:20:45] [network]    83 FUN    insider  JAFFER REHAN                 director +8; $9,246,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[23:20:45] [network] market closed: scored only, no orders
-[23:20:45] [network] run complete
+[23:30:39] [network] run start, mode=live
+[23:30:39] [house] 0 new electronic PTRs in the last 30 days
+[23:30:39] [house] 0 stock trades parsed
+[23:30:39] [senate] home 200, csrf found
+[23:30:40] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[23:30:40] [senate] 0 new electronic PTRs
+[23:30:40] [senate] 0 stock trades parsed
+[23:32:20] [insider] 161 recent Form 4 filings, 161 new
+[23:33:33] [insider] 49 open-market trades found (30 buys)
+[23:33:33] [network] 49 new signals saved
+[23:33:47] [network] 79 candidates scored, 59 cleared the bar of 65
+[23:33:47] [network]   100 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[23:33:47] [network]    95 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[23:33:47] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 1 other buyer(s) in 30d +10
+[23:33:47] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
+[23:33:47] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
+[23:33:47] [network]    90 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 1 other buyer(s) in 30d +10
+[23:33:47] [network]    90 ADIG   insider  Carlet Michael               senior exec (Executive VP, CFO) +20; $99,896 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[23:33:47] [network]    90 ADIG   insider  Copeland Alicia Crispin      senior exec (Executive VP and COO) +20; $50,550 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[23:33:47] [network]    85 MTDR   insider  Stetson Glenn W              senior exec (EVP and COO) +20; $50,800 buy +5; 8 other buyer(s) in 30d +20
+[23:33:47] [network]    85 BW     insider  Young Kenneth M              senior exec (Chief Executive Officer) +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[23:33:47] [network] market closed: scored only, no orders
+[23:33:48] [network] run complete
