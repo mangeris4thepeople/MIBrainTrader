@@ -1,24 +1,24 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-16 23:33 UTC. Paper account, no real money._
+_Updated 2026-11-16 23:46 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,151.78 | $-1,040.14 | $-848.22 (-0.85%) | $-60.59 | $100 |
+| $99,261.54 | $-930.38 | $-738.46 (-0.74%) | $-52.75 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 16 | $177.97 | $178.07 | $+1.60 | insider Szlosek Thomas A (score 90) |
-| BA | 8 | $177.90 | $165.33 | $-100.59 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $165.62 | $-98.26 | insider Buckley Mortimer J (score 73) |
 | BBTX | 125 | $17.00 | $15.98 | $-127.50 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.16 | $-24.20 | insider KAMFAR RAMIN (score 73) |
 | BXMT | 261 | $11.36 | $10.70 | $-172.26 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $35.71 | $+18.06 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.18 | $-5.12 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $52.87 | $-102.63 | insider TAN LIP BU (score 85) |
-| KYN | 215 | $13.94 | $13.65 | $-62.35 | insider Baker James C (score 85) |
+| INTC | 55 | $54.74 | $52.98 | $-96.67 | insider TAN LIP BU (score 85) |
+| KYN | 215 | $13.94 | $13.65 | $-61.51 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.25 | $-62.92 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.55 | $-51.12 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $51.54 | $+71.98 | insider Calvert Christopher P (score 95) |
@@ -29,7 +29,7 @@ _Updated 2026-11-16 23:33 UTC. Paper account, no real money._
 | ROL | 54 | $36.88 | $39.11 | $+120.42 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| SITE | 17 | $117.79 | $110.90 | $-117.13 | insider BLACK DOUG (score 80) |
+| SITE | 17 | $117.79 | $116.82 | $-16.49 | insider BLACK DOUG (score 80) |
 | STRZ | 130 | $23.54 | $25.81 | $+295.10 | insider Hirsch Jeffrey (score 85) |
 | TBBK | 31 | $47.94 | $48.13 | $+5.89 | insider Cohn Matthew (score 73) |
 | TEAM | 19 | $151.02 | $149.70 | $-25.08 | insider Cannon-Brookes Michael (score 85) |
@@ -42,12 +42,13 @@ _Updated 2026-11-16 23:33 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 25
-- Insider buys: 534
-- Sells tracked: 1559
+- Insider buys: 535
+- Sells tracked: 1562
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-16 | DAIO | 0 | Red Oak Partners, LLC | price $2.58 under minimum |
 | 2026-11-16 | AOMR | 73 | Morgan Jonathan | director +8; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-16 | AOMR | 78 | MINAMI W D | director +8; $53,255 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-16 | AOMR | 73 | Savarese Noelle | director +8; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
@@ -72,4 +73,3 @@ _Updated 2026-11-16 23:33 UTC. Paper account, no real money._
 | 2026-11-16 | FPS | 85 | Hottinger Tyson | officer +10; $244,956 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-11-16 | ADIG | 90 | Copeland Alicia Crispin | senior exec (Executive VP and COO) +20; $50,550 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20 |
 | 2026-11-16 | HL | 63 | Andres Dale | director +8; $125,000 buy +10; fresh (<=3 days) +5 |
-| 2026-11-16 | EP | 0 | Energy Evolution Master Fund, Ltd. | price $2.38 under minimum |
