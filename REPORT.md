@@ -1,40 +1,40 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-14 03:14 UTC. Paper account, no real money._
+_Updated 2026-11-16 22:31 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $100,192.05 | $-191.04 | $+192.05 (+0.19%) | $+14.77 | $100 |
+| $99,429.80 | $-762.12 | $-570.20 (-0.57%) | $-40.73 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $177.75 | $-3.52 | insider Szlosek Thomas A (score 90) |
-| BA | 8 | $177.90 | $171.50 | $-51.20 | insider Buckley Mortimer J (score 73) |
-| BBTX | 125 | $17.00 | $16.09 | $-113.75 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.19 | $-20.57 | insider KAMFAR RAMIN (score 73) |
-| BXMT | 261 | $11.36 | $10.69 | $-174.87 | insider Johnson Timothy Steven (score 95) |
-| CRBG | 42 | $35.28 | $36.35 | $+44.94 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| FCPT | 86 | $23.24 | $23.32 | $+6.92 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $59.66 | $+270.82 | insider TAN LIP BU (score 85) |
-| KYN | 215 | $13.94 | $13.93 | $-2.15 | insider Baker James C (score 85) |
-| LBRT | 242 | $12.51 | $13.06 | $+133.10 | insider Gusek Ron (score 85) |
-| LRN | 18 | $79.39 | $75.82 | $-64.26 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $53.47 | $+185.85 | insider Calvert Christopher P (score 95) |
-| OCFC | 83 | $17.90 | $18.00 | $+8.30 | insider Barrett Patrick Sean (score 70) |
-| PAM | 30 | $66.35 | $65.21 | $-34.20 | insider Zuberbuhler Adolfo Fernando (score 75) |
-| PNFP | 14 | $101.12 | $101.05 | $-0.98 | insider INGRAM DAVID B (score 68) |
-| PRLB | 30 | $67.22 | $67.55 | $+9.90 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $38.88 | $+108.00 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQC | 149 | $9.99 | $9.86 | $-19.00 |   (score ?) |
-| SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| SITE | 17 | $117.79 | $112.57 | $-88.74 | insider BLACK DOUG (score 80) |
-| STRZ | 130 | $23.54 | $25.88 | $+304.20 | insider Hirsch Jeffrey (score 85) |
-| TBBK | 31 | $47.94 | $48.62 | $+21.08 | insider Cohn Matthew (score 73) |
-| TEAM | 19 | $151.02 | $149.99 | $-19.57 | insider Cannon-Brookes Michael (score 85) |
-| TRTX | 293 | $6.78 | $6.47 | $-90.83 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $71.97 | $+71.94 | insider CORNWELL KEVIN L (score 70) |
+| AN | 16 | $177.97 | $178.07 | $+1.60 | insider Szlosek Thomas A (score 90) |
+| BA | 8 | $177.90 | $165.40 | $-100.00 | insider Buckley Mortimer J (score 73) |
+| BBTX | 125 | $17.00 | $15.98 | $-127.50 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $12.16 | $-24.20 | insider KAMFAR RAMIN (score 73) |
+| BXMT | 261 | $11.36 | $10.75 | $-159.21 | insider Johnson Timothy Steven (score 95) |
+| CRBG | 42 | $35.28 | $35.71 | $+18.06 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| FCPT | 86 | $23.24 | $23.18 | $-5.12 | insider Lenehan William H (score 75) |
+| INTC | 55 | $54.74 | $53.55 | $-65.23 | insider TAN LIP BU (score 85) |
+| KYN | 215 | $13.94 | $13.65 | $-62.35 | insider Baker James C (score 85) |
+| LBRT | 242 | $12.51 | $12.66 | $+36.30 | insider Gusek Ron (score 85) |
+| LRN | 18 | $79.39 | $76.55 | $-51.12 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $51.54 | $+71.98 | insider Calvert Christopher P (score 95) |
+| OCFC | 83 | $17.90 | $18.06 | $+13.28 | insider Barrett Patrick Sean (score 70) |
+| PAM | 30 | $66.35 | $61.37 | $-149.40 | insider Zuberbuhler Adolfo Fernando (score 75) |
+| PNFP | 14 | $101.12 | $100.42 | $-9.80 | insider INGRAM DAVID B (score 68) |
+| PRLB | 30 | $67.22 | $65.15 | $-62.10 | insider Krishna Suresh (score 80) |
+| ROL | 54 | $36.88 | $39.11 | $+120.42 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
+| SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
+| SITE | 17 | $117.79 | $117.88 | $+1.53 | insider BLACK DOUG (score 80) |
+| STRZ | 130 | $23.54 | $25.81 | $+295.10 | insider Hirsch Jeffrey (score 85) |
+| TBBK | 31 | $47.94 | $48.13 | $+5.89 | insider Cohn Matthew (score 73) |
+| TEAM | 19 | $151.02 | $149.50 | $-28.88 | insider Cannon-Brookes Michael (score 85) |
+| TRTX | 293 | $6.78 | $6.56 | $-64.46 | insider SILVERSTEIN WENDY (score 83) |
+| UTMD | 22 | $68.70 | $72.36 | $+80.52 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 37
@@ -48,6 +48,18 @@ _Updated 2026-11-14 03:14 UTC. Paper account, no real money._
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-16 | TRS | 0 | Tredwell Daniel P | too small ($2,527) |
+| 2026-11-16 | IOND | 68 | Abbate Michael | director +8; $1,291,579 buy +20 |
+| 2026-11-16 | CTRI | 58 | Patton Charles R. | director +8; $249,920 buy +10 |
+| 2026-11-16 | INDI | 0 | ALDRICH DAVID J | price $1.94 under minimum |
+| 2026-11-16 | FRPH | 0 | Baker John D. III | too small ($930) |
+| 2026-11-16 | STWD | 90 | STERNLICHT BARRY S | senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 1 other buyer(s) in 30d +10 |
+| 2026-11-16 | BHAI | 0 | BHAV Partners II LLC | SPAC or SPAC unit |
+| 2026-11-16 | STWD | 78 | Pollack Jonathan Lee | director +8; $2,013,450 buy +20; 1 other buyer(s) in 30d +10 |
+| 2026-11-16 | ADMQ | 0 | Tsang Chi Kwong | insider trade too old |
+| 2026-11-16 | VANI | 0 | Dwyer Donald | too small ($19,645) |
+| 2026-11-16 | STIM | 0 | Chernett Jorey | price $1.25 under minimum |
+| 2026-11-16 | NXGL | 48 | glassman steven mark | director +8; 1 other buyer(s) in 30d +10; down -29% since trade -10 |
 | 2026-11-14 | NXGL | 75 | Kieser Brian Joseph | senior exec (Interim CEO) +20; $732,688 buy +15; 1 other buyer(s) in 30d +10; down -30% since trade -10 |
 | 2026-11-14 | ZLAB | 48 | GAYNOR RICHARD | director +8 |
 | 2026-11-14 | CRVS | 60 | Arcara Jeffrey | officer +10; $50,475 buy +5; fresh (<=3 days) +5 |
@@ -61,15 +73,3 @@ _Updated 2026-11-14 03:14 UTC. Paper account, no real money._
 | 2026-11-13 | CTEV | 85 | Dalton Travis | senior exec (Pres., CEO & Executive Chair) +20; $149,927 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-13 | BW | 78 | Tato Joseph A | director +8; $52,692 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-13 | ALDX | 0 | Alfieri Michael | too small ($6,500) |
-| 2026-11-13 | BW | 0 | Moeller Philip D | too small ($13,950) |
-| 2026-11-13 | GAM | 35 | Stark Eugene S | officer +10; $88,000 buy +5; fresh (<=3 days) +5; already up 197% since trade -25 |
-| 2026-11-13 | ARR | 0 | Macauley Desmond | too small ($11,830) |
-| 2026-11-13 | SJT | 70 | OLIVER ERIC L | 10% owner +5; $2,012,408 buy +20; fresh (<=3 days) +5 |
-| 2026-11-13 | FUN | 83 | JAFFER REHAN | director +8; $9,246,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-13 | VISN | 68 | Yates Timothy T | director +8; $98,682 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-13 | LOAN | 65 | RAN ASSAF | senior exec (President and CEO) +20; fresh (<=3 days) +5 |
-| 2026-11-13 | HPP | 85 | LAMMAS MARK T | senior exec (President) +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-13 | TRTX | 0 | Gillmore Michael | too small ($16,250) |
-| 2026-11-13 | TRTX | 78 | Smith Michael Bradley | director +8; $64,600 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-13 | KGS | 88 | Darden Alexander Newsom | director +8; $449,900 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-13 | KGS | 73 | Holloway Gretchen Lynn | director +8; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |

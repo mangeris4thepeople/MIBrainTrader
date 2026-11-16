@@ -511,3 +511,15 @@
 {"signal": "F4-0001610717-26-000454-buy", "ticker": "CRVS", "person": "Arcara Jeffrey", "source": "insider", "score": 60, "reasons": ["officer +10", "$50,475 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-14"}
 {"signal": "F4-0000905148-26-004801-buy", "ticker": "ZLAB", "person": "GAYNOR RICHARD", "source": "insider", "score": 48, "reasons": ["director +8"], "date": "2026-11-14"}
 {"signal": "F4-0001493152-26-051920-buy", "ticker": "NXGL", "person": "Kieser Brian Joseph", "source": "insider", "score": 75, "reasons": ["senior exec (Interim CEO) +20", "$732,688 buy +15", "1 other buyer(s) in 30d +10", "down -30% since trade -10"], "date": "2026-11-14"}
+{"signal": "F4-0001493152-26-051917-buy", "ticker": "NXGL", "person": "glassman steven mark", "source": "insider", "score": 48, "reasons": ["director +8", "1 other buyer(s) in 30d +10", "down -29% since trade -10"], "date": "2026-11-16"}
+{"signal": "F4-0001193805-26-001472-buy", "ticker": "STIM", "person": "Chernett Jorey", "source": "insider", "score": 0, "reasons": ["price $1.25 under minimum"], "date": "2026-11-16"}
+{"signal": "F4-0001753926-26-002139-buy", "ticker": "VANI", "person": "Dwyer Donald", "source": "insider", "score": 0, "reasons": ["too small ($19,645)"], "date": "2026-11-16"}
+{"signal": "F4-0001493152-26-051904-buy", "ticker": "ADMQ", "person": "Tsang Chi Kwong", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-11-16"}
+{"signal": "F4-0000905148-26-004807-buy", "ticker": "STWD", "person": "Pollack Jonathan Lee", "source": "insider", "score": 78, "reasons": ["director +8", "$2,013,450 buy +20", "1 other buyer(s) in 30d +10"], "date": "2026-11-16"}
+{"signal": "F4-0001213900-26-120043-buy", "ticker": "BHAI", "person": "BHAV Partners II LLC", "source": "insider", "score": 0, "reasons": ["SPAC or SPAC unit"], "date": "2026-11-16"}
+{"signal": "F4-0000905148-26-004805-buy", "ticker": "STWD", "person": "STERNLICHT BARRY S", "source": "insider", "score": 90, "reasons": ["senior exec (CEO, Chairman of the Board) +20", "$14,697,682 buy +20", "1 other buyer(s) in 30d +10"], "date": "2026-11-16"}
+{"signal": "F4-0000897069-26-001928-buy", "ticker": "FRPH", "person": "Baker John D. III", "source": "insider", "score": 0, "reasons": ["too small ($930)"], "date": "2026-11-16"}
+{"signal": "F4-0001025092-26-000012-buy", "ticker": "INDI", "person": "ALDRICH DAVID J", "source": "insider", "score": 0, "reasons": ["price $1.94 under minimum"], "date": "2026-11-16"}
+{"signal": "F4-0001981599-26-000141-buy", "ticker": "CTRI", "person": "Patton Charles R.", "source": "insider", "score": 58, "reasons": ["director +8", "$249,920 buy +10"], "date": "2026-11-16"}
+{"signal": "F4-0001185185-26-005414-buy", "ticker": "IOND", "person": "Abbate Michael", "source": "insider", "score": 68, "reasons": ["director +8", "$1,291,579 buy +20"], "date": "2026-11-16"}
+{"signal": "F4-0001399401-26-000010-buy", "ticker": "TRS", "person": "Tredwell Daniel P", "source": "insider", "score": 0, "reasons": ["too small ($2,527)"], "date": "2026-11-16"}
