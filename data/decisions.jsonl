@@ -596,3 +596,6 @@
 {"signal": "F4-0001712189-26-000067-buy", "ticker": "TH", "person": "PATENAUDE PAMELA H.", "source": "insider", "score": 48, "reasons": ["director +8"], "date": "2026-11-17"}
 {"signal": "F4-0000891839-26-000491-buy", "ticker": "OPNW", "person": "Stedham Adam H", "source": "insider", "score": 0, "reasons": ["too small ($19,600)"], "date": "2026-11-17"}
 {"signal": "F4-0001193125-26-465590-buy", "ticker": "UPBD", "person": "Jain Charu", "source": "insider", "score": 68, "reasons": ["director +8", "2 other buyer(s) in 30d +20"], "date": "2026-11-17"}
+{"signal": "F4-0001193125-26-465663-buy", "ticker": "ITG", "person": "Braun III Francis A", "source": "insider", "score": 0, "reasons": ["too small ($18,970)"], "date": "2026-11-17"}
+{"signal": "F4-0001193125-26-465657-buy", "ticker": "LXU", "person": "Ackerman Jonathan Z.", "source": "insider", "score": 0, "reasons": ["too small ($11,080)"], "date": "2026-11-17"}
+{"signal": "F4-0001814026-26-000004-buy", "ticker": "FKYS", "person": "Karas Michelle M.", "source": "insider", "score": 0, "reasons": ["too small ($1,159)"], "date": "2026-11-17"}
