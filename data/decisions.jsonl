@@ -617,3 +617,5 @@
 {"signal": "F4-0001193125-26-465790-buy", "ticker": "AWRE", "person": "Amlani Ajay K", "source": "insider", "score": 0, "reasons": ["too small ($10,560)"], "date": "2026-11-17"}
 {"signal": "F4-0001766478-26-000078-buy", "ticker": "AOMR", "person": "JONES CRAIG B", "source": "insider", "score": 68, "reasons": ["director +8", "4 other buyer(s) in 30d +20"], "date": "2026-11-17"}
 {"signal": "F4-0001195975-26-000007-buy", "ticker": "OPEN", "person": "HAMILTON DANA", "source": "insider", "score": 0, "reasons": ["price $1.18 under minimum"], "date": "2026-11-17"}
+{"signal": "F4-0001104659-26-129202-buy", "ticker": "FISN", "person": "JANOVER BLAKE", "source": "insider", "score": 0, "reasons": ["too small ($11,079)"], "date": "2026-11-17"}
+{"signal": "F4-0001104659-26-129201-buy", "ticker": "FISN", "person": "Peres Mark Wayne", "source": "insider", "score": 0, "reasons": ["too small ($5,000)"], "date": "2026-11-17"}
