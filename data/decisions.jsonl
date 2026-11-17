@@ -561,3 +561,12 @@
 {"signal": "F4-0001510281-26-000436-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 30, "reasons": ["fund 10% owner -10"], "date": "2026-11-17"}
 {"signal": "F4-0001193125-26-464166-buy", "ticker": "KURA", "person": "WILSON TROY EDWARD", "source": "insider", "score": 85, "reasons": ["senior exec (President and CEO) +20", "$1,504,765 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-17"}
 {"signal": "F4-0000912282-26-001509-buy", "ticker": "BGDE", "person": "Endeavor Blockchain, LLC", "source": "insider", "score": 0, "reasons": ["price $2.70 under minimum"], "date": "2026-11-17"}
+{"signal": "F4-0001510281-26-000441-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$183,623 buy +10"], "date": "2026-11-17"}
+{"signal": "F4-0001510281-26-000439-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 35, "reasons": ["fund 10% owner -10", "$73,304 buy +5"], "date": "2026-11-17"}
+{"signal": "F4-0001803860-26-000005-buy", "ticker": "KTOS", "person": "King David Arnold", "source": "insider", "score": 58, "reasons": ["director +8", "$201,091 buy +10"], "date": "2026-11-17"}
+{"signal": "F4-0001510281-26-000438-buy", "ticker": "LEO", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$795,684 buy +15"], "date": "2026-11-17"}
+{"signal": "F4-0001598424-26-000011-buy", "ticker": "BRSP", "person": "Mazzei Michael", "source": "insider", "score": 85, "reasons": ["senior exec (CEO) +20", "$1,000,180 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-17"}
+{"signal": "F4-0001322083-26-000009-buy", "ticker": "HAWK", "person": "Fox Alex J", "source": "insider", "score": 0, "reasons": ["too small ($9,941)"], "date": "2026-11-17"}
+{"signal": "F4-0001831686-26-000012-buy", "ticker": "MP", "person": "Corbett Ryan", "source": "insider", "score": 75, "reasons": ["senior exec (Chief Financial Officer) +20", "$128,625 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-17"}
+{"signal": "F4-0001832883-26-000008-buy", "ticker": "HAWK", "person": "Probert Todd", "source": "insider", "score": 0, "reasons": ["too small ($14,963)"], "date": "2026-11-17"}
+{"signal": "F4-0001510281-26-000437-buy", "ticker": "DSM", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$321,227 buy +15"], "date": "2026-11-17"}

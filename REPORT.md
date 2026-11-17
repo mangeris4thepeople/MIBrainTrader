@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-17 00:59 UTC. Paper account, no real money._
+_Updated 2026-11-17 02:00 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,285.19 | $-906.73 | $-714.81 (-0.71%) | $-51.06 | $100 |
+| $99,281.32 | $-910.60 | $-718.68 (-0.72%) | $-51.33 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -17,7 +17,7 @@ _Updated 2026-11-17 00:59 UTC. Paper account, no real money._
 | BXMT | 261 | $11.36 | $10.70 | $-172.26 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $35.71 | $+18.06 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.18 | $-5.12 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $53.65 | $-59.76 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $54.12 | $-33.88 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.65 | $-62.35 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.25 | $-62.92 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.55 | $-51.12 | insider Haggart Dylan G. (score 73) |
@@ -29,7 +29,7 @@ _Updated 2026-11-17 00:59 UTC. Paper account, no real money._
 | ROL | 54 | $36.88 | $39.11 | $+120.42 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| SITE | 17 | $117.79 | $116.75 | $-17.68 | insider BLACK DOUG (score 80) |
+| SITE | 17 | $117.79 | $115.00 | $-47.43 | insider BLACK DOUG (score 80) |
 | STRZ | 130 | $23.54 | $25.81 | $+295.10 | insider Hirsch Jeffrey (score 85) |
 | TBBK | 31 | $47.94 | $48.13 | $+5.89 | insider Cohn Matthew (score 73) |
 | TEAM | 19 | $151.02 | $149.20 | $-34.58 | insider Cannon-Brookes Michael (score 85) |
@@ -42,12 +42,21 @@ _Updated 2026-11-17 00:59 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 25
-- Insider buys: 542
-- Sells tracked: 1581
+- Insider buys: 551
+- Sells tracked: 1587
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-17 | DSM | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $321,227 buy +15 |
+| 2026-11-17 | HAWK | 0 | Probert Todd | too small ($14,963) |
+| 2026-11-17 | MP | 75 | Corbett Ryan | senior exec (Chief Financial Officer) +20; $128,625 buy +10; fresh (<=3 days) +5 |
+| 2026-11-17 | HAWK | 0 | Fox Alex J | too small ($9,941) |
+| 2026-11-17 | BRSP | 85 | Mazzei Michael | senior exec (CEO) +20; $1,000,180 buy +20; fresh (<=3 days) +5 |
+| 2026-11-17 | LEO | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $795,684 buy +15 |
+| 2026-11-17 | KTOS | 58 | King David Arnold | director +8; $201,091 buy +10 |
+| 2026-11-17 | JOF | 35 | Saba Capital Management, L.P. | fund 10% owner -10; $73,304 buy +5 |
+| 2026-11-17 | MXF | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $183,623 buy +10 |
 | 2026-11-17 | BGDE | 0 | Endeavor Blockchain, LLC | price $2.70 under minimum |
 | 2026-11-17 | KURA | 85 | WILSON TROY EDWARD | senior exec (President and CEO) +20; $1,504,765 buy +20; fresh (<=3 days) +5 |
 | 2026-11-17 | GF | 30 | Saba Capital Management, L.P. | fund 10% owner -10 |
@@ -64,12 +73,3 @@ _Updated 2026-11-17 00:59 UTC. Paper account, no real money._
 | 2026-11-16 | LEE | 63 | Hoffmann David Henry | director +8; $146,505 buy +10; fresh (<=3 days) +5 |
 | 2026-11-16 | FPS | 100 | Niederpruem Gary John | senior exec (Chief Executive Officer) +20; $334,261 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-11-16 | FPS | 83 | Bhatia Neel | director +8; $199,121 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-16 | JCTC | 0 | AJB Investment Fund II, LP | too small ($8,302) |
-| 2026-11-16 | KWY | 0 | Fitzgerald John Taylor Maloney | too small ($2,506) |
-| 2026-11-16 | KWY | 0 | Hansen Kent A | too small ($1,562) |
-| 2026-11-16 | LRMR | 0 | SHERMAN JEFFREY W | too small ($10,058) |
-| 2026-11-16 | ALDX | 0 | DEPTULA-HICKS DARLENE M | too small ($4,875) |
-| 2026-11-16 | DLPN | 0 | O'Dowd William IV | too small ($4,916) |
-| 2026-11-16 | ECF | 0 | Saba Capital Management, L.P. | too small ($6,894) |
-| 2026-11-16 | CNH | 63 | Simonelli Lorenzo | director +8; $566,585 buy +15 |
-| 2026-11-16 | GRX | 0 | Saba Capital Management, L.P. | too small ($3,120) |

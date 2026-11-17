@@ -1,23 +1,23 @@
-[00:59:19] [network] run start, mode=live
-[00:59:20] [house] 0 new electronic PTRs in the last 30 days
-[00:59:20] [house] 0 stock trades parsed
-[00:59:20] [senate] home 200, csrf found
-[00:59:20] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[00:59:20] [senate] 0 new electronic PTRs
-[00:59:20] [senate] 0 stock trades parsed
-[00:59:28] [insider] 139 recent Form 4 filings, 19 new
-[00:59:37] [insider] 8 open-market trades found (3 buys)
-[00:59:37] [network] 8 new signals saved
-[00:59:44] [network] 59 candidates scored, 55 cleared the bar of 65
-[00:59:44] [network]   100 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[00:59:44] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 1 other buyer(s) in 30d +10
-[00:59:44] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
-[00:59:44] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
-[00:59:44] [network]    90 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 1 other buyer(s) in 30d +10
-[00:59:44] [network]    90 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; 5 other buyer(s) in 30d +20
-[00:59:44] [network]    85 ADIG   insider  Carlet Michael               senior exec (Executive VP, CFO) +20; $99,896 buy +5; 5 other buyer(s) in 30d +20
-[00:59:44] [network]    85 ADIG   insider  Copeland Alicia Crispin      senior exec (Executive VP and COO) +20; $50,550 buy +5; 5 other buyer(s) in 30d +20
-[00:59:44] [network]    85 FPS    insider  Hottinger Tyson              officer +10; $244,956 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[00:59:44] [network]    85 KURA   insider  WILSON TROY EDWARD           senior exec (President and CEO) +20; $1,504,765 buy +20; fresh (<=3 days) +5
-[00:59:44] [network] market closed: scored only, no orders
-[00:59:45] [network] run complete
+[02:00:01] [network] run start, mode=live
+[02:00:01] [house] 0 new electronic PTRs in the last 30 days
+[02:00:01] [house] 0 stock trades parsed
+[02:00:01] [senate] home 200, csrf found
+[02:00:02] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[02:00:02] [senate] 0 new electronic PTRs
+[02:00:02] [senate] 0 stock trades parsed
+[02:00:03] [insider] 137 recent Form 4 filings, 29 new
+[02:00:16] [insider] 15 open-market trades found (9 buys)
+[02:00:16] [network] 15 new signals saved
+[02:00:22] [network] 66 candidates scored, 57 cleared the bar of 65
+[02:00:22] [network]   100 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[02:00:22] [network]    90 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 1 other buyer(s) in 30d +10
+[02:00:22] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
+[02:00:22] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
+[02:00:22] [network]    90 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 1 other buyer(s) in 30d +10
+[02:00:22] [network]    90 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; 5 other buyer(s) in 30d +20
+[02:00:22] [network]    85 ADIG   insider  Carlet Michael               senior exec (Executive VP, CFO) +20; $99,896 buy +5; 5 other buyer(s) in 30d +20
+[02:00:22] [network]    85 ADIG   insider  Copeland Alicia Crispin      senior exec (Executive VP and COO) +20; $50,550 buy +5; 5 other buyer(s) in 30d +20
+[02:00:22] [network]    85 FPS    insider  Hottinger Tyson              officer +10; $244,956 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[02:00:22] [network]    85 KURA   insider  WILSON TROY EDWARD           senior exec (President and CEO) +20; $1,504,765 buy +20; fresh (<=3 days) +5
+[02:00:23] [network] market closed: scored only, no orders
+[02:00:23] [network] run complete
