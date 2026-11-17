@@ -1,10 +1,10 @@
 # MIBrain Weekly Tally
 
-_Updated 2026-11-17 22:39 UTC. Paper account. Raw data: data/weekly/2026-W47.json_
+_Updated 2026-11-17 22:59 UTC. Paper account. Raw data: data/weekly/2026-W47.json_
 
 ## This week (2026-11-16 to 2026-11-20)
 
-- P&L $-1,606.22 over 2 trading days vs target $200
+- P&L $-1,572.52 over 2 trading days vs target $200
 - S&P 500 (SPY) this week, approx: n/a
 - Trades opened 0, closed 0 (0 wins, 0 losses, win rate n/a), entries cancelled 0
 - Average win n/a, average loss n/a, realized $+0.00
@@ -33,7 +33,7 @@ _Updated 2026-11-17 22:39 UTC. Paper account. Raw data: data/weekly/2026-W47.jso
 
 ## Since start
 
-- P&L $-1,414.17 over 15 trading days vs target $1,500
+- P&L $-1,380.47 over 15 trading days vs target $1,500
 - Trades opened 37, closed 11 (3 wins, 8 losses, win rate 27%), entries cancelled 0
 - Average win $+357.50, average loss $-167.25, realized $-265.50
 - Exits: stop loss 8, take profit 3
@@ -44,20 +44,20 @@ _Updated 2026-11-17 22:39 UTC. Paper account. Raw data: data/weekly/2026-W47.jso
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
 | 65-74 | 16 | 5 | 1 | $-232.31 | $-124.99 |
-| 85+ | 11 | 2 | 0 | $-489.61 | $-428.85 |
+| 85+ | 11 | 2 | 0 | $-489.61 | $-395.15 |
 | 75-84 | 10 | 4 | 2 | $+456.42 | $-461.49 |
 
 **By source**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| insider | 37 | 11 | 3 | $-265.50 | $-1,015.32 |
+| insider | 37 | 11 | 3 | $-265.50 | $-981.62 |
 
 **By insider type**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Senior exec | 21 | 5 | 1 | $-331.04 | $-696.42 |
+| Senior exec | 21 | 5 | 1 | $-331.04 | $-662.72 |
 | Director | 13 | 5 | 2 | $+213.16 | $-364.69 |
 | 10% owner | 3 | 1 | 0 | $-147.62 | $+45.78 |
 
@@ -65,7 +65,7 @@ _Updated 2026-11-17 22:39 UTC. Paper account. Raw data: data/weekly/2026-W47.jso
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Technology | 6 | 4 | 1 | $-52.92 | $-105.16 |
+| Technology | 6 | 4 | 1 | $-52.92 | $-71.46 |
 | Health care and biotech | 5 | 3 | 2 | $+523.08 | $-8.21 |
 | Banks and lenders | 5 | 1 | 0 | $-119.33 | $-108.65 |
 | Retail and distribution | 4 | 2 | 0 | $-378.17 | $-151.85 |

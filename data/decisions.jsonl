@@ -613,3 +613,7 @@
 {"signal": "F4-0001178579-26-000025-buy", "ticker": "BOLD", "person": "TANG KEVIN", "source": "insider", "score": 0, "reasons": ["price $2.41 under minimum"], "date": "2026-11-17"}
 {"signal": "F4-0001819810-26-000144-buy", "ticker": "RDW", "person": "Cannito Peter Anthony Jr", "source": "insider", "score": 70, "reasons": ["senior exec (Chairman and CEO) +20", "$99,997 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-17"}
 {"signal": "F4-0000766792-26-000014-buy", "ticker": "CVV", "person": "Cheesman Warren David", "source": "insider", "score": 0, "reasons": ["too small ($4,100)"], "date": "2026-11-17"}
+{"signal": "F4-0001562229-26-000007-buy", "ticker": "NPCE", "person": "Williams Patrick F.", "source": "insider", "score": 80, "reasons": ["senior exec (Chief Financial Officer) +20", "$99,148 buy +5", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-17"}
+{"signal": "F4-0001193125-26-465790-buy", "ticker": "AWRE", "person": "Amlani Ajay K", "source": "insider", "score": 0, "reasons": ["too small ($10,560)"], "date": "2026-11-17"}
+{"signal": "F4-0001766478-26-000078-buy", "ticker": "AOMR", "person": "JONES CRAIG B", "source": "insider", "score": 68, "reasons": ["director +8", "4 other buyer(s) in 30d +20"], "date": "2026-11-17"}
+{"signal": "F4-0001195975-26-000007-buy", "ticker": "OPEN", "person": "HAMILTON DANA", "source": "insider", "score": 0, "reasons": ["price $1.18 under minimum"], "date": "2026-11-17"}
