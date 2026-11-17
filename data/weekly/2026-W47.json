@@ -5,12 +5,12 @@
   "to": "2026-11-20",
   "trading_days": 2,
   "start_equity": 100192.05,
-  "end_equity": 98633.19,
-  "pnl": -1558.86,
+  "end_equity": 98641.87,
+  "pnl": -1550.18,
   "target": 200.0,
   "daily_equity": {
    "2026-11-16": 99281.32,
-   "2026-11-17": 98633.19
+   "2026-11-17": 98641.87
   },
   "spy_daily": {},
   "spy_week_approx": null,
@@ -72,7 +72,7 @@
   "avg_win": 357.5,
   "avg_loss": -167.25,
   "realized": -265.5,
-  "unrealized_open": -967.97,
+  "unrealized_open": -959.29,
   "exits": {
    "stop loss": 8,
    "take profit": 3
@@ -90,7 +90,7 @@
     "closed": 2,
     "wins": 0,
     "realized": -489.61,
-    "open_pnl": -386.58
+    "open_pnl": -377.9
    },
    "75-84": {
     "opened": 10,
@@ -106,7 +106,7 @@
     "closed": 11,
     "wins": 3,
     "realized": -265.5,
-    "open_pnl": -967.96
+    "open_pnl": -959.29
    }
   },
   "by_role": {
@@ -122,7 +122,7 @@
     "closed": 5,
     "wins": 1,
     "realized": -331.04,
-    "open_pnl": -655.0
+    "open_pnl": -646.32
    },
    "10% owner": {
     "opened": 3,
@@ -159,7 +159,7 @@
     "closed": 4,
     "wins": 1,
     "realized": -52.92,
-    "open_pnl": -62.89
+    "open_pnl": -78.84
    },
    "Unknown": {
     "opened": 2,
@@ -180,7 +180,7 @@
     "closed": 1,
     "wins": 0,
     "realized": -238.16,
-    "open_pnl": -100.7
+    "open_pnl": -109.4
    },
    "Brokers and asset managers": {
     "opened": 1,
@@ -208,7 +208,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -376.01
+    "open_pnl": -342.68
    },
    "Transport and autos": {
     "opened": 1,
@@ -236,7 +236,7 @@
    "cooldown": 2,
    "sector cap": 1
   },
-  "pnl": -1366.81,
+  "pnl": -1358.13,
   "trading_days": 15
  }
 }
