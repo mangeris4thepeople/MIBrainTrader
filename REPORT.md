@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-17 21:53 UTC. Paper account, no real money._
+_Updated 2026-11-17 22:11 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $98,531.76 | $-765.61 | $-1,468.24 (-1.47%) | $-97.88 | $100 |
+| $98,536.71 | $-760.66 | $-1,463.29 (-1.46%) | $-97.55 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -16,7 +16,7 @@ _Updated 2026-11-17 21:53 UTC. Paper account, no real money._
 | BXMT | 261 | $11.36 | $10.44 | $-240.12 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $34.93 | $-14.70 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.92 | $-27.48 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $55.25 | $+28.27 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $55.34 | $+33.22 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.41 | $-113.95 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.05 | $-111.32 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.72 | $-48.06 | insider Haggart Dylan G. (score 73) |
@@ -41,12 +41,19 @@ _Updated 2026-11-17 21:53 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 578
-- Sells tracked: 1637
+- Insider buys: 585
+- Sells tracked: 1652
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-17 | ITG | 85 | Parrott Andrew | senior exec (Chief Executive Officer) +20; $98,350 buy +5; 4 other buyer(s) in 30d +20 |
+| 2026-11-17 | ITG | 83 | Brooks Michael George | director +8; $505,800 buy +15; 4 other buyer(s) in 30d +20 |
+| 2026-11-17 | JYNT | 0 | JOBSON CHARLES E | too small ($18,786) |
+| 2026-11-17 | UPST | 80 | Gu Paul | senior exec (Chief Executive Officer) +20; $950,000 buy +15; fresh (<=3 days) +5 |
+| 2026-11-17 | CVV | 68 | AFRICK ANDREW | director +8; $470,502 buy +15; fresh (<=3 days) +5 |
+| 2026-11-17 | IPM | 0 | Katz Jason | too small ($17,453) |
+| 2026-11-17 | NPCE | 70 | Becker Joel | senior exec (CHIEF EXECUTIVE OFFICER) +20; $99,293 buy +5; fresh (<=3 days) +5 |
 | 2026-11-17 | FKYS | 0 | Karas Michelle M. | too small ($1,159) |
 | 2026-11-17 | LXU | 0 | Ackerman Jonathan Z. | too small ($11,080) |
 | 2026-11-17 | ITG | 0 | Braun III Francis A | too small ($18,970) |
@@ -65,10 +72,3 @@ _Updated 2026-11-17 21:53 UTC. Paper account, no real money._
 | 2026-11-17 | SSII | 0 | Sudhir Srivastava | price $1.35 under minimum |
 | 2026-11-17 | GLXY | 73 | DEASON DOUGLAS R | director +8; $200,850 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-17 | UAMY | 0 | Bardswich Lloyd | too small ($12,375) |
-| 2026-11-17 | LPG | 75 | HADJIPATERAS JOHN C | senior exec (President and CEO) +20; $961,460 buy +15 |
-| 2026-11-17 | ETN | 70 | Foster David B | officer +10; $69,248 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-17 | USEA | 48 | Kostopoulos Dimitrios | director +8 |
-| 2026-11-17 | ETN | 73 | Johnson Gerald | director +8; $101,646 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-17 | DKNG | 83 | Kalish Matthew | director +8; $1,002,100 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-17 | MBB | 35 | John Boozman |  |
-| 2026-11-17 | HYBB | 35 | John Boozman |  |

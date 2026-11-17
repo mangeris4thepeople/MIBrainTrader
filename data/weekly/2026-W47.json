@@ -5,12 +5,12 @@
   "to": "2026-11-20",
   "trading_days": 2,
   "start_equity": 100192.05,
-  "end_equity": 98531.76,
-  "pnl": -1660.29,
+  "end_equity": 98536.71,
+  "pnl": -1655.34,
   "target": 200.0,
   "daily_equity": {
    "2026-11-16": 99281.32,
-   "2026-11-17": 98531.76
+   "2026-11-17": 98536.71
   },
   "spy_daily": {},
   "spy_week_approx": null,
@@ -72,7 +72,7 @@
   "avg_win": 357.5,
   "avg_loss": -167.25,
   "realized": -265.5,
-  "unrealized_open": -1068.4,
+  "unrealized_open": -1064.45,
   "exits": {
    "stop loss": 8,
    "take profit": 3
@@ -90,7 +90,7 @@
     "closed": 2,
     "wins": 0,
     "realized": -489.61,
-    "open_pnl": -485.18
+    "open_pnl": -481.23
    },
    "75-84": {
     "opened": 10,
@@ -106,7 +106,7 @@
     "closed": 11,
     "wins": 3,
     "realized": -265.5,
-    "open_pnl": -1068.39
+    "open_pnl": -1064.44
    }
   },
   "by_role": {
@@ -122,7 +122,7 @@
     "closed": 5,
     "wins": 1,
     "realized": -331.04,
-    "open_pnl": -752.75
+    "open_pnl": -748.8
    },
    "10% owner": {
     "opened": 3,
@@ -159,7 +159,7 @@
     "closed": 4,
     "wins": 1,
     "realized": -52.92,
-    "open_pnl": -161.49
+    "open_pnl": -157.54
    },
    "Unknown": {
     "opened": 2,
@@ -236,7 +236,7 @@
    "cooldown": 2,
    "sector cap": 1
   },
-  "pnl": -1468.24,
+  "pnl": -1463.29,
   "trading_days": 15
  }
 }
