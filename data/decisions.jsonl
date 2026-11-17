@@ -558,3 +558,6 @@
 {"signal": "F4-0001104659-26-128661-buy", "ticker": "CTEV", "person": "ARES MANAGEMENT LLC", "source": "insider", "score": 55, "reasons": ["fund 10% owner -10", "$390,403 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-11-17"}
 {"signal": "F4-0002127284-26-000008-buy", "ticker": "HAWK", "person": "Searle Craig Chih-Meng", "source": "insider", "score": 0, "reasons": ["too small ($10,001)"], "date": "2026-11-17"}
 {"signal": "F4-0002127288-26-000010-buy", "ticker": "HAWK", "person": "Serafini John Sheldon", "source": "insider", "score": 0, "reasons": ["too small ($24,620)"], "date": "2026-11-17"}
+{"signal": "F4-0001510281-26-000436-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 30, "reasons": ["fund 10% owner -10"], "date": "2026-11-17"}
+{"signal": "F4-0001193125-26-464166-buy", "ticker": "KURA", "person": "WILSON TROY EDWARD", "source": "insider", "score": 85, "reasons": ["senior exec (President and CEO) +20", "$1,504,765 buy +20", "fresh (<=3 days) +5"], "date": "2026-11-17"}
+{"signal": "F4-0000912282-26-001509-buy", "ticker": "BGDE", "person": "Endeavor Blockchain, LLC", "source": "insider", "score": 0, "reasons": ["price $2.70 under minimum"], "date": "2026-11-17"}
