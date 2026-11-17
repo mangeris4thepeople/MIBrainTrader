@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-17 22:11 UTC. Paper account, no real money._
+_Updated 2026-11-17 22:39 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $98,536.71 | $-760.66 | $-1,463.29 (-1.46%) | $-97.55 | $100 |
+| $98,585.83 | $-711.54 | $-1,414.17 (-1.41%) | $-94.28 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -16,7 +16,7 @@ _Updated 2026-11-17 22:11 UTC. Paper account, no real money._
 | BXMT | 261 | $11.36 | $10.44 | $-240.12 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $34.93 | $-14.70 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.92 | $-27.48 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $55.34 | $+33.22 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $55.94 | $+66.22 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.41 | $-113.95 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.05 | $-111.32 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.72 | $-48.06 | insider Haggart Dylan G. (score 73) |
@@ -25,13 +25,13 @@ _Updated 2026-11-17 22:11 UTC. Paper account, no real money._
 | PAM | 30 | $66.35 | $62.57 | $-113.40 | insider Zuberbuhler Adolfo Fernando (score 75) |
 | PNFP | 14 | $101.12 | $98.06 | $-42.84 | insider INGRAM DAVID B (score 68) |
 | PRLB | 30 | $67.22 | $64.29 | $-87.90 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $38.06 | $+63.74 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $38.00 | $+60.48 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.86 | $-19.37 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.28 |   (score ?) |
 | SITE | 17 | $117.79 | $111.70 | $-103.53 | insider BLACK DOUG (score 80) |
 | STRZ | 130 | $23.54 | $24.92 | $+179.40 | insider Hirsch Jeffrey (score 85) |
 | TBBK | 31 | $47.94 | $46.09 | $-57.51 | insider Cohn Matthew (score 73) |
-| TEAM | 19 | $151.02 | $140.98 | $-190.76 | insider Cannon-Brookes Michael (score 85) |
+| TEAM | 19 | $151.02 | $142.00 | $-171.38 | insider Cannon-Brookes Michael (score 85) |
 | TRTX | 293 | $6.78 | $6.41 | $-108.41 | insider SILVERSTEIN WENDY (score 83) |
 | UTMD | 22 | $68.70 | $72.02 | $+73.04 | insider CORNWELL KEVIN L (score 70) |
 
@@ -41,12 +41,19 @@ _Updated 2026-11-17 22:11 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 585
-- Sells tracked: 1652
+- Insider buys: 593
+- Sells tracked: 1670
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-17 | CVV | 0 | Cheesman Warren David | too small ($4,100) |
+| 2026-11-17 | RDW | 70 | Cannito Peter Anthony Jr | senior exec (Chairman and CEO) +20; $99,997 buy +5; fresh (<=3 days) +5 |
+| 2026-11-17 | BOLD | 0 | TANG KEVIN | price $2.41 under minimum |
+| 2026-11-17 | PRAA | 63 | FREDRICKSON STEVEN D | director +8; $295,000 buy +15 |
+| 2026-11-17 | CVV | 0 | Catalano Richard Andrew | too small ($21,450) |
+| 2026-11-17 | TEAM | 85 | Cannon-Brookes Michael | senior exec (CEO, Co-Founder) +20; $1,998,767 buy +20; fresh (<=3 days) +5 |
+| 2026-11-17 | ATEC | 80 | Koning John Todd | senior exec (CHIEF FINANCIAL OFFICER) +20; $99,146 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-17 | ITG | 85 | Parrott Andrew | senior exec (Chief Executive Officer) +20; $98,350 buy +5; 4 other buyer(s) in 30d +20 |
 | 2026-11-17 | ITG | 83 | Brooks Michael George | director +8; $505,800 buy +15; 4 other buyer(s) in 30d +20 |
 | 2026-11-17 | JYNT | 0 | JOBSON CHARLES E | too small ($18,786) |
@@ -65,10 +72,3 @@ _Updated 2026-11-17 22:11 UTC. Paper account, no real money._
 | 2026-11-17 | ITG | 73 | Giacalone Peter | director +8; $508,500 buy +15; 1 other buyer(s) in 30d +10 |
 | 2026-11-17 | NSPR | 0 | Stuka Paul | price $0.65 under minimum |
 | 2026-11-17 | LSAK | 0 | Smith Daniel Luke | too small ($24,360) |
-| 2026-11-17 | KRMD | 50 | Schiller Eric | officer +10 |
-| 2026-11-17 | MAIA | 0 | Smith Stan | price $1.24 under minimum |
-| 2026-11-17 | PEPG | 58 | RA CAPITAL MANAGEMENT, L.P. | director +8; $43,125,000 buy +20; down -23% since trade -10 |
-| 2026-11-17 | ANGX | 73 | Sarowitz Steven I | director +8; $4,625,599 buy +20; fresh (<=3 days) +5 |
-| 2026-11-17 | SSII | 0 | Sudhir Srivastava | price $1.35 under minimum |
-| 2026-11-17 | GLXY | 73 | DEASON DOUGLAS R | director +8; $200,850 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-17 | UAMY | 0 | Bardswich Lloyd | too small ($12,375) |
