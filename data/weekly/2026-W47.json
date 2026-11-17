@@ -5,11 +5,11 @@
   "to": "2026-11-20",
   "trading_days": 1,
   "start_equity": 100192.05,
-  "end_equity": 99261.54,
-  "pnl": -930.51,
+  "end_equity": 99287.0,
+  "pnl": -905.05,
   "target": 100.0,
   "daily_equity": {
-   "2026-11-16": 99261.54
+   "2026-11-16": 99287.0
   },
   "spy_daily": {},
   "spy_week_approx": null,
@@ -71,7 +71,7 @@
   "avg_win": 357.5,
   "avg_loss": -167.25,
   "realized": -265.5,
-  "unrealized_open": -431.35,
+  "unrealized_open": -405.89,
   "exits": {
    "stop loss": 8,
    "take profit": 3
@@ -82,21 +82,21 @@
     "closed": 5,
     "wins": 1,
     "realized": -232.31,
-    "open_pnl": -65.63
+    "open_pnl": -68.09
    },
    "85+": {
     "opened": 11,
     "closed": 2,
     "wins": 0,
     "realized": -489.61,
-    "open_pnl": -48.16
+    "open_pnl": -19.91
    },
    "75-84": {
     "opened": 10,
     "closed": 4,
     "wins": 2,
     "realized": 456.42,
-    "open_pnl": -317.55
+    "open_pnl": -317.89
    }
   },
   "by_source": {
@@ -105,7 +105,7 @@
     "closed": 11,
     "wins": 3,
     "realized": -265.5,
-    "open_pnl": -431.34
+    "open_pnl": -405.89
    }
   },
   "by_role": {
@@ -114,14 +114,14 @@
     "closed": 5,
     "wins": 2,
     "realized": 213.16,
-    "open_pnl": -369.45
+    "open_pnl": -371.91
    },
    "Senior exec": {
     "opened": 21,
     "closed": 5,
     "wins": 1,
     "realized": -331.04,
-    "open_pnl": -200.37
+    "open_pnl": -172.46
    },
    "10% owner": {
     "opened": 3,
@@ -151,21 +151,21 @@
     "closed": 2,
     "wins": 0,
     "realized": -378.17,
-    "open_pnl": -13.29
+    "open_pnl": -13.63
    },
    "Technology": {
     "opened": 6,
     "closed": 4,
     "wins": 1,
     "realized": -52.92,
-    "open_pnl": -121.75
+    "open_pnl": -92.66
    },
    "Unknown": {
     "opened": 2,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -85.71
+    "open_pnl": -86.55
    },
    "Insurance": {
     "opened": 1,
@@ -214,7 +214,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -98.26
+    "open_pnl": -100.72
    },
    "Industrials and manufacturing": {
     "opened": 1,
@@ -235,7 +235,7 @@
    "cooldown": 2,
    "sector cap": 1
   },
-  "pnl": -738.46,
+  "pnl": -713.0,
   "trading_days": 14
  }
 }
