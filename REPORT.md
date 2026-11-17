@@ -1,23 +1,23 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-17 02:00 UTC. Paper account, no real money._
+_Updated 2026-11-17 05:04 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $99,281.32 | $-910.60 | $-718.68 (-0.72%) | $-51.33 | $100 |
+| $99,326.71 | $-865.21 | $-673.29 (-0.67%) | $-44.89 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 16 | $177.97 | $178.07 | $+1.60 | insider Szlosek Thomas A (score 90) |
-| BA | 8 | $177.90 | $165.40 | $-100.00 | insider Buckley Mortimer J (score 73) |
+| BA | 8 | $177.90 | $165.23 | $-101.36 | insider Buckley Mortimer J (score 73) |
 | BBTX | 125 | $17.00 | $15.98 | $-127.50 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.16 | $-24.20 | insider KAMFAR RAMIN (score 73) |
 | BXMT | 261 | $11.36 | $10.70 | $-172.26 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $35.71 | $+18.06 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $23.18 | $-5.12 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $54.12 | $-33.88 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $54.97 | $+12.87 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.65 | $-62.35 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.25 | $-62.92 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.55 | $-51.12 | insider Haggart Dylan G. (score 73) |
@@ -42,12 +42,16 @@ _Updated 2026-11-17 02:00 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 25
-- Insider buys: 551
-- Sells tracked: 1587
+- Insider buys: 555
+- Sells tracked: 1593
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-17 | ENOV | 58 | Lalor Angela S | director +8; 1 other buyer(s) in 30d +10 |
+| 2026-11-17 | SKYD | 68 | Cardinale Gerald J. | director +8; $1,000,637 buy +20 |
+| 2026-11-17 | EQPT | 75 | Schlacks Jabbok | senior exec (Founder & CEO) +20; $62,566 buy +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-17 | MX | 0 | LEE CHAE | price $2.33 under minimum |
 | 2026-11-17 | DSM | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $321,227 buy +15 |
 | 2026-11-17 | HAWK | 0 | Probert Todd | too small ($14,963) |
 | 2026-11-17 | MP | 75 | Corbett Ryan | senior exec (Chief Financial Officer) +20; $128,625 buy +10; fresh (<=3 days) +5 |
@@ -69,7 +73,3 @@ _Updated 2026-11-17 02:00 UTC. Paper account, no real money._
 | 2026-11-16 | AOMR | 78 | MINAMI W D | director +8; $53,255 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-16 | AOMR | 73 | Savarese Noelle | director +8; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-11-16 | LEE | 53 | Hoffmann David Henry | director +8; $99,306 buy +5 |
-| 2026-11-16 | RMI | 50 | Browne Jonathan Paul | $60,225 buy +5; fresh (<=3 days) +5 |
-| 2026-11-16 | LEE | 63 | Hoffmann David Henry | director +8; $146,505 buy +10; fresh (<=3 days) +5 |
-| 2026-11-16 | FPS | 100 | Niederpruem Gary John | senior exec (Chief Executive Officer) +20; $334,261 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-11-16 | FPS | 83 | Bhatia Neel | director +8; $199,121 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |

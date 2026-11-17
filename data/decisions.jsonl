@@ -570,3 +570,7 @@
 {"signal": "F4-0001831686-26-000012-buy", "ticker": "MP", "person": "Corbett Ryan", "source": "insider", "score": 75, "reasons": ["senior exec (Chief Financial Officer) +20", "$128,625 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-17"}
 {"signal": "F4-0001832883-26-000008-buy", "ticker": "HAWK", "person": "Probert Todd", "source": "insider", "score": 0, "reasons": ["too small ($14,963)"], "date": "2026-11-17"}
 {"signal": "F4-0001510281-26-000437-buy", "ticker": "DSM", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$321,227 buy +15"], "date": "2026-11-17"}
+{"signal": "F4-0001193125-26-464325-buy", "ticker": "MX", "person": "LEE CHAE", "source": "insider", "score": 0, "reasons": ["price $2.33 under minimum"], "date": "2026-11-17"}
+{"signal": "F4-0000950103-26-017583-buy", "ticker": "EQPT", "person": "Schlacks Jabbok", "source": "insider", "score": 75, "reasons": ["senior exec (Founder & CEO) +20", "$62,566 buy +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-17"}
+{"signal": "F4-0000895345-26-000491-buy", "ticker": "SKYD", "person": "Cardinale Gerald J.", "source": "insider", "score": 68, "reasons": ["director +8", "$1,000,637 buy +20"], "date": "2026-11-17"}
+{"signal": "F4-0001193125-26-464221-buy", "ticker": "ENOV", "person": "Lalor Angela S", "source": "insider", "score": 58, "reasons": ["director +8", "1 other buyer(s) in 30d +10"], "date": "2026-11-17"}
