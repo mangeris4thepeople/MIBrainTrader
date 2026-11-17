@@ -5,12 +5,12 @@
   "to": "2026-11-20",
   "trading_days": 2,
   "start_equity": 100192.05,
-  "end_equity": 98562.61,
-  "pnl": -1629.44,
+  "end_equity": 98560.36,
+  "pnl": -1631.69,
   "target": 200.0,
   "daily_equity": {
    "2026-11-16": 99281.32,
-   "2026-11-17": 98562.61
+   "2026-11-17": 98560.36
   },
   "spy_daily": {},
   "spy_week_approx": null,
@@ -72,7 +72,7 @@
   "avg_win": 357.5,
   "avg_loss": -167.25,
   "realized": -265.5,
-  "unrealized_open": -1038.55,
+  "unrealized_open": -1040.8,
   "exits": {
    "stop loss": 8,
    "take profit": 3
@@ -90,14 +90,14 @@
     "closed": 2,
     "wins": 0,
     "realized": -489.61,
-    "open_pnl": -452.86
+    "open_pnl": -457.58
    },
    "75-84": {
     "opened": 10,
     "closed": 4,
     "wins": 2,
     "realized": 456.42,
-    "open_pnl": -460.71
+    "open_pnl": -458.23
    }
   },
   "by_source": {
@@ -106,7 +106,7 @@
     "closed": 11,
     "wins": 3,
     "realized": -265.5,
-    "open_pnl": -1038.55
+    "open_pnl": -1040.8
    }
   },
   "by_role": {
@@ -122,14 +122,14 @@
     "closed": 5,
     "wins": 1,
     "realized": -331.04,
-    "open_pnl": -720.43
+    "open_pnl": -725.15
    },
    "10% owner": {
     "opened": 3,
     "closed": 1,
     "wins": 0,
     "realized": -147.62,
-    "open_pnl": 46.56
+    "open_pnl": 49.04
    }
   },
   "by_sector": {
@@ -138,7 +138,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 13.2
+    "open_pnl": 15.68
    },
    "Health care and biotech": {
     "opened": 5,
@@ -159,7 +159,7 @@
     "closed": 4,
     "wins": 1,
     "realized": -52.92,
-    "open_pnl": -129.17
+    "open_pnl": -133.89
    },
    "Unknown": {
     "opened": 2,
@@ -236,7 +236,7 @@
    "cooldown": 2,
    "sector cap": 1
   },
-  "pnl": -1437.39,
+  "pnl": -1439.64,
   "trading_days": 15
  }
 }

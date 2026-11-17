@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-17 21:21 UTC. Paper account, no real money._
+_Updated 2026-11-17 21:46 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $98,562.61 | $-734.76 | $-1,437.39 (-1.44%) | $-95.83 | $100 |
+| $98,560.36 | $-737.01 | $-1,439.64 (-1.44%) | $-95.98 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -16,7 +16,7 @@ _Updated 2026-11-17 21:21 UTC. Paper account, no real money._
 | BXMT | 261 | $11.36 | $10.44 | $-240.12 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $34.93 | $-14.70 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.92 | $-27.48 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $55.63 | $+49.43 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $55.77 | $+56.87 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.41 | $-113.95 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.05 | $-111.32 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.72 | $-48.06 | insider Haggart Dylan G. (score 73) |
@@ -25,13 +25,13 @@ _Updated 2026-11-17 21:21 UTC. Paper account, no real money._
 | PAM | 30 | $66.35 | $62.57 | $-113.40 | insider Zuberbuhler Adolfo Fernando (score 75) |
 | PNFP | 14 | $101.12 | $98.06 | $-42.84 | insider INGRAM DAVID B (score 68) |
 | PRLB | 30 | $67.22 | $64.29 | $-87.90 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $38.01 | $+61.26 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $38.06 | $+63.74 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.86 | $-19.37 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.28 |   (score ?) |
 | SITE | 17 | $117.79 | $111.70 | $-103.53 | insider BLACK DOUG (score 80) |
 | STRZ | 130 | $23.54 | $24.92 | $+179.40 | insider Hirsch Jeffrey (score 85) |
 | TBBK | 31 | $47.94 | $46.09 | $-57.51 | insider Cohn Matthew (score 73) |
-| TEAM | 19 | $151.02 | $141.62 | $-178.60 | insider Cannon-Brookes Michael (score 85) |
+| TEAM | 19 | $151.02 | $140.98 | $-190.76 | insider Cannon-Brookes Michael (score 85) |
 | TRTX | 293 | $6.78 | $6.41 | $-108.41 | insider SILVERSTEIN WENDY (score 83) |
 | UTMD | 22 | $68.70 | $72.02 | $+73.04 | insider CORNWELL KEVIN L (score 70) |
 
@@ -41,12 +41,18 @@ _Updated 2026-11-17 21:21 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 569
-- Sells tracked: 1618
+- Insider buys: 575
+- Sells tracked: 1633
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-17 | UPBD | 68 | Jain Charu | director +8; 2 other buyer(s) in 30d +20 |
+| 2026-11-17 | OPNW | 0 | Stedham Adam H | too small ($19,600) |
+| 2026-11-17 | TH | 48 | PATENAUDE PAMELA H. | director +8 |
+| 2026-11-17 | OPNW | 0 | Hernandez Gerard Albert Palana | too small ($10,526) |
+| 2026-11-17 | ITG | 63 | LAPERCH WILLIAM G | director +8; $50,040 buy +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-17 | ITG | 73 | Giacalone Peter | director +8; $508,500 buy +15; 1 other buyer(s) in 30d +10 |
 | 2026-11-17 | NSPR | 0 | Stuka Paul | price $0.65 under minimum |
 | 2026-11-17 | LSAK | 0 | Smith Daniel Luke | too small ($24,360) |
 | 2026-11-17 | KRMD | 50 | Schiller Eric | officer +10 |
@@ -66,9 +72,3 @@ _Updated 2026-11-17 21:21 UTC. Paper account, no real money._
 | 2026-11-17 | ENOV | 58 | Lalor Angela S | director +8; 1 other buyer(s) in 30d +10 |
 | 2026-11-17 | SKYD | 68 | Cardinale Gerald J. | director +8; $1,000,637 buy +20 |
 | 2026-11-17 | EQPT | 75 | Schlacks Jabbok | senior exec (Founder & CEO) +20; $62,566 buy +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-17 | MX | 0 | LEE CHAE | price $2.33 under minimum |
-| 2026-11-17 | DSM | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $321,227 buy +15 |
-| 2026-11-17 | HAWK | 0 | Probert Todd | too small ($14,963) |
-| 2026-11-17 | MP | 75 | Corbett Ryan | senior exec (Chief Financial Officer) +20; $128,625 buy +10; fresh (<=3 days) +5 |
-| 2026-11-17 | HAWK | 0 | Fox Alex J | too small ($9,941) |
-| 2026-11-17 | BRSP | 85 | Mazzei Michael | senior exec (CEO) +20; $1,000,180 buy +20; fresh (<=3 days) +5 |

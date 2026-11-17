@@ -590,3 +590,9 @@
 {"signal": "F4-0001161697-26-000258-buy", "ticker": "KRMD", "person": "Schiller Eric", "source": "insider", "score": 50, "reasons": ["officer +10"], "date": "2026-11-17"}
 {"signal": "F4-0001062993-26-006150-buy", "ticker": "LSAK", "person": "Smith Daniel Luke", "source": "insider", "score": 0, "reasons": ["too small ($24,360)"], "date": "2026-11-17"}
 {"signal": "F4-0001493152-26-052827-buy", "ticker": "NSPR", "person": "Stuka Paul", "source": "insider", "score": 0, "reasons": ["price $0.65 under minimum"], "date": "2026-11-17"}
+{"signal": "F4-0001193125-26-465642-buy", "ticker": "ITG", "person": "Giacalone Peter", "source": "insider", "score": 73, "reasons": ["director +8", "$508,500 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-11-17"}
+{"signal": "F4-0001193125-26-465620-buy", "ticker": "ITG", "person": "LAPERCH WILLIAM G", "source": "insider", "score": 63, "reasons": ["director +8", "$50,040 buy +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-17"}
+{"signal": "F4-0000891839-26-000492-buy", "ticker": "OPNW", "person": "Hernandez Gerard Albert Palana", "source": "insider", "score": 0, "reasons": ["too small ($10,526)"], "date": "2026-11-17"}
+{"signal": "F4-0001712189-26-000067-buy", "ticker": "TH", "person": "PATENAUDE PAMELA H.", "source": "insider", "score": 48, "reasons": ["director +8"], "date": "2026-11-17"}
+{"signal": "F4-0000891839-26-000491-buy", "ticker": "OPNW", "person": "Stedham Adam H", "source": "insider", "score": 0, "reasons": ["too small ($19,600)"], "date": "2026-11-17"}
+{"signal": "F4-0001193125-26-465590-buy", "ticker": "UPBD", "person": "Jain Charu", "source": "insider", "score": 68, "reasons": ["director +8", "2 other buyer(s) in 30d +20"], "date": "2026-11-17"}
