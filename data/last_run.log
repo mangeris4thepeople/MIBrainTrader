@@ -1,23 +1,23 @@
-[21:21:49] [network] run start, mode=live
-[21:21:49] [house] 0 new electronic PTRs in the last 30 days
-[21:21:49] [house] 0 stock trades parsed
-[21:21:49] [senate] home 200, csrf found
-[21:21:50] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[21:21:50] [senate] 0 new electronic PTRs
-[21:21:50] [senate] 0 stock trades parsed
-[21:21:53] [insider] 158 recent Form 4 filings, 158 new
-[21:22:55] [insider] 67 open-market trades found (11 buys)
-[21:22:55] [network] 67 new signals saved
-[21:23:07] [network] 112 candidates scored, 78 cleared the bar of 65
-[21:23:07] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 3 other buyer(s) in 30d +20
-[21:23:07] [network]   100 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 2 other buyer(s) in 30d +20
-[21:23:07] [network]   100 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[21:23:07] [network]    90 UPBD   insider  Young Scott A.               senior exec (EVP, Chief Operating Officer) +20; $150,074 buy +10; 2 other buyer(s) in 30d +20
-[21:23:07] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
-[21:23:07] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
-[21:23:07] [network]    90 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; 5 other buyer(s) in 30d +20
-[21:23:07] [network]    88 STWD   insider  Pollack Jonathan Lee         director +8; $2,013,450 buy +20; 2 other buyer(s) in 30d +20
-[21:23:07] [network]    88 CVV    insider  AFRICK ANDREW                director +8; $470,502 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[21:23:07] [network]    85 DKNG   insider  Ellingson Alan Wayne         senior exec (Chief Financial Officer) +20; $349,987 buy +15; 1 other buyer(s) in 30d +10
-[21:23:08] [network] market closed: scored only, no orders
-[21:23:08] [network] run complete
+[21:34:16] [network] run start, mode=live
+[21:34:16] [house] 0 new electronic PTRs in the last 30 days
+[21:34:16] [house] 0 stock trades parsed
+[21:34:16] [senate] home 200, csrf found
+[21:34:16] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[21:34:17] [senate] 0 new electronic PTRs
+[21:34:17] [senate] 0 stock trades parsed
+[21:34:25] [insider] 168 recent Form 4 filings, 133 new
+[21:35:13] [insider] 49 open-market trades found (11 buys)
+[21:35:13] [network] 49 new signals saved
+[21:35:21] [network] 123 candidates scored, 78 cleared the bar of 65
+[21:35:21] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 3 other buyer(s) in 30d +20
+[21:35:21] [network]   100 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 2 other buyer(s) in 30d +20
+[21:35:21] [network]   100 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[21:35:21] [network]    90 UPBD   insider  Young Scott A.               senior exec (EVP, Chief Operating Officer) +20; $150,074 buy +10; 2 other buyer(s) in 30d +20
+[21:35:21] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
+[21:35:21] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
+[21:35:21] [network]    90 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; 5 other buyer(s) in 30d +20
+[21:35:21] [network]    88 STWD   insider  Pollack Jonathan Lee         director +8; $2,013,450 buy +20; 2 other buyer(s) in 30d +20
+[21:35:21] [network]    88 CVV    insider  AFRICK ANDREW                director +8; $470,502 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[21:35:21] [network]    85 DKNG   insider  Ellingson Alan Wayne         senior exec (Chief Financial Officer) +20; $349,987 buy +15; 1 other buyer(s) in 30d +10
+[21:35:21] [network] market closed: scored only, no orders
+[21:35:22] [network] run complete
