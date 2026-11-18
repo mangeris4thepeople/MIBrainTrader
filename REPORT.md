@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-18 01:13 UTC. Paper account, no real money._
+_Updated 2026-11-18 04:18 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $98,707.82 | $-589.55 | $-1,292.18 (-1.29%) | $-86.15 | $100 |
+| $98,680.54 | $-616.83 | $-1,319.46 (-1.32%) | $-87.96 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -16,7 +16,7 @@ _Updated 2026-11-18 01:13 UTC. Paper account, no real money._
 | BXMT | 261 | $11.36 | $10.53 | $-217.94 | insider Johnson Timothy Steven (score 95) |
 | CRBG | 42 | $35.28 | $34.87 | $-17.22 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.92 | $-27.48 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $56.23 | $+82.17 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $56.00 | $+69.52 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.41 | $-113.95 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.28 | $-54.81 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.72 | $-48.06 | insider Haggart Dylan G. (score 73) |
@@ -31,7 +31,7 @@ _Updated 2026-11-18 01:13 UTC. Paper account, no real money._
 | SITE | 17 | $117.79 | $111.65 | $-104.38 | insider BLACK DOUG (score 80) |
 | STRZ | 130 | $23.54 | $24.92 | $+179.40 | insider Hirsch Jeffrey (score 85) |
 | TBBK | 31 | $47.94 | $46.09 | $-57.51 | insider Cohn Matthew (score 73) |
-| TEAM | 19 | $151.02 | $142.98 | $-152.76 | insider Cannon-Brookes Michael (score 85) |
+| TEAM | 19 | $151.02 | $142.21 | $-167.39 | insider Cannon-Brookes Michael (score 85) |
 | TRTX | 293 | $6.78 | $6.41 | $-108.41 | insider SILVERSTEIN WENDY (score 83) |
 | UTMD | 22 | $68.70 | $72.02 | $+73.04 | insider CORNWELL KEVIN L (score 70) |
 
@@ -41,12 +41,13 @@ _Updated 2026-11-18 01:13 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 609
-- Sells tracked: 1718
+- Insider buys: 619
+- Sells tracked: 1734
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-18 | ECC | 0 | Onorio Kenneth P. | price $2.35 under minimum |
 | 2026-11-18 | RMIX | 0 | Wentroth Thomas G. | too small ($995) |
 | 2026-11-18 | RMIX | 73 | Fleming Ned N III | director +8; $238,000 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-17 | LCTX | 0 | ANDREWS DEBORAH J | too small ($20,000) |
@@ -71,4 +72,3 @@ _Updated 2026-11-18 01:13 UTC. Paper account, no real money._
 | 2026-11-17 | CVV | 68 | AFRICK ANDREW | director +8; $470,502 buy +15; fresh (<=3 days) +5 |
 | 2026-11-17 | IPM | 0 | Katz Jason | too small ($17,453) |
 | 2026-11-17 | NPCE | 70 | Becker Joel | senior exec (CHIEF EXECUTIVE OFFICER) +20; $99,293 buy +5; fresh (<=3 days) +5 |
-| 2026-11-17 | FKYS | 0 | Karas Michelle M. | too small ($1,159) |
