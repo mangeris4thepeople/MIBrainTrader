@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-18 21:35 UTC. Paper account, no real money._
+_Updated 2026-11-18 21:49 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $98,276.54 | $-248.38 | $-1,723.46 (-1.72%) | $-107.72 | $100 |
+| $98,255.64 | $-269.28 | $-1,744.36 (-1.74%) | $-109.02 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -15,7 +15,7 @@ _Updated 2026-11-18 21:35 UTC. Paper account, no real money._
 | BPRE | 121 | $12.36 | $12.04 | $-38.72 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $34.54 | $-31.08 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.79 | $-38.66 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $54.67 | $-3.63 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $54.29 | $-24.53 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.32 | $-133.30 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.04 | $-113.74 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $77.78 | $-28.98 | insider Haggart Dylan G. (score 73) |
@@ -39,8 +39,8 @@ _Updated 2026-11-18 21:35 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 649
-- Sells tracked: 1835
+- Insider buys: 653
+- Sells tracked: 1854
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
