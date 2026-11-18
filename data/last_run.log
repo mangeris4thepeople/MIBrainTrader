@@ -1,120 +1,23 @@
-[20:53:30] [network] run start, mode=live
-[20:53:30] [house] 0 new electronic PTRs in the last 30 days
-[20:53:30] [house] 0 stock trades parsed
-[20:53:31] [senate] home 200, csrf found
-[20:53:31] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[20:53:32] [senate] 0 new electronic PTRs
-[20:53:32] [senate] 0 stock trades parsed
-[20:53:36] [insider] 169 recent Form 4 filings, 169 new
-[20:54:27] [insider] 15 open-market trades found (8 buys)
-[20:54:27] [network] 15 new signals saved
-[20:54:41] [network] 103 candidates scored, 76 cleared the bar of 65
-[20:54:41] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 3 other buyer(s) in 30d +20
-[20:54:41] [network]   100 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[20:54:41] [network]    90 UPBD   insider  Young Scott A.               senior exec (EVP, Chief Operating Officer) +20; $150,074 buy +10; 2 other buyer(s) in 30d +20
-[20:54:41] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
-[20:54:41] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
-[20:54:41] [network]    90 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 1 other buyer(s) in 30d +10
-[20:54:41] [network]    90 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; 5 other buyer(s) in 30d +20
-[20:54:41] [network]    88 CVV    insider  AFRICK ANDREW                director +8; $470,502 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[20:54:41] [network]    85 DKNG   insider  Ellingson Alan Wayne         senior exec (Chief Financial Officer) +20; $349,987 buy +15; 1 other buyer(s) in 30d +10
-[20:54:41] [network]    85 ADIG   insider  Carlet Michael               senior exec (Executive VP, CFO) +20; $99,896 buy +5; 5 other buyer(s) in 30d +20
-[20:54:42] [trader] CLOSED BA by bracket: exit 163.61, P&L -114.32, order {'type': 'stop', 'stop_price': '163.64', 'limit_price': None, 'filled_qty': '8', 'filled_avg_price': '163.61', 'filled_at': '2026-11-17T19:26:02.268233Z', 'status': 'filled'}
-[20:54:42] [trader] CLOSED BXMT by bracket: exit 10.34, P&L -266.22, order {'type': 'stop', 'stop_price': '10.44', 'limit_price': None, 'filled_qty': '261', 'filled_avg_price': '10.34', 'filled_at': '2026-11-18T14:31:31.591340385Z', 'status': 'filled'}
-[20:54:42] [trader] CLOSED TEAM by bracket: exit 138.74, P&L -233.32, order {'type': 'stop', 'stop_price': '138.87', 'limit_price': None, 'filled_qty': '19', 'filled_avg_price': '138.74', 'filled_at': '2026-11-18T14:45:52.41980252Z', 'status': 'filled'}
-[20:54:44] [sectors] AOMR: SIC 6500 -> Real estate and REITs
-[20:54:44] [sectors] KGS: SIC 4922 -> Utilities
-[20:54:44] [sectors] STUB: SIC 7990 -> Services and other
-[20:54:45] [sectors] CTEV: SIC 7389 -> Services and other
-[20:54:45] [sectors] NXGL: SIC 3841 -> Health care and biotech
-[20:54:45] [sectors] CVV: SIC 3559 -> Industrials and manufacturing
-[20:54:46] [sectors] FPS: SIC 3620 -> Technology
-[20:54:46] [sectors] SKYD: SIC 4833 -> Media and telecom
-[20:54:46] [sectors] STWD: SIC 6798 -> Real estate and REITs
-[20:54:47] [sectors] LPG: SIC 4412 -> Transport and autos
-[20:54:47] [sectors] ITG: SIC 1623 -> Materials and construction
-[20:54:47] [sectors] KURA: SIC 2834 -> Health care and biotech
-[20:54:48] [sectors] ANGX: SIC 7812 -> Media and telecom
-[20:54:48] [sectors] BRSP: SIC 6798 -> Real estate and REITs
-[20:54:48] [sectors] ADIG: SIC 5072 -> Retail and distribution
-[20:54:48] [sectors] ATEC: SIC 3841 -> Health care and biotech
-[20:54:49] [sectors] RDW: SIC 3760 -> Transport and autos
-[20:54:49] [sectors] UPST: SIC 6199 -> Banks and lenders
-[20:54:49] [sectors] AKAM: SIC 7389 -> Services and other
-[20:54:50] [sectors] NPCE: SIC 3841 -> Health care and biotech
-[20:54:50] [sectors] MP: SIC 1000 -> Materials and construction
-[20:54:50] [sectors] ETN: SIC 3590 -> Industrials and manufacturing
-[20:54:51] [sectors] IOND: SIC 6199 -> Banks and lenders
-[20:54:51] [trader] skip FPS: money cap: $43,032 in stocks, limit $40,000
-[20:54:51] [trader] skip UPBD: sector cap: already 2 in Services and other
-[20:54:51] [trader] skip HPP: sector cap: already 2 in Real estate and REITs
-[20:54:51] [trader] skip STWD: sector cap: already 2 in Real estate and REITs
-[20:54:51] [trader] skip ADIG: sector cap: already 2 in Retail and distribution
-[20:54:51] [trader] skip CVV: money cap: $43,032 in stocks, limit $40,000
-[20:54:51] [trader] skip DKNG: sector cap: already 2 in Services and other
-[20:54:51] [trader] skip ADIG: sector cap: already 2 in Retail and distribution
-[20:54:51] [trader] skip ADIG: sector cap: already 2 in Retail and distribution
-[20:54:51] [trader] skip FPS: money cap: $43,032 in stocks, limit $40,000
-[20:54:51] [trader] skip KURA: sector cap: already 2 in Health care and biotech
-[20:54:51] [trader] skip BRSP: sector cap: already 2 in Real estate and REITs
-[20:54:51] [trader] skip TEAM: cooldown: lost money on it in the last 7 days
-[20:54:51] [trader] skip HPP: sector cap: already 2 in Real estate and REITs
-[20:54:52] [trader] skip KGS: money cap: $43,032 in stocks, limit $40,000
-[20:54:52] [trader] skip FPS: money cap: $43,032 in stocks, limit $40,000
-[20:54:52] [trader] skip DKNG: sector cap: already 2 in Services and other
-[20:54:52] [trader] skip ROK: money cap: $43,032 in stocks, limit $40,000
-[20:54:52] [trader] skip EGBN: sector cap: already 3 in Banks and lenders
-[20:54:52] [trader] skip EQPT: sector cap: already 2 in Services and other
-[20:54:52] [trader] skip BW: money cap: $43,032 in stocks, limit $40,000
-[20:54:52] [trader] skip AKAM: sector cap: already 2 in Services and other
-[20:54:52] [trader] skip TEAM: cooldown: lost money on it in the last 7 days
-[20:54:52] [trader] skip HPP: sector cap: already 2 in Real estate and REITs
-[20:54:52] [trader] skip UPST: sector cap: already 3 in Banks and lenders
-[20:54:52] [trader] skip ADIG: sector cap: already 2 in Retail and distribution
-[20:54:52] [trader] skip NPCE: sector cap: already 2 in Health care and biotech
-[20:54:52] [trader] skip UPST: sector cap: already 3 in Banks and lenders
-[20:54:52] [trader] skip ATEC: sector cap: already 2 in Health care and biotech
-[20:54:52] [trader] skip NPCE: sector cap: already 2 in Health care and biotech
-[20:54:53] [trader] skip AFCG: money cap: $43,032 in stocks, limit $40,000
-[20:54:53] [trader] skip FUN: sector cap: already 2 in Services and other
-[20:54:53] [trader] skip STWD: sector cap: already 2 in Real estate and REITs
-[20:54:53] [trader] skip STUB: sector cap: already 2 in Services and other
-[20:54:53] [trader] skip BSM: sector cap: already 2 in Energy
-[20:54:53] [trader] skip BOOT: sector cap: already 2 in Retail and distribution
-[20:54:53] [trader] skip FLG: sector cap: already 3 in Banks and lenders
-[20:54:53] [trader] skip NXGL: sector cap: already 2 in Health care and biotech
-[20:54:53] [trader] skip MP: money cap: $43,032 in stocks, limit $40,000
-[20:54:53] [trader] skip EQPT: sector cap: already 2 in Services and other
-[20:54:53] [trader] skip LPG: money cap: $43,032 in stocks, limit $40,000
-[20:54:53] [trader] skip ITG: money cap: $43,032 in stocks, limit $40,000
-[20:54:53] [trader] skip ALNY: sector cap: already 2 in Health care and biotech
-[20:54:53] [trader] skip BW: money cap: $43,032 in stocks, limit $40,000
-[20:54:53] [trader] skip AOMR: sector cap: already 2 in Real estate and REITs
-[20:54:54] [trader] skip ETN: money cap: $43,032 in stocks, limit $40,000
-[20:54:54] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[20:54:54] [trader] skip ANGX: money cap: $43,032 in stocks, limit $40,000
-[20:54:54] [trader] skip ITG: money cap: $43,032 in stocks, limit $40,000
-[20:54:54] [trader] skip ITG: money cap: $43,032 in stocks, limit $40,000
-[20:54:54] [trader] skip CNXN: sector cap: already 2 in Retail and distribution
-[20:54:54] [trader] skip EGBN: sector cap: already 3 in Banks and lenders
-[20:54:54] [trader] skip ADTN: money cap: $43,032 in stocks, limit $40,000
-[20:54:55] [trader] skip NOMD: money cap: $43,032 in stocks, limit $40,000
-[20:54:55] [trader] skip CTEV: sector cap: already 2 in Services and other
-[20:54:55] [trader] skip NTHI: sector cap: already 2 in Health care and biotech
-[20:54:55] [trader] skip ADIG: sector cap: already 2 in Retail and distribution
-[20:54:55] [trader] skip ETN: money cap: $43,032 in stocks, limit $40,000
-[20:54:55] [trader] skip RDW: money cap: $43,032 in stocks, limit $40,000
-[20:54:55] [trader] skip TXO: sector cap: already 2 in Energy
-[20:54:55] [trader] skip LILA: money cap: $43,032 in stocks, limit $40,000
-[20:54:56] [trader] skip KGS: money cap: $43,032 in stocks, limit $40,000
-[20:54:56] [trader] skip IOND: sector cap: already 3 in Banks and lenders
-[20:54:56] [trader] skip AOMR: sector cap: already 2 in Real estate and REITs
-[20:54:56] [trader] skip AOMR: sector cap: already 2 in Real estate and REITs
-[20:54:56] [trader] skip SKYD: money cap: $43,032 in stocks, limit $40,000
-[20:54:56] [trader] skip UPBD: sector cap: already 2 in Services and other
-[20:54:56] [trader] skip AOMR: sector cap: already 2 in Real estate and REITs
-[20:54:56] [trader] skip PRTA: sector cap: already 2 in Health care and biotech
-[20:54:56] [trader] skip FRPH: sector cap: already 2 in Real estate and REITs
-[20:54:56] [trader] skip BLMN: sector cap: already 2 in Retail and distribution
-[20:54:56] [trader] skip JYNT: sector cap: already 2 in Brokers and asset managers
-[20:54:56] [network] run complete
+[21:21:49] [network] run start, mode=live
+[21:21:49] [house] 0 new electronic PTRs in the last 30 days
+[21:21:49] [house] 0 stock trades parsed
+[21:21:49] [senate] home 200, csrf found
+[21:21:50] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[21:21:50] [senate] 0 new electronic PTRs
+[21:21:50] [senate] 0 stock trades parsed
+[21:21:53] [insider] 158 recent Form 4 filings, 158 new
+[21:22:55] [insider] 67 open-market trades found (11 buys)
+[21:22:55] [network] 67 new signals saved
+[21:23:07] [network] 112 candidates scored, 78 cleared the bar of 65
+[21:23:07] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 3 other buyer(s) in 30d +20
+[21:23:07] [network]   100 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 2 other buyer(s) in 30d +20
+[21:23:07] [network]   100 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[21:23:07] [network]    90 UPBD   insider  Young Scott A.               senior exec (EVP, Chief Operating Officer) +20; $150,074 buy +10; 2 other buyer(s) in 30d +20
+[21:23:07] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
+[21:23:07] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
+[21:23:07] [network]    90 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; 5 other buyer(s) in 30d +20
+[21:23:07] [network]    88 STWD   insider  Pollack Jonathan Lee         director +8; $2,013,450 buy +20; 2 other buyer(s) in 30d +20
+[21:23:07] [network]    88 CVV    insider  AFRICK ANDREW                director +8; $470,502 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[21:23:07] [network]    85 DKNG   insider  Ellingson Alan Wayne         senior exec (Chief Financial Officer) +20; $349,987 buy +15; 1 other buyer(s) in 30d +10
+[21:23:08] [network] market closed: scored only, no orders
+[21:23:08] [network] run complete
