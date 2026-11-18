@@ -621,3 +621,5 @@
 {"signal": "F4-0001104659-26-129201-buy", "ticker": "FISN", "person": "Peres Mark Wayne", "source": "insider", "score": 0, "reasons": ["too small ($5,000)"], "date": "2026-11-17"}
 {"signal": "F4-0001104659-26-129199-buy", "ticker": "FISN", "person": "Muller Richard", "source": "insider", "score": 0, "reasons": ["price $2.71 under minimum"], "date": "2026-11-17"}
 {"signal": "F4-0001193125-26-465809-buy", "ticker": "LCTX", "person": "ANDREWS DEBORAH J", "source": "insider", "score": 0, "reasons": ["too small ($20,000)"], "date": "2026-11-17"}
+{"signal": "F4-0001193125-26-465843-buy", "ticker": "RMIX", "person": "Fleming Ned N III", "source": "insider", "score": 73, "reasons": ["director +8", "$238,000 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-18"}
+{"signal": "F4-0001193125-26-465839-buy", "ticker": "RMIX", "person": "Wentroth Thomas G.", "source": "insider", "score": 0, "reasons": ["too small ($995)"], "date": "2026-11-18"}

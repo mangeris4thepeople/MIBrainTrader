@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-17 23:55 UTC. Paper account, no real money._
+_Updated 2026-11-18 01:13 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $98,641.87 | $-655.50 | $-1,358.13 (-1.36%) | $-90.54 | $100 |
+| $98,707.82 | $-589.55 | $-1,292.18 (-1.29%) | $-86.15 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -13,17 +13,17 @@ _Updated 2026-11-17 23:55 UTC. Paper account, no real money._
 | AN | 16 | $177.97 | $176.46 | $-24.16 | insider Szlosek Thomas A (score 90) |
 | BBTX | 125 | $17.00 | $16.35 | $-81.25 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $12.14 | $-26.62 | insider KAMFAR RAMIN (score 73) |
-| BXMT | 261 | $11.36 | $10.57 | $-206.79 | insider Johnson Timothy Steven (score 95) |
-| CRBG | 42 | $35.28 | $34.93 | $-14.70 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| BXMT | 261 | $11.36 | $10.53 | $-217.94 | insider Johnson Timothy Steven (score 95) |
+| CRBG | 42 | $35.28 | $34.87 | $-17.22 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.92 | $-27.48 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $56.08 | $+73.92 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $56.23 | $+82.17 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.41 | $-113.95 | insider Baker James C (score 85) |
-| LBRT | 242 | $12.51 | $12.05 | $-111.32 | insider Gusek Ron (score 85) |
+| LBRT | 242 | $12.51 | $12.28 | $-54.81 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.72 | $-48.06 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $50.35 | $+1.92 | insider Calvert Christopher P (score 95) |
+| MTDR | 59 | $50.32 | $50.50 | $+10.62 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $17.80 | $-8.30 | insider Barrett Patrick Sean (score 70) |
 | PAM | 30 | $66.35 | $62.57 | $-113.40 | insider Zuberbuhler Adolfo Fernando (score 75) |
-| PNFP | 14 | $101.12 | $98.06 | $-42.84 | insider INGRAM DAVID B (score 68) |
+| PNFP | 14 | $101.12 | $98.50 | $-36.68 | insider INGRAM DAVID B (score 68) |
 | PRLB | 30 | $67.22 | $64.29 | $-87.90 | insider Krishna Suresh (score 80) |
 | ROL | 54 | $36.88 | $38.11 | $+66.42 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.86 | $-19.37 |   (score ?) |
@@ -41,12 +41,14 @@ _Updated 2026-11-17 23:55 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 605
-- Sells tracked: 1695
+- Insider buys: 609
+- Sells tracked: 1718
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-18 | RMIX | 0 | Wentroth Thomas G. | too small ($995) |
+| 2026-11-18 | RMIX | 73 | Fleming Ned N III | director +8; $238,000 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-17 | LCTX | 0 | ANDREWS DEBORAH J | too small ($20,000) |
 | 2026-11-17 | FISN | 0 | Muller Richard | price $2.71 under minimum |
 | 2026-11-17 | FISN | 0 | Peres Mark Wayne | too small ($5,000) |
@@ -70,5 +72,3 @@ _Updated 2026-11-17 23:55 UTC. Paper account, no real money._
 | 2026-11-17 | IPM | 0 | Katz Jason | too small ($17,453) |
 | 2026-11-17 | NPCE | 70 | Becker Joel | senior exec (CHIEF EXECUTIVE OFFICER) +20; $99,293 buy +5; fresh (<=3 days) +5 |
 | 2026-11-17 | FKYS | 0 | Karas Michelle M. | too small ($1,159) |
-| 2026-11-17 | LXU | 0 | Ackerman Jonathan Z. | too small ($11,080) |
-| 2026-11-17 | ITG | 0 | Braun III Francis A | too small ($18,970) |

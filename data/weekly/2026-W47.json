@@ -5,12 +5,12 @@
   "to": "2026-11-20",
   "trading_days": 2,
   "start_equity": 100192.05,
-  "end_equity": 98641.87,
-  "pnl": -1550.18,
+  "end_equity": 98707.82,
+  "pnl": -1484.23,
   "target": 200.0,
   "daily_equity": {
    "2026-11-16": 99281.32,
-   "2026-11-17": 98641.87
+   "2026-11-17": 98707.82
   },
   "spy_daily": {},
   "spy_week_approx": null,
@@ -72,7 +72,7 @@
   "avg_win": 357.5,
   "avg_loss": -167.25,
   "realized": -265.5,
-  "unrealized_open": -959.29,
+  "unrealized_open": -893.33,
   "exits": {
    "stop loss": 8,
    "take profit": 3
@@ -83,14 +83,14 @@
     "closed": 5,
     "wins": 1,
     "realized": -232.31,
-    "open_pnl": -124.99
+    "open_pnl": -121.34
    },
    "85+": {
     "opened": 11,
     "closed": 2,
     "wins": 0,
     "realized": -489.61,
-    "open_pnl": -377.9
+    "open_pnl": -315.59
    },
    "75-84": {
     "opened": 10,
@@ -106,7 +106,7 @@
     "closed": 11,
     "wins": 3,
     "realized": -265.5,
-    "open_pnl": -959.29
+    "open_pnl": -893.32
    }
   },
   "by_role": {
@@ -115,21 +115,21 @@
     "closed": 5,
     "wins": 2,
     "realized": 213.16,
-    "open_pnl": -364.69
+    "open_pnl": -358.52
    },
    "Senior exec": {
     "opened": 21,
     "closed": 5,
     "wins": 1,
     "realized": -331.04,
-    "open_pnl": -646.32
+    "open_pnl": -584.0
    },
    "10% owner": {
     "opened": 3,
     "closed": 1,
     "wins": 0,
     "realized": -147.62,
-    "open_pnl": 51.72
+    "open_pnl": 49.2
    }
   },
   "by_sector": {
@@ -159,7 +159,7 @@
     "closed": 4,
     "wins": 1,
     "realized": -52.92,
-    "open_pnl": -78.84
+    "open_pnl": -70.59
    },
    "Unknown": {
     "opened": 2,
@@ -173,14 +173,14 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -14.7
+    "open_pnl": -17.22
    },
    "Energy": {
     "opened": 3,
     "closed": 1,
     "wins": 0,
     "realized": -238.16,
-    "open_pnl": -109.4
+    "open_pnl": -44.19
    },
    "Brokers and asset managers": {
     "opened": 1,
@@ -194,7 +194,7 @@
     "closed": 1,
     "wins": 0,
     "realized": -119.33,
-    "open_pnl": -108.65
+    "open_pnl": -102.48
    },
    "Media and telecom": {
     "opened": 1,
@@ -208,7 +208,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -342.68
+    "open_pnl": -353.82
    },
    "Transport and autos": {
     "opened": 1,
@@ -236,7 +236,7 @@
    "cooldown": 2,
    "sector cap": 1
   },
-  "pnl": -1358.13,
+  "pnl": -1292.18,
   "trading_days": 15
  }
 }
