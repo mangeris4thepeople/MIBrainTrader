@@ -624,3 +624,4 @@
 {"signal": "F4-0001193125-26-465843-buy", "ticker": "RMIX", "person": "Fleming Ned N III", "source": "insider", "score": 73, "reasons": ["director +8", "$238,000 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-18"}
 {"signal": "F4-0001193125-26-465839-buy", "ticker": "RMIX", "person": "Wentroth Thomas G.", "source": "insider", "score": 0, "reasons": ["too small ($995)"], "date": "2026-11-18"}
 {"signal": "F4-0001104659-26-129207-buy", "ticker": "ECC", "person": "Onorio Kenneth P.", "source": "insider", "score": 0, "reasons": ["price $2.35 under minimum"], "date": "2026-11-18"}
+{"signal": "F4-0001628280-26-074602-buy", "ticker": "STUB", "person": "Bhargava Sameer", "source": "insider", "score": 78, "reasons": ["director +8", "$1,499,171 buy +20", "1 other buyer(s) in 30d +10"], "date": "2026-11-18"}
