@@ -627,3 +627,5 @@
 {"signal": "F4-0001628280-26-074602-buy", "ticker": "STUB", "person": "Bhargava Sameer", "source": "insider", "score": 78, "reasons": ["director +8", "$1,499,171 buy +20", "1 other buyer(s) in 30d +10"], "date": "2026-11-18"}
 {"signal": "F4-0001628280-26-074600-buy", "ticker": "STUB", "person": "Raab Andrew John", "source": "insider", "score": 83, "reasons": ["director +8", "$2,048,600 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-18"}
 {"signal": "F4-0001831686-26-000014-buy", "ticker": "MP", "person": "Corbett Ryan", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Financial Officer) +20", "$91,577 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-18"}
+{"signal": "F4-0002033528-26-000001-buy", "ticker": "STEW", "person": "Quinlan Shane Kevin", "source": "insider", "score": 58, "reasons": ["director +8", "$99,787 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-19"}
+{"signal": "F4-0001841761-26-000117-buy", "ticker": "GROV", "person": "Karp Jason H.", "source": "insider", "score": 0, "reasons": ["price $0.95 under minimum"], "date": "2026-11-19"}
