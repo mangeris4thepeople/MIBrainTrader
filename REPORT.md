@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-19 21:26 UTC. Paper account, no real money._
+_Updated 2026-11-19 21:47 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,861.36 | $-413.30 | $-2,138.64 (-2.14%) | $-125.80 | $100 |
+| $97,833.31 | $-441.35 | $-2,166.69 (-2.17%) | $-127.45 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -15,7 +15,7 @@ _Updated 2026-11-19 21:26 UTC. Paper account, no real money._
 | BPRE | 121 | $12.36 | $11.89 | $-56.87 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $33.60 | $-70.56 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.84 | $-34.36 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $55.31 | $+31.57 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $54.80 | $+3.52 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.21 | $-155.88 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.20 | $-75.02 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.10 | $-59.22 | insider Haggart Dylan G. (score 73) |
@@ -38,12 +38,14 @@ _Updated 2026-11-19 21:26 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 729
-- Sells tracked: 1983
+- Insider buys: 744
+- Sells tracked: 2017
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-19 | HFRO | 0 | Saba Capital Management, L.P. | too small ($5,540) |
+| 2026-11-19 | PLBY | 0 | Docler Holding S.a r.l. | price $1.17 under minimum |
 | 2026-11-19 | GROV | 0 | Karp Jason H. | price $0.95 under minimum |
 | 2026-11-19 | STEW | 58 | Quinlan Shane Kevin | director +8; $99,787 buy +5; fresh (<=3 days) +5 |
 | 2026-11-18 | MP | 70 | Corbett Ryan | senior exec (Chief Financial Officer) +20; $91,577 buy +5; fresh (<=3 days) +5 |
@@ -67,5 +69,3 @@ _Updated 2026-11-19 21:26 UTC. Paper account, no real money._
 | 2026-11-17 | CVV | 0 | Catalano Richard Andrew | too small ($21,450) |
 | 2026-11-17 | TEAM | 85 | Cannon-Brookes Michael | senior exec (CEO, Co-Founder) +20; $1,998,767 buy +20; fresh (<=3 days) +5 |
 | 2026-11-17 | ATEC | 80 | Koning John Todd | senior exec (CHIEF FINANCIAL OFFICER) +20; $99,146 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-17 | ITG | 85 | Parrott Andrew | senior exec (Chief Executive Officer) +20; $98,350 buy +5; 4 other buyer(s) in 30d +20 |
-| 2026-11-17 | ITG | 83 | Brooks Michael George | director +8; $505,800 buy +15; 4 other buyer(s) in 30d +20 |
