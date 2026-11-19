@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-19 22:27 UTC. Paper account, no real money._
+_Updated 2026-11-19 22:41 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,815.27 | $-459.39 | $-2,184.73 (-2.18%) | $-128.51 | $100 |
+| $97,823.94 | $-450.72 | $-2,176.06 (-2.18%) | $-128.00 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -15,9 +15,9 @@ _Updated 2026-11-19 22:27 UTC. Paper account, no real money._
 | BPRE | 121 | $12.36 | $11.89 | $-56.87 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $33.60 | $-70.56 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.84 | $-34.36 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $55.30 | $+30.82 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $55.41 | $+37.07 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.21 | $-155.88 | insider Baker James C (score 85) |
-| LBRT | 242 | $12.51 | $12.20 | $-75.02 | insider Gusek Ron (score 85) |
+| LBRT | 242 | $12.51 | $12.21 | $-72.60 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.10 | $-59.22 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $48.76 | $-92.05 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $17.42 | $-39.84 | insider Barrett Patrick Sean (score 70) |
@@ -38,12 +38,14 @@ _Updated 2026-11-19 22:27 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 749
-- Sells tracked: 2038
+- Insider buys: 751
+- Sells tracked: 2040
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-19 | GRX | 0 | Saba Capital Management, L.P. | too small ($2,080) |
+| 2026-11-19 | ECF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $319,056 buy +15; fresh (<=3 days) +5 |
 | 2026-11-19 | GF | 0 | Saba Capital Management, L.P. | too small ($8,509) |
 | 2026-11-19 | MXF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $369,357 buy +15; fresh (<=3 days) +5 |
 | 2026-11-19 | JOF | 0 | Saba Capital Management, L.P. | too small ($5,575) |
@@ -67,5 +69,3 @@ _Updated 2026-11-19 22:27 UTC. Paper account, no real money._
 | 2026-11-17 | AWRE | 0 | Amlani Ajay K | too small ($10,560) |
 | 2026-11-17 | NPCE | 80 | Williams Patrick F. | senior exec (Chief Financial Officer) +20; $99,148 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-17 | CVV | 0 | Cheesman Warren David | too small ($4,100) |
-| 2026-11-17 | RDW | 70 | Cannito Peter Anthony Jr | senior exec (Chairman and CEO) +20; $99,997 buy +5; fresh (<=3 days) +5 |
-| 2026-11-17 | BOLD | 0 | TANG KEVIN | price $2.41 under minimum |
