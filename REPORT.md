@@ -1,46 +1,45 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-19 04:11 UTC. Paper account, no real money._
+_Updated 2026-11-19 20:59 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $98,342.49 | $-182.43 | $-1,657.51 (-1.66%) | $-103.59 | $100 |
+| $97,896.55 | $-378.11 | $-2,103.45 (-2.10%) | $-123.73 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $177.76 | $-3.36 | insider Szlosek Thomas A (score 90) |
-| BBTX | 125 | $17.00 | $15.90 | $-137.50 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $12.04 | $-38.72 | insider KAMFAR RAMIN (score 73) |
-| CRBG | 42 | $35.28 | $34.54 | $-31.08 | insider NIPPON LIFE INSURANCE CO (score 70) |
-| FCPT | 86 | $23.24 | $22.79 | $-38.66 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $55.89 | $+63.47 | insider TAN LIP BU (score 85) |
-| KYN | 215 | $13.94 | $13.32 | $-133.30 | insider Baker James C (score 85) |
-| LBRT | 242 | $12.51 | $12.04 | $-113.74 | insider Gusek Ron (score 85) |
-| LRN | 18 | $79.39 | $77.78 | $-28.98 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $49.37 | $-56.05 | insider Calvert Christopher P (score 95) |
-| OCFC | 83 | $17.90 | $17.54 | $-29.88 | insider Barrett Patrick Sean (score 70) |
-| PAM | 30 | $66.35 | $62.42 | $-117.90 | insider Zuberbuhler Adolfo Fernando (score 75) |
-| PNFP | 14 | $101.12 | $97.90 | $-45.08 | insider INGRAM DAVID B (score 68) |
-| PRLB | 30 | $67.22 | $63.89 | $-99.90 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $37.65 | $+41.81 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
-| SCQCW | 149 | $0.00 | $0.03 | $+4.28 |   (score ?) |
-| SITE | 17 | $117.79 | $111.14 | $-113.05 | insider BLACK DOUG (score 80) |
-| STRZ | 130 | $23.54 | $25.38 | $+239.20 | insider Hirsch Jeffrey (score 85) |
-| TBBK | 31 | $47.94 | $45.15 | $-86.49 | insider Cohn Matthew (score 73) |
-| TRTX | 293 | $6.78 | $6.48 | $-87.90 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $72.30 | $+79.20 | insider CORNWELL KEVIN L (score 70) |
+| AN | 16 | $177.97 | $176.21 | $-28.16 | insider Szlosek Thomas A (score 90) |
+| BBTX | 125 | $17.00 | $15.70 | $-162.50 | insider Jeggle Helmut Wolfgang (score 83) |
+| BPRE | 121 | $12.36 | $11.88 | $-58.69 | insider KAMFAR RAMIN (score 73) |
+| CRBG | 42 | $35.28 | $33.61 | $-70.14 | insider NIPPON LIFE INSURANCE CO (score 70) |
+| FCPT | 86 | $23.24 | $22.80 | $-37.37 | insider Lenehan William H (score 75) |
+| INTC | 55 | $54.74 | $55.70 | $+52.74 | insider TAN LIP BU (score 85) |
+| KYN | 215 | $13.94 | $13.23 | $-152.67 | insider Baker James C (score 85) |
+| LBRT | 242 | $12.51 | $12.20 | $-75.02 | insider Gusek Ron (score 85) |
+| LRN | 18 | $79.39 | $76.32 | $-55.26 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $49.38 | $-55.46 | insider Calvert Christopher P (score 95) |
+| OCFC | 83 | $17.90 | $17.43 | $-39.42 | insider Barrett Patrick Sean (score 70) |
+| PAM | 30 | $66.35 | $62.02 | $-130.05 | insider Zuberbuhler Adolfo Fernando (score 75) |
+| PNFP | 14 | $101.12 | $95.11 | $-84.21 | insider INGRAM DAVID B (score 68) |
+| PRLB | 30 | $67.22 | $63.00 | $-126.60 | insider Krishna Suresh (score 80) |
+| ROL | 54 | $36.88 | $37.94 | $+57.24 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQC | 149 | $9.99 | $9.87 | $-17.88 |   (score ?) |
+| SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
+| SITE | 17 | $117.79 | $109.93 | $-133.62 | insider BLACK DOUG (score 80) |
+| STRZ | 130 | $23.54 | $24.60 | $+137.80 | insider Hirsch Jeffrey (score 85) |
+| TBBK | 31 | $47.94 | $44.22 | $-115.32 | insider Cohn Matthew (score 73) |
+| UTMD | 22 | $68.70 | $70.82 | $+46.64 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 37
-- Trades closed: 14 (3 winners)
+- Trades closed: 15 (3 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 706
-- Sells tracked: 1958
+- Insider buys: 718
+- Sells tracked: 1963
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
@@ -70,3 +69,6 @@ _Updated 2026-11-19 04:11 UTC. Paper account, no real money._
 | 2026-11-17 | ITG | 83 | Brooks Michael George | director +8; $505,800 buy +15; 4 other buyer(s) in 30d +20 |
 | 2026-11-17 | JYNT | 0 | JOBSON CHARLES E | too small ($18,786) |
 | 2026-11-17 | UPST | 80 | Gu Paul | senior exec (Chief Executive Officer) +20; $950,000 buy +15; fresh (<=3 days) +5 |
+
+## This run
+- closed TRTX stop or target hit
