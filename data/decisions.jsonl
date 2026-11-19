@@ -639,3 +639,5 @@
 {"signal": "F4-0001510281-26-000443-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($2,080)"], "date": "2026-11-19"}
 {"signal": "F4-0001104659-26-129252-buy", "ticker": "BOLT", "person": "Coastlands Capital LP", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$309,922 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-19"}
 {"signal": "F4-0001104659-26-129251-buy", "ticker": "KTTA", "person": "Coastlands Capital LP", "source": "insider", "score": 0, "reasons": ["price $0.48 under minimum"], "date": "2026-11-19"}
+{"signal": "F4-0001510281-26-000442-buy", "ticker": "LEO", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$272,217 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-19"}
+{"signal": "F4-0001062993-26-006179-buy", "ticker": "STXS", "person": "Isaac Paul J", "source": "insider", "score": 0, "reasons": ["too small ($10,900)"], "date": "2026-11-19"}

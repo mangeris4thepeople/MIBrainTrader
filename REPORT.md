@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-19 23:04 UTC. Paper account, no real money._
+_Updated 2026-11-19 23:44 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,801.94 | $-472.72 | $-2,198.06 (-2.20%) | $-129.30 | $100 |
+| $97,826.27 | $-448.39 | $-2,173.73 (-2.17%) | $-127.87 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -15,16 +15,16 @@ _Updated 2026-11-19 23:04 UTC. Paper account, no real money._
 | BPRE | 121 | $12.36 | $11.89 | $-56.87 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $33.60 | $-70.56 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.84 | $-34.36 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $55.09 | $+19.47 | insider TAN LIP BU (score 85) |
-| KYN | 215 | $13.94 | $13.21 | $-155.88 | insider Baker James C (score 85) |
-| LBRT | 242 | $12.51 | $12.21 | $-72.60 | insider Gusek Ron (score 85) |
-| LRN | 18 | $79.39 | $76.10 | $-59.22 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $48.76 | $-92.05 | insider Calvert Christopher P (score 95) |
+| INTC | 55 | $54.74 | $54.85 | $+6.27 | insider TAN LIP BU (score 85) |
+| KYN | 215 | $13.94 | $13.22 | $-154.80 | insider Baker James C (score 85) |
+| LBRT | 242 | $12.51 | $12.20 | $-75.02 | insider Gusek Ron (score 85) |
+| LRN | 18 | $79.39 | $76.20 | $-57.42 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $49.37 | $-56.05 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $17.42 | $-39.84 | insider Barrett Patrick Sean (score 70) |
 | PAM | 30 | $66.35 | $62.04 | $-129.30 | insider Zuberbuhler Adolfo Fernando (score 75) |
 | PNFP | 14 | $101.12 | $94.99 | $-85.82 | insider INGRAM DAVID B (score 68) |
 | PRLB | 30 | $67.22 | $62.89 | $-129.90 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $37.95 | $+57.78 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $37.97 | $+58.86 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
 | SITE | 17 | $117.79 | $109.85 | $-134.98 | insider BLACK DOUG (score 80) |
@@ -38,12 +38,14 @@ _Updated 2026-11-19 23:04 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 762
-- Sells tracked: 2044
+- Insider buys: 766
+- Sells tracked: 2059
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-19 | STXS | 0 | Isaac Paul J | too small ($10,900) |
+| 2026-11-19 | LEO | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $272,217 buy +15; fresh (<=3 days) +5 |
 | 2026-11-19 | KTTA | 0 | Coastlands Capital LP | price $0.48 under minimum |
 | 2026-11-19 | BOLT | 50 | Coastlands Capital LP | fund 10% owner -10; $309,922 buy +15; fresh (<=3 days) +5 |
 | 2026-11-19 | GRX | 0 | Saba Capital Management, L.P. | too small ($2,080) |
@@ -67,5 +69,3 @@ _Updated 2026-11-19 23:04 UTC. Paper account, no real money._
 | 2026-11-17 | FISN | 0 | Peres Mark Wayne | too small ($5,000) |
 | 2026-11-17 | FISN | 0 | JANOVER BLAKE | too small ($11,079) |
 | 2026-11-17 | OPEN | 0 | HAMILTON DANA | price $1.18 under minimum |
-| 2026-11-17 | AOMR | 68 | JONES CRAIG B | director +8; 4 other buyer(s) in 30d +20 |
-| 2026-11-17 | AWRE | 0 | Amlani Ajay K | too small ($10,560) |
