@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-19 21:47 UTC. Paper account, no real money._
+_Updated 2026-11-19 22:06 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,833.31 | $-441.35 | $-2,166.69 (-2.17%) | $-127.45 | $100 |
+| $97,861.93 | $-412.73 | $-2,138.07 (-2.14%) | $-125.77 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -15,7 +15,7 @@ _Updated 2026-11-19 21:47 UTC. Paper account, no real money._
 | BPRE | 121 | $12.36 | $11.89 | $-56.87 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $33.60 | $-70.56 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.84 | $-34.36 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $54.80 | $+3.52 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $55.34 | $+33.22 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.21 | $-155.88 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.20 | $-75.02 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.10 | $-59.22 | insider Haggart Dylan G. (score 73) |
@@ -24,7 +24,7 @@ _Updated 2026-11-19 21:47 UTC. Paper account, no real money._
 | PAM | 30 | $66.35 | $62.04 | $-129.30 | insider Zuberbuhler Adolfo Fernando (score 75) |
 | PNFP | 14 | $101.12 | $94.99 | $-85.82 | insider INGRAM DAVID B (score 68) |
 | PRLB | 30 | $67.22 | $62.89 | $-129.90 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $37.97 | $+58.86 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $37.95 | $+57.78 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
 | SITE | 17 | $117.79 | $109.85 | $-134.98 | insider BLACK DOUG (score 80) |
@@ -38,12 +38,14 @@ _Updated 2026-11-19 21:47 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 744
-- Sells tracked: 2017
+- Insider buys: 746
+- Sells tracked: 2029
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-19 | JOF | 0 | Saba Capital Management, L.P. | too small ($5,575) |
+| 2026-11-19 | CLRO | 35 | First Finance Ltd. | 10% owner +5; $755,540 buy +15; already up 39% since trade -25 |
 | 2026-11-19 | HFRO | 0 | Saba Capital Management, L.P. | too small ($5,540) |
 | 2026-11-19 | PLBY | 0 | Docler Holding S.a r.l. | price $1.17 under minimum |
 | 2026-11-19 | GROV | 0 | Karp Jason H. | price $0.95 under minimum |
@@ -67,5 +69,3 @@ _Updated 2026-11-19 21:47 UTC. Paper account, no real money._
 | 2026-11-17 | BOLD | 0 | TANG KEVIN | price $2.41 under minimum |
 | 2026-11-17 | PRAA | 63 | FREDRICKSON STEVEN D | director +8; $295,000 buy +15 |
 | 2026-11-17 | CVV | 0 | Catalano Richard Andrew | too small ($21,450) |
-| 2026-11-17 | TEAM | 85 | Cannon-Brookes Michael | senior exec (CEO, Co-Founder) +20; $1,998,767 buy +20; fresh (<=3 days) +5 |
-| 2026-11-17 | ATEC | 80 | Koning John Todd | senior exec (CHIEF FINANCIAL OFFICER) +20; $99,146 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |

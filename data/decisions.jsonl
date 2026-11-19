@@ -631,3 +631,5 @@
 {"signal": "F4-0001841761-26-000117-buy", "ticker": "GROV", "person": "Karp Jason H.", "source": "insider", "score": 0, "reasons": ["price $0.95 under minimum"], "date": "2026-11-19"}
 {"signal": "F4-0001012975-26-001082-buy", "ticker": "PLBY", "person": "Docler Holding S.a r.l.", "source": "insider", "score": 0, "reasons": ["price $1.17 under minimum"], "date": "2026-11-19"}
 {"signal": "F4-0001510281-26-000448-buy", "ticker": "HFRO", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($5,540)"], "date": "2026-11-19"}
+{"signal": "F4-0001493152-26-052957-buy", "ticker": "CLRO", "person": "First Finance Ltd.", "source": "insider", "score": 35, "reasons": ["10% owner +5", "$755,540 buy +15", "already up 39% since trade -25"], "date": "2026-11-19"}
+{"signal": "F4-0001510281-26-000447-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($5,575)"], "date": "2026-11-19"}
