@@ -633,3 +633,5 @@
 {"signal": "F4-0001510281-26-000448-buy", "ticker": "HFRO", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($5,540)"], "date": "2026-11-19"}
 {"signal": "F4-0001493152-26-052957-buy", "ticker": "CLRO", "person": "First Finance Ltd.", "source": "insider", "score": 35, "reasons": ["10% owner +5", "$755,540 buy +15", "already up 39% since trade -25"], "date": "2026-11-19"}
 {"signal": "F4-0001510281-26-000447-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($5,575)"], "date": "2026-11-19"}
+{"signal": "F4-0001510281-26-000446-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$369,357 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-19"}
+{"signal": "F4-0001510281-26-000445-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($8,509)"], "date": "2026-11-19"}
