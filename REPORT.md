@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-19 00:41 UTC. Paper account, no real money._
+_Updated 2026-11-19 04:11 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $98,347.16 | $-177.76 | $-1,652.84 (-1.65%) | $-103.30 | $100 |
+| $98,342.49 | $-182.43 | $-1,657.51 (-1.66%) | $-103.59 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -15,7 +15,7 @@ _Updated 2026-11-19 00:41 UTC. Paper account, no real money._
 | BPRE | 121 | $12.36 | $12.04 | $-38.72 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $34.54 | $-31.08 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.79 | $-38.66 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $55.93 | $+65.67 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $55.89 | $+63.47 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.32 | $-133.30 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.04 | $-113.74 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $77.78 | $-28.98 | insider Haggart Dylan G. (score 73) |
@@ -24,7 +24,7 @@ _Updated 2026-11-19 00:41 UTC. Paper account, no real money._
 | PAM | 30 | $66.35 | $62.42 | $-117.90 | insider Zuberbuhler Adolfo Fernando (score 75) |
 | PNFP | 14 | $101.12 | $97.90 | $-45.08 | insider INGRAM DAVID B (score 68) |
 | PRLB | 30 | $67.22 | $63.89 | $-99.90 | insider Krishna Suresh (score 80) |
-| ROL | 54 | $36.88 | $37.70 | $+44.28 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $37.65 | $+41.81 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.28 |   (score ?) |
 | SITE | 17 | $117.79 | $111.14 | $-113.05 | insider BLACK DOUG (score 80) |
@@ -39,8 +39,8 @@ _Updated 2026-11-19 00:41 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 694
-- Sells tracked: 1933
+- Insider buys: 706
+- Sells tracked: 1958
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
