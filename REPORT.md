@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-18 23:30 UTC. Paper account, no real money._
+_Updated 2026-11-19 00:41 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $98,313.84 | $-211.08 | $-1,686.16 (-1.69%) | $-105.39 | $100 |
+| $98,347.16 | $-177.76 | $-1,652.84 (-1.65%) | $-103.30 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -15,7 +15,7 @@ _Updated 2026-11-18 23:30 UTC. Paper account, no real money._
 | BPRE | 121 | $12.36 | $12.04 | $-38.72 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $34.54 | $-31.08 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.79 | $-38.66 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $55.35 | $+33.67 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $55.93 | $+65.67 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.32 | $-133.30 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.04 | $-113.74 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $77.78 | $-28.98 | insider Haggart Dylan G. (score 73) |
@@ -31,7 +31,7 @@ _Updated 2026-11-18 23:30 UTC. Paper account, no real money._
 | STRZ | 130 | $23.54 | $25.38 | $+239.20 | insider Hirsch Jeffrey (score 85) |
 | TBBK | 31 | $47.94 | $45.15 | $-86.49 | insider Cohn Matthew (score 73) |
 | TRTX | 293 | $6.78 | $6.48 | $-87.90 | insider SILVERSTEIN WENDY (score 83) |
-| UTMD | 22 | $68.70 | $72.24 | $+77.88 | insider CORNWELL KEVIN L (score 70) |
+| UTMD | 22 | $68.70 | $72.30 | $+79.20 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 37
@@ -39,8 +39,8 @@ _Updated 2026-11-18 23:30 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 686
-- Sells tracked: 1900
+- Insider buys: 694
+- Sells tracked: 1933
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
