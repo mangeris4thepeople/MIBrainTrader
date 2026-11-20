@@ -646,3 +646,14 @@
 {"signal": "F4-0001976129-26-000001-buy", "ticker": "UTG", "person": "GRIMES THOMAS MICHAEL", "source": "insider", "score": 55, "reasons": ["$240,825 buy +10", "fresh (<=3 days) +5"], "date": "2026-11-20"}
 {"signal": "F4-0002028917-26-000005-buy", "ticker": "PAM", "person": "Mariani Gustavo", "source": "insider", "score": 100, "reasons": ["senior exec (Vice President) +20", "$1,448,196 buy +20", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-11-20"}
 {"signal": "F4-0002028916-26-000016-buy", "ticker": "PAM", "person": "Mindlin Damian Miguel", "source": "insider", "score": 100, "reasons": ["senior exec (Vicepresident) +20", "$1,456,232 buy +20", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-11-20"}
+{"signal": "F4-0002081604-26-000015-buy", "ticker": "GABC", "person": "Seger Andrew M", "source": "insider", "score": 0, "reasons": ["too small ($1,200)"], "date": "2026-11-20"}
+{"signal": "F4-0002022936-26-000019-buy", "ticker": "PAM", "person": "Mindlin Marcos Marcelo", "source": "insider", "score": 93, "reasons": ["director +8", "$4,012,172 buy +20", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-11-20"}
+{"signal": "F4-0001193125-26-467132-buy", "ticker": "CCAP", "person": "Breaux Jason", "source": "insider", "score": 75, "reasons": ["senior exec (Chief Executive Officer) +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-20"}
+{"signal": "F4-0002127470-26-000006-buy", "ticker": "HAWK", "person": "Zeitouni Patrick Elie", "source": "insider", "score": 0, "reasons": ["too small ($4,948)"], "date": "2026-11-20"}
+{"signal": "F4-0001214659-26-014549-buy", "ticker": "LKQ", "person": "Urbain Xavier", "source": "insider", "score": 68, "reasons": ["director +8", "$496,101 buy +15", "fresh (<=3 days) +5"], "date": "2026-11-20"}
+{"signal": "F4-0002127244-26-000008-buy", "ticker": "HAWK", "person": "Sweeney Janine Virginia", "source": "insider", "score": 0, "reasons": ["too small ($9,852)"], "date": "2026-11-20"}
+{"signal": "F4-0001978936-26-000006-buy", "ticker": "HAWK", "person": "Shames Jonathan", "source": "insider", "score": 68, "reasons": ["director +8", "7 other buyer(s) in 30d +20"], "date": "2026-11-20"}
+{"signal": "F4-0001193125-26-467108-buy", "ticker": "CCAP", "person": "Lombard Gerhard", "source": "insider", "score": 0, "reasons": ["too small ($20,180)"], "date": "2026-11-20"}
+{"signal": "F4-0001104659-26-129699-buy", "ticker": "RWAY", "person": "Thomson Carmela", "source": "insider", "score": 0, "reasons": ["too small ($6,670)"], "date": "2026-11-20"}
+{"signal": "F4-0002156820-26-000008-buy", "ticker": "ALT", "person": "MENZIUSO RICHARD THOMAS", "source": "insider", "score": 0, "reasons": ["too small ($14,187)"], "date": "2026-11-20"}
+{"signal": "F4-0001628873-26-000114-buy", "ticker": "SELF", "person": "BURKE RUSSELL E III", "source": "insider", "score": 0, "reasons": ["too small ($4,815)"], "date": "2026-11-20"}

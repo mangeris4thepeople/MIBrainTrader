@@ -1,23 +1,23 @@
-[00:51:04] [network] run start, mode=live
-[00:51:04] [house] 0 new electronic PTRs in the last 30 days
-[00:51:04] [house] 0 stock trades parsed
-[00:51:04] [senate] home 200, csrf found
-[00:51:05] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[00:51:05] [senate] 0 new electronic PTRs
-[00:51:05] [senate] 0 stock trades parsed
-[00:51:09] [insider] 149 recent Form 4 filings, 46 new
-[00:51:42] [insider] 17 open-market trades found (3 buys)
-[00:51:42] [network] 17 new signals saved
-[00:51:47] [network] 224 candidates scored, 68 cleared the bar of 65
-[00:51:47] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 3 other buyer(s) in 30d +20
-[00:51:47] [network]   100 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 2 other buyer(s) in 30d +20
-[00:51:47] [network]   100 PAM    insider  Mariani Gustavo              senior exec (Vice President) +20; $1,448,196 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[00:51:47] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,456,232 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[00:51:47] [network]    95 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; 3 other buyer(s) in 30d +20
-[00:51:47] [network]    90 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO) +20; $249,989 buy +10; 2 other buyer(s) in 30d +20
-[00:51:47] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
-[00:51:47] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
-[00:51:47] [network]    90 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; 5 other buyer(s) in 30d +20
-[00:51:47] [network]    90 NPCE   insider  Becker Joel                  senior exec (CHIEF EXECUTIVE OFFICER) +20; $99,293 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[00:51:47] [network] market closed: scored only, no orders
-[00:51:47] [network] run complete
+[03:58:13] [network] run start, mode=live
+[03:58:13] [house] 0 new electronic PTRs in the last 30 days
+[03:58:13] [house] 0 stock trades parsed
+[03:58:13] [senate] home 200, csrf found
+[03:58:13] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[03:58:13] [senate] 0 new electronic PTRs
+[03:58:13] [senate] 0 stock trades parsed
+[03:58:15] [insider] 142 recent Form 4 filings, 52 new
+[03:58:31] [insider] 14 open-market trades found (8 buys)
+[03:58:31] [network] 14 new signals saved
+[03:58:33] [network] 221 candidates scored, 72 cleared the bar of 65
+[03:58:33] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 3 other buyer(s) in 30d +20
+[03:58:33] [network]   100 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 2 other buyer(s) in 30d +20
+[03:58:33] [network]   100 PAM    insider  Mariani Gustavo              senior exec (Vice President) +20; $1,448,196 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[03:58:33] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,456,232 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[03:58:33] [network]    95 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; 3 other buyer(s) in 30d +20
+[03:58:33] [network]    93 PAM    insider  Mindlin Marcos Marcelo       director +8; $4,012,172 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[03:58:33] [network]    90 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO) +20; $249,989 buy +10; 2 other buyer(s) in 30d +20
+[03:58:33] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
+[03:58:33] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
+[03:58:33] [network]    90 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; 5 other buyer(s) in 30d +20
+[03:58:33] [network] market closed: scored only, no orders
+[03:58:33] [network] run complete
