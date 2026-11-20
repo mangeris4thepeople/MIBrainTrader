@@ -8,15 +8,24 @@ name: MIBrain Network
 # On a private repo (2,000 free minutes) every trigger is a single short run instead.
 on:
   schedule:
-    - cron: "41 12 * * 1-5"
-    - cron: "11 13 * * 1-5"
+    # Every start sits inside market hours (14:30 to 21:00 UTC in winter, 13:30 to 20:00 UTC in
+    # summer) on off minutes, because GitHub delays or drops runs queued on :00, :15, :30, :45.
+    # Several are lost or late on a bad day, so there are plenty. A run that finds the market
+    # closed exits fast (see the guard below), so the extras cost almost nothing.
     - cron: "37 13 * * 1-5"
     - cron: "9 14 * * 1-5"
-    - cron: "43 14 * * 1-5"
-    - cron: "23 15 * * 1-5"
-    - cron: "19 16 * * 1-5"
-    - cron: "29 17 * * 1-5"
-    - cron: "31 18 * * 1-5"
+    - cron: "34 14 * * 1-5"
+    - cron: "7 15 * * 1-5"
+    - cron: "38 15 * * 1-5"
+    - cron: "11 16 * * 1-5"
+    - cron: "43 16 * * 1-5"
+    - cron: "14 17 * * 1-5"
+    - cron: "47 17 * * 1-5"
+    - cron: "16 18 * * 1-5"
+    - cron: "49 18 * * 1-5"
+    - cron: "22 19 * * 1-5"
+    - cron: "53 19 * * 1-5"
+    - cron: "26 20 * * 1-5"
     - cron: "17 23 * * 1-5"   # evening: filings land after the close, scorecard refresh
   push:
     paths: [".github/kick"]   # a push of this file starts (or restarts) the always-on loop
@@ -48,6 +57,8 @@ jobs:
       ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
       ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
       GH_TOKEN: ${{ github.token }}
+      EVENT: ${{ github.event_name }}
+      CRON: ${{ github.event.schedule }}
       MODE: ${{ (github.event_name == 'schedule' || github.event_name == 'push') && 'live' || inputs.mode }}
       # all-session looping only on a public repo (unlimited minutes); a private repo gets short runs
       LOOP: ${{ !github.event.repository.private && (github.event_name == 'push' || (github.event_name == 'schedule' && github.event.schedule != '17 23 * * 1-5') || (github.event_name == 'workflow_dispatch' && inputs.loop)) && 'true' || 'false' }}
@@ -81,6 +92,11 @@ jobs:
               if [ "$LOOP" != "true" ] && [ $errors -ge 4 ]; then echo "Alpaca unreachable, stopping"; exit 1; fi
             else
               errors=0
+            fi
+            # guard: a daytime scheduled start that finds the market closed exits at once
+            # (the evening cron, pushes and manual runs still go on and run once)
+            if [ "$EVENT" = "schedule" ] && [ "$CRON" != "17 23 * * 1-5" ] && [ "$LOOP" != "true" ] && [ "$state" = "closed" ]; then
+              echo "market closed, nothing to do"; break
             fi
             # trade while open; one last pass right after the close picks up late filings
             if [ "$state" = "open" ] || [ "$LOOP" != "true" ] || { [ "$was_open" = true ] && [ "$state" != "open" ]; }; then

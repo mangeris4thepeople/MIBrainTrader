@@ -2,6 +2,12 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2026-11-20 (scheduler fix, no strategy or risk change)
+
+Problem: this is a private repo, so every GitHub start is one short run. GitHub delivered the scheduled starts hours late: the first run of the day came at 20:53 UTC on Nov 18 (3:53 PM ET), 20:57 on Nov 19 and 20:42 on Nov 20, with the close at 21:00 UTC. Nothing fired in the morning, the old backup crons (12:41 to 18:31 UTC) did not arrive on time, and Nov 16 and 17 had no trade runs during hours either.
+- Buys on Nov 18 to 20 were also blocked by the rules (money cap, sector cap, red-day brake at SPY -1.96% and -3.57%), so zero buys. Losses came from stops on existing positions. Equity $100,192 (Nov 13) to $96,935 (Nov 20).
+Change (scheduling only): 14 start times now sit inside market hours on off minutes (13:37, 14:09, 14:34 ... 20:26 UTC, never more than 33 minutes apart from 14:34 on), covering both winter and summer hours. A daytime scheduled start that finds the market closed exits immediately. The 23:17 evening run, push kick and manual dispatch are unchanged. New test tests/test_schedule.py checks the coverage. Paper endpoint, 8% stop, 25 positions, 6 buys a day, 3% daily halt, red-day brake, sector cap 2, 1.5% entry cap and the $40,000 cap are untouched.
+
 ## 2026-11-14, later the same day (Doug's request: full trade review and a $40,000 money cap)
 
 Change: new rule max_invested_dollars = $40,000. A buy that would push the money in stocks (held plus buys still waiting to fill) past $40,000 is skipped and logged as "money cap". This only tightens the rules; no limit was loosened.

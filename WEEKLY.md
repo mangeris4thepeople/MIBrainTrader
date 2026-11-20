@@ -1,6 +1,6 @@
 # MIBrain Weekly Tally
 
-_Updated 2026-11-20 22:41 UTC. Paper account. Raw data: data/weekly/2026-W47.json_
+_Updated 2026-11-20 23:05 UTC. Paper account. Raw data: data/weekly/2026-W47.json_
 
 ## This week (2026-11-16 to 2026-11-20)
 
@@ -57,39 +57,39 @@ _Updated 2026-11-20 22:41 UTC. Paper account. Raw data: data/weekly/2026-W47.jso
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| 65-74 | 16 | 7 | 1 | $-460.03 | $-337.56 |
-| 85+ | 11 | 5 | 0 | $-1,268.58 | $-533.57 |
-| 75-84 | 10 | 8 | 2 | $-240.19 | $-104.52 |
+| 65-74 | 16 | 7 | 1 | $-460.03 | $+0.00 |
+| 85+ | 11 | 5 | 0 | $-1,268.58 | $+0.00 |
+| 75-84 | 10 | 8 | 2 | $-240.19 | $+0.00 |
 
 **By source**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| insider | 37 | 20 | 3 | $-1,968.80 | $-975.65 |
+| insider | 37 | 20 | 3 | $-1,968.80 | $+0.00 |
 
 **By insider type**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Senior exec | 21 | 11 | 1 | $-1,654.26 | $-602.44 |
-| Director | 13 | 8 | 2 | $-166.92 | $-422.89 |
-| 10% owner | 3 | 1 | 0 | $-147.62 | $+49.68 |
+| Senior exec | 21 | 11 | 1 | $-1,654.26 | $+0.00 |
+| Director | 13 | 8 | 2 | $-166.92 | $+0.00 |
+| 10% owner | 3 | 1 | 0 | $-147.62 | $+0.00 |
 
 **By sector**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Technology | 6 | 5 | 1 | $-286.24 | $-95.48 |
-| Health care and biotech | 5 | 3 | 2 | $+523.08 | $-107.40 |
-| Banks and lenders | 5 | 2 | 0 | $-232.73 | $-176.62 |
-| Retail and distribution | 4 | 3 | 0 | $-545.62 | $-79.68 |
-| Real estate and REITs | 4 | 2 | 0 | $-418.58 | $-29.20 |
-| Energy | 3 | 2 | 0 | $-517.59 | $-99.71 |
-| Services and other | 2 | 0 | 0 | $+0.00 | $-36.90 |
-| Unknown | 2 | 0 | 0 | $+0.00 | $-287.61 |
+| Technology | 6 | 5 | 1 | $-286.24 | $+0.00 |
+| Health care and biotech | 5 | 3 | 2 | $+523.08 | $+0.00 |
+| Banks and lenders | 5 | 2 | 0 | $-232.73 | $+0.00 |
+| Retail and distribution | 4 | 3 | 0 | $-545.62 | $+0.00 |
+| Real estate and REITs | 4 | 2 | 0 | $-418.58 | $+0.00 |
+| Energy | 3 | 2 | 0 | $-517.59 | $+0.00 |
+| Services and other | 2 | 0 | 0 | $+0.00 | $+0.00 |
+| Unknown | 2 | 0 | 0 | $+0.00 | $+0.00 |
 | Insurance | 1 | 0 | 0 | $+0.00 | $+0.00 |
 | Brokers and asset managers | 1 | 0 | 0 | $+0.00 | $+0.00 |
-| Media and telecom | 1 | 0 | 0 | $+0.00 | $-63.05 |
+| Media and telecom | 1 | 0 | 0 | $+0.00 | $+0.00 |
 | Transport and autos | 1 | 1 | 0 | $-114.32 | $+0.00 |
 | Industrials and manufacturing | 1 | 1 | 0 | $-201.60 | $+0.00 |
 | Utilities | 1 | 1 | 0 | $-175.20 | $+0.00 |
