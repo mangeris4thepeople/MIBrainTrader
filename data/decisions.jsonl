@@ -670,3 +670,6 @@
 {"signal": "F4-0001545600-26-000006-buy", "ticker": "OFRM", "person": "Foraker John M.", "source": "insider", "score": 55, "reasons": ["officer +10", "$104,300 buy +10", "3 other buyer(s) in 30d +20", "already up 16% since trade -25"], "date": "2026-11-20"}
 {"signal": "F4-0001184042-26-000003-buy", "ticker": "OFRM", "person": "PEIROS LARRY", "source": "insider", "score": 73, "reasons": ["director +8", "$301,102 buy +15", "3 other buyer(s) in 30d +20", "already up 11% -10"], "date": "2026-11-20"}
 {"signal": "F4-0001202538-26-000002-buy", "ticker": "OFRM", "person": "ROBB WALTER E IV", "source": "insider", "score": 58, "reasons": ["director +8", "3 other buyer(s) in 30d +20", "already up 13% -10"], "date": "2026-11-20"}
+{"signal": "F4-0000950103-26-017792-buy", "ticker": "GPRK", "person": "Gilinski Gabriel", "source": "insider", "score": 68, "reasons": ["director +8", "$1,565,200 buy +20"], "date": "2026-11-20"}
+{"signal": "F4-0002045771-26-000010-buy", "ticker": "AROW", "person": "White Daniel James", "source": "insider", "score": 58, "reasons": ["director +8", "$99,837 buy +5", "fresh (<=3 days) +5"], "date": "2026-11-20"}
+{"signal": "F4-0000905148-26-005032-buy", "ticker": "MXCT", "person": "Masoud Maher", "source": "insider", "score": 0, "reasons": ["price $1.38 under minimum"], "date": "2026-11-20"}
