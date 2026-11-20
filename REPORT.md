@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-20 21:46 UTC. Paper account, no real money._
+_Updated 2026-11-20 21:58 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,883.47 | $-993.38 | $-3,116.53 (-3.12%) | $-173.14 | $100 |
+| $96,894.70 | $-982.15 | $-3,105.30 (-3.11%) | $-172.52 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -14,12 +14,12 @@ _Updated 2026-11-20 21:46 UTC. Paper account, no real money._
 | BBTX | 125 | $17.00 | $16.00 | $-125.00 | insider Jeggle Helmut Wolfgang (score 83) |
 | BPRE | 121 | $12.36 | $11.48 | $-106.48 | insider KAMFAR RAMIN (score 73) |
 | FCPT | 86 | $23.24 | $22.86 | $-32.64 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $52.60 | $-117.48 | insider TAN LIP BU (score 85) |
-| KYN | 215 | $13.94 | $12.97 | $-208.55 | insider Baker James C (score 85) |
+| INTC | 55 | $54.74 | $52.55 | $-120.23 | insider TAN LIP BU (score 85) |
+| KYN | 215 | $13.94 | $13.03 | $-195.65 | insider Baker James C (score 85) |
 | LRN | 18 | $79.39 | $74.58 | $-86.58 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $48.63 | $-99.71 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $17.21 | $-57.27 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $37.82 | $+50.76 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $37.84 | $+51.84 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
 | STRZ | 130 | $23.54 | $23.05 | $-63.05 | insider Hirsch Jeffrey (score 85) |
@@ -32,12 +32,14 @@ _Updated 2026-11-20 21:46 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 823
-- Sells tracked: 2138
+- Insider buys: 827
+- Sells tracked: 2149
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-20 | WWB | 63 | Bonita David P | director +8; $20,000,007 buy +20; 2 other buyer(s) in 30d +20; already up 41% since trade -25 |
+| 2026-11-20 | SJT | 70 | OLIVER ERIC L | 10% owner +5; $2,579,768 buy +20; fresh (<=3 days) +5 |
 | 2026-11-20 | GWRS | 63 | Cohn Andrew M. | director +8; $169,910 buy +10; fresh (<=3 days) +5 |
 | 2026-11-20 | TUSK | 0 | Amron Arthur H | too small ($15,325) |
 | 2026-11-20 | MXCT | 0 | Masoud Maher | price $1.38 under minimum |
@@ -61,5 +63,3 @@ _Updated 2026-11-20 21:46 UTC. Paper account, no real money._
 | 2026-11-20 | RWAY | 0 | Thomson Carmela | too small ($6,670) |
 | 2026-11-20 | CCAP | 0 | Lombard Gerhard | too small ($20,180) |
 | 2026-11-20 | HAWK | 68 | Shames Jonathan | director +8; 7 other buyer(s) in 30d +20 |
-| 2026-11-20 | HAWK | 0 | Sweeney Janine Virginia | too small ($9,852) |
-| 2026-11-20 | LKQ | 68 | Urbain Xavier | director +8; $496,101 buy +15; fresh (<=3 days) +5 |

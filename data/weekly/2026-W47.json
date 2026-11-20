@@ -5,15 +5,15 @@
   "to": "2026-11-20",
   "trading_days": 5,
   "start_equity": 100192.05,
-  "end_equity": 96883.47,
-  "pnl": -3308.58,
+  "end_equity": 96894.7,
+  "pnl": -3297.35,
   "target": 500.0,
   "daily_equity": {
    "2026-11-16": 99281.32,
    "2026-11-17": 98680.54,
    "2026-11-18": 98342.49,
    "2026-11-19": 97830.67,
-   "2026-11-20": 96883.47
+   "2026-11-20": 96894.7
   },
   "spy_daily": {
    "2026-11-18": -0.0018,
@@ -188,7 +188,7 @@
   "avg_win": 357.5,
   "avg_loss": -178.9,
   "realized": -1968.8,
-  "unrealized_open": -1027.65,
+  "unrealized_open": -1016.42,
   "exits": {
    "stop loss": 17,
    "take profit": 3
@@ -206,14 +206,14 @@
     "closed": 5,
     "wins": 0,
     "realized": -1268.58,
-    "open_pnl": -568.47
+    "open_pnl": -558.32
    },
    "75-84": {
     "opened": 10,
     "closed": 8,
     "wins": 2,
     "realized": -240.19,
-    "open_pnl": -106.88
+    "open_pnl": -105.8
    }
   },
   "by_source": {
@@ -222,7 +222,7 @@
     "closed": 20,
     "wins": 3,
     "realized": -1968.8,
-    "open_pnl": -1027.65
+    "open_pnl": -1016.42
    }
   },
   "by_role": {
@@ -238,14 +238,14 @@
     "closed": 11,
     "wins": 1,
     "realized": -1654.26,
-    "open_pnl": -641.0
+    "open_pnl": -630.85
    },
    "10% owner": {
     "opened": 3,
     "closed": 1,
     "wins": 0,
     "realized": -147.62,
-    "open_pnl": 50.76
+    "open_pnl": 51.84
    }
   },
   "by_sector": {
@@ -254,7 +254,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -35.82
+    "open_pnl": -34.74
    },
    "Health care and biotech": {
     "opened": 5,
@@ -275,14 +275,14 @@
     "closed": 5,
     "wins": 1,
     "realized": -286.24,
-    "open_pnl": -117.48
+    "open_pnl": -120.23
    },
    "Unknown": {
     "opened": 2,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -315.03
+    "open_pnl": -302.13
    },
    "Insurance": {
     "opened": 1,
@@ -354,7 +354,7 @@
    "money cap": 16,
    "red-day brake": 96
   },
-  "pnl": -3116.53,
+  "pnl": -3105.3,
   "trading_days": 18
  }
 }
