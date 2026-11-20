@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-19 23:44 UTC. Paper account, no real money._
+_Updated 2026-11-20 00:51 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,826.27 | $-448.39 | $-2,173.73 (-2.17%) | $-127.87 | $100 |
+| $97,804.82 | $-469.84 | $-2,195.18 (-2.20%) | $-129.13 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -15,7 +15,7 @@ _Updated 2026-11-19 23:44 UTC. Paper account, no real money._
 | BPRE | 121 | $12.36 | $11.89 | $-56.87 | insider KAMFAR RAMIN (score 73) |
 | CRBG | 42 | $35.28 | $33.60 | $-70.56 | insider NIPPON LIFE INSURANCE CO (score 70) |
 | FCPT | 86 | $23.24 | $22.84 | $-34.36 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $54.85 | $+6.27 | insider TAN LIP BU (score 85) |
+| INTC | 55 | $54.74 | $54.46 | $-15.18 | insider TAN LIP BU (score 85) |
 | KYN | 215 | $13.94 | $13.22 | $-154.80 | insider Baker James C (score 85) |
 | LBRT | 242 | $12.51 | $12.20 | $-75.02 | insider Gusek Ron (score 85) |
 | LRN | 18 | $79.39 | $76.20 | $-57.42 | insider Haggart Dylan G. (score 73) |
@@ -38,12 +38,17 @@ _Updated 2026-11-19 23:44 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 766
-- Sells tracked: 2059
+- Insider buys: 769
+- Sells tracked: 2073
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-20 | PAM | 100 | Mindlin Damian Miguel | senior exec (Vicepresident) +20; $1,456,232 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
+| 2026-11-20 | PAM | 100 | Mariani Gustavo | senior exec (Vice President) +20; $1,448,196 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
+| 2026-11-20 | UTG | 55 | GRIMES THOMAS MICHAEL | $240,825 buy +10; fresh (<=3 days) +5 |
+| 2026-11-20 | RAIL | 58 | Gil Benavides Jesus Salvador | director +8; $227,790 buy +10 |
+| 2026-11-20 | OBK | 73 | Jones Cecil W. | director +8; $199,690 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-19 | STXS | 0 | Isaac Paul J | too small ($10,900) |
 | 2026-11-19 | LEO | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $272,217 buy +15; fresh (<=3 days) +5 |
 | 2026-11-19 | KTTA | 0 | Coastlands Capital LP | price $0.48 under minimum |
@@ -64,8 +69,3 @@ _Updated 2026-11-19 23:44 UTC. Paper account, no real money._
 | 2026-11-18 | ECC | 0 | Onorio Kenneth P. | price $2.35 under minimum |
 | 2026-11-18 | RMIX | 0 | Wentroth Thomas G. | too small ($995) |
 | 2026-11-18 | RMIX | 73 | Fleming Ned N III | director +8; $238,000 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-11-17 | LCTX | 0 | ANDREWS DEBORAH J | too small ($20,000) |
-| 2026-11-17 | FISN | 0 | Muller Richard | price $2.71 under minimum |
-| 2026-11-17 | FISN | 0 | Peres Mark Wayne | too small ($5,000) |
-| 2026-11-17 | FISN | 0 | JANOVER BLAKE | too small ($11,079) |
-| 2026-11-17 | OPEN | 0 | HAMILTON DANA | price $1.18 under minimum |
