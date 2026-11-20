@@ -657,3 +657,10 @@
 {"signal": "F4-0001104659-26-129699-buy", "ticker": "RWAY", "person": "Thomson Carmela", "source": "insider", "score": 0, "reasons": ["too small ($6,670)"], "date": "2026-11-20"}
 {"signal": "F4-0002156820-26-000008-buy", "ticker": "ALT", "person": "MENZIUSO RICHARD THOMAS", "source": "insider", "score": 0, "reasons": ["too small ($14,187)"], "date": "2026-11-20"}
 {"signal": "F4-0001628873-26-000114-buy", "ticker": "SELF", "person": "BURKE RUSSELL E III", "source": "insider", "score": 0, "reasons": ["too small ($4,815)"], "date": "2026-11-20"}
+{"signal": "F4-0000905148-26-005029-buy", "ticker": "STWD", "person": "ZELNICK STRAUSS", "source": "insider", "score": 88, "reasons": ["director +8", "$2,023,102 buy +20", "2 other buyer(s) in 30d +20"], "date": "2026-11-20"}
+{"signal": "F4-0001225208-26-009050-buy", "ticker": "NCDL", "person": "Miranda Kenneth M.", "source": "insider", "score": 0, "reasons": ["too small ($17,055)"], "date": "2026-11-20"}
+{"signal": "F4-0001753926-26-002195-buy", "ticker": "VANI", "person": "Williams Gregg", "source": "insider", "score": 0, "reasons": ["price $1.14 under minimum"], "date": "2026-11-20"}
+{"signal": "F4-0001193125-26-467167-buy", "ticker": "LRMR", "person": "Clayton Russell", "source": "insider", "score": 0, "reasons": ["too small ($9,999)"], "date": "2026-11-20"}
+{"signal": "F4-0001104659-26-129744-buy", "ticker": "FBRT", "person": "ORTALE BUFORD H", "source": "insider", "score": 58, "reasons": ["director +8", "$121,892 buy +10", "1 other buyer(s) in 30d +10", "down -64% since trade -10"], "date": "2026-11-20"}
+{"signal": "F4-0001361712-26-000011-buy", "ticker": "WWB", "person": "Stampacchia Otello", "source": "insider", "score": 63, "reasons": ["director +8", "$29,750,000 buy +20", "2 other buyer(s) in 30d +20", "already up 37% since trade -25"], "date": "2026-11-20"}
+{"signal": "F4-0001193125-26-467162-buy", "ticker": "CGON", "person": "Kuan Arthur", "source": "insider", "score": 95, "reasons": ["senior exec (Chief Executive Officer) +20", "$2,366,425 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-20"}

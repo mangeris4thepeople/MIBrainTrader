@@ -1,23 +1,101 @@
-[03:58:13] [network] run start, mode=live
-[03:58:13] [house] 0 new electronic PTRs in the last 30 days
-[03:58:13] [house] 0 stock trades parsed
-[03:58:13] [senate] home 200, csrf found
-[03:58:13] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[03:58:13] [senate] 0 new electronic PTRs
-[03:58:13] [senate] 0 stock trades parsed
-[03:58:15] [insider] 142 recent Form 4 filings, 52 new
-[03:58:31] [insider] 14 open-market trades found (8 buys)
-[03:58:31] [network] 14 new signals saved
-[03:58:33] [network] 221 candidates scored, 72 cleared the bar of 65
-[03:58:33] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 3 other buyer(s) in 30d +20
-[03:58:33] [network]   100 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 2 other buyer(s) in 30d +20
-[03:58:33] [network]   100 PAM    insider  Mariani Gustavo              senior exec (Vice President) +20; $1,448,196 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[03:58:33] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,456,232 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[03:58:33] [network]    95 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; 3 other buyer(s) in 30d +20
-[03:58:33] [network]    93 PAM    insider  Mindlin Marcos Marcelo       director +8; $4,012,172 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[03:58:33] [network]    90 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO) +20; $249,989 buy +10; 2 other buyer(s) in 30d +20
-[03:58:33] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
-[03:58:33] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
-[03:58:33] [network]    90 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; 5 other buyer(s) in 30d +20
-[03:58:33] [network] market closed: scored only, no orders
-[03:58:33] [network] run complete
+[20:42:53] [network] run start, mode=live
+[20:42:53] [house] 0 new electronic PTRs in the last 30 days
+[20:42:53] [house] 0 stock trades parsed
+[20:42:53] [senate] home 200, csrf found
+[20:42:54] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[20:42:54] [senate] 0 new electronic PTRs
+[20:42:54] [senate] 0 stock trades parsed
+[20:42:58] [insider] 167 recent Form 4 filings, 167 new
+[20:43:48] [insider] 28 open-market trades found (19 buys)
+[20:43:48] [network] 28 new signals saved
+[20:43:55] [network] 233 candidates scored, 73 cleared the bar of 65
+[20:43:55] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 3 other buyer(s) in 30d +20
+[20:43:55] [network]   100 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 2 other buyer(s) in 30d +20
+[20:43:55] [network]   100 PAM    insider  Mariani Gustavo              senior exec (Vice President) +20; $1,448,196 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[20:43:55] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,456,232 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[20:43:55] [network]    95 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; 3 other buyer(s) in 30d +20
+[20:43:55] [network]    95 CGON   insider  Kuan Arthur                  senior exec (Chief Executive Officer) +20; $2,366,425 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:43:55] [network]    93 PAM    insider  Mindlin Marcos Marcelo       director +8; $4,012,172 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[20:43:55] [network]    90 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO) +20; $249,989 buy +10; 2 other buyer(s) in 30d +20
+[20:43:55] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
+[20:43:55] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
+[20:43:55] [trader] CLOSED LBRT by bracket: exit 11.355331, P&L -279.43, order {'type': 'stop', 'stop_price': '11.43', 'limit_price': None, 'filled_qty': '242', 'filled_avg_price': '11.355331', 'filled_at': '2026-11-20T15:19:33.431467783Z', 'status': 'filled'}
+[20:43:55] [trader] CLOSED PAM by bracket: exit 60.51, P&L -175.2, order {'type': 'stop', 'stop_price': '60.8', 'limit_price': None, 'filled_qty': '30', 'filled_avg_price': '60.51', 'filled_at': '2026-11-20T14:32:16.14805823Z', 'status': 'filled'}
+[20:43:56] [trader] CLOSED PNFP by bracket: exit 93.02, P&L -113.4, order {'type': 'stop', 'stop_price': '93.07', 'limit_price': None, 'filled_qty': '14', 'filled_avg_price': '93.02', 'filled_at': '2026-11-20T20:33:01.308708094Z', 'status': 'filled'}
+[20:43:56] [trader] CLOSED PRLB by bracket: exit 60.5, P&L -201.6, order {'type': 'stop', 'stop_price': '61.03', 'limit_price': None, 'filled_qty': '30', 'filled_avg_price': '60.5', 'filled_at': '2026-11-20T14:33:16.247746323Z', 'status': 'filled'}
+[20:43:56] [trader] CLOSED SITE by bracket: exit 107.94, P&L -167.45, order {'type': 'stop', 'stop_price': '108.09', 'limit_price': None, 'filled_qty': '17', 'filled_avg_price': '107.94', 'filled_at': '2026-11-20T19:33:23.155378702Z', 'status': 'filled'}
+[20:43:56] [trader] red-day brake: SPY -3.57%, no new buys today
+[20:43:56] [trader] skip PAM: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip STWD: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip PAM: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip PAM: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip FPS: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip CGON: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip PAM: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip EQPT: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip MTDR: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip HPP: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ADIG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip NPCE: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip NPCE: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip STWD: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip STWD: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip FLG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ADIG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ADIG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip EQPT: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ITG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip HPP: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip KGS: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip DKNG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ITG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip CVV: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ITG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip EGBN: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip BW: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip AKAM: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip TEAM: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip HPP: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip FPS: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip KURA: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip BRSP: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip TEAM: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip AFCG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip FUN: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip FPS: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip STUB: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip STUB: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip FRPH: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip BOOT: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip BLMN: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip NXGL: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ADIG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip LPG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip UPST: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ATEC: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip CCAP: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip TRTX: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip AOMR: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip OBK: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip EGBN: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip CTEV: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip UPST: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ADIG: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip MP: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip MP: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip TXO: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip LILA: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip KGS: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip IOND: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip AOMR: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip AOMR: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip SKYD: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ETN: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip GLXY: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ANGX: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip UPBD: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip AOMR: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip LKQ: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip HAWK: red-day brake (SPY -3.57%)
+[20:43:56] [trader] skip ETN: red-day brake (SPY -3.57%)
+[20:43:57] [network] run complete

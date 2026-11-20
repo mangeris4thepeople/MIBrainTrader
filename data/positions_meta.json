@@ -62,15 +62,6 @@
   "signal": "F4-0001331674-26-000005-buy",
   "source": "insider"
  },
- "LBRT": {
-  "date": "2026-11-10",
-  "entry": 12.51,
-  "person": "Gusek Ron",
-  "qty": 242,
-  "score": 85,
-  "signal": "F4-0001628280-26-071186-buy",
-  "source": "insider"
- },
  "LRN": {
   "date": "2026-10-28",
   "entry": 79.39,
@@ -98,33 +89,6 @@
   "signal": "F4-0001591893-26-000006-buy",
   "source": "insider"
  },
- "PAM": {
-  "date": "2026-11-05",
-  "entry": 66.35,
-  "person": "Zuberbuhler Adolfo Fernando",
-  "qty": 30,
-  "score": 75,
-  "signal": "F4-0002123147-26-000003-buy",
-  "source": "insider"
- },
- "PNFP": {
-  "date": "2026-10-30",
-  "entry": 101.12,
-  "person": "INGRAM DAVID B",
-  "qty": 14,
-  "score": 68,
-  "signal": "F4-0001219004-26-000004-buy",
-  "source": "insider"
- },
- "PRLB": {
-  "date": "2026-11-05",
-  "entry": 67.22,
-  "person": "Krishna Suresh",
-  "qty": 30,
-  "score": 80,
-  "signal": "F4-0001628280-26-070228-buy",
-  "source": "insider"
- },
  "ROL": {
   "date": "2026-11-03",
   "entry": 36.88,
@@ -141,15 +105,6 @@
   "qty": 149,
   "score": 73,
   "signal": "F4-0001185185-26-005072-buy",
-  "source": "insider"
- },
- "SITE": {
-  "date": "2026-11-04",
-  "entry": 117.79,
-  "person": "BLACK DOUG",
-  "qty": 17,
-  "score": 80,
-  "signal": "F4-0001104659-26-122247-buy",
   "source": "insider"
  },
  "STRZ": {
