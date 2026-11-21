@@ -1,23 +1,23 @@
-[22:40:41] [network] run start, mode=live
-[22:40:41] [house] 0 new electronic PTRs in the last 30 days
-[22:40:41] [house] 0 stock trades parsed
-[22:40:41] [senate] home 200, csrf found
-[22:40:42] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[22:40:42] [senate] 0 new electronic PTRs
-[22:40:42] [senate] 0 stock trades parsed
-[22:40:43] [insider] 159 recent Form 4 filings, 71 new
-[22:41:04] [insider] 14 open-market trades found (6 buys)
-[22:41:04] [network] 14 new signals saved
-[22:41:10] [network] 263 candidates scored, 79 cleared the bar of 65
-[22:41:10] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 3 other buyer(s) in 30d +20
-[22:41:10] [network]   100 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 2 other buyer(s) in 30d +20
-[22:41:10] [network]   100 PAM    insider  Mariani Gustavo              senior exec (Vice President) +20; $1,448,196 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[22:41:10] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,456,232 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[22:41:10] [network]    95 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; 3 other buyer(s) in 30d +20
-[22:41:10] [network]    95 CGON   insider  Kuan Arthur                  senior exec (Chief Executive Officer) +20; $2,366,425 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[22:41:10] [network]    93 PAM    insider  Mindlin Marcos Marcelo       director +8; $4,012,172 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[22:41:10] [network]    90 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO) +20; $249,989 buy +10; 2 other buyer(s) in 30d +20
-[22:41:10] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +20; $123,225 buy +10; 8 other buyer(s) in 30d +20
-[22:41:10] [network]    90 HPP    insider  COLEMAN VICTOR J             senior exec (Chief Executive Officer) +20; $182,000 buy +10; 2 other buyer(s) in 30d +20
-[22:41:10] [network] market closed: scored only, no orders
-[22:41:11] [network] run complete
+[03:57:33] [network] run start, mode=live
+[03:57:33] [house] 0 new electronic PTRs in the last 30 days
+[03:57:33] [house] 0 stock trades parsed
+[03:57:33] [senate] home 200, csrf found
+[03:57:34] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[03:57:34] [senate] 0 new electronic PTRs
+[03:57:34] [senate] 0 stock trades parsed
+[03:57:35] [insider] 153 recent Form 4 filings, 111 new
+[03:58:12] [insider] 60 open-market trades found (9 buys)
+[03:58:12] [network] 60 new signals saved
+[03:58:19] [network] 270 candidates scored, 73 cleared the bar of 65
+[03:58:19] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 3 other buyer(s) in 30d +20
+[03:58:19] [network]   100 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 2 other buyer(s) in 30d +20
+[03:58:19] [network]   100 PAM    insider  Mariani Gustavo              senior exec (Vice President) +20; $1,448,196 buy +20; 3 other buyer(s) in 30d +20
+[03:58:19] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,456,232 buy +20; 3 other buyer(s) in 30d +20
+[03:58:19] [network]    95 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; 3 other buyer(s) in 30d +20
+[03:58:19] [network]    95 CGON   insider  Kuan Arthur                  senior exec (Chief Executive Officer) +20; $2,366,425 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[03:58:19] [network]    90 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO) +20; $249,989 buy +10; 2 other buyer(s) in 30d +20
+[03:58:19] [network]    90 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; 5 other buyer(s) in 30d +20
+[03:58:19] [network]    88 STWD   insider  Pollack Jonathan Lee         director +8; $2,013,450 buy +20; 2 other buyer(s) in 30d +20
+[03:58:19] [network]    88 PAM    insider  Mindlin Marcos Marcelo       director +8; $4,012,172 buy +20; 3 other buyer(s) in 30d +20
+[03:58:19] [network] market closed: scored only, no orders
+[03:58:19] [network] run complete

@@ -1,10 +1,10 @@
 # MIBrain Weekly Tally
 
-_Updated 2026-11-20 22:41 UTC. Paper account. Raw data: data/weekly/2026-W47.json_
+_Updated 2026-11-21 03:58 UTC. Paper account. Raw data: data/weekly/2026-W47.json_
 
 ## This week (2026-11-16 to 2026-11-20)
 
-- P&L $-3,256.58 over 5 trading days vs target $500
+- P&L $-3,382.89 over 5 trading days vs target $500
 - S&P 500 (SPY) this week, approx: -5.63%
 - Trades opened 0, closed 9 (0 wins, 9 losses, win rate 0%), entries cancelled 0
 - Average win n/a, average loss $-189.26, realized $-1,703.30
@@ -47,7 +47,7 @@ _Updated 2026-11-20 22:41 UTC. Paper account. Raw data: data/weekly/2026-W47.jso
 
 ## Since start
 
-- P&L $-3,064.53 over 18 trading days vs target $1,800
+- P&L $-3,190.84 over 18 trading days vs target $1,800
 - Trades opened 37, closed 20 (3 wins, 17 losses, win rate 15%), entries cancelled 0
 - Average win $+357.50, average loss $-178.90, realized $-1,968.80
 - Exits: stop loss 17, take profit 3
@@ -57,36 +57,36 @@ _Updated 2026-11-20 22:41 UTC. Paper account. Raw data: data/weekly/2026-W47.jso
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| 65-74 | 16 | 7 | 1 | $-460.03 | $-337.56 |
-| 85+ | 11 | 5 | 0 | $-1,268.58 | $-533.57 |
-| 75-84 | 10 | 8 | 2 | $-240.19 | $-104.52 |
+| 65-74 | 16 | 7 | 1 | $-460.03 | $-352.30 |
+| 85+ | 11 | 5 | 0 | $-1,268.58 | $-641.07 |
+| 75-84 | 10 | 8 | 2 | $-240.19 | $-106.88 |
 
 **By source**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| insider | 37 | 20 | 3 | $-1,968.80 | $-975.65 |
+| insider | 37 | 20 | 3 | $-1,968.80 | $-1,100.25 |
 
 **By insider type**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Senior exec | 21 | 11 | 1 | $-1,654.26 | $-602.44 |
-| Director | 13 | 8 | 2 | $-166.92 | $-422.89 |
-| 10% owner | 3 | 1 | 0 | $-147.62 | $+49.68 |
+| Senior exec | 21 | 11 | 1 | $-1,654.26 | $-713.60 |
+| Director | 13 | 8 | 2 | $-166.92 | $-437.41 |
+| 10% owner | 3 | 1 | 0 | $-147.62 | $+50.76 |
 
 **By sector**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Technology | 6 | 5 | 1 | $-286.24 | $-95.48 |
-| Health care and biotech | 5 | 3 | 2 | $+523.08 | $-107.40 |
+| Technology | 6 | 5 | 1 | $-286.24 | $-190.08 |
+| Health care and biotech | 5 | 3 | 2 | $+523.08 | $-107.62 |
 | Banks and lenders | 5 | 2 | 0 | $-232.73 | $-176.62 |
 | Retail and distribution | 4 | 3 | 0 | $-545.62 | $-79.68 |
-| Real estate and REITs | 4 | 2 | 0 | $-418.58 | $-29.20 |
+| Real estate and REITs | 4 | 2 | 0 | $-418.58 | $-32.64 |
 | Energy | 3 | 2 | 0 | $-517.59 | $-99.71 |
-| Services and other | 2 | 0 | 0 | $+0.00 | $-36.90 |
-| Unknown | 2 | 0 | 0 | $+0.00 | $-287.61 |
+| Services and other | 2 | 0 | 0 | $+0.00 | $-35.82 |
+| Unknown | 2 | 0 | 0 | $+0.00 | $-315.03 |
 | Insurance | 1 | 0 | 0 | $+0.00 | $+0.00 |
 | Brokers and asset managers | 1 | 0 | 0 | $+0.00 | $+0.00 |
 | Media and telecom | 1 | 0 | 0 | $+0.00 | $-63.05 |

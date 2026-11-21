@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-20 22:41 UTC. Paper account, no real money._
+_Updated 2026-11-21 03:58 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,935.47 | $-941.38 | $-3,064.53 (-3.06%) | $-170.25 | $100 |
+| $96,809.16 | $-1,067.68 | $-3,190.84 (-3.19%) | $-177.27 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 16 | $177.97 | $175.48 | $-39.84 | insider Szlosek Thomas A (score 90) |
 | BBTX | 125 | $17.00 | $16.00 | $-125.00 | insider Jeggle Helmut Wolfgang (score 83) |
-| BPRE | 121 | $12.36 | $11.60 | $-91.96 | insider KAMFAR RAMIN (score 73) |
-| FCPT | 86 | $23.24 | $22.90 | $-29.20 | insider Lenehan William H (score 75) |
-| INTC | 55 | $54.74 | $53.00 | $-95.48 | insider TAN LIP BU (score 85) |
-| KYN | 215 | $13.94 | $13.03 | $-195.65 | insider Baker James C (score 85) |
+| BPRE | 121 | $12.36 | $11.48 | $-106.48 | insider KAMFAR RAMIN (score 73) |
+| FCPT | 86 | $23.24 | $22.86 | $-32.64 | insider Lenehan William H (score 75) |
+| INTC | 55 | $54.74 | $51.28 | $-190.08 | insider TAN LIP BU (score 85) |
+| KYN | 215 | $13.94 | $12.97 | $-208.55 | insider Baker James C (score 85) |
 | LRN | 18 | $79.39 | $74.58 | $-86.58 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $48.63 | $-99.71 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $17.21 | $-57.27 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $37.80 | $+49.68 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
-| SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
+| ROL | 54 | $36.88 | $37.82 | $+50.76 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQC | 149 | $9.99 | $9.87 | $-17.88 |   (score ?) |
+| SCQCW | 149 | $0.00 | $0.03 | $+4.25 |   (score ?) |
 | STRZ | 130 | $23.54 | $23.05 | $-63.05 | insider Hirsch Jeffrey (score 85) |
 | TBBK | 31 | $47.94 | $44.09 | $-119.35 | insider Cohn Matthew (score 73) |
-| UTMD | 22 | $68.70 | $69.50 | $+17.60 | insider CORNWELL KEVIN L (score 70) |
+| UTMD | 22 | $68.70 | $69.49 | $+17.38 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 37
@@ -32,12 +32,14 @@ _Updated 2026-11-20 22:41 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 27
-- Insider buys: 840
-- Sells tracked: 2165
+- Insider buys: 849
+- Sells tracked: 2216
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-11-21 | WWB | 63 | ORBIMED ADVISORS LLC | director +8; $20,000,007 buy +20; 2 other buyer(s) in 30d +20; already up 41% since trade -25 |
+| 2026-11-21 | NPCE | 83 | Huennekens R Scott | director +8; $103,661 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-11-20 | FRPH | 68 | BAKER JOHN D II | director +8; $96,350 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-11-20 | WWB | 63 | Bonita David P | director +8; $20,000,007 buy +20; 2 other buyer(s) in 30d +20; already up 41% since trade -25 |
 | 2026-11-20 | SJT | 70 | OLIVER ERIC L | 10% owner +5; $2,579,768 buy +20; fresh (<=3 days) +5 |
@@ -61,5 +63,3 @@ _Updated 2026-11-20 22:41 UTC. Paper account, no real money._
 | 2026-11-20 | STWD | 88 | ZELNICK STRAUSS | director +8; $2,023,102 buy +20; 2 other buyer(s) in 30d +20 |
 | 2026-11-20 | SELF | 0 | BURKE RUSSELL E III | too small ($4,815) |
 | 2026-11-20 | ALT | 0 | MENZIUSO RICHARD THOMAS | too small ($14,187) |
-| 2026-11-20 | RWAY | 0 | Thomson Carmela | too small ($6,670) |
-| 2026-11-20 | CCAP | 0 | Lombard Gerhard | too small ($20,180) |
