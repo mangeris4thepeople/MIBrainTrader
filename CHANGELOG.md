@@ -2,6 +2,39 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2026-11-21 (week 2026-W47, Nov 16 to Nov 20)
+
+**Two changes: one scorer weight, one reporting fix. No risk limit touched.**
+
+The numbers:
+- Week P&L $-3,382.89 vs a $500 target (5 trading days). Since start $-3,190.84 over 18 days vs $1,800. Equity $96,809.
+- S&P 500 (SPY) Friday to Friday close: 754.37 to 689.81, about -8.6% (the tally said -5.63% because Nov 16 and 17 had no runs). Account -3.4%, so it fell about 5 points less than the market. The market explains the losing week.
+- Closed 9 this week, all stop losses (0 wins). Opened 0. Lifetime closed 20: 3 wins, 17 losses (15%). Average win $+357.50 vs average loss $-178.90, so the break-even win rate is about 33%.
+- All 34 filled buys (closed plus open, marked Nov 20): $-3,043 on $71,415 bought (-4.3%). Measured against SPY over the same days they did +1.2 points better on average, 17 of 34 beat it.
+
+Blocked buys and whether they helped (public daily closes, from the day of the first block to Nov 20):
+- Red-day brake 96 blocks (55 stock days): those stocks fell 4.0% on average, 4 of 55 rose. Helped.
+- Sector cap 32 blocks (31 stocks): fell 7.3% on average, none rose. Helped.
+- Money cap 16 (16 stocks): fell 8.9% on average, none rose. Helped.
+- Cooldown 3 (ASPE, TEAM): fell 1.7% on average. Helped a little.
+
+Change 1 (scorer weight): senior exec bonus +20 to +15 in bots/scorer.py.
+- Senior exec is the only slice with 10 or more closed trades: 11 closed, 1 win, $-1,654 realized, open $-714.
+- Per dollar on all filled buys: senior exec 20 buys, -5.2% ($-2,501 on $48,386). Directors 12 buys, -2.3% ($-445 on $19,540). Against SPY over the same days: senior exec 0.0 points, directors +3.0.
+- The extra points pushed senior exec buys into the 85+ band, which gets the biggest size (3%). That band is 0 for 11 (6 closed, 5 open), -6.3% per dollar, and made up $2,043 of the $3,043 total loss. The 75 to 84 band did -0.9%.
+- Effect: a CEO or CFO buy that scored 85 to 89 now scores 80 to 84 and is sized 2% instead of 3%; one that scored 65 to 69 now falls under 65 and is skipped. Replayed on the 34 buys: about $570 less loss (six 85 to 89 buys at 2%, BANC skipped, FCPT and PAM at 1.5%). Senior execs still get more than directors (+8) and officers (+10).
+- Small sample and a falling market, so this is a trim, not a cut. Watch it next week.
+
+Change 2 (reporting fix): the weekly tally now measures SPY from daily closes (last close before Monday to the latest close in the week) using the broker's daily bars, and labels the old run-time estimate as approx with the number of days it covers. Tests no longer overwrite WEEKLY.md and data/weekly when they run.
+
+Not changed, and why:
+- Minimum score, size table, stops, take profit, filters: no score band has 10 closed trades (65 to 74: 7, 75 to 84: 8, 85+: 5). The 8% stop fired 17 times in a market down about 10% since the first buy; tightening it was already tested on Nov 14 with no gain.
+- Red-day brake, sector cap, money cap, cooldown: every one of them kept the network out of stocks that then fell.
+
+Data notes:
+- CRBG (bought Oct 29) is in positions_meta.json but not in the open positions and has no close in trades.jsonl. SEVN and CACC (from W45) still show as opened with no close. These three are left out of the per-dollar numbers.
+- SCQCU split into SCQC and SCQCW after it was bought (before the SPAC filter existed). Still held, about $-14.
+
 ## 2026-11-20 (scheduler fix, no strategy or risk change)
 
 Problem: this is a private repo, so every GitHub start is one short run. GitHub delivered the scheduled starts hours late: the first run of the day came at 20:53 UTC on Nov 18 (3:53 PM ET), 20:57 on Nov 19 and 20:42 on Nov 20, with the close at 21:00 UTC. Nothing fired in the morning, the old backup crons (12:41 to 18:31 UTC) did not arrive on time, and Nov 16 and 17 had no trade runs during hours either.

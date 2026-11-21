@@ -53,11 +53,38 @@ def test_sector_cap(monkeypatch, tmp_path):
     assert api.orders == ["B2", "T1"] and [e["ticker"] for e in ev] == ["B2", "T1"]
 
 
-def test_weekly_runs_on_real_ledger():
+def test_weekly_runs_on_real_ledger(monkeypatch, tmp_path):
+    # reads the real ledger but writes the tally to a temp folder, so running tests never overwrites WEEKLY.md
+    (tmp_path / "data").mkdir()
+    monkeypatch.setattr(weekly, "DATA", tmp_path / "data")
+    monkeypatch.setattr(weekly, "ROOT", tmp_path)
+    monkeypatch.setattr(weekly, "sectors_for", lambda ts: {})
     weekly.write(None)
-    files = sorted((DATA / "weekly").glob("*.json"))
+    files = sorted((tmp_path / "data" / "weekly").glob("*.json"))
     d = json.loads(files[-1].read_text())
     assert "week" in d and "lifetime" in d and d["lifetime"]["opened"] >= 1
+    assert d["week"]["spy_week_close"] is None
+    assert (tmp_path / "WEEKLY.md").exists()
+
+
+class BarsAPI:
+    def __init__(self, closes):
+        self.closes = closes  # {date: close}, trading days only
+    def close_on(self, sym, day):
+        later = sorted(d for d in self.closes if d >= day)
+        return self.closes[later[0]] if later else None
+
+
+def test_spy_week_close_uses_friday_to_friday():
+    from datetime import date
+    mon, fri = date(2026, 11, 16), date(2026, 11, 20)
+    api = BarsAPI({date(2026, 11, 13): 754.37, date(2026, 11, 16): 739.95, date(2026, 11, 19): 715.87,
+                   date(2026, 11, 20): 689.81})
+    assert weekly.spy_week_close(api, mon, fri) == round(689.81 / 754.37 - 1, 4)
+    # mid-week: no Friday bar yet, uses the latest close so far
+    mid = BarsAPI({date(2026, 11, 13): 754.37, date(2026, 11, 16): 739.95, date(2026, 11, 17): 732.44})
+    assert weekly.spy_week_close(mid, mon, fri) == round(732.44 / 754.37 - 1, 4)
+    assert weekly.spy_week_close(None, mon, fri) is None
 
 
 def test_cooldown_covers_stop_out_in_same_run(monkeypatch, tmp_path):

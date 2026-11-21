@@ -8,6 +8,7 @@ from datetime import timedelta
 
 from .common import RISK, amount_low, parse_iso, now_utc
 
+SENIOR_PTS = 15
 SENIOR = ("ceo", "chief executive", "cfo", "chief financial", "president", "chair", "coo", "chief operating")
 
 
@@ -57,7 +58,8 @@ def score(sig, clusters, records, price_now=None, price_at_trade=None):
         s = 40
         role = (sig.get("role") or "").lower()
         if any(k in role for k in SENIOR):
-            s += 20; reasons.append(f"senior exec ({sig.get('role')}) +20")
+            # +15 (was +20 until 2026-11-21): senior exec buys lost 5.2% per dollar vs 2.3% for directors, 11 closed with 1 win
+            s += SENIOR_PTS; reasons.append(f"senior exec ({sig.get('role')}) +{SENIOR_PTS}")
         elif sig.get("is_officer"):
             s += 10; reasons.append("officer +10")
         elif sig.get("is_director"):

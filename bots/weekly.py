@@ -46,6 +46,31 @@ def role_kind(role, source):
     return "Other officer" if r else "Unknown"
 
 
+def spy_week_close(api, mon, fri):
+    """SPY change for the week from daily closes: last close before Monday to the latest close this week.
+
+    market.json only has days the network ran, so a week with missed runs understates the move
+    (W47: Nov 18 to 20 recorded -5.63%, the real Fri to Fri close was about -8.6%).
+    """
+    if api is None:
+        return None
+    try:
+        start = api.close_on("SPY", mon - timedelta(days=3))
+        end = None
+        for back in range(5):
+            d = fri - timedelta(days=back)
+            if d < mon:
+                break
+            end = api.close_on("SPY", d)
+            if end:
+                break
+    except Exception:  # noqa: BLE001
+        return None
+    if not start or not end:
+        return None
+    return round(end / start - 1, 4)
+
+
 def tally(opened, closed, cancels, blocks, open_pos, all_opened=None):
     """Aggregate one period. open_pos: {ticker: unrealized P&L} for positions still open.
     all_opened: every opened event, so a trade closed this week but opened earlier keeps its score and source."""
@@ -141,6 +166,7 @@ def write(api=None):
     spy_week = 1.0
     for x in spy_days:
         spy_week *= 1 + x
+    spy_close = spy_week_close(api, mon, fri)
 
     week = {
         "week": f"{mon.isocalendar()[0]}-W{mon.isocalendar()[1]:02d}",
@@ -149,6 +175,7 @@ def write(api=None):
         "target": DAILY_TARGET * len(days), "daily_equity": {k: equity[k] for k in days},
         "spy_daily": {k: market[k] for k in sorted(market) if inweek(k)},
         "spy_week_approx": round(spy_week - 1, 4) if spy_days else None,
+        "spy_week_close": spy_close,
         "risk_settings": RISK,
         **tally(wk("opened"), wk("closed"), wk("cancelled"), [b for b in blocks if inweek(b.get("date"))], open_pos, all_("opened")),
     }
@@ -173,12 +200,17 @@ def write(api=None):
             lines += table(title, t[key])
         return lines
 
-    spy_txt = f"{week['spy_week_approx']:+.2%}" if week["spy_week_approx"] is not None else "n/a"
+    if week["spy_week_close"] is not None:
+        spy_txt = f"{week['spy_week_close']:+.2%} (Friday to Friday close)"
+    elif week["spy_week_approx"] is not None:
+        spy_txt = f"{week['spy_week_approx']:+.2%} (approx, only days the network ran: {len(spy_days)})"
+    else:
+        spy_txt = "n/a"
     text = ["# MIBrain Weekly Tally", "",
             f"_Updated {now_utc():%Y-%m-%d %H:%M} UTC. Paper account. Raw data: data/weekly/{week['week']}.json_", ""]
     text += section(f"This week ({week['from']} to {week['to']})", week, [
         f"- P&L ${week['pnl']:+,.2f} over {week['trading_days']} trading days vs target ${week['target']:,.0f}",
-        f"- S&P 500 (SPY) this week, approx: {spy_txt}"])
+        f"- S&P 500 (SPY) this week: {spy_txt}"])
     text += section("Since start", life, [
         f"- P&L ${life['pnl']:+,.2f} over {life['trading_days']} trading days "
         f"vs target ${DAILY_TARGET * life['trading_days']:,.0f}"])

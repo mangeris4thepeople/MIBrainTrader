@@ -96,3 +96,17 @@ def test_spac_filtered():
             "person": "A", "trade_date": D(1).isoformat(), "filed_date": D(0).isoformat(), "value": 2_000_000,
             "is_director": True}
     assert scorer.score(spac, {}, {}, 10.0, 9.99) == (0, ["SPAC or SPAC unit"])
+
+
+def test_senior_exec_bonus_is_15():
+    # 2026-11-21 review: senior exec bonus cut from +20 to +15 (11 closed trades, 1 win, -5.2% per dollar)
+    base = {"id": "y", "source": "insider", "side": "buy", "ticker": "ACME", "person": "A",
+            "trade_date": D(5).isoformat(), "filed_date": D(4).isoformat(), "value": 30_000}
+    ceo, why = scorer.score({**base, "role": "Chief Executive Officer", "is_officer": True}, {}, {}, 50.0, 50.0)
+    director, _ = scorer.score({**base, "role": "Director", "is_director": True}, {}, {}, 50.0, 50.0)
+    assert ceo == 40 + 15 and "senior exec (Chief Executive Officer) +15" in why, why
+    assert director == 40 + 8
+    # a $1M+ CEO buy with two other buyers now lands at 95, still the top size band
+    big, _ = scorer.score({**base, "role": "CEO", "value": 2_000_000, "trade_date": D(1).isoformat()},
+                          {"ACME": {"A", "B", "C"}}, {}, 50.0, 50.0)
+    assert big == 40 + 15 + 20 + 5 + 20
