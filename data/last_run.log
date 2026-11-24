@@ -1,23 +1,23 @@
-[03:57:33] [network] run start, mode=live
-[03:57:33] [house] 0 new electronic PTRs in the last 30 days
-[03:57:33] [house] 0 stock trades parsed
-[03:57:33] [senate] home 200, csrf found
-[03:57:34] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[03:57:34] [senate] 0 new electronic PTRs
-[03:57:34] [senate] 0 stock trades parsed
-[03:57:35] [insider] 153 recent Form 4 filings, 111 new
-[03:58:12] [insider] 60 open-market trades found (9 buys)
-[03:58:12] [network] 60 new signals saved
-[03:58:19] [network] 270 candidates scored, 73 cleared the bar of 65
-[03:58:19] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,300,012 buy +20; 3 other buyer(s) in 30d +20
-[03:58:19] [network]   100 STWD   insider  STERNLICHT BARRY S           senior exec (CEO, Chairman of the Board) +20; $14,697,682 buy +20; 2 other buyer(s) in 30d +20
-[03:58:19] [network]   100 PAM    insider  Mariani Gustavo              senior exec (Vice President) +20; $1,448,196 buy +20; 3 other buyer(s) in 30d +20
-[03:58:19] [network]   100 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +20; $1,456,232 buy +20; 3 other buyer(s) in 30d +20
-[03:58:19] [network]    95 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +20; $334,261 buy +15; 3 other buyer(s) in 30d +20
-[03:58:19] [network]    95 CGON   insider  Kuan Arthur                  senior exec (Chief Executive Officer) +20; $2,366,425 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[03:58:19] [network]    90 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO) +20; $249,989 buy +10; 2 other buyer(s) in 30d +20
-[03:58:19] [network]    90 ADIG   insider  Aarnes Robert B              senior exec (President and CEO) +20; $100,025 buy +10; 5 other buyer(s) in 30d +20
-[03:58:19] [network]    88 STWD   insider  Pollack Jonathan Lee         director +8; $2,013,450 buy +20; 2 other buyer(s) in 30d +20
-[03:58:19] [network]    88 PAM    insider  Mindlin Marcos Marcelo       director +8; $4,012,172 buy +20; 3 other buyer(s) in 30d +20
-[03:58:19] [network] market closed: scored only, no orders
-[03:58:19] [network] run complete
+[06:57:09] [network] run start, mode=live
+[06:57:09] [house] 2 new electronic PTRs in the last 30 days
+[06:57:10] [house] 0 stock trades parsed
+[06:57:10] [senate] home 200, csrf found
+[06:57:10] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[06:57:10] [senate] 0 new electronic PTRs
+[06:57:10] [senate] 0 stock trades parsed
+[06:57:11] [insider] 141 recent Form 4 filings, 141 new
+[06:59:53] [insider] 0 open-market trades found (0 buys)
+[06:59:53] [network] 0 new signals saved
+[06:59:55] [network] 246 candidates scored, 38 cleared the bar of 65
+[06:59:55] [network]    95 PAM    insider  Mariani Gustavo              senior exec (Vice President) +15; $1,448,196 buy +20; 3 other buyer(s) in 30d +20
+[06:59:55] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +15; $1,456,232 buy +20; 3 other buyer(s) in 30d +20
+[06:59:55] [network]    90 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +15; $334,261 buy +15; 3 other buyer(s) in 30d +20
+[06:59:55] [network]    88 PAM    insider  Mindlin Marcos Marcelo       director +8; $4,012,172 buy +20; 3 other buyer(s) in 30d +20
+[06:59:55] [network]    88 STWD   insider  ZELNICK STRAUSS              director +8; $2,023,102 buy +20; 2 other buyer(s) in 30d +20
+[06:59:55] [network]    85 CGON   insider  Kuan Arthur                  senior exec (Chief Executive Officer) +15; $2,366,425 buy +20; 1 other buyer(s) in 30d +10
+[06:59:55] [network]    83 CVV    insider  AFRICK ANDREW                director +8; $470,502 buy +15; 2 other buyer(s) in 30d +20
+[06:59:55] [network]    83 OFRM   insider  PEIROS LARRY                 director +8; $301,102 buy +15; 4 other buyer(s) in 30d +20
+[06:59:55] [network]    83 KGS    insider  HOGAN RANDALL J              director +8; $493,962 buy +15; 3 other buyer(s) in 30d +20
+[06:59:55] [network]    83 BA     insider  JOHRI AKHIL                  director +8; $500,067 buy +15; 2 other buyer(s) in 30d +20
+[06:59:55] [network] market closed: scored only, no orders
+[06:59:56] [network] run complete
