@@ -704,3 +704,45 @@
 {"signal": "F4-0001339396-26-000090-buy", "ticker": "GLP", "person": "Global GP LLC", "source": "insider", "score": 55, "reasons": ["$311,788 buy +15"], "date": "2026-11-24"}
 {"signal": "F4-0001510281-26-000452-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$114,856 buy +10"], "date": "2026-11-24"}
 {"signal": "F4-0001841761-26-000125-buy", "ticker": "GROV", "person": "van den Bosch Flip", "source": "insider", "score": 0, "reasons": ["too small ($4,670)"], "date": "2026-11-24"}
+{"signal": "F4-0001072613-26-000912-buy", "ticker": "EP", "person": "Energy Evolution Master Fund, Ltd.", "source": "insider", "score": 0, "reasons": ["price $2.57 under minimum"], "date": "2026-11-25"}
+{"signal": "F4-0001510281-26-000451-buy", "ticker": "HFRO", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$1,278,547 buy +20"], "date": "2026-11-25"}
+{"signal": "F4-0001104659-26-129827-buy", "ticker": "ECC", "person": "Majewski Thomas P.", "source": "insider", "score": 0, "reasons": ["price $2.47 under minimum"], "date": "2026-11-25"}
+{"signal": "F4-0001193125-26-467423-buy", "ticker": "RMIX", "person": "Matteson Mark R", "source": "insider", "score": 48, "reasons": ["director +8", "$55,100 buy +5", "6 other buyer(s) in 30d +20", "already up 27% since trade -25"], "date": "2026-11-25"}
+{"signal": "F4-0001193125-26-467421-buy", "ticker": "RMIX", "person": "Jones Mark Alan", "source": "insider", "score": 55, "reasons": ["senior exec (Chief Operating Officer) +15", "$50,064 buy +5", "6 other buyer(s) in 30d +20", "already up 17% since trade -25"], "date": "2026-11-25"}
+{"signal": "F4-0001520138-26-000501-buy", "ticker": "BIVI", "person": "DO CUONG V", "source": "insider", "score": 0, "reasons": ["too small ($2,493)"], "date": "2026-11-25"}
+{"signal": "F4-0001398344-26-020292-buy", "ticker": "BPRE", "person": "KAMFAR RAMIN", "source": "insider", "score": 68, "reasons": ["director +8", "$3,224,289 buy +20"], "date": "2026-11-25"}
+{"signal": "F4-0000935836-26-000631-buy", "ticker": "ANAB", "person": "EcoR1 Capital, LLC", "source": "insider", "score": 58, "reasons": ["director +8", "$17,224,593 buy +20", "already up 9% -10"], "date": "2026-11-25"}
+{"signal": "F4-0000921895-26-003217-buy", "ticker": "BH", "person": "BIGLARI, SARDAR", "source": "insider", "score": 75, "reasons": ["senior exec (Chairman and CEO) +15", "$2,152,640 buy +20"], "date": "2026-11-25"}
+{"signal": "F4-0002127442-26-000011-buy", "ticker": "HAWK", "person": "Finelli Francis Alphonse", "source": "insider", "score": 68, "reasons": ["director +8", "7 other buyer(s) in 30d +20"], "date": "2026-11-25"}
+{"signal": "F4-0001510281-26-000453-buy", "ticker": "LEO", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$204,143 buy +10", "1 other buyer(s) in 30d +10"], "date": "2026-11-25"}
+{"signal": "F4-0001493152-26-053131-buy", "ticker": "STXS", "person": "Benfer David", "source": "insider", "score": 0, "reasons": ["too small ($24,870)"], "date": "2026-11-25"}
+{"signal": "F4-0001493152-26-053130-buy", "ticker": "STXS", "person": "Menawat Arun Swarup", "source": "insider", "score": 0, "reasons": ["price $0.87 under minimum"], "date": "2026-11-25"}
+{"signal": "F4-0001493152-26-053125-buy", "ticker": "AIM", "person": "Equels Thomas K", "source": "insider", "score": 0, "reasons": ["too small ($2,680)"], "date": "2026-11-25"}
+{"signal": "F4-0001213900-26-121959-buy", "ticker": "XTIA", "person": "Evans Allan Thomas", "source": "insider", "score": 0, "reasons": ["price $0.81 under minimum"], "date": "2026-11-25"}
+{"signal": "F4-0001493152-26-053120-buy", "ticker": "GRCE", "person": "Opaleye Management Inc.", "source": "insider", "score": 0, "reasons": ["price $1.86 under minimum"], "date": "2026-11-25"}
+{"signal": "F4-0001458423-26-000012-buy", "ticker": "USAR", "person": "BLITZER MICHAEL", "source": "insider", "score": 68, "reasons": ["director +8", "$2,996,645 buy +20"], "date": "2026-11-25"}
+{"signal": "F4-0001193125-26-467469-buy", "ticker": "RMIX", "person": "Johnston Bretton A.", "source": "insider", "score": 0, "reasons": ["too small ($11,860)"], "date": "2026-11-25"}
+{"signal": "F4-0001193125-26-467461-buy", "ticker": "RMIX", "person": "Rees-Jones David", "source": "insider", "score": 73, "reasons": ["director +8", "$731,172 buy +15", "6 other buyer(s) in 30d +20", "already up 11% -10"], "date": "2026-11-25"}
+{"signal": "F4-0000950103-26-017804-buy", "ticker": "EQPT", "person": "Schlacks William J.", "source": "insider", "score": 85, "reasons": ["senior exec (Founder & President) +15", "$145,400 buy +10", "2 other buyer(s) in 30d +20"], "date": "2026-11-25"}
+{"signal": "F4-0000950103-26-017803-buy", "ticker": "EQPT", "person": "Schlacks Jabbok", "source": "insider", "score": 85, "reasons": ["senior exec (Founder & CEO /) +15", "$249,998 buy +10", "2 other buyer(s) in 30d +20"], "date": "2026-11-25"}
+{"signal": "F4-0001213900-26-121946-buy", "ticker": "OPTU", "person": "SUBIN NEIL S", "source": "insider", "score": 0, "reasons": ["price $0.63 under minimum"], "date": "2026-11-25"}
+{"signal": "F4-0001493152-26-053114-buy", "ticker": "OIG", "person": "DEUTSCH ROBERT V", "source": "insider", "score": 58, "reasons": ["director +8", "$105,882 buy +10"], "date": "2026-11-25"}
+{"signal": "F4-0001213900-26-122226-buy", "ticker": "DBHL", "person": "Goldman Tepper Leslie", "source": "insider", "score": 0, "reasons": ["too small ($14,422)"], "date": "2026-11-25"}
+{"signal": "F4-0001493152-26-053234-buy", "ticker": "INLX", "person": "SEID PAUL", "source": "insider", "score": 48, "reasons": ["director +8"], "date": "2026-11-25"}
+{"signal": "F4-0001398344-26-020323-buy", "ticker": "RIV", "person": "O'Neill Stephen Andrew", "source": "insider", "score": 45, "reasons": ["$95,000 buy +5"], "date": "2026-11-25"}
+{"signal": "F4-0001140361-26-044904-buy", "ticker": "TROX", "person": "Jones Stephen J", "source": "insider", "score": 0, "reasons": ["price $1.90 under minimum"], "date": "2026-11-25"}
+{"signal": "F4-0001104659-26-130067-buy", "ticker": "N", "person": "BlueArc Capital Management, LLC", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-11-25"}
+{"signal": "F4-0001251345-26-000002-buy", "ticker": "AVK", "person": "MAITLAND TRACY V", "source": "insider", "score": 65, "reasons": ["senior exec (CHAIRMAN, PRESIDENT & CEO) +15", "$202,980 buy +10"], "date": "2026-11-25"}
+{"signal": "F4-0001462418-26-000060-buy", "ticker": "ASPS", "person": "RITTS GREGORY J.", "source": "insider", "score": 0, "reasons": ["too small ($292)"], "date": "2026-11-25"}
+{"signal": "F4-0001202557-26-000007-buy", "ticker": "CVSI", "person": "CHEEVER CHARLIE E III", "source": "insider", "score": 0, "reasons": ["too small ($20,307)"], "date": "2026-11-25"}
+{"signal": "F4-0001045463-26-000027-buy", "ticker": "PRTA", "person": "SCULLY WILLIAM P", "source": "insider", "score": 50, "reasons": ["10% owner +5", "$404,680 buy +15", "already up 10% -10"], "date": "2026-11-25"}
+{"signal": "F4-0001104659-26-130042-buy", "ticker": "ASR", "person": "Perez Alonso Aurelio", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-11-25"}
+{"signal": "F4-0001628280-26-075039-buy", "ticker": "HMH", "person": "Bergsvik Eirik", "source": "insider", "score": 60, "reasons": ["senior exec (Chief Executive Officer) +15", "$88,080 buy +5"], "date": "2026-11-25"}
+{"signal": "F4-0001832041-26-000002-buy", "ticker": "SRTS", "person": "Cornish Megan", "source": "insider", "score": 0, "reasons": ["too small ($5,016)"], "date": "2026-11-25"}
+{"signal": "F4-0001193125-26-468631-buy", "ticker": "DTI", "person": "Domino Michael Wayne Jr.", "source": "insider", "score": 0, "reasons": ["price $1.65 under minimum"], "date": "2026-11-25"}
+{"signal": "F4-0001213900-26-122253-buy", "ticker": "SMTK", "person": "Zaino Fredric Gordon", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-11-25"}
+{"signal": "F4-0001193125-26-468624-buy", "ticker": "DTI", "person": "Rodriguez Aldo", "source": "insider", "score": 0, "reasons": ["price $1.65 under minimum"], "date": "2026-11-25"}
+{"signal": "F4-0001493152-26-053260-buy", "ticker": "DXR", "person": "Michel Robert J", "source": "insider", "score": 0, "reasons": ["too small ($8,030)"], "date": "2026-11-25"}
+{"signal": "F4-0000929638-26-004380-buy", "ticker": "GCTS", "person": "Shin Hyunsoo", "source": "insider", "score": 0, "reasons": ["price $1.20 under minimum"], "date": "2026-11-25"}
+{"signal": "F4-0001193125-26-468609-buy", "ticker": "LCTX", "person": "Mulroy Michael H.", "source": "insider", "score": 0, "reasons": ["price $0.81 under minimum"], "date": "2026-11-25"}
+{"signal": "F4-0001469064-26-000010-buy", "ticker": "ARR", "person": "ULM SCOTT", "source": "insider", "score": 70, "reasons": ["senior exec (CEO) +15", "$52,248 buy +5", "2 other buyer(s) in 30d +20", "already up 11% -10"], "date": "2026-11-25"}
