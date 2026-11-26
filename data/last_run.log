@@ -1,23 +1,23 @@
-[05:25:58] [network] run start, mode=live
-[05:25:58] [house] 2 new electronic PTRs in the last 30 days
-[05:26:01] [house] 22 stock trades parsed
-[05:26:02] [senate] home 200, csrf found
-[05:26:02] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[05:26:02] [senate] 1 new electronic PTRs
-[05:26:03] [senate] 1 stock trades parsed
-[05:26:04] [insider] 135 recent Form 4 filings, 135 new
-[05:29:18] [insider] 61 open-market trades found (14 buys)
-[05:29:18] [network] 84 new signals saved
-[05:29:22] [network] 231 candidates scored, 47 cleared the bar of 65
-[05:29:22] [network]    95 PAM    insider  Mariani Gustavo              senior exec (Vice President) +15; $1,448,196 buy +20; 3 other buyer(s) in 30d +20
-[05:29:22] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +15; $1,456,232 buy +20; 3 other buyer(s) in 30d +20
-[05:29:22] [network]    90 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +15; $334,261 buy +15; 3 other buyer(s) in 30d +20
-[05:29:22] [network]    88 PAM    insider  Mindlin Marcos Marcelo       director +8; $4,012,172 buy +20; 3 other buyer(s) in 30d +20
-[05:29:22] [network]    88 STWD   insider  ZELNICK STRAUSS              director +8; $2,023,102 buy +20; 2 other buyer(s) in 30d +20
-[05:29:22] [network]    85 EQPT   insider  Schlacks William J.          senior exec (Founder & President) +15; $145,400 buy +10; 2 other buyer(s) in 30d +20
-[05:29:22] [network]    85 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO /) +15; $249,998 buy +10; 2 other buyer(s) in 30d +20
-[05:29:22] [network]    83 CVV    insider  AFRICK ANDREW                director +8; $470,502 buy +15; 2 other buyer(s) in 30d +20
-[05:29:22] [network]    83 KGS    insider  HOGAN RANDALL J              director +8; $493,962 buy +15; 3 other buyer(s) in 30d +20
-[05:29:22] [network]    83 BA     insider  JOHRI AKHIL                  director +8; $500,067 buy +15; 2 other buyer(s) in 30d +20
-[05:29:22] [network] market closed: scored only, no orders
-[05:29:23] [network] run complete
+[05:00:51] [network] run start, mode=live
+[05:00:51] [house] 3 new electronic PTRs in the last 30 days
+[05:00:52] [house] 5 stock trades parsed
+[05:00:52] [senate] home 200, csrf found
+[05:00:52] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[05:00:52] [senate] 1 new electronic PTRs
+[05:00:52] [senate] 3 stock trades parsed
+[05:01:06] [insider] 146 recent Form 4 filings, 146 new
+[05:01:56] [insider] 69 open-market trades found (23 buys)
+[05:01:56] [network] 77 new signals saved
+[05:01:58] [network] 224 candidates scored, 52 cleared the bar of 65
+[05:01:58] [network]    95 PAM    insider  Mariani Gustavo              senior exec (Vice President) +15; $1,448,196 buy +20; 3 other buyer(s) in 30d +20
+[05:01:58] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +15; $1,456,232 buy +20; 3 other buyer(s) in 30d +20
+[05:01:58] [network]    90 FPS    insider  Niederpruem Gary John        senior exec (Chief Executive Officer) +15; $334,261 buy +15; 3 other buyer(s) in 30d +20
+[05:01:58] [network]    88 PAM    insider  Mindlin Marcos Marcelo       director +8; $4,012,172 buy +20; 3 other buyer(s) in 30d +20
+[05:01:58] [network]    88 STWD   insider  ZELNICK STRAUSS              director +8; $2,023,102 buy +20; 2 other buyer(s) in 30d +20
+[05:01:58] [network]    85 CGON   insider  Kuan Arthur                  senior exec (Chief Executive Officer) +15; $2,366,425 buy +20; 1 other buyer(s) in 30d +10
+[05:01:58] [network]    85 EQPT   insider  Schlacks William J.          senior exec (Founder & President) +15; $145,400 buy +10; 2 other buyer(s) in 30d +20
+[05:01:58] [network]    85 EQPT   insider  Schlacks Jabbok              senior exec (Founder & CEO /) +15; $249,998 buy +10; 2 other buyer(s) in 30d +20
+[05:01:58] [network]    83 CVV    insider  AFRICK ANDREW                director +8; $470,502 buy +15; 2 other buyer(s) in 30d +20
+[05:01:58] [network]    83 KGS    insider  HOGAN RANDALL J              director +8; $493,962 buy +15; 3 other buyer(s) in 30d +20
+[05:01:59] [network] market closed: scored only, no orders
+[05:01:59] [network] run complete
