@@ -779,3 +779,35 @@
 {"signal": "F4-0001493152-26-053325-buy", "ticker": "RDZN", "person": "Malhotra Rohan", "source": "insider", "score": 0, "reasons": ["too small ($17,455)"], "date": "2026-11-26"}
 {"signal": "F4-0001930732-26-000009-buy", "ticker": "FBIO", "person": "Jin David", "source": "insider", "score": 0, "reasons": ["price $2.21 under minimum"], "date": "2026-11-26"}
 {"signal": "F4-0001213900-26-122314-buy", "ticker": "PAL", "person": "Schraudenbach John", "source": "insider", "score": 53, "reasons": ["director +8", "$78,120 buy +5", "1 other buyer(s) in 30d +10", "already up 9% -10"], "date": "2026-11-26"}
+{"signal": "F4-0001213900-26-122313-buy", "ticker": "PAL", "person": "COL DOUGLAS L", "source": "insider", "score": 63, "reasons": ["director +8", "$84,300 buy +5", "1 other buyer(s) in 30d +10"], "date": "2026-11-27"}
+{"signal": "F4-0001510281-26-000454-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($10,782)"], "date": "2026-11-27"}
+{"signal": "F4-0001214659-26-014596-buy", "ticker": "JYNT", "person": "JOBSON CHARLES E", "source": "insider", "score": 60, "reasons": ["10% owner +5", "$378,870 buy +15"], "date": "2026-11-27"}
+{"signal": "F4-0001019966-26-000008-buy", "ticker": "CCB", "person": "HOVDE STEVEN D", "source": "insider", "score": 63, "reasons": ["director +8", "$550,000 buy +15"], "date": "2026-11-27"}
+{"signal": "F4-0001510281-26-000458-buy", "ticker": "DSM", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "1 other buyer(s) in 30d +10"], "date": "2026-11-27"}
+{"signal": "F4-0001510281-26-000457-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$344,033 buy +15"], "date": "2026-11-27"}
+{"signal": "F4-0001183010-26-000070-buy", "ticker": "LEE", "person": "Hoffmann David Henry", "source": "insider", "score": 58, "reasons": ["director +8", "$120,551 buy +10"], "date": "2026-11-27"}
+{"signal": "F4-0001510281-26-000456-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 30, "reasons": ["fund 10% owner -10"], "date": "2026-11-27"}
+{"signal": "F4-0000945621-26-001443-buy", "ticker": "N", "person": "Nagpal Ankur", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-11-27"}
+{"signal": "F4-0000945621-26-001441-buy", "ticker": "N", "person": "Syvertsen Erik", "source": "insider", "score": 75, "reasons": ["senior exec (President and CEO) +15", "4 other buyer(s) in 30d +20"], "date": "2026-11-27"}
+{"signal": "F4-0001510281-26-000459-buy", "ticker": "LEO", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 55, "reasons": ["fund 10% owner -10", "$430,819 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-11-27"}
+{"signal": "F4-0001841761-26-000127-buy", "ticker": "GROV", "person": "Karp Jason H.", "source": "insider", "score": 0, "reasons": ["too small ($6,729)"], "date": "2026-11-27"}
+{"signal": "F4-0001193125-26-469031-buy", "ticker": "RMIX", "person": "HEYER ANDREW R", "source": "insider", "score": 78, "reasons": ["director +8", "$182,800 buy +10", "6 other buyer(s) in 30d +20"], "date": "2026-11-27"}
+{"signal": "F4-0000919574-26-008202-buy", "ticker": "MODD", "person": "MANCHESTER MANAGEMENT CO LLC", "source": "insider", "score": 0, "reasons": ["too small ($20,256)"], "date": "2026-11-27"}
+{"signal": "F4-0001213900-26-122344-buy", "ticker": "VTIX", "person": "McGinnis Thomas Lynn", "source": "insider", "score": 0, "reasons": ["price $0.42 under minimum"], "date": "2026-11-27"}
+{"signal": "F4-0001213900-26-122343-buy", "ticker": "VTIX", "person": "Goetgeluk Jan Roger", "source": "insider", "score": 0, "reasons": ["price $0.42 under minimum"], "date": "2026-11-27"}
+{"signal": "F4-0001225208-26-009078-buy", "ticker": "WATT", "person": "ROBERSON DAVID EARLE", "source": "insider", "score": 0, "reasons": ["too small ($9,540)"], "date": "2026-11-27"}
+{"signal": "F4-0001104659-26-130305-buy", "ticker": "SCM", "person": "Ladd Robert T.", "source": "insider", "score": 75, "reasons": ["senior exec (President and CEO) +15", "$197,100 buy +10", "1 other buyer(s) in 30d +10"], "date": "2026-11-27"}
+{"signal": "F4-0001193125-26-468951-buy", "ticker": "AIRJ", "person": "Murphy Thomas Edward", "source": "insider", "score": 0, "reasons": ["price $1.84 under minimum"], "date": "2026-11-27"}
+{"signal": "F4-0002124863-26-000004-buy", "ticker": "FMBM", "person": "McHaffa Evan S.", "source": "insider", "score": 0, "reasons": ["too small ($4,540)"], "date": "2026-11-27"}
+{"signal": "F4-0001628280-26-075235-buy", "ticker": "SEI", "person": "TEAGUE AJ", "source": "insider", "score": 68, "reasons": ["director +8", "3 other buyer(s) in 30d +20"], "date": "2026-11-27"}
+{"signal": "F4-0001628280-26-075234-buy", "ticker": "SEI", "person": "Ramachandran Kyle S.", "source": "insider", "score": 75, "reasons": ["senior exec (President) +15", "$159,750 buy +10", "3 other buyer(s) in 30d +20", "already up 9% -10"], "date": "2026-11-27"}
+{"signal": "F4-0001628280-26-075233-buy", "ticker": "SEI", "person": "Brock Amanda M", "source": "insider", "score": 80, "reasons": ["senior exec (Co-Chief Executive Officer) +15", "$268,900 buy +15", "3 other buyer(s) in 30d +20", "already up 8% -10"], "date": "2026-11-27"}
+{"signal": "F4-0001628280-26-075232-buy", "ticker": "SEI", "person": "Zartler William A", "source": "insider", "score": 75, "reasons": ["senior exec (Chairman and Co-CEO) +15", "$212,440 buy +10", "3 other buyer(s) in 30d +20", "already up 10% -10"], "date": "2026-11-27"}
+{"signal": "F4-0001914341-26-000003-buy", "ticker": "WMB", "person": "Tyson Jesse J", "source": "insider", "score": 0, "reasons": ["too small ($4,841)"], "date": "2026-11-27"}
+{"signal": "F4-0001827663-26-000008-buy", "ticker": "TGEN", "person": "Hirsch Susan B", "source": "insider", "score": 0, "reasons": ["too small ($16,400)"], "date": "2026-11-27"}
+{"signal": "F4-0001957908-26-000004-buy", "ticker": "NXG", "person": "Sunderland Todd", "source": "insider", "score": 40, "reasons": ["1 other buyer(s) in 30d +10", "already up 8% -10"], "date": "2026-11-27"}
+{"signal": "F4-0000108985-26-000099-buy", "ticker": "YORW", "person": "Brossman Douglas S", "source": "insider", "score": 0, "reasons": ["too small ($1,000)"], "date": "2026-11-27"}
+{"signal": "F4-0001213900-26-122629-buy", "ticker": "MED", "person": "Kiai Parsa", "source": "insider", "score": 68, "reasons": ["director +8", "$1,133,816 buy +20"], "date": "2026-11-27"}
+{"signal": "F4-0002131351-26-000016-buy", "ticker": "RDGL", "person": "Weeks Brad Allan", "source": "insider", "score": 0, "reasons": ["too small ($5,790)"], "date": "2026-11-27"}
+{"signal": "F4-0001486806-26-000012-buy", "ticker": "RDGL", "person": "Korenko Michael K", "source": "insider", "score": 0, "reasons": ["too small ($9,820)"], "date": "2026-11-27"}
+{"signal": "F4-0000070858-26-000604-buy", "ticker": "NMS", "person": "BANK OF AMERICA CORP /DE/", "source": "insider", "score": 0, "reasons": ["too small ($1,954)"], "date": "2026-11-27"}

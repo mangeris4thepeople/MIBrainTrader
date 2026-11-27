@@ -3,15 +3,16 @@
   "week": "2026-W48",
   "from": "2026-11-23",
   "to": "2026-11-27",
-  "trading_days": 3,
+  "trading_days": 4,
   "start_equity": 96809.16,
-  "end_equity": 97278.67,
-  "pnl": 469.51,
-  "target": 300.0,
+  "end_equity": 97281.3,
+  "pnl": 472.14,
+  "target": 400.0,
   "daily_equity": {
    "2026-11-24": 97507.63,
    "2026-11-25": 97356.4,
-   "2026-11-26": 97278.67
+   "2026-11-26": 97278.67,
+   "2026-11-27": 97281.3
   },
   "spy_daily": {},
   "spy_week_approx": null,
@@ -74,7 +75,7 @@
   "avg_win": 357.5,
   "avg_loss": -178.9,
   "realized": -1968.8,
-  "unrealized_open": -145.24,
+  "unrealized_open": -142.76,
   "exits": {
    "stop loss": 17,
    "take profit": 3
@@ -85,7 +86,7 @@
     "closed": 7,
     "wins": 1,
     "realized": -460.03,
-    "open_pnl": 34.93
+    "open_pnl": 37.41
    },
    "85+": {
     "opened": 11,
@@ -108,7 +109,7 @@
     "closed": 20,
     "wins": 3,
     "realized": -1968.8,
-    "open_pnl": -145.24
+    "open_pnl": -142.76
    }
   },
   "by_role": {
@@ -117,7 +118,7 @@
     "closed": 8,
     "wins": 2,
     "realized": -166.92,
-    "open_pnl": -150.44
+    "open_pnl": -147.96
    },
    "Senior exec": {
     "opened": 21,
@@ -196,7 +197,7 @@
     "closed": 2,
     "wins": 0,
     "realized": -232.73,
-    "open_pnl": -66.21
+    "open_pnl": -63.73
    },
    "Media and telecom": {
     "opened": 1,
@@ -240,7 +241,7 @@
    "money cap": 16,
    "red-day brake": 96
   },
-  "pnl": -2721.33,
-  "trading_days": 21
+  "pnl": -2718.7,
+  "trading_days": 22
  }
 }

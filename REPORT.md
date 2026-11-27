@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-26 05:01 UTC. Paper account, no real money._
+_Updated 2026-11-27 05:01 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,278.67 | $-136.85 | $-2,721.33 (-2.72%) | $-129.59 | $100 |
+| $97,281.30 | $+2.70 | $-2,718.70 (-2.72%) | $-123.58 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -19,9 +19,9 @@ _Updated 2026-11-26 05:01 UTC. Paper account, no real money._
 | OCFC | 83 | $17.90 | $17.67 | $-19.09 | insider Barrett Patrick Sean (score 70) |
 | ROL | 54 | $36.88 | $38.45 | $+84.78 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.87 | $-17.88 |   (score ?) |
-| SCQCW | 149 | $0.00 | $0.03 | $+4.25 |   (score ?) |
+| SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
 | STRZ | 130 | $23.54 | $23.38 | $-20.80 | insider Hirsch Jeffrey (score 85) |
-| TBBK | 31 | $47.94 | $46.42 | $-47.12 | insider Cohn Matthew (score 73) |
+| TBBK | 31 | $47.94 | $46.50 | $-44.64 | insider Cohn Matthew (score 73) |
 | UTMD | 22 | $68.70 | $72.88 | $+91.96 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -36,28 +36,28 @@ _Updated 2026-11-26 05:01 UTC. Paper account, no real money._
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
-| 2026-11-26 | PAL | 53 | Schraudenbach John | director +8; $78,120 buy +5; 1 other buyer(s) in 30d +10; already up 9% -10 |
-| 2026-11-26 | FBIO | 0 | Jin David | price $2.21 under minimum |
-| 2026-11-26 | RDZN | 0 | Malhotra Rohan | too small ($17,455) |
-| 2026-11-26 | IMDX | 0 | BROADWOOD PARTNERS, L.P. | price $2.26 under minimum |
-| 2026-11-26 | LCTX | 0 | BROADWOOD PARTNERS, L.P. | price $0.79 under minimum |
-| 2026-11-26 | FBIO | 0 | ROSENWALD LINDSAY A MD | price $2.21 under minimum |
-| 2026-11-26 | HFRO | 35 | Saba Capital Management, L.P. | fund 10% owner -10; $67,493 buy +5 |
-| 2026-11-26 | IRTC | 63 | TALWALKAR ABHIJIT Y | director +8; $763,706 buy +15 |
-| 2026-11-26 | BSM | 70 | Carter Thomas L Jr | senior exec (Executive Chairman) +15; $337,588 buy +15 |
-| 2026-11-26 | CSWC | 0 | BATTIST CHRISTINE | too small ($9,921) |
-| 2026-11-26 | SUNS | 0 | TANNENBAUM LEONARD M | too small ($10,695) |
-| 2026-11-26 | AFCG | 83 | TANNENBAUM LEONARD M | director +8; $298,409 buy +15; 2 other buyer(s) in 30d +20 |
-| 2026-11-26 | FUNC | 78 | Bender Shawn Robert | director +8; $100,000 buy +10; 3 other buyer(s) in 30d +20 |
-| 2026-11-26 | NMAD | 0 | Travaglini John Francis | too small ($14,270) |
-| 2026-11-26 | PALI | 0 | Baltera Robert Jr. | price $0.96 under minimum |
-| 2026-11-26 | BIAF | 0 | HRT FINANCIAL LP | insider trade too old |
-| 2026-11-26 | APC | 63 | HEYER ANDREW R | director +8; $279,000 buy +15 |
-| 2026-11-26 | PLD | 63 | KELLY ALFRED F JR | director +8; $587,350 buy +15 |
-| 2026-11-26 | NBP | 0 | Hagler Mark Arnold | price $0.96 under minimum |
-| 2026-11-26 | BGS | 65 | Mills Robert D | senior exec (President & CEO) +15; $249,714 buy +10 |
-| 2026-11-26 | JCTC | 0 | AJB Investment Fund II, LP | price $2.80 under minimum |
-| 2026-11-26 | PED | 48 | Howie John K | director +8 |
-| 2026-11-26 | AOMR | 68 | Morgan Jonathan | director +8; 4 other buyer(s) in 30d +20 |
-| 2026-11-26 | ZOMDF | 0 | POWERS JOHNNY D | too small ($14,525) |
-| 2026-11-26 | TLSI | 0 | Gordon Gary B. | too small ($22,000) |
+| 2026-11-27 | NMS | 0 | BANK OF AMERICA CORP /DE/ | too small ($1,954) |
+| 2026-11-27 | RDGL | 0 | Korenko Michael K | too small ($9,820) |
+| 2026-11-27 | RDGL | 0 | Weeks Brad Allan | too small ($5,790) |
+| 2026-11-27 | MED | 68 | Kiai Parsa | director +8; $1,133,816 buy +20 |
+| 2026-11-27 | YORW | 0 | Brossman Douglas S | too small ($1,000) |
+| 2026-11-27 | NXG | 40 | Sunderland Todd | 1 other buyer(s) in 30d +10; already up 8% -10 |
+| 2026-11-27 | TGEN | 0 | Hirsch Susan B | too small ($16,400) |
+| 2026-11-27 | WMB | 0 | Tyson Jesse J | too small ($4,841) |
+| 2026-11-27 | SEI | 75 | Zartler William A | senior exec (Chairman and Co-CEO) +15; $212,440 buy +10; 3 other buyer(s) in 30d +20; already up 10% -10 |
+| 2026-11-27 | SEI | 80 | Brock Amanda M | senior exec (Co-Chief Executive Officer) +15; $268,900 buy +15; 3 other buyer(s) in 30d +20; already up 8% -10 |
+| 2026-11-27 | SEI | 75 | Ramachandran Kyle S. | senior exec (President) +15; $159,750 buy +10; 3 other buyer(s) in 30d +20; already up 9% -10 |
+| 2026-11-27 | SEI | 68 | TEAGUE AJ | director +8; 3 other buyer(s) in 30d +20 |
+| 2026-11-27 | FMBM | 0 | McHaffa Evan S. | too small ($4,540) |
+| 2026-11-27 | AIRJ | 0 | Murphy Thomas Edward | price $1.84 under minimum |
+| 2026-11-27 | SCM | 75 | Ladd Robert T. | senior exec (President and CEO) +15; $197,100 buy +10; 1 other buyer(s) in 30d +10 |
+| 2026-11-27 | WATT | 0 | ROBERSON DAVID EARLE | too small ($9,540) |
+| 2026-11-27 | VTIX | 0 | Goetgeluk Jan Roger | price $0.42 under minimum |
+| 2026-11-27 | VTIX | 0 | McGinnis Thomas Lynn | price $0.42 under minimum |
+| 2026-11-27 | MODD | 0 | MANCHESTER MANAGEMENT CO LLC | too small ($20,256) |
+| 2026-11-27 | RMIX | 78 | HEYER ANDREW R | director +8; $182,800 buy +10; 6 other buyer(s) in 30d +20 |
+| 2026-11-27 | GROV | 0 | Karp Jason H. | too small ($6,729) |
+| 2026-11-27 | LEO | 55 | Saba Capital Management, L.P. | fund 10% owner -10; $430,819 buy +15; 1 other buyer(s) in 30d +10 |
+| 2026-11-27 | N | 75 | Syvertsen Erik | senior exec (President and CEO) +15; 4 other buyer(s) in 30d +20 |
+| 2026-11-27 | N | 0 | Nagpal Ankur | insider trade too old |
+| 2026-11-27 | GF | 30 | Saba Capital Management, L.P. | fund 10% owner -10 |
