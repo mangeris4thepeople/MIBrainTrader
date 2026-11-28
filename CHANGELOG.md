@@ -2,6 +2,25 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2026-11-28 (week 2026-W48, Nov 23 to Nov 27)
+
+**No changes. The network never ran while the market was open, so there is no new trading data to tune on.**
+
+The numbers:
+- Week P&L $+798.49 vs a $400 target (4 trading days; Thanksgiving closed, Friday a half day). Equity $96,809 to $97,608 (+0.82%). Since start $-2,392.35 over 22 days vs $2,200.
+- S&P 500 (SPY) Friday to Friday close +5.53%. The account rose about 4.7 points less than the market, because only about $25,000 of the $97,600 is in stocks (13 positions) and no new buys were made.
+- Opened 0, closed 0, blocked 0. All of the week's gain is the 13 positions held over from before (open P&L $+96 on them at Friday close). Lifetime unchanged: 20 closed, 3 wins, 17 losses (15%), average win $+357.50 vs average loss $-178.90.
+
+Why nothing traded:
+- All 75 scheduled runs from Nov 23 to Nov 28 started between 22:18 and 07:00 UTC, after the 21:00 UTC close. GitHub delivered the daytime starts (13:37 to 20:26 UTC) 5.5 to 11.5 hours late; Monday's starts arrived Tuesday 01:11 to 07:00 UTC. Each one found the market closed and stopped, as designed for a private repo.
+- The bot still scored filings at night: on Nov 28 alone 27 candidates cleared the bar of 65 (for example RMIX 83, AFCG 83, SEI 80, FUN 78, OFRM 78, TEAM 75). None could be bought.
+- Money cap was not the reason: about $25,000 was in stocks, under the $40,000 cap.
+
+Not changed, and why:
+- Scorer weights, minimum score, sizes, filters: zero trades closed or opened this week, so no slice has new evidence. Senior exec is still the only slice with 10 or more closed trades (11 closed, 1 win), already trimmed last week, and that trim has not been tested yet.
+- Red-day brake, sector cap, cooldown, money cap: none fired this week (no in-hours runs), nothing to judge. Public price data was not reachable from the review, so the missed candidates were not price-checked.
+- Proposed to Doug, NOT applied (needs his OK, it changes the GitHub schedule, not the trading rules): add about 19 overnight and morning start times (03:07 to 13:04 UTC, off minutes) so that a 5 to 12 hour GitHub delay still lands some starts in market hours. On-time arrivals find the market closed and exit in seconds, roughly 400 extra Actions minutes a month. Other options: make the repo public (unlimited minutes, the always-on loop already exists) or trigger runs from an outside scheduler.
+
 ## 2026-11-21 (week 2026-W47, Nov 16 to Nov 20)
 
 **Two changes: one scorer weight, one reporting fix. No risk limit touched.**
