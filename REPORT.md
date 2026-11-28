@@ -1,28 +1,28 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-11-27 05:01 UTC. Paper account, no real money._
+_Updated 2026-11-28 04:45 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,281.30 | $+2.70 | $-2,718.70 (-2.72%) | $-123.58 | $100 |
+| $97,607.65 | $+329.05 | $-2,392.35 (-2.39%) | $-108.74 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $182.61 | $+74.24 | insider Szlosek Thomas A (score 90) |
-| BBTX | 125 | $17.00 | $16.10 | $-112.50 | insider Jeggle Helmut Wolfgang (score 83) |
-| FCPT | 86 | $23.24 | $23.49 | $+21.54 | insider Lenehan William H (score 75) |
-| KYN | 215 | $13.94 | $13.19 | $-161.25 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $79.90 | $+9.18 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $47.94 | $-140.42 | insider Calvert Christopher P (score 95) |
-| OCFC | 83 | $17.90 | $17.67 | $-19.09 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $38.45 | $+84.78 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $186.73 | $+140.16 | insider Szlosek Thomas A (score 90) |
+| BBTX | 125 | $17.00 | $16.54 | $-57.50 | insider Jeggle Helmut Wolfgang (score 83) |
+| FCPT | 86 | $23.24 | $23.55 | $+26.70 | insider Lenehan William H (score 75) |
+| KYN | 215 | $13.94 | $13.39 | $-118.25 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $81.08 | $+30.42 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $47.98 | $-138.06 | insider Calvert Christopher P (score 95) |
+| OCFC | 83 | $17.90 | $17.82 | $-6.64 | insider Barrett Patrick Sean (score 70) |
+| ROL | 54 | $36.88 | $38.37 | $+80.46 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.87 | $-17.88 |   (score ?) |
-| SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $23.38 | $-20.80 | insider Hirsch Jeffrey (score 85) |
-| TBBK | 31 | $47.94 | $46.50 | $-44.64 | insider Cohn Matthew (score 73) |
-| UTMD | 22 | $68.70 | $72.88 | $+91.96 | insider CORNWELL KEVIN L (score 70) |
+| SCQCW | 149 | $0.00 | $0.03 | $+4.25 |   (score ?) |
+| STRZ | 130 | $23.54 | $24.06 | $+67.60 | insider Hirsch Jeffrey (score 85) |
+| TBBK | 31 | $47.94 | $47.18 | $-23.56 | insider Cohn Matthew (score 73) |
+| UTMD | 22 | $68.70 | $73.62 | $+108.24 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 37
@@ -30,34 +30,34 @@ _Updated 2026-11-27 05:01 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 43
-- Insider buys: 886
-- Sells tracked: 2324
+- Insider buys: 898
+- Sells tracked: 2348
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
-| 2026-11-27 | NMS | 0 | BANK OF AMERICA CORP /DE/ | too small ($1,954) |
-| 2026-11-27 | RDGL | 0 | Korenko Michael K | too small ($9,820) |
-| 2026-11-27 | RDGL | 0 | Weeks Brad Allan | too small ($5,790) |
-| 2026-11-27 | MED | 68 | Kiai Parsa | director +8; $1,133,816 buy +20 |
-| 2026-11-27 | YORW | 0 | Brossman Douglas S | too small ($1,000) |
-| 2026-11-27 | NXG | 40 | Sunderland Todd | 1 other buyer(s) in 30d +10; already up 8% -10 |
-| 2026-11-27 | TGEN | 0 | Hirsch Susan B | too small ($16,400) |
-| 2026-11-27 | WMB | 0 | Tyson Jesse J | too small ($4,841) |
-| 2026-11-27 | SEI | 75 | Zartler William A | senior exec (Chairman and Co-CEO) +15; $212,440 buy +10; 3 other buyer(s) in 30d +20; already up 10% -10 |
-| 2026-11-27 | SEI | 80 | Brock Amanda M | senior exec (Co-Chief Executive Officer) +15; $268,900 buy +15; 3 other buyer(s) in 30d +20; already up 8% -10 |
-| 2026-11-27 | SEI | 75 | Ramachandran Kyle S. | senior exec (President) +15; $159,750 buy +10; 3 other buyer(s) in 30d +20; already up 9% -10 |
-| 2026-11-27 | SEI | 68 | TEAGUE AJ | director +8; 3 other buyer(s) in 30d +20 |
-| 2026-11-27 | FMBM | 0 | McHaffa Evan S. | too small ($4,540) |
-| 2026-11-27 | AIRJ | 0 | Murphy Thomas Edward | price $1.84 under minimum |
-| 2026-11-27 | SCM | 75 | Ladd Robert T. | senior exec (President and CEO) +15; $197,100 buy +10; 1 other buyer(s) in 30d +10 |
-| 2026-11-27 | WATT | 0 | ROBERSON DAVID EARLE | too small ($9,540) |
-| 2026-11-27 | VTIX | 0 | Goetgeluk Jan Roger | price $0.42 under minimum |
-| 2026-11-27 | VTIX | 0 | McGinnis Thomas Lynn | price $0.42 under minimum |
-| 2026-11-27 | MODD | 0 | MANCHESTER MANAGEMENT CO LLC | too small ($20,256) |
-| 2026-11-27 | RMIX | 78 | HEYER ANDREW R | director +8; $182,800 buy +10; 6 other buyer(s) in 30d +20 |
-| 2026-11-27 | GROV | 0 | Karp Jason H. | too small ($6,729) |
-| 2026-11-27 | LEO | 55 | Saba Capital Management, L.P. | fund 10% owner -10; $430,819 buy +15; 1 other buyer(s) in 30d +10 |
-| 2026-11-27 | N | 75 | Syvertsen Erik | senior exec (President and CEO) +15; 4 other buyer(s) in 30d +20 |
-| 2026-11-27 | N | 0 | Nagpal Ankur | insider trade too old |
-| 2026-11-27 | GF | 30 | Saba Capital Management, L.P. | fund 10% owner -10 |
+| 2026-11-28 | CRMD | 0 | Blum Susan | too small ($22,900) |
+| 2026-11-28 | HFRO | 35 | Saba Capital Management, L.P. | fund 10% owner -10; $375,235 buy +15; already up 10% -10 |
+| 2026-11-28 | AEON | 0 | Bancroft Robert E. | too small ($19,590) |
+| 2026-11-28 | AEON | 0 | Sy Jennifer | too small ($19,985) |
+| 2026-11-28 | AEON | 0 | Wilson Alexander Blair | too small ($17,479) |
+| 2026-11-28 | MXF | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $258,553 buy +15 |
+| 2026-11-28 | TMS | 75 | Eu Alexander Zai De | senior exec (President) +15; $109,530 buy +10; 1 other buyer(s) in 30d +10 |
+| 2026-11-28 | EQPT | 75 | Schlacks Jabbok | senior exec (Founder & CEO) +15; $180,364 buy +10; 2 other buyer(s) in 30d +20; already up 10% -10 |
+| 2026-11-28 | LEO | 55 | Saba Capital Management, L.P. | fund 10% owner -10; $485,007 buy +15; 1 other buyer(s) in 30d +10 |
+| 2026-11-28 | KNOP | 58 | Seglem Trygve | director +8; $34,863,375 buy +20; down -27% since trade -10 |
+| 2026-11-28 | JUSH | 45 | Arsenault Denis J. | 10% owner +5 |
+| 2026-11-28 | TJX | 58 | PINTOFF CRAIG ADAM | director +8; $199,823 buy +10 |
+| 2026-11-28 | ARR | 65 | Harper Gordon | senior exec (CFO) +15; 2 other buyer(s) in 30d +20; already up 9% -10 |
+| 2026-11-28 | MRBK | 65 | Annas Christopher J. | senior exec (Chairman & CEO) +15; 1 other buyer(s) in 30d +10 |
+| 2026-11-28 | OFRM | 78 | Morris Scott James | director +8; $141,720 buy +10; 4 other buyer(s) in 30d +20 |
+| 2026-11-28 | ADTN | 0 | STANTON THOMAS R | insider trade too old |
+| 2026-11-28 | GBCI | 53 | Langel Craig A | director +8; $53,452 buy +5 |
+| 2026-11-28 | ZPTA | 0 | Golestani Clark | insider trade too old |
+| 2026-11-28 | LEGN | 0 | Zhang Ingrid | insider trade too old |
+| 2026-11-28 | TEAM | 75 | Cannon-Brookes Michael | senior exec (CEO, Co-Founder) +15; $1,845,677 buy +20 |
+| 2026-11-28 | CRESY | 33 | Elsztain Alejandro Gustavo | director +8; $134,672 buy +10; already up 218% since trade -25 |
+| 2026-11-28 | CWBC | 63 | BARTLEIN ROBERT | director +8; $72,822 buy +5; 1 other buyer(s) in 30d +10 |
+| 2026-11-28 | AVEX | 60 | Morrison Christine M. | officer +10; $102,361 buy +10 |
+| 2026-11-28 | ALTO | 53 | NATHAN GILBERT E | director +8; $81,362 buy +5 |
+| 2026-11-28 | CWBC | 0 | STOVESAND KIRK | too small ($9,141) |

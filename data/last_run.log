@@ -1,24 +1,23 @@
-[05:01:46] [network] run start, mode=live
-[05:01:46] [house] 0 new electronic PTRs in the last 30 days
-[05:01:46] [house] 0 stock trades parsed
-[05:01:46] [senate] home 403, csrf missing
-[05:01:47] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[05:01:47] [senate] report list failed: 403
-[05:01:47] [senate] 0 new electronic PTRs
-[05:01:47] [senate] 0 stock trades parsed
-[05:01:48] [insider] 146 recent Form 4 filings, 0 new
-[05:01:48] [insider] 0 open-market trades found (0 buys)
-[05:01:48] [network] 0 new signals saved
-[05:01:53] [network] 192 candidates scored, 38 cleared the bar of 65
-[05:01:53] [network]    95 PAM    insider  Mariani Gustavo              senior exec (Vice President) +15; $1,448,196 buy +20; 3 other buyer(s) in 30d +20
-[05:01:53] [network]    95 PAM    insider  Mindlin Damian Miguel        senior exec (Vicepresident) +15; $1,456,232 buy +20; 3 other buyer(s) in 30d +20
-[05:01:53] [network]    88 PAM    insider  Mindlin Marcos Marcelo       director +8; $4,012,172 buy +20; 3 other buyer(s) in 30d +20
-[05:01:53] [network]    85 CGON   insider  Kuan Arthur                  senior exec (Chief Executive Officer) +15; $2,366,425 buy +20; 1 other buyer(s) in 30d +10
-[05:01:53] [network]    85 EQPT   insider  Schlacks William J.          senior exec (Founder & President) +15; $145,400 buy +10; 2 other buyer(s) in 30d +20
-[05:01:53] [network]    83 KGS    insider  HOGAN RANDALL J              director +8; $493,962 buy +15; 3 other buyer(s) in 30d +20
-[05:01:53] [network]    83 BA     insider  JOHRI AKHIL                  director +8; $500,067 buy +15; 2 other buyer(s) in 30d +20
-[05:01:53] [network]    83 AFCG   insider  TANNENBAUM LEONARD M         director +8; $298,409 buy +15; 2 other buyer(s) in 30d +20
-[05:01:53] [network]    80 NPCE   insider  Becker Joel                  senior exec (CHIEF EXECUTIVE OFFICER) +15; $99,293 buy +5; 2 other buyer(s) in 30d +20
-[05:01:53] [network]    80 NPCE   insider  Williams Patrick F.          senior exec (Chief Financial Officer) +15; $99,148 buy +5; 2 other buyer(s) in 30d +20
-[05:01:53] [network] market closed: scored only, no orders
-[05:01:54] [network] run complete
+[04:43:51] [network] run start, mode=live
+[04:43:52] [house] 0 new electronic PTRs in the last 30 days
+[04:43:52] [house] 0 stock trades parsed
+[04:43:52] [senate] home 200, csrf found
+[04:43:53] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[04:43:53] [senate] 0 new electronic PTRs
+[04:43:53] [senate] 0 stock trades parsed
+[04:43:54] [insider] 180 recent Form 4 filings, 180 new
+[04:45:07] [insider] 36 open-market trades found (12 buys)
+[04:45:07] [network] 36 new signals saved
+[04:45:23] [network] 160 candidates scored, 27 cleared the bar of 65
+[04:45:23] [network]    83 RMIX   insider  Rees-Jones David             director +8; $731,172 buy +15; 6 other buyer(s) in 30d +20
+[04:45:23] [network]    83 AFCG   insider  TANNENBAUM LEONARD M         director +8; $298,409 buy +15; 2 other buyer(s) in 30d +20
+[04:45:23] [network]    80 SEI    insider  Brock Amanda M               senior exec (Co-Chief Executive Officer) +15; $268,900 buy +15; 3 other buyer(s) in 30d +20; already up 15% -10
+[04:45:23] [network]    78 FUN    insider  JAFFER REHAN                 director +8; $6,354,000 buy +20; 1 other buyer(s) in 30d +10
+[04:45:23] [network]    78 RMIX   insider  HEYER ANDREW R               director +8; $182,800 buy +10; 6 other buyer(s) in 30d +20
+[04:45:23] [network]    78 OFRM   insider  Garner Jennifer Anne         director +8; $118,011 buy +10; 4 other buyer(s) in 30d +20
+[04:45:23] [network]    78 OFRM   insider  Morris Scott James           director +8; $141,720 buy +10; 4 other buyer(s) in 30d +20
+[04:45:23] [network]    75 CGON   insider  Kuan Arthur                  senior exec (Chief Executive Officer) +15; $2,366,425 buy +20; 1 other buyer(s) in 30d +10; already up 13% -10
+[04:45:23] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,881,888 buy +20
+[04:45:23] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,845,677 buy +20
+[04:45:23] [network] market closed: scored only, no orders
+[04:45:24] [network] run complete
