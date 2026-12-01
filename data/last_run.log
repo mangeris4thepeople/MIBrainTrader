@@ -1,23 +1,18 @@
-[04:43:51] [network] run start, mode=live
-[04:43:52] [house] 0 new electronic PTRs in the last 30 days
-[04:43:52] [house] 0 stock trades parsed
-[04:43:52] [senate] home 200, csrf found
-[04:43:53] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[04:43:53] [senate] 0 new electronic PTRs
-[04:43:53] [senate] 0 stock trades parsed
-[04:43:54] [insider] 180 recent Form 4 filings, 180 new
-[04:45:07] [insider] 36 open-market trades found (12 buys)
-[04:45:07] [network] 36 new signals saved
-[04:45:23] [network] 160 candidates scored, 27 cleared the bar of 65
-[04:45:23] [network]    83 RMIX   insider  Rees-Jones David             director +8; $731,172 buy +15; 6 other buyer(s) in 30d +20
-[04:45:23] [network]    83 AFCG   insider  TANNENBAUM LEONARD M         director +8; $298,409 buy +15; 2 other buyer(s) in 30d +20
-[04:45:23] [network]    80 SEI    insider  Brock Amanda M               senior exec (Co-Chief Executive Officer) +15; $268,900 buy +15; 3 other buyer(s) in 30d +20; already up 15% -10
-[04:45:23] [network]    78 FUN    insider  JAFFER REHAN                 director +8; $6,354,000 buy +20; 1 other buyer(s) in 30d +10
-[04:45:23] [network]    78 RMIX   insider  HEYER ANDREW R               director +8; $182,800 buy +10; 6 other buyer(s) in 30d +20
-[04:45:23] [network]    78 OFRM   insider  Garner Jennifer Anne         director +8; $118,011 buy +10; 4 other buyer(s) in 30d +20
-[04:45:23] [network]    78 OFRM   insider  Morris Scott James           director +8; $141,720 buy +10; 4 other buyer(s) in 30d +20
-[04:45:23] [network]    75 CGON   insider  Kuan Arthur                  senior exec (Chief Executive Officer) +15; $2,366,425 buy +20; 1 other buyer(s) in 30d +10; already up 13% -10
-[04:45:23] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,881,888 buy +20
-[04:45:23] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,845,677 buy +20
-[04:45:23] [network] market closed: scored only, no orders
-[04:45:24] [network] run complete
+[11:46:02] [network] run start, mode=live
+[11:46:03] [house] 2 new electronic PTRs in the last 30 days
+[11:46:03] [house] 2 stock trades parsed
+[11:46:03] [senate] home 200, csrf found
+[11:46:04] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[11:46:04] [senate] 1 new electronic PTRs
+[11:46:04] [senate] 3 stock trades parsed
+[11:46:05] [insider] 166 recent Form 4 filings, 166 new
+[11:46:53] [insider] 30 open-market trades found (11 buys)
+[11:46:53] [network] 35 new signals saved
+[11:47:03] [network] 85 candidates scored, 5 cleared the bar of 65
+[11:47:03] [network]    80 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20; already up 8% -10
+[11:47:03] [network]    80 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 11% -10
+[11:47:03] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,860,561 buy +20
+[11:47:03] [network]    73 TMS    insider  Moore Evan Charles           director +8; $256,406 buy +15; 1 other buyer(s) in 30d +10
+[11:47:03] [network]    68 SCM    insider  Bilger Bruce R               director +8; $199,832 buy +10; 1 other buyer(s) in 30d +10
+[11:47:03] [network] market closed: scored only, no orders
+[11:47:04] [network] run complete

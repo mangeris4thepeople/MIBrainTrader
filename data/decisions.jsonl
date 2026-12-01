@@ -855,3 +855,83 @@
 {"signal": "F4-0002066370-26-000002-buy", "ticker": "AEON", "person": "Bancroft Robert E.", "source": "insider", "score": 0, "reasons": ["too small ($19,590)"], "date": "2026-11-28"}
 {"signal": "F4-0001510281-26-000461-buy", "ticker": "HFRO", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 35, "reasons": ["fund 10% owner -10", "$375,235 buy +15", "already up 10% -10"], "date": "2026-11-28"}
 {"signal": "F4-0001213900-26-122769-buy", "ticker": "CRMD", "person": "Blum Susan", "source": "insider", "score": 0, "reasons": ["too small ($22,900)"], "date": "2026-11-28"}
+{"signal": "F4-0001178579-26-000026-buy", "ticker": "BOLD", "person": "TANG KEVIN", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0001213900-26-122838-buy", "ticker": "VTIX", "person": "Goetgeluk Jan Roger", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0001832812-26-000016-buy", "ticker": "UPST", "person": "Gu Paul", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0001832805-26-000011-buy", "ticker": "UPST", "person": "Girouard Dave", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0001903596-26-000443-buy", "ticker": "NWPP", "person": "KEENE HAROLD L", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0001213900-26-122811-buy", "ticker": "ZEO", "person": "BRIDGEWATER TIMOTHY A", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0001072613-26-000923-buy", "ticker": "EP", "person": "Energy Evolution Master Fund, Ltd.", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0001628280-26-075331-buy", "ticker": "REI", "person": "Tharp Carla Todd", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0001193125-26-470573-buy", "ticker": "TTMI", "person": "FRANKLIN PHILIP G", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "H-20035776-0", "ticker": "AME", "person": "Harriet Hageman", "source": "congress", "score": 25, "reasons": ["slow filer (175d) -10"], "date": "2026-12-01"}
+{"signal": "H-20035776-1", "ticker": "T", "person": "Harriet Hageman", "source": "congress", "score": 35, "reasons": ["slow filer (208d) -10", "1 other buyer(s) in 30d +10"], "date": "2026-12-01"}
+{"signal": "H-20035776-7", "ticker": "HD", "person": "Harriet Hageman", "source": "congress", "score": 15, "reasons": ["slow filer (208d) -10", "already up 10% -10"], "date": "2026-12-01"}
+{"signal": "H-20035776-8", "ticker": "MRSH", "person": "Harriet Hageman", "source": "congress", "score": 15, "reasons": ["slow filer (88d) -10", "already up 13% -10"], "date": "2026-12-01"}
+{"signal": "H-20035776-9", "ticker": "MRSH", "person": "Harriet Hageman", "source": "congress", "score": 15, "reasons": ["slow filer (89d) -10", "already up 11% -10"], "date": "2026-12-01"}
+{"signal": "H-20035776-11", "ticker": "NKE", "person": "Harriet Hageman", "source": "congress", "score": 25, "reasons": ["slow filer (208d) -10"], "date": "2026-12-01"}
+{"signal": "H-20035776-13", "ticker": "PEP", "person": "Harriet Hageman", "source": "congress", "score": 25, "reasons": ["slow filer (208d) -10"], "date": "2026-12-01"}
+{"signal": "H-20035776-14", "ticker": "PFE", "person": "Harriet Hageman", "source": "congress", "score": 15, "reasons": ["slow filer (208d) -10", "already up 9% -10"], "date": "2026-12-01"}
+{"signal": "H-20035776-15", "ticker": "PG", "person": "Harriet Hageman", "source": "congress", "score": 0, "reasons": ["slow filer (208d) -10", "already up 18% since trade -25"], "date": "2026-12-01"}
+{"signal": "H-20035776-16", "ticker": "PG", "person": "Harriet Hageman", "source": "congress", "score": 15, "reasons": ["slow filer (279d) -10", "already up 8% -10"], "date": "2026-12-01"}
+{"signal": "H-20035776-17", "ticker": "PG", "person": "Harriet Hageman", "source": "congress", "score": 15, "reasons": ["slow filer (279d) -10", "already up 8% -10"], "date": "2026-12-01"}
+{"signal": "H-20035776-18", "ticker": "PG", "person": "Harriet Hageman", "source": "congress", "score": 15, "reasons": ["slow filer (283d) -10", "already up 8% -10"], "date": "2026-12-01"}
+{"signal": "H-20035776-19", "ticker": "SO", "person": "Harriet Hageman", "source": "congress", "score": 25, "reasons": ["slow filer (208d) -10"], "date": "2026-12-01"}
+{"signal": "F4-0001183010-26-000071-buy", "ticker": "LEE", "person": "Hoffmann David Henry", "source": "insider", "score": 48, "reasons": ["director +8", "$149,628 buy +10", "already up 13% -10"], "date": "2026-12-01"}
+{"signal": "F4-0001536588-26-000050-buy", "ticker": "JCTC", "person": "AJB Investment Fund II, LP", "source": "insider", "score": 0, "reasons": ["too small ($16,794)"], "date": "2026-12-01"}
+{"signal": "F4-0001211060-26-000012-buy", "ticker": "PLTR", "person": "THIEL PETER", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0001213900-26-123849-buy", "ticker": "VTIX", "person": "McGinnis Thomas Lynn", "source": "insider", "score": 0, "reasons": ["too small ($7,378)"], "date": "2026-12-01"}
+{"signal": "F4-0001628280-26-075849-buy", "ticker": "SAFTX", "person": "ASSURED GUARANTY LTD", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0001193125-26-476497-buy", "ticker": "AVD", "person": "Gottschalk Patrick E", "source": "insider", "score": 0, "reasons": ["price $0.83 under minimum"], "date": "2026-12-01"}
+{"signal": "F4-0001199835-26-000416-buy", "ticker": "WVVI", "person": "BERNAU JAMES W", "source": "insider", "score": 0, "reasons": ["too small ($7,958)"], "date": "2026-12-01"}
+{"signal": "F4-0000905148-26-005172-buy", "ticker": "MNTS", "person": "BURKLE RONALD W", "source": "insider", "score": 0, "reasons": ["price $2.56 under minimum"], "date": "2026-12-01"}
+{"signal": "F4-0001581001-26-000012-buy", "ticker": "STKS", "person": "Segal Jonathan", "source": "insider", "score": 0, "reasons": ["too small ($15,225)"], "date": "2026-12-01"}
+{"signal": "F4-0000912282-26-001546-buy", "ticker": "SBMT", "person": "Maglione Marcantonio", "source": "insider", "score": 53, "reasons": ["director +8", "$89,530 buy +5"], "date": "2026-12-01"}
+{"signal": "F4-0001178579-26-000028-buy", "ticker": "SKYE", "person": "TANG KEVIN", "source": "insider", "score": 0, "reasons": ["price $1.34 under minimum"], "date": "2026-12-01"}
+{"signal": "F4-0001104659-26-131719-buy", "ticker": "SJT", "person": "OLIVER ERIC L", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0000950142-26-003149-buy", "ticker": "CSQR", "person": "BROOKFIELD Corp /ON/", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-01"}
+{"signal": "F4-0000895345-26-000505-buy", "ticker": "SNDA", "person": "Simanovsky Michael", "source": "insider", "score": 58, "reasons": ["director +8", "$5,049,550 buy +20", "already up 9% -10"], "date": "2026-12-01"}
+{"signal": "S-99dc7269-2f99-4c8b-8d0c-a3a91328af84-0", "ticker": "NVDA", "person": "Rand Paul", "source": "congress", "score": 43, "reasons": ["filed in 20d +8"], "date": "2026-12-01"}
+{"signal": "S-99dc7269-2f99-4c8b-8d0c-a3a91328af84-1", "ticker": "NVDA", "person": "Rand Paul", "source": "congress", "score": 43, "reasons": ["filed in 18d +8"], "date": "2026-12-01"}
+{"signal": "S-99dc7269-2f99-4c8b-8d0c-a3a91328af84-2", "ticker": "NVDA", "person": "Rand Paul", "source": "congress", "score": 43, "reasons": ["filed in 16d +8"], "date": "2026-12-01"}
+{"signal": "F4-0001329505-26-000009-buy", "ticker": "SER", "person": "Bailey Gregory", "source": "insider", "score": 0, "reasons": ["too small ($13,895)"], "date": "2026-12-01"}
+{"signal": "F4-0001493152-26-054317-buy", "ticker": "SNFI", "person": "ZYNGIER ALEXANDRE", "source": "insider", "score": 48, "reasons": ["director +8"], "date": "2026-12-01"}
+{"signal": "F4-0001213900-26-124256-buy", "ticker": "VTIX", "person": "Goetgeluk Jan Roger", "source": "insider", "score": 0, "reasons": ["too small ($8,198)"], "date": "2026-12-01"}
+{"signal": "F4-0001510281-26-000482-buy", "ticker": "DXYZ", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$5,062,770 buy +20"], "date": "2026-12-01"}
+{"signal": "F4-0000950142-26-003167-buy", "ticker": "NYC", "person": "SCHORSCH NICHOLAS S", "source": "insider", "score": 0, "reasons": ["too small ($6,064)"], "date": "2026-12-01"}
+{"signal": "F4-0001510281-26-000481-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$149,889 buy +10"], "date": "2026-12-01"}
+{"signal": "F4-0001628280-26-076029-buy", "ticker": "TMS", "person": "Moore Evan Charles", "source": "insider", "score": 73, "reasons": ["director +8", "$256,406 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-12-01"}
+{"signal": "F4-0001666120-26-000043-buy", "ticker": "TEAM", "person": "Cannon-Brookes Michael", "source": "insider", "score": 75, "reasons": ["senior exec (CEO, Co-Founder) +15", "$1,860,561 buy +20"], "date": "2026-12-01"}
+{"signal": "F4-0001104659-26-132189-buy", "ticker": "XBP", "person": "Jonovic Andrej", "source": "insider", "score": 0, "reasons": ["too small ($9,083)"], "date": "2026-12-01"}
+{"signal": "F4-0001510281-26-000480-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 35, "reasons": ["fund 10% owner -10", "$54,159 buy +5"], "date": "2026-12-01"}
+{"signal": "F4-0001510281-26-000479-buy", "ticker": "ECF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 35, "reasons": ["fund 10% owner -10", "$70,219 buy +5"], "date": "2026-12-01"}
+{"signal": "F4-0001628280-26-076025-buy", "ticker": "BG", "person": "Zenuk Mark N", "source": "insider", "score": 58, "reasons": ["director +8", "$229,956 buy +10"], "date": "2026-12-01"}
+{"signal": "F4-0001436425-26-000080-buy", "ticker": "HBCP", "person": "RADER CHRIS P", "source": "insider", "score": 58, "reasons": ["director +8", "1 other buyer(s) in 30d +10"], "date": "2026-12-01"}
+{"signal": "F4-0001510281-26-000478-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($1,880)"], "date": "2026-12-01"}
+{"signal": "F4-0001545974-26-000003-buy", "ticker": "BATL", "person": "Hinds Gregory S.", "source": "insider", "score": 0, "reasons": ["too small ($18,588)"], "date": "2026-12-01"}
+{"signal": "F4-0002135300-26-000006-buy", "ticker": "NWTG", "person": "Hemphill Gregg", "source": "insider", "score": 0, "reasons": ["too small ($14,067)"], "date": "2026-12-01"}
+{"signal": "F4-0001274775-26-000011-buy", "ticker": "TGEN", "person": "Hatsopoulos John", "source": "insider", "score": 0, "reasons": ["too small ($1,223)"], "date": "2026-12-01"}
+{"signal": "F4-0001193125-26-478691-buy", "ticker": "AVD", "person": "Gottschalk Patrick E", "source": "insider", "score": 0, "reasons": ["price $0.83 under minimum"], "date": "2026-12-01"}
+{"signal": "F4-0001414260-26-000006-buy", "ticker": "CLW", "person": "TOELDTE ALEXANDER", "source": "insider", "score": 48, "reasons": ["director +8", "$125,688 buy +10", "already up 10% -10"], "date": "2026-12-01"}
+{"signal": "F4-0001104659-26-132174-buy", "ticker": "SCM", "person": "Bilger Bruce R", "source": "insider", "score": 68, "reasons": ["director +8", "$199,832 buy +10", "1 other buyer(s) in 30d +10"], "date": "2026-12-01"}
+{"signal": "F4-0001380615-26-000018-buy", "ticker": "GLXY", "person": "Novogratz Michael", "source": "insider", "score": 80, "reasons": ["senior exec (Chief Executive Officer) +15", "$955,522 buy +15", "2 other buyer(s) in 30d +20", "already up 8% -10"], "date": "2026-12-01"}
+{"signal": "F4-0001866675-26-000009-buy", "ticker": "HL", "person": "Andres Dale", "source": "insider", "score": 48, "reasons": ["director +8", "$107,250 buy +10", "already up 14% -10"], "date": "2026-12-01"}
+{"signal": "F4-0002052994-26-000005-buy", "ticker": "GLXY", "person": "Paquette Anthony", "source": "insider", "score": 80, "reasons": ["senior exec (Chief Financial Officer) +15", "$268,450 buy +15", "2 other buyer(s) in 30d +20", "already up 11% -10"], "date": "2026-12-01"}
+{"signal": "F4-0001510281-26-000488-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$2,271,239 buy +20"], "date": "2026-12-01"}
+{"signal": "F4-0001510281-26-000487-buy", "ticker": "DXYZ", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$3,947,084 buy +20", "already up 8% -10"], "date": "2026-12-01"}
+{"signal": "F4-0001193125-26-480461-buy", "ticker": "AARD", "person": "Lee Tien-Li", "source": "insider", "score": 0, "reasons": ["price $1.14 under minimum"], "date": "2026-12-01"}
+{"signal": "F4-0001510281-26-000486-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 35, "reasons": ["fund 10% owner -10", "$96,729 buy +5"], "date": "2026-12-01"}
+{"signal": "F4-0001510281-26-000485-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($14,197)"], "date": "2026-12-01"}
+{"signal": "F4-0000919574-26-008286-buy", "ticker": "LAB", "person": "Casdin Partners Master Fund, L.P.", "source": "insider", "score": 53, "reasons": ["director +8", "$2,102,438 buy +20", "1 other buyer(s) in 30d +10", "already up 3764% since trade -25"], "date": "2026-12-01"}
+{"signal": "F4-0001193125-26-480448-buy", "ticker": "BETA", "person": "Stone Michael Robert", "source": "insider", "score": 58, "reasons": ["director +8", "$1,601,932 buy +20", "already up 13% -10"], "date": "2026-12-01"}
+{"signal": "F4-0001510281-26-000484-buy", "ticker": "ECF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$147,824 buy +10"], "date": "2026-12-01"}
+{"signal": "F4-0001493152-26-054519-buy", "ticker": "VENU", "person": "ROTH JAY W", "source": "insider", "score": 0, "reasons": ["too small ($7,817)"], "date": "2026-12-01"}
+{"signal": "F4-0001048268-26-000200-buy", "ticker": "IESC", "person": "Simmes Matthew J", "source": "insider", "score": 55, "reasons": ["senior exec (President and CEO) +15", "1 other buyer(s) in 30d +10", "already up 15% -10"], "date": "2026-12-01"}
+{"signal": "F4-0001048268-26-000191-buy", "ticker": "IESC", "person": "Gendell David B.", "source": "insider", "score": 48, "reasons": ["director +8", "$653,000 buy +15", "1 other buyer(s) in 30d +10", "already up 17% since trade -25"], "date": "2026-12-01"}
+{"signal": "F4-0002119764-26-000042-buy", "ticker": "CRESY", "person": "Elsztain Alejandro Gustavo", "source": "insider", "score": 0, "reasons": ["too small ($5,653)"], "date": "2026-12-01"}
+{"signal": "F4-0002109337-26-000022-buy", "ticker": "OWLS", "person": "WANG CHUN KAI", "source": "insider", "score": 0, "reasons": ["too small ($5,783)"], "date": "2026-12-01"}
+{"signal": "F4-0001193125-26-482797-buy", "ticker": "YSG", "person": "Yang Donghao", "source": "insider", "score": 0, "reasons": ["price $2.12 under minimum"], "date": "2026-12-01"}
+{"signal": "F4-0001104659-26-132998-buy", "ticker": "BZUN", "person": "Wu Junhua", "source": "insider", "score": 0, "reasons": ["price $2.85 under minimum"], "date": "2026-12-01"}
+{"signal": "F4-0001193125-26-482788-buy", "ticker": "MSC", "person": "HO LAWRENCE YAU LUNG", "source": "insider", "score": 0, "reasons": ["too small ($6)"], "date": "2026-12-01"}
+{"signal": "F4-0001673358-26-000171-buy", "ticker": "YUMC", "person": "DIMITRIEF ALEXANDER", "source": "insider", "score": 63, "reasons": ["director +8", "$201,621 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-01"}
+{"signal": "F4-0001733547-26-000006-buy", "ticker": "LOOP", "person": "GEYGAN JEFFREY RICHART", "source": "insider", "score": 0, "reasons": ["price $0.12 under minimum"], "date": "2026-12-01"}
