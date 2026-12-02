@@ -1,41 +1,44 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-02 14:25 UTC. Paper account, no real money._
+_Updated 2026-12-02 14:39 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,861.31 | $+71.20 | $-2,138.69 (-2.14%) | $-89.11 | $100 |
+| $97,869.05 | $+78.94 | $-2,130.95 (-2.13%) | $-88.79 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $186.71 | $+139.84 | insider Szlosek Thomas A (score 90) |
-| BBTX | 125 | $17.00 | $16.12 | $-110.00 | insider Jeggle Helmut Wolfgang (score 83) |
-| FCPT | 86 | $23.24 | $22.82 | $-36.08 | insider Lenehan William H (score 75) |
-| KYN | 215 | $13.94 | $13.92 | $-4.30 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $79.26 | $-2.34 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $51.47 | $+67.85 | insider Calvert Christopher P (score 95) |
-| OCFC | 83 | $17.90 | $17.56 | $-28.22 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $37.43 | $+29.70 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $184.43 | $+103.36 | insider Szlosek Thomas A (score 90) |
+| BBTX | 125 | $17.00 | $16.31 | $-86.25 | insider Jeggle Helmut Wolfgang (score 83) |
+| EPSN | 134 | $5.58 | $5.50 | $-10.72 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.88 | $-30.92 | insider Lenehan William H (score 75) |
+| KYN | 215 | $13.94 | $14.04 | $+20.43 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $79.77 | $+6.75 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $51.88 | $+92.04 | insider Calvert Christopher P (score 95) |
+| OCFC | 83 | $17.90 | $17.46 | $-36.10 | insider Barrett Patrick Sean (score 70) |
+| ROL | 54 | $36.88 | $37.88 | $+54.00 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCM | 220 | $6.24 | $6.22 | $-3.30 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.22 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.68 | $+278.20 | insider Hirsch Jeffrey (score 85) |
-| TBBK | 31 | $47.94 | $46.48 | $-45.26 | insider Cohn Matthew (score 73) |
+| STRZ | 130 | $23.54 | $25.27 | $+224.90 | insider Hirsch Jeffrey (score 85) |
+| TBBK | 31 | $47.94 | $46.74 | $-37.05 | insider Cohn Matthew (score 73) |
 | UTMD | 22 | $68.70 | $71.99 | $+72.38 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
-- Trades opened: 37
-- Trades closed: 20 (3 winners)
+- Trades opened: 41
+- Trades closed: 23 (3 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 40
-- Insider buys: 929
+- Insider buys: 930
 - Sells tracked: 2400
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-02 | XIVYX | 0 | Ghodoosi Arash | too small ($101) |
 | 2026-12-02 | ELTK | 0 | Yaffe Eli | too small ($1,167) |
 | 2026-12-02 | CADL | 0 | Manning Paul B | price $2.35 under minimum |
 | 2026-12-02 | UXIN | 0 | Dai Kun | too small ($7,942) |
@@ -60,4 +63,12 @@ _Updated 2026-12-02 14:25 UTC. Paper account, no real money._
 | 2026-12-02 | LCGMD | 0 | SHARMAN MARK BRADY | too small ($10,416) |
 | 2026-12-02 | WKHS | 40 | MAGNESS GARY D | 10% owner +5; $149,779 buy +10; 1 other buyer(s) in 30d +10; already up 84% since trade -25 |
 | 2026-12-02 | WKHS | 0 | Savoie Paul Timothy | too small ($10,125) |
-| 2026-12-02 | WVVI | 0 | BERNAU JAMES W | too small ($8,140) |
+
+## This run
+- closed BPRE stop or target hit
+- closed CRBG stop or target hit
+- closed INTC stop or target hit
+- opened TMS (score 73)
+- opened EPSN (score 70)
+- opened SCM (score 68)
+- opened TEAM (score 65)

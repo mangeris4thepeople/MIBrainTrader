@@ -147,6 +147,10 @@
   "sector": "Technology",
   "sic": "3674"
  },
+ "EPSN": {
+  "sector": "Energy",
+  "sic": "1311"
+ },
  "EQPT": {
   "sector": "Services and other",
   "sic": "7359"
@@ -339,6 +343,10 @@
   "sector": "Unknown",
   "sic": ""
  },
+ "SCM": {
+  "sector": "Unknown",
+  "sic": ""
+ },
  "SCQC": {
   "sector": "Brokers and asset managers",
   "sic": "6770"
@@ -394,6 +402,10 @@
  "TEAM": {
   "sector": "Technology",
   "sic": "7372"
+ },
+ "TMS": {
+  "sector": "Retail and distribution",
+  "sic": "5900"
  },
  "TRNS": {
   "sector": "Industrials and manufacturing",

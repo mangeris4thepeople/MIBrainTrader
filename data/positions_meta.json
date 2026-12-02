@@ -17,22 +17,13 @@
   "signal": "F4-0001982614-26-000004-buy",
   "source": "insider"
  },
- "BPRE": {
-  "date": "2026-10-29",
-  "entry": 12.36,
-  "person": "KAMFAR RAMIN",
-  "qty": 121,
-  "score": 73,
-  "signal": "F4-0001398344-26-019008-buy",
-  "source": "insider"
- },
- "CRBG": {
-  "date": "2026-10-29",
-  "entry": 35.28,
-  "person": "NIPPON LIFE INSURANCE CO",
-  "qty": 42,
+ "EPSN": {
+  "date": "2026-12-02",
+  "entry": 5.5,
+  "person": "Stabell Jason",
+  "qty": 266,
   "score": 70,
-  "signal": "F4-0001193125-26-436365-buy",
+  "signal": "F4-0001104659-26-133488-buy",
   "source": "insider"
  },
  "FCPT": {
@@ -42,15 +33,6 @@
   "qty": 86,
   "score": 75,
   "signal": "F4-0001193125-26-443902-buy",
-  "source": "insider"
- },
- "INTC": {
-  "date": "2026-11-05",
-  "entry": 54.736,
-  "person": "TAN LIP BU",
-  "qty": 55,
-  "score": 85,
-  "signal": "F4-0000050863-26-000195-buy",
   "source": "insider"
  },
  "KYN": {
@@ -98,6 +80,15 @@
   "signal": "F4-0001104659-26-121503-buy",
   "source": "insider"
  },
+ "SCM": {
+  "date": "2026-12-02",
+  "entry": 6.21,
+  "person": "Bilger Bruce R",
+  "qty": 236,
+  "score": 68,
+  "signal": "F4-0001104659-26-132174-buy",
+  "source": "insider"
+ },
  "SCQCU": {
   "date": "2026-10-30",
   "entry": 9.99,
@@ -123,6 +114,24 @@
   "qty": 31,
   "score": 73,
   "signal": "F4-0002039852-26-000132-buy",
+  "source": "insider"
+ },
+ "TEAM": {
+  "date": "2026-12-02",
+  "entry": 150.05,
+  "person": "Cannon-Brookes Michael",
+  "qty": 9,
+  "score": 65,
+  "signal": "F4-0001666120-26-000043-buy",
+  "source": "insider"
+ },
+ "TMS": {
+  "date": "2026-12-02",
+  "entry": 4.71,
+  "person": "Moore Evan Charles",
+  "qty": 311,
+  "score": 73,
+  "signal": "F4-0001628280-26-076029-buy",
   "source": "insider"
  },
  "UTMD": {
