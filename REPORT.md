@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-02 12:39 UTC. Paper account, no real money._
+_Updated 2026-12-02 13:02 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,834.40 | $+44.29 | $-2,165.60 (-2.17%) | $-90.23 | $100 |
+| $97,844.95 | $+54.84 | $-2,155.05 (-2.16%) | $-89.79 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -13,7 +13,7 @@ _Updated 2026-12-02 12:39 UTC. Paper account, no real money._
 | AN | 16 | $177.97 | $185.70 | $+123.68 | insider Szlosek Thomas A (score 90) |
 | BBTX | 125 | $17.00 | $16.12 | $-110.00 | insider Jeggle Helmut Wolfgang (score 83) |
 | FCPT | 86 | $23.24 | $22.82 | $-36.08 | insider Lenehan William H (score 75) |
-| KYN | 215 | $13.94 | $13.87 | $-15.05 | insider Baker James C (score 85) |
+| KYN | 215 | $13.94 | $13.92 | $-4.49 | insider Baker James C (score 85) |
 | LRN | 18 | $79.39 | $79.26 | $-2.34 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $51.47 | $+67.85 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $17.56 | $-28.22 | insider Barrett Patrick Sean (score 70) |

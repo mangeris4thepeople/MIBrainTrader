@@ -5,12 +5,12 @@
   "to": "2026-12-04",
   "trading_days": 2,
   "start_equity": 97607.65,
-  "end_equity": 97834.4,
-  "pnl": 226.75,
+  "end_equity": 97844.95,
+  "pnl": 237.3,
   "target": 200.0,
   "daily_equity": {
    "2026-12-01": 97538.74,
-   "2026-12-02": 97834.4
+   "2026-12-02": 97844.95
   },
   "spy_daily": {},
   "spy_week_approx": null,
@@ -73,7 +73,7 @@
   "avg_win": 357.5,
   "avg_loss": -178.9,
   "realized": -1968.8,
-  "unrealized_open": 458.54,
+  "unrealized_open": 469.1,
   "exits": {
    "stop loss": 17,
    "take profit": 3
@@ -91,7 +91,7 @@
     "closed": 5,
     "wins": 0,
     "realized": -1268.58,
-    "open_pnl": 578.36
+    "open_pnl": 588.92
    },
    "75-84": {
     "opened": 10,
@@ -107,7 +107,7 @@
     "closed": 20,
     "wins": 3,
     "realized": -1968.8,
-    "open_pnl": 458.54
+    "open_pnl": 469.1
    }
   },
   "by_role": {
@@ -123,7 +123,7 @@
     "closed": 11,
     "wins": 1,
     "realized": -1654.26,
-    "open_pnl": 586.44
+    "open_pnl": 597.0
    },
    "10% owner": {
     "opened": 3,
@@ -167,7 +167,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -15.05
+    "open_pnl": -4.49
    },
    "Insurance": {
     "opened": 1,
@@ -239,7 +239,7 @@
    "money cap": 16,
    "red-day brake": 96
   },
-  "pnl": -2165.6,
+  "pnl": -2155.05,
   "trading_days": 24
  }
 }
