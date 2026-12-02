@@ -1,16 +1,19 @@
-[16:17:08] [network] run start, mode=live
-[16:17:08] [house] 0 new electronic PTRs in the last 30 days
-[16:17:08] [house] 0 stock trades parsed
-[16:17:09] [senate] home 200, csrf found
-[16:17:09] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[16:17:09] [senate] 0 new electronic PTRs
-[16:17:09] [senate] 0 stock trades parsed
-[16:17:13] [insider] 181 recent Form 4 filings, 70 new
-[16:17:36] [insider] 5 open-market trades found (4 buys)
-[16:17:36] [network] 5 new signals saved
-[16:17:36] [network] 8 candidates scored, 2 cleared the bar of 65
-[16:17:36] [network]    65 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20; already up 15% since trade -25
-[16:17:36] [network]    65 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 18% since trade -25
-[16:17:37] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[16:17:37] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[16:17:37] [network] run complete
+[18:13:11] [network] run start, mode=live
+[18:13:12] [house] 1 new electronic PTRs in the last 30 days
+[18:13:13] [house] 5 stock trades parsed
+[18:13:13] [senate] home 200, csrf found
+[18:13:14] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[18:13:14] [senate] 0 new electronic PTRs
+[18:13:14] [senate] 0 stock trades parsed
+[18:13:18] [insider] 175 recent Form 4 filings, 170 new
+[18:14:35] [insider] 10 open-market trades found (3 buys)
+[18:14:35] [network] 15 new signals saved
+[18:14:36] [network] 11 candidates scored, 3 cleared the bar of 65
+[18:14:36] [network]    80 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20; already up 13% -10
+[18:14:36] [network]    75 BBCI   insider  LOO SEE YUEN                 senior exec (Chief Executive Officer) +15; $289,550 buy +15; fresh (<=3 days) +5
+[18:14:36] [network]    65 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 15% since trade -25
+[18:14:38] [sectors] BBCI: SIC 7389 -> Services and other
+[18:14:38] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[18:14:38] [trader] skip BBCI: sector cap: already 2 in Services and other
+[18:14:38] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[18:14:39] [network] run complete

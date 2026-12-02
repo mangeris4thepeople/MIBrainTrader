@@ -55,6 +55,10 @@
   "sector": "Banks and lenders",
   "sic": "6021"
  },
+ "BBCI": {
+  "sector": "Services and other",
+  "sic": "7389"
+ },
  "BBTX": {
   "sector": "Health care and biotech",
   "sic": "2836"
