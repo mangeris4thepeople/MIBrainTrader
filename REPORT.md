@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-02 13:48 UTC. Paper account, no real money._
+_Updated 2026-12-02 14:09 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,861.20 | $+71.09 | $-2,138.80 (-2.14%) | $-89.12 | $100 |
+| $97,861.31 | $+71.20 | $-2,138.69 (-2.14%) | $-89.11 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -13,7 +13,7 @@ _Updated 2026-12-02 13:48 UTC. Paper account, no real money._
 | AN | 16 | $177.97 | $186.71 | $+139.84 | insider Szlosek Thomas A (score 90) |
 | BBTX | 125 | $17.00 | $16.12 | $-110.00 | insider Jeggle Helmut Wolfgang (score 83) |
 | FCPT | 86 | $23.24 | $22.82 | $-36.08 | insider Lenehan William H (score 75) |
-| KYN | 215 | $13.94 | $13.92 | $-4.41 | insider Baker James C (score 85) |
+| KYN | 215 | $13.94 | $13.92 | $-4.30 | insider Baker James C (score 85) |
 | LRN | 18 | $79.39 | $79.26 | $-2.34 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $51.47 | $+67.85 | insider Calvert Christopher P (score 95) |
 | OCFC | 83 | $17.90 | $17.56 | $-28.22 | insider Barrett Patrick Sean (score 70) |
@@ -30,12 +30,13 @@ _Updated 2026-12-02 13:48 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 40
-- Insider buys: 926
-- Sells tracked: 2397
+- Insider buys: 927
+- Sells tracked: 2398
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-02 | UXIN | 0 | Dai Kun | too small ($7,942) |
 | 2026-12-02 | ACCS | 50 | BALBIRNIE BRIAN R | senior exec (Director, CEO) +15; fresh (<=3 days) +5; already up 9% -10 |
 | 2026-12-02 | IDAI | 0 | Wilson Lance Robert | too small ($4,865) |
 | 2026-12-02 | DXYZ | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $173,990 buy +10; fresh (<=3 days) +5 |
@@ -60,4 +61,3 @@ _Updated 2026-12-02 13:48 UTC. Paper account, no real money._
 | 2026-12-02 | WVVI | 0 | BERNAU JAMES W | too small ($8,140) |
 | 2026-12-01 | LOOP | 0 | GEYGAN JEFFREY RICHART | price $0.12 under minimum |
 | 2026-12-01 | YUMC | 63 | DIMITRIEF ALEXANDER | director +8; $201,621 buy +10; fresh (<=3 days) +5 |
-| 2026-12-01 | MSC | 0 | HO LAWRENCE YAU LUNG | too small ($6) |
