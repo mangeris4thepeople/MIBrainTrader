@@ -1,16 +1,16 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-02 13:02 UTC. Paper account, no real money._
+_Updated 2026-12-02 13:15 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,844.95 | $+54.84 | $-2,155.05 (-2.16%) | $-89.79 | $100 |
+| $97,861.11 | $+71.00 | $-2,138.89 (-2.14%) | $-89.12 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $185.70 | $+123.68 | insider Szlosek Thomas A (score 90) |
+| AN | 16 | $177.97 | $186.71 | $+139.84 | insider Szlosek Thomas A (score 90) |
 | BBTX | 125 | $17.00 | $16.12 | $-110.00 | insider Jeggle Helmut Wolfgang (score 83) |
 | FCPT | 86 | $23.24 | $22.82 | $-36.08 | insider Lenehan William H (score 75) |
 | KYN | 215 | $13.94 | $13.92 | $-4.49 | insider Baker James C (score 85) |
@@ -31,7 +31,7 @@ _Updated 2026-12-02 13:02 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 40
 - Insider buys: 924
-- Sells tracked: 2393
+- Sells tracked: 2394
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
