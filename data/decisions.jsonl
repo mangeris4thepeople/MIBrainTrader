@@ -955,3 +955,5 @@
 {"signal": "F4-0001104659-26-133485-buy", "ticker": "BHR", "person": "Coe Justin", "source": "insider", "score": 0, "reasons": ["price $1.72 under minimum"], "date": "2026-12-02"}
 {"signal": "F4-0001140361-26-046420-buy", "ticker": "TROX", "person": "Engle Jeffrey A.", "source": "insider", "score": 0, "reasons": ["too small ($19,273)"], "date": "2026-12-02"}
 {"signal": "F4-0001510281-26-000496-buy", "ticker": "DXYZ", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$173,990 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-02"}
+{"signal": "F4-0002053112-26-000010-buy", "ticker": "IDAI", "person": "Wilson Lance Robert", "source": "insider", "score": 0, "reasons": ["too small ($4,865)"], "date": "2026-12-02"}
+{"signal": "F4-0001683168-26-009220-buy", "ticker": "ACCS", "person": "BALBIRNIE BRIAN R", "source": "insider", "score": 50, "reasons": ["senior exec (Director, CEO) +15", "fresh (<=3 days) +5", "already up 9% -10"], "date": "2026-12-02"}
