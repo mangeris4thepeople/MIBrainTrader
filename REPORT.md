@@ -1,32 +1,32 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-02 15:49 UTC. Paper account, no real money._
+_Updated 2026-12-02 16:17 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,987.79 | $+197.68 | $-2,012.21 (-2.01%) | $-83.84 | $100 |
+| $97,885.93 | $+95.82 | $-2,114.07 (-2.11%) | $-88.09 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $184.40 | $+102.88 | insider Szlosek Thomas A (score 90) |
-| BBTX | 125 | $17.00 | $16.09 | $-113.75 | insider Jeggle Helmut Wolfgang (score 83) |
-| EPSN | 266 | $5.58 | $5.50 | $-21.28 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.86 | $-32.64 | insider Lenehan William H (score 75) |
-| KYN | 215 | $13.94 | $14.12 | $+38.70 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $79.88 | $+8.82 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $52.12 | $+106.20 | insider Calvert Christopher P (score 95) |
-| OCFC | 83 | $17.90 | $17.42 | $-39.84 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $37.88 | $+54.00 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCM | 236 | $6.24 | $6.21 | $-5.90 | insider Bilger Bruce R (score 68) |
+| AN | 16 | $177.97 | $183.31 | $+85.44 | insider Szlosek Thomas A (score 90) |
+| BBTX | 125 | $17.00 | $15.97 | $-128.75 | insider Jeggle Helmut Wolfgang (score 83) |
+| EPSN | 266 | $5.58 | $5.49 | $-25.27 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.88 | $-30.92 | insider Lenehan William H (score 75) |
+| KYN | 215 | $13.94 | $14.09 | $+32.25 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $79.96 | $+10.26 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $51.81 | $+87.91 | insider Calvert Christopher P (score 95) |
+| OCFC | 83 | $17.90 | $17.47 | $-35.69 | insider Barrett Patrick Sean (score 70) |
+| ROL | 54 | $36.88 | $37.84 | $+51.84 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCM | 236 | $6.24 | $6.21 | $-7.08 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.88 | $-16.39 |   (score ?) |
-| SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $26.03 | $+323.70 | insider Hirsch Jeffrey (score 85) |
-| TBBK | 31 | $47.94 | $46.77 | $-36.42 | insider Cohn Matthew (score 73) |
-| TEAM | 9 | $150.49 | $146.06 | $-39.87 | insider Cannon-Brookes Michael (score 65) |
-| TMS | 311 | $4.49 | $4.77 | $+87.08 | insider Moore Evan Charles (score 73) |
-| UTMD | 22 | $68.70 | $71.26 | $+56.32 | insider CORNWELL KEVIN L (score 70) |
+| SCQCW | 149 | $0.00 | $0.03 | $+4.02 |   (score ?) |
+| STRZ | 130 | $23.54 | $25.69 | $+279.50 | insider Hirsch Jeffrey (score 85) |
+| TBBK | 31 | $47.94 | $47.01 | $-28.83 | insider Cohn Matthew (score 73) |
+| TEAM | 9 | $150.49 | $148.05 | $-21.96 | insider Cannon-Brookes Michael (score 65) |
+| TMS | 311 | $4.49 | $4.71 | $+69.04 | insider Moore Evan Charles (score 73) |
+| UTMD | 22 | $68.70 | $70.92 | $+48.84 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 41
@@ -34,12 +34,16 @@ _Updated 2026-12-02 15:49 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 40
-- Insider buys: 934
-- Sells tracked: 2405
+- Insider buys: 938
+- Sells tracked: 2406
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-02 | N | 85 | Manufacturers Life Insurance Co (Bermuda Branch) | 10% owner +5; $999,995 buy +15; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20 |
+| 2026-12-02 | N | 90 | Manufacturers Life Reinsurance Ltd | 10% owner +5; $1,999,990 buy +20; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20 |
+| 2026-12-02 | N | 90 | Manulife (Singapore) Pte. Ltd. | 10% owner +5; $1,999,990 buy +20; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20 |
+| 2026-12-02 | N | 90 | Manulife (International) Ltd | 10% owner +5; $9,999,951 buy +20; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20 |
 | 2026-12-02 | N | 90 | Manufacturers Life Insurance Co (Bermuda Branch) | 10% owner +5; $21,999,520 buy +20; fresh (<=3 days) +5; 4 other buyer(s) in 30d +20 |
 | 2026-12-02 | N | 90 | Manufacturers Life Reinsurance Ltd | 10% owner +5; $37,999,170 buy +20; fresh (<=3 days) +5; 4 other buyer(s) in 30d +20 |
 | 2026-12-02 | GRML | 60 | LeBlanc Jeff | senior exec (Chief Financial Officer) +15; fresh (<=3 days) +5 |
@@ -61,7 +65,3 @@ _Updated 2026-12-02 15:49 UTC. Paper account, no real money._
 | 2026-12-02 | PLBY | 0 | Docler Holding S.a r.l. | price $1.38 under minimum |
 | 2026-12-02 | AUNA | 0 | Massart Laurent | insider trade too old |
 | 2026-12-02 | EONR | 0 | Salvucci Joseph V Sr | price $0.22 under minimum |
-| 2026-12-02 | EONR | 0 | Salvucci Joseph V Jr | too small ($16,100) |
-| 2026-12-02 | BZUN | 0 | Qiu Wenbin | price $2.94 under minimum |
-| 2026-12-02 | ELTK | 0 | Nissan Yitzhak | too small ($8,889) |
-| 2026-12-02 | STXS | 0 | SHAMIR NACHUM | too small ($4,579) |
