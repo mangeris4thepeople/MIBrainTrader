@@ -958,3 +958,5 @@
 {"signal": "F4-0002053112-26-000010-buy", "ticker": "IDAI", "person": "Wilson Lance Robert", "source": "insider", "score": 0, "reasons": ["too small ($4,865)"], "date": "2026-12-02"}
 {"signal": "F4-0001683168-26-009220-buy", "ticker": "ACCS", "person": "BALBIRNIE BRIAN R", "source": "insider", "score": 50, "reasons": ["senior exec (Director, CEO) +15", "fresh (<=3 days) +5", "already up 9% -10"], "date": "2026-12-02"}
 {"signal": "F4-0001493152-26-054913-buy", "ticker": "UXIN", "person": "Dai Kun", "source": "insider", "score": 0, "reasons": ["too small ($7,942)"], "date": "2026-12-02"}
+{"signal": "F4-0001494695-26-000022-buy", "ticker": "CADL", "person": "Manning Paul B", "source": "insider", "score": 0, "reasons": ["price $2.35 under minimum"], "date": "2026-12-02"}
+{"signal": "F4-0001178913-26-005460-buy", "ticker": "ELTK", "person": "Yaffe Eli", "source": "insider", "score": 0, "reasons": ["too small ($1,167)"], "date": "2026-12-02"}

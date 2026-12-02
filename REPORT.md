@@ -1,6 +1,6 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-02 14:09 UTC. Paper account, no real money._
+_Updated 2026-12-02 14:25 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
@@ -30,12 +30,14 @@ _Updated 2026-12-02 14:09 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 40
-- Insider buys: 927
-- Sells tracked: 2398
+- Insider buys: 929
+- Sells tracked: 2400
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-02 | ELTK | 0 | Yaffe Eli | too small ($1,167) |
+| 2026-12-02 | CADL | 0 | Manning Paul B | price $2.35 under minimum |
 | 2026-12-02 | UXIN | 0 | Dai Kun | too small ($7,942) |
 | 2026-12-02 | ACCS | 50 | BALBIRNIE BRIAN R | senior exec (Director, CEO) +15; fresh (<=3 days) +5; already up 9% -10 |
 | 2026-12-02 | IDAI | 0 | Wilson Lance Robert | too small ($4,865) |
@@ -59,5 +61,3 @@ _Updated 2026-12-02 14:09 UTC. Paper account, no real money._
 | 2026-12-02 | WKHS | 40 | MAGNESS GARY D | 10% owner +5; $149,779 buy +10; 1 other buyer(s) in 30d +10; already up 84% since trade -25 |
 | 2026-12-02 | WKHS | 0 | Savoie Paul Timothy | too small ($10,125) |
 | 2026-12-02 | WVVI | 0 | BERNAU JAMES W | too small ($8,140) |
-| 2026-12-01 | LOOP | 0 | GEYGAN JEFFREY RICHART | price $0.12 under minimum |
-| 2026-12-01 | YUMC | 63 | DIMITRIEF ALEXANDER | director +8; $201,621 buy +10; fresh (<=3 days) +5 |

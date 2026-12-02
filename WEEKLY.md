@@ -1,6 +1,6 @@
 # MIBrain Weekly Tally
 
-_Updated 2026-12-02 14:09 UTC. Paper account. Raw data: data/weekly/2026-W49.json_
+_Updated 2026-12-02 14:25 UTC. Paper account. Raw data: data/weekly/2026-W49.json_
 
 ## This week (2026-11-30 to 2026-12-04)
 
