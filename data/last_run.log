@@ -1,18 +1,19 @@
-[11:46:02] [network] run start, mode=live
-[11:46:03] [house] 2 new electronic PTRs in the last 30 days
-[11:46:03] [house] 2 stock trades parsed
-[11:46:03] [senate] home 200, csrf found
-[11:46:04] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[11:46:04] [senate] 1 new electronic PTRs
-[11:46:04] [senate] 3 stock trades parsed
-[11:46:05] [insider] 166 recent Form 4 filings, 166 new
-[11:46:53] [insider] 30 open-market trades found (11 buys)
-[11:46:53] [network] 35 new signals saved
-[11:47:03] [network] 85 candidates scored, 5 cleared the bar of 65
-[11:47:03] [network]    80 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20; already up 8% -10
-[11:47:03] [network]    80 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 11% -10
-[11:47:03] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,860,561 buy +20
-[11:47:03] [network]    73 TMS    insider  Moore Evan Charles           director +8; $256,406 buy +15; 1 other buyer(s) in 30d +10
-[11:47:03] [network]    68 SCM    insider  Bilger Bruce R               director +8; $199,832 buy +10; 1 other buyer(s) in 30d +10
-[11:47:03] [network] market closed: scored only, no orders
-[11:47:04] [network] run complete
+[12:38:26] [network] run start, mode=live
+[12:38:26] [house] 0 new electronic PTRs in the last 30 days
+[12:38:26] [house] 0 stock trades parsed
+[12:38:26] [senate] home 200, csrf found
+[12:38:27] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[12:38:27] [senate] 0 new electronic PTRs
+[12:38:27] [senate] 0 stock trades parsed
+[12:38:28] [insider] 157 recent Form 4 filings, 157 new
+[12:39:33] [insider] 36 open-market trades found (15 buys)
+[12:39:33] [network] 36 new signals saved
+[12:39:37] [network] 25 candidates scored, 6 cleared the bar of 65
+[12:39:37] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,860,561 buy +20
+[12:39:37] [network]    73 TMS    insider  Moore Evan Charles           director +8; $256,406 buy +15; 1 other buyer(s) in 30d +10
+[12:39:37] [network]    70 EPSN   insider  Stabell Jason                senior exec (Chief Executive Officer) +15; $179,114 buy +10; fresh (<=3 days) +5
+[12:39:37] [network]    68 SCM    insider  Bilger Bruce R               director +8; $199,832 buy +10; 1 other buyer(s) in 30d +10
+[12:39:37] [network]    65 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20; already up 15% since trade -25
+[12:39:37] [network]    65 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 18% since trade -25
+[12:39:37] [network] market closed: scored only, no orders
+[12:39:39] [network] run complete

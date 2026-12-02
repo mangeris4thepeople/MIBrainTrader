@@ -935,3 +935,23 @@
 {"signal": "F4-0001193125-26-482788-buy", "ticker": "MSC", "person": "HO LAWRENCE YAU LUNG", "source": "insider", "score": 0, "reasons": ["too small ($6)"], "date": "2026-12-01"}
 {"signal": "F4-0001673358-26-000171-buy", "ticker": "YUMC", "person": "DIMITRIEF ALEXANDER", "source": "insider", "score": 63, "reasons": ["director +8", "$201,621 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-01"}
 {"signal": "F4-0001733547-26-000006-buy", "ticker": "LOOP", "person": "GEYGAN JEFFREY RICHART", "source": "insider", "score": 0, "reasons": ["price $0.12 under minimum"], "date": "2026-12-01"}
+{"signal": "F4-0001199835-26-000422-buy", "ticker": "WVVI", "person": "BERNAU JAMES W", "source": "insider", "score": 0, "reasons": ["too small ($8,140)"], "date": "2026-12-02"}
+{"signal": "F4-0002099292-26-000004-buy", "ticker": "WKHS", "person": "Savoie Paul Timothy", "source": "insider", "score": 0, "reasons": ["too small ($10,125)"], "date": "2026-12-02"}
+{"signal": "F4-0000941542-26-000004-buy", "ticker": "WKHS", "person": "MAGNESS GARY D", "source": "insider", "score": 40, "reasons": ["10% owner +5", "$149,779 buy +10", "1 other buyer(s) in 30d +10", "already up 84% since trade -25"], "date": "2026-12-02"}
+{"signal": "F4-0001062993-26-006342-buy", "ticker": "LCGMD", "person": "SHARMAN MARK BRADY", "source": "insider", "score": 0, "reasons": ["too small ($10,416)"], "date": "2026-12-02"}
+{"signal": "F4-0001062993-26-006340-buy", "ticker": "LCGMD", "person": "Alford Tony L", "source": "insider", "score": 0, "reasons": ["too small ($10,440)"], "date": "2026-12-02"}
+{"signal": "F4-0001493152-26-054896-buy", "ticker": "STXS", "person": "SHAMIR NACHUM", "source": "insider", "score": 0, "reasons": ["too small ($4,579)"], "date": "2026-12-02"}
+{"signal": "F4-0001178913-26-005452-buy", "ticker": "ELTK", "person": "Nissan Yitzhak", "source": "insider", "score": 0, "reasons": ["too small ($8,889)"], "date": "2026-12-02"}
+{"signal": "F4-0001104659-26-133568-buy", "ticker": "BZUN", "person": "Qiu Wenbin", "source": "insider", "score": 0, "reasons": ["price $2.94 under minimum"], "date": "2026-12-02"}
+{"signal": "F4-0001213900-26-125654-buy", "ticker": "EONR", "person": "Salvucci Joseph V Jr", "source": "insider", "score": 0, "reasons": ["too small ($16,100)"], "date": "2026-12-02"}
+{"signal": "F4-0001213900-26-125646-buy", "ticker": "EONR", "person": "Salvucci Joseph V Sr", "source": "insider", "score": 0, "reasons": ["price $0.22 under minimum"], "date": "2026-12-02"}
+{"signal": "F4-0000950103-26-018613-buy", "ticker": "AUNA", "person": "Massart Laurent", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-02"}
+{"signal": "F4-0001012975-26-001130-buy", "ticker": "PLBY", "person": "Docler Holding S.a r.l.", "source": "insider", "score": 0, "reasons": ["price $1.38 under minimum"], "date": "2026-12-02"}
+{"signal": "F4-0001104659-26-133488-buy", "ticker": "EPSN", "person": "Stabell Jason", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$179,114 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-02"}
+{"signal": "F4-0001628280-26-076572-buy", "ticker": "CWBC", "person": "CAGLE DAWN M", "source": "insider", "score": 0, "reasons": ["too small ($3,463)"], "date": "2026-12-02"}
+{"signal": "F4-0001628280-26-076571-buy", "ticker": "CWBC", "person": "LIVINGSTON SHANNON R", "source": "insider", "score": 0, "reasons": ["too small ($1,948)"], "date": "2026-12-02"}
+{"signal": "F4-0001952983-26-000006-buy", "ticker": "CWD", "person": "GERBER WILLIAM J", "source": "insider", "score": 0, "reasons": ["too small ($8,188)"], "date": "2026-12-02"}
+{"signal": "F4-0001903112-26-000006-buy", "ticker": "CWD", "person": "Taylor Lawrence X. III", "source": "insider", "score": 0, "reasons": ["too small ($8,073)"], "date": "2026-12-02"}
+{"signal": "F4-0001104659-26-133485-buy", "ticker": "BHR", "person": "Coe Justin", "source": "insider", "score": 0, "reasons": ["price $1.72 under minimum"], "date": "2026-12-02"}
+{"signal": "F4-0001140361-26-046420-buy", "ticker": "TROX", "person": "Engle Jeffrey A.", "source": "insider", "score": 0, "reasons": ["too small ($19,273)"], "date": "2026-12-02"}
+{"signal": "F4-0001510281-26-000496-buy", "ticker": "DXYZ", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$173,990 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-02"}
