@@ -1,16 +1,16 @@
-[15:40:32] [network] run start, mode=live
-[15:40:32] [house] 0 new electronic PTRs in the last 30 days
-[15:40:32] [house] 0 stock trades parsed
-[15:40:33] [senate] home 200, csrf found
-[15:40:33] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[15:40:34] [senate] 0 new electronic PTRs
-[15:40:34] [senate] 0 stock trades parsed
-[15:40:47] [insider] 168 recent Form 4 filings, 26 new
-[15:40:55] [insider] 2 open-market trades found (0 buys)
-[15:40:55] [network] 2 new signals saved
-[15:40:56] [network] 2 candidates scored, 2 cleared the bar of 65
-[15:40:56] [network]    80 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20; already up 12% -10
-[15:40:56] [network]    80 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 15% -10
-[15:40:57] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[15:40:57] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[15:40:59] [network] run complete
+[15:49:27] [network] run start, mode=live
+[15:49:27] [house] 0 new electronic PTRs in the last 30 days
+[15:49:27] [house] 0 stock trades parsed
+[15:49:27] [senate] home 200, csrf found
+[15:49:28] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[15:49:28] [senate] 0 new electronic PTRs
+[15:49:28] [senate] 0 stock trades parsed
+[15:49:37] [insider] 172 recent Form 4 filings, 8 new
+[15:49:40] [insider] 2 open-market trades found (2 buys)
+[15:49:40] [network] 2 new signals saved
+[15:49:40] [network] 4 candidates scored, 2 cleared the bar of 65
+[15:49:40] [network]    80 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20; already up 13% -10
+[15:49:40] [network]    65 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 15% since trade -25
+[15:49:41] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[15:49:41] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[15:49:41] [network] run complete

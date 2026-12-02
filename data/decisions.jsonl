@@ -963,3 +963,5 @@
 {"signal": "F4-0002004397-26-000011-buy", "ticker": "XIVYX", "person": "Ghodoosi Arash", "source": "insider", "score": 0, "reasons": ["too small ($101)"], "date": "2026-12-02"}
 {"signal": "F4-0001193125-26-484492-buy", "ticker": "XBIT", "person": "Kuendig Thomas Martin", "source": "insider", "score": 0, "reasons": ["price $2.14 under minimum"], "date": "2026-12-02"}
 {"signal": "F4-0001213900-26-125776-buy", "ticker": "GRML", "person": "LeBlanc Jeff", "source": "insider", "score": 60, "reasons": ["senior exec (Chief Financial Officer) +15", "fresh (<=3 days) +5"], "date": "2026-12-02"}
+{"signal": "F4-0001765496-26-000022-buy", "ticker": "N", "person": "Manufacturers Life Reinsurance Ltd", "source": "insider", "score": 90, "reasons": ["10% owner +5", "$37,999,170 buy +20", "fresh (<=3 days) +5", "4 other buyer(s) in 30d +20"], "date": "2026-12-02"}
+{"signal": "F4-0001833683-26-000022-buy", "ticker": "N", "person": "Manufacturers Life Insurance Co (Bermuda Branch)", "source": "insider", "score": 90, "reasons": ["10% owner +5", "$21,999,520 buy +20", "fresh (<=3 days) +5", "4 other buyer(s) in 30d +20"], "date": "2026-12-02"}
