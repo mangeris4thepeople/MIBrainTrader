@@ -1,30 +1,16 @@
-[14:38:57] [network] run start, mode=live
-[14:38:57] [house] 0 new electronic PTRs in the last 30 days
-[14:38:57] [house] 0 stock trades parsed
-[14:38:57] [senate] home 200, csrf found
-[14:38:58] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[14:38:58] [senate] 0 new electronic PTRs
-[14:38:58] [senate] 0 stock trades parsed
-[14:39:00] [insider] 164 recent Form 4 filings, 14 new
-[14:39:03] [insider] 1 open-market trades found (1 buys)
-[14:39:03] [network] 1 new signals saved
-[14:39:04] [network] 7 candidates scored, 6 cleared the bar of 65
-[14:39:04] [network]    80 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20; already up 11% -10
-[14:39:04] [network]    80 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 14% -10
-[14:39:04] [network]    73 TMS    insider  Moore Evan Charles           director +8; $256,406 buy +15; 1 other buyer(s) in 30d +10
-[14:39:04] [network]    70 EPSN   insider  Stabell Jason                senior exec (Chief Executive Officer) +15; $179,114 buy +10; fresh (<=3 days) +5
-[14:39:04] [network]    68 SCM    insider  Bilger Bruce R               director +8; $199,832 buy +10; 1 other buyer(s) in 30d +10
-[14:39:04] [network]    65 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,860,561 buy +20; already up 8% -10
-[14:39:05] [trader] CLOSED BPRE by bracket: exit 11.35, P&L -122.21, order {'type': 'stop', 'stop_price': '11.36', 'limit_price': None, 'filled_qty': '121', 'filled_avg_price': '11.35', 'filled_at': '2026-11-24T15:34:47.150593Z', 'status': 'filled'}
-[14:39:06] [trader] CLOSED CRBG by bracket: exit 32.43, P&L -119.7, order {'type': 'stop', 'stop_price': '32.44', 'limit_price': None, 'filled_qty': '42', 'filled_avg_price': '32.43', 'filled_at': '2026-11-20T20:56:10.596764Z', 'status': 'filled'}
-[14:39:06] [trader] CLOSED INTC by bracket: exit 50.21, P&L -248.93, order {'type': 'stop', 'stop_price': '50.26', 'limit_price': None, 'filled_qty': '55', 'filled_avg_price': '50.21', 'filled_at': '2026-11-25T14:36:30.344041Z', 'status': 'filled'}
-[14:39:08] [sectors] EPSN: SIC 1311 -> Energy
-[14:39:08] [sectors] TMS: SIC 5900 -> Retail and distribution
-[14:39:09] [sectors] SCM: SIC  -> Unknown
-[14:39:09] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[14:39:09] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[14:39:09] [trader] BUY 311 TMS @~$4.71 ($1,465) score 73: insider Moore Evan Charles
-[14:39:09] [trader] BUY 266 EPSN @~$5.50 ($1,463) score 70: insider Stabell Jason
-[14:39:10] [trader] BUY 236 SCM @~$6.21 ($1,467) score 68: insider Bilger Bruce R
-[14:39:10] [trader] BUY 9 TEAM @~$150.05 ($1,350) score 65: insider Cannon-Brookes Michael
-[14:39:12] [network] run complete
+[15:10:39] [network] run start, mode=live
+[15:10:40] [house] 0 new electronic PTRs in the last 30 days
+[15:10:40] [house] 0 stock trades parsed
+[15:10:41] [senate] home 200, csrf found
+[15:10:41] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[15:10:41] [senate] 0 new electronic PTRs
+[15:10:41] [senate] 0 stock trades parsed
+[15:10:49] [insider] 163 recent Form 4 filings, 48 new
+[15:11:13] [insider] 1 open-market trades found (0 buys)
+[15:11:13] [network] 1 new signals saved
+[15:11:13] [network] 2 candidates scored, 2 cleared the bar of 65
+[15:11:13] [network]    80 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20; already up 14% -10
+[15:11:13] [network]    65 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 17% since trade -25
+[15:11:15] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[15:11:15] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[15:11:16] [network] run complete
