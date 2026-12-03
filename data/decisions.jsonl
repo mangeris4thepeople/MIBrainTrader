@@ -988,3 +988,6 @@
 {"signal": "F4-0001193125-26-486846-buy", "ticker": "FRST", "person": "Weichert Margaret M", "source": "insider", "score": 0, "reasons": ["too small ($6,735)"], "date": "2026-12-03"}
 {"signal": "F4-0001193125-26-486834-buy", "ticker": "NTZ", "person": "NATUZZI PASQUALE", "source": "insider", "score": 0, "reasons": ["price $1.26 under minimum"], "date": "2026-12-03"}
 {"signal": "F4-0001477932-26-007386-buy", "ticker": "COSM", "person": "Siokas Grigorios", "source": "insider", "score": 0, "reasons": ["price $2.91 under minimum"], "date": "2026-12-03"}
+{"signal": "F4-0001213900-26-126407-buy", "ticker": "N", "person": "HAMILTON LANE ADVISORS LLC", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-03"}
+{"signal": "F4-0001213900-26-126405-buy", "ticker": "N", "person": "HAMILTON LANE ADVISORS LLC", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-03"}
+{"signal": "F4-0000700565-26-000053-buy", "ticker": "FMBH", "person": "Zimmer James Edwin", "source": "insider", "score": 0, "reasons": ["too small ($23,422)"], "date": "2026-12-03"}
