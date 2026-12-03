@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-03 18:29 UTC. Paper account, no real money._
+_Updated 2026-12-03 18:44 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,316.59 | $-405.82 | $-2,683.41 (-2.68%) | $-107.34 | $100 |
+| $97,283.72 | $-438.69 | $-2,716.28 (-2.72%) | $-108.65 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $177.95 | $-0.32 | insider Szlosek Thomas A (score 90) |
-| BBTX | 125 | $17.00 | $18.65 | $+206.25 | insider Jeggle Helmut Wolfgang (score 83) |
-| EPSN | 266 | $5.58 | $5.40 | $-47.88 | insider Stabell Jason (score 70) |
+| AN | 16 | $177.97 | $178.22 | $+4.00 | insider Szlosek Thomas A (score 90) |
+| BBTX | 125 | $17.00 | $18.52 | $+190.62 | insider Jeggle Helmut Wolfgang (score 83) |
+| EPSN | 266 | $5.58 | $5.38 | $-53.20 | insider Stabell Jason (score 70) |
 | FCPT | 86 | $23.24 | $23.06 | $-15.44 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.34 | $+26.25 | insider Havasi Imre (score 85) |
+| GPRE | 238 | $12.23 | $12.39 | $+38.15 | insider Havasi Imre (score 85) |
 | KYN | 215 | $13.94 | $13.99 | $+10.75 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $80.94 | $+27.81 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $49.17 | $-67.56 | insider Calvert Christopher P (score 95) |
-| OCFC | 83 | $17.90 | $16.80 | $-91.30 | insider Barrett Patrick Sean (score 70) |
+| LRN | 18 | $79.39 | $81.35 | $+35.28 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $49.09 | $-72.57 | insider Calvert Christopher P (score 95) |
+| OCFC | 83 | $17.90 | $16.82 | $-89.22 | insider Barrett Patrick Sean (score 70) |
 | ROL | 54 | $36.88 | $37.75 | $+46.98 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCM | 236 | $6.24 | $6.03 | $-49.56 | insider Bilger Bruce R (score 68) |
+| SCM | 236 | $6.24 | $6.04 | $-47.20 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.02 | $+193.05 | insider Hirsch Jeffrey (score 85) |
-| UTMD | 22 | $68.70 | $70.50 | $+39.60 | insider CORNWELL KEVIN L (score 70) |
+| STRZ | 130 | $23.54 | $24.72 | $+153.40 | insider Hirsch Jeffrey (score 85) |
+| UTMD | 22 | $68.70 | $70.71 | $+44.22 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 42
@@ -32,12 +32,13 @@ _Updated 2026-12-03 18:29 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 40
-- Insider buys: 951
-- Sells tracked: 2441
+- Insider buys: 952
+- Sells tracked: 2442
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-03 | NMCO | 50 | BANK OF AMERICA CORP /DE/ | 10% owner +5; fresh (<=3 days) +5 |
 | 2026-12-03 | N | 75 | Calamos Aksia Hedged Strategies Fund (Offshore), Ltd. | fund 10% owner -10; $1,116,640 buy +20; fresh (<=3 days) +5; 7 other buyer(s) in 30d +20 |
 | 2026-12-03 | GRNT | 0 | MCCARTNEY JOHN | too small ($11,740) |
 | 2026-12-03 | GPRE | 78 | Anderson James D | director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20 |
@@ -62,4 +63,3 @@ _Updated 2026-12-03 18:29 UTC. Paper account, no real money._
 | 2026-12-02 | XIVYX | 0 | Ghodoosi Arash | too small ($101) |
 | 2026-12-02 | ELTK | 0 | Yaffe Eli | too small ($1,167) |
 | 2026-12-02 | CADL | 0 | Manning Paul B | price $2.35 under minimum |
-| 2026-12-02 | UXIN | 0 | Dai Kun | too small ($7,942) |

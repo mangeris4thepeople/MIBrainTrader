@@ -982,3 +982,4 @@
 {"signal": "F4-0001628280-26-076930-buy", "ticker": "GPRE", "person": "Anderson James D", "source": "insider", "score": 78, "reasons": ["director +8", "$59,350 buy +5", "fresh (<=3 days) +5", "5 other buyer(s) in 30d +20"], "date": "2026-12-03"}
 {"signal": "F4-0001628280-26-076958-buy", "ticker": "GRNT", "person": "MCCARTNEY JOHN", "source": "insider", "score": 0, "reasons": ["too small ($11,740)"], "date": "2026-12-03"}
 {"signal": "F4-0002125773-26-000021-buy", "ticker": "N", "person": "Calamos Aksia Hedged Strategies Fund (Offshore), Ltd.", "source": "insider", "score": 75, "reasons": ["fund 10% owner -10", "$1,116,640 buy +20", "fresh (<=3 days) +5", "7 other buyer(s) in 30d +20"], "date": "2026-12-03"}
+{"signal": "F4-0000070858-26-000612-buy", "ticker": "NMCO", "person": "BANK OF AMERICA CORP /DE/", "source": "insider", "score": 50, "reasons": ["10% owner +5", "fresh (<=3 days) +5"], "date": "2026-12-03"}
