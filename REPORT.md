@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-03 17:43 UTC. Paper account, no real money._
+_Updated 2026-12-03 17:58 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,239.91 | $-482.50 | $-2,760.09 (-2.76%) | $-110.40 | $100 |
+| $97,268.31 | $-454.10 | $-2,731.69 (-2.73%) | $-109.27 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $178.10 | $+2.08 | insider Szlosek Thomas A (score 90) |
-| BBTX | 125 | $17.00 | $18.02 | $+127.50 | insider Jeggle Helmut Wolfgang (score 83) |
-| EPSN | 266 | $5.58 | $5.42 | $-41.23 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $23.01 | $-19.74 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.36 | $+29.82 | insider Havasi Imre (score 85) |
-| KYN | 215 | $13.94 | $13.98 | $+9.68 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $80.86 | $+26.46 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $49.04 | $-75.52 | insider Calvert Christopher P (score 95) |
-| OCFC | 83 | $17.90 | $16.76 | $-94.62 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $37.67 | $+42.93 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCM | 236 | $6.24 | $6.08 | $-38.94 | insider Bilger Bruce R (score 68) |
+| AN | 16 | $177.97 | $178.19 | $+3.52 | insider Szlosek Thomas A (score 90) |
+| BBTX | 125 | $17.00 | $18.05 | $+131.25 | insider Jeggle Helmut Wolfgang (score 83) |
+| EPSN | 266 | $5.58 | $5.39 | $-50.54 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.99 | $-21.46 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.47 | $+58.38 | insider Havasi Imre (score 85) |
+| KYN | 215 | $13.94 | $13.98 | $+8.60 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $80.71 | $+23.76 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $49.25 | $-63.13 | insider Calvert Christopher P (score 95) |
+| OCFC | 83 | $17.90 | $16.73 | $-97.11 | insider Barrett Patrick Sean (score 70) |
+| ROL | 54 | $36.88 | $37.66 | $+42.39 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCM | 236 | $6.24 | $6.08 | $-36.58 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.04 | $+195.00 | insider Hirsch Jeffrey (score 85) |
-| UTMD | 22 | $68.70 | $70.46 | $+38.72 | insider CORNWELL KEVIN L (score 70) |
+| STRZ | 130 | $23.54 | $25.05 | $+196.30 | insider Hirsch Jeffrey (score 85) |
+| UTMD | 22 | $68.70 | $70.29 | $+34.98 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 42
