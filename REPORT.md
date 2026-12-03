@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-03 20:01 UTC. Paper account, no real money._
+_Updated 2026-12-03 20:16 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,151.38 | $-571.03 | $-2,848.62 (-2.85%) | $-113.94 | $100 |
+| $97,184.34 | $-538.07 | $-2,815.66 (-2.82%) | $-112.63 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $179.04 | $+17.12 | insider Szlosek Thomas A (score 90) |
-| BBTX | 125 | $17.00 | $18.51 | $+188.75 | insider Jeggle Helmut Wolfgang (score 83) |
-| EPSN | 266 | $5.58 | $5.39 | $-49.21 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $23.05 | $-15.87 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.06 | $-40.39 | insider Havasi Imre (score 85) |
-| KYN | 215 | $13.94 | $13.98 | $+8.60 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $81.39 | $+36.00 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $48.65 | $-98.53 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.81 | $-3.78 | insider Lynch Mark T (score 68) |
+| AN | 16 | $177.97 | $178.96 | $+15.84 | insider Szlosek Thomas A (score 90) |
+| BBTX | 125 | $17.00 | $18.40 | $+174.51 | insider Jeggle Helmut Wolfgang (score 83) |
+| EPSN | 266 | $5.58 | $5.38 | $-53.20 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $23.08 | $-13.72 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.18 | $-13.02 | insider Havasi Imre (score 85) |
+| KYN | 215 | $13.94 | $13.98 | $+8.62 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $81.41 | $+36.44 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $48.67 | $-97.06 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.80 | $-4.18 | insider Lynch Mark T (score 68) |
 | OCFC | 83 | $17.90 | $16.84 | $-87.98 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $36.85 | $-1.62 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCM | 236 | $6.24 | $6.05 | $-44.84 | insider Bilger Bruce R (score 68) |
+| ROL | 54 | $36.88 | $36.82 | $-3.24 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCM | 236 | $6.24 | $6.07 | $-41.30 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.79 | $+162.50 | insider Hirsch Jeffrey (score 85) |
+| STRZ | 130 | $23.54 | $24.94 | $+182.00 | insider Hirsch Jeffrey (score 85) |
 | UTMD | 22 | $68.70 | $70.64 | $+42.68 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -33,12 +33,14 @@ _Updated 2026-12-03 20:01 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 40
-- Insider buys: 954
-- Sells tracked: 2449
+- Insider buys: 956
+- Sells tracked: 2451
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-03 | NTZ | 0 | NATUZZI PASQUALE | price $1.26 under minimum |
+| 2026-12-03 | FRST | 0 | Weichert Margaret M | too small ($6,735) |
 | 2026-12-03 | ATLO | 0 | Trost Scot A. | too small ($6,514) |
 | 2026-12-03 | NTB | 68 | Lynch Mark T | director +8; $268,500 buy +15; fresh (<=3 days) +5 |
 | 2026-12-03 | NMCO | 50 | BANK OF AMERICA CORP /DE/ | 10% owner +5; fresh (<=3 days) +5 |
@@ -62,5 +64,3 @@ _Updated 2026-12-03 20:01 UTC. Paper account, no real money._
 | 2026-12-02 | N | 90 | Manufacturers Life Insurance Co (Bermuda Branch) | 10% owner +5; $21,999,520 buy +20; fresh (<=3 days) +5; 4 other buyer(s) in 30d +20 |
 | 2026-12-02 | N | 90 | Manufacturers Life Reinsurance Ltd | 10% owner +5; $37,999,170 buy +20; fresh (<=3 days) +5; 4 other buyer(s) in 30d +20 |
 | 2026-12-02 | GRML | 60 | LeBlanc Jeff | senior exec (Chief Financial Officer) +15; fresh (<=3 days) +5 |
-| 2026-12-02 | XBIT | 0 | Kuendig Thomas Martin | price $2.14 under minimum |
-| 2026-12-02 | XIVYX | 0 | Ghodoosi Arash | too small ($101) |
