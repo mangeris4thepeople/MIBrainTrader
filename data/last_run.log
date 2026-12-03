@@ -1,21 +1,22 @@
-[18:13:49] [network] run start, mode=live
-[18:13:49] [house] 0 new electronic PTRs in the last 30 days
-[18:13:49] [house] 0 stock trades parsed
-[18:13:50] [senate] home 200, csrf found
-[18:13:50] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[18:13:50] [senate] 0 new electronic PTRs
-[18:13:50] [senate] 0 stock trades parsed
-[18:14:00] [insider] 181 recent Form 4 filings, 12 new
-[18:14:11] [insider] 1 open-market trades found (0 buys)
-[18:14:11] [network] 1 new signals saved
-[18:14:11] [network] 13 candidates scored, 6 cleared the bar of 65
-[18:14:11] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
-[18:14:11] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[18:14:11] [network]    80 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 9% -10
-[18:14:11] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[18:14:11] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[18:14:11] [network]    75 BBCI   insider  LOO SEE YUEN                 senior exec (Chief Executive Officer) +15; $289,550 buy +15; fresh (<=3 days) +5
-[18:14:13] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[18:14:13] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[18:14:13] [trader] skip BBCI: sector cap: already 2 in Services and other
-[18:14:14] [network] run complete
+[18:29:17] [network] run start, mode=live
+[18:29:17] [house] 0 new electronic PTRs in the last 30 days
+[18:29:17] [house] 0 stock trades parsed
+[18:29:22] [senate] home 503, csrf missing
+[18:29:22] [senate] agreement 503 -> https://efdsearch.senate.gov/search/home/
+[18:29:22] [senate] report list failed: 503
+[18:29:22] [senate] 0 new electronic PTRs
+[18:29:22] [senate] 0 stock trades parsed
+[18:29:32] [insider] 176 recent Form 4 filings, 15 new
+[18:29:37] [insider] 1 open-market trades found (0 buys)
+[18:29:37] [network] 1 new signals saved
+[18:29:38] [network] 13 candidates scored, 6 cleared the bar of 65
+[18:29:38] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
+[18:29:38] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[18:29:38] [network]    80 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 8% -10
+[18:29:38] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[18:29:38] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[18:29:38] [network]    75 BBCI   insider  LOO SEE YUEN                 senior exec (Chief Executive Officer) +15; $289,550 buy +15; fresh (<=3 days) +5
+[18:29:39] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[18:29:39] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[18:29:39] [trader] skip BBCI: sector cap: already 2 in Services and other
+[18:29:40] [network] run complete
