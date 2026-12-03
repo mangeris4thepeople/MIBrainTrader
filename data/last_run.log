@@ -1,19 +1,27 @@
-[18:13:11] [network] run start, mode=live
-[18:13:12] [house] 1 new electronic PTRs in the last 30 days
-[18:13:13] [house] 5 stock trades parsed
-[18:13:13] [senate] home 200, csrf found
-[18:13:14] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[18:13:14] [senate] 0 new electronic PTRs
-[18:13:14] [senate] 0 stock trades parsed
-[18:13:18] [insider] 175 recent Form 4 filings, 170 new
-[18:14:35] [insider] 10 open-market trades found (3 buys)
-[18:14:35] [network] 15 new signals saved
-[18:14:36] [network] 11 candidates scored, 3 cleared the bar of 65
-[18:14:36] [network]    80 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20; already up 13% -10
-[18:14:36] [network]    75 BBCI   insider  LOO SEE YUEN                 senior exec (Chief Executive Officer) +15; $289,550 buy +15; fresh (<=3 days) +5
-[18:14:36] [network]    65 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 15% since trade -25
-[18:14:38] [sectors] BBCI: SIC 7389 -> Services and other
-[18:14:38] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[18:14:38] [trader] skip BBCI: sector cap: already 2 in Services and other
-[18:14:38] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[18:14:39] [network] run complete
+[16:03:12] [network] run start, mode=live
+[16:03:12] [house] 0 new electronic PTRs in the last 30 days
+[16:03:12] [house] 0 stock trades parsed
+[16:03:12] [senate] home 200, csrf found
+[16:03:13] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[16:03:13] [senate] 1 new electronic PTRs
+[16:03:14] [senate] 0 stock trades parsed
+[16:03:21] [insider] 178 recent Form 4 filings, 178 new
+[16:04:18] [insider] 16 open-market trades found (8 buys)
+[16:04:18] [network] 16 new signals saved
+[16:04:19] [network] 17 candidates scored, 7 cleared the bar of 65
+[16:04:19] [network]    85 GPRE   insider  Havasi Imre                  officer +10; $105,460 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[16:04:19] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[16:04:19] [network]    80 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20; already up 11% -10
+[16:04:19] [network]    80 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20; already up 14% -10
+[16:04:19] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[16:04:19] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[16:04:19] [network]    75 BBCI   insider  LOO SEE YUEN                 senior exec (Chief Executive Officer) +15; $289,550 buy +15; fresh (<=3 days) +5
+[16:04:20] [trader] CLOSED TBBK by bracket: exit 43.48, P&L -138.26, order {'type': 'stop', 'stop_price': '43.53', 'limit_price': None, 'filled_qty': '31', 'filled_avg_price': '43.48', 'filled_at': '2026-12-03T14:44:04.54210551Z', 'status': 'filled'}
+[16:04:21] [trader] CLOSED TEAM by bracket: exit 138.05, P&L -111.96, order {'type': 'stop', 'stop_price': '138.05', 'limit_price': None, 'filled_qty': '9', 'filled_avg_price': '138.05', 'filled_at': '2026-12-03T15:17:10.277781974Z', 'status': 'filled'}
+[16:04:21] [trader] CLOSED TMS by bracket: exit 3.8, P&L -214.59, order {'type': 'stop', 'stop_price': '4.33', 'limit_price': None, 'filled_qty': '311', 'filled_avg_price': '3.8', 'filled_at': '2026-12-03T14:33:42.693017512Z', 'status': 'filled'}
+[16:04:23] [sectors] GPRE: SIC 2860 -> Industrials and manufacturing
+[16:04:23] [trader] BUY 238 GPRE @~$12.21 ($2,905) score 85: insider Havasi Imre
+[16:04:23] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[16:04:23] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[16:04:23] [trader] skip BBCI: sector cap: already 2 in Services and other
+[16:04:24] [network] run complete

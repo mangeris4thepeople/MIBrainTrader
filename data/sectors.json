@@ -207,6 +207,10 @@
   "sector": "Brokers and asset managers",
   "sic": "6211"
  },
+ "GPRE": {
+  "sector": "Industrials and manufacturing",
+  "sic": "2860"
+ },
  "HGV": {
   "sector": "Services and other",
   "sic": "7000"

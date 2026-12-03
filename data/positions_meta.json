@@ -35,6 +35,15 @@
   "signal": "F4-0001193125-26-443902-buy",
   "source": "insider"
  },
+ "GPRE": {
+  "date": "2026-12-03",
+  "entry": 12.21,
+  "person": "Havasi Imre",
+  "qty": 238,
+  "score": 85,
+  "signal": "F4-0001628280-26-076933-buy",
+  "source": "insider"
+ },
  "KYN": {
   "date": "2026-11-13",
   "entry": 13.94,
@@ -105,33 +114,6 @@
   "qty": 130,
   "score": 85,
   "signal": "F4-0001647660-26-000019-buy",
-  "source": "insider"
- },
- "TBBK": {
-  "date": "2026-11-05",
-  "entry": 47.94,
-  "person": "Cohn Matthew",
-  "qty": 31,
-  "score": 73,
-  "signal": "F4-0002039852-26-000132-buy",
-  "source": "insider"
- },
- "TEAM": {
-  "date": "2026-12-02",
-  "entry": 150.49,
-  "person": "Cannon-Brookes Michael",
-  "qty": 9,
-  "score": 65,
-  "signal": "F4-0001666120-26-000043-buy",
-  "source": "insider"
- },
- "TMS": {
-  "date": "2026-12-02",
-  "entry": 4.49,
-  "person": "Moore Evan Charles",
-  "qty": 311,
-  "score": 73,
-  "signal": "F4-0001628280-26-076029-buy",
   "source": "insider"
  },
  "UTMD": {
