@@ -980,3 +980,4 @@
 {"signal": "F4-0001628280-26-076932-buy", "ticker": "GPRE", "person": "Reis Ann", "source": "insider", "score": 0, "reasons": ["too small ($15,076)"], "date": "2026-12-03"}
 {"signal": "F4-0001628280-26-076931-buy", "ticker": "GPRE", "person": "Osowski Chris", "source": "insider", "score": 80, "reasons": ["senior exec (President and CEO) +15", "fresh (<=3 days) +5", "5 other buyer(s) in 30d +20"], "date": "2026-12-03"}
 {"signal": "F4-0001628280-26-076930-buy", "ticker": "GPRE", "person": "Anderson James D", "source": "insider", "score": 78, "reasons": ["director +8", "$59,350 buy +5", "fresh (<=3 days) +5", "5 other buyer(s) in 30d +20"], "date": "2026-12-03"}
+{"signal": "F4-0001628280-26-076958-buy", "ticker": "GRNT", "person": "MCCARTNEY JOHN", "source": "insider", "score": 0, "reasons": ["too small ($11,740)"], "date": "2026-12-03"}
