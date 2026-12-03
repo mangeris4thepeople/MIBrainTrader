@@ -991,3 +991,4 @@
 {"signal": "F4-0001213900-26-126407-buy", "ticker": "N", "person": "HAMILTON LANE ADVISORS LLC", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-03"}
 {"signal": "F4-0001213900-26-126405-buy", "ticker": "N", "person": "HAMILTON LANE ADVISORS LLC", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-03"}
 {"signal": "F4-0000700565-26-000053-buy", "ticker": "FMBH", "person": "Zimmer James Edwin", "source": "insider", "score": 0, "reasons": ["too small ($23,422)"], "date": "2026-12-03"}
+{"signal": "F4-0001493152-26-055246-buy", "ticker": "NTRP", "person": "KERBY WILLIAM", "source": "insider", "score": 0, "reasons": ["price $1.16 under minimum"], "date": "2026-12-03"}
