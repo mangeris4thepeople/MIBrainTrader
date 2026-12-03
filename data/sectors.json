@@ -303,6 +303,10 @@
   "sector": "Health care and biotech",
   "sic": "3841"
  },
+ "NTB": {
+  "sector": "Banks and lenders",
+  "sic": "6029"
+ },
  "NTHI": {
   "sector": "Health care and biotech",
   "sic": "2834"

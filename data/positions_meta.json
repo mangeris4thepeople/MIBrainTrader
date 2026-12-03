@@ -71,6 +71,15 @@
   "signal": "F4-0002020286-26-000011-buy",
   "source": "insider"
  },
+ "NTB": {
+  "date": "2026-12-03",
+  "entry": 52.91,
+  "person": "Lynch Mark T",
+  "qty": 27,
+  "score": 68,
+  "signal": "F4-0001653242-26-000171-buy",
+  "source": "insider"
+ },
  "OCFC": {
   "date": "2026-10-30",
   "entry": 17.9,
