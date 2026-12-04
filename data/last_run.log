@@ -1,29 +1,29 @@
-[19:57:56] [network] run start, mode=live
-[19:57:56] [house] 0 new electronic PTRs in the last 30 days
-[19:57:56] [house] 0 stock trades parsed
-[19:57:56] [senate] home 200, csrf found
-[19:57:57] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[19:57:57] [senate] 0 new electronic PTRs
-[19:57:57] [senate] 0 stock trades parsed
-[19:57:58] [insider] 188 recent Form 4 filings, 21 new
-[19:58:06] [insider] 2 open-market trades found (1 buys)
-[19:58:06] [network] 2 new signals saved
-[19:58:08] [network] 16 candidates scored, 8 cleared the bar of 65
-[19:58:08] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
-[19:58:08] [network]    90 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20
-[19:58:08] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[19:58:08] [network]    83 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[19:58:08] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[19:58:08] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[19:58:08] [network]    78 CWBC   insider  BARTLEIN ROBERT              director +8; $93,450 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[19:58:08] [network]    70 NBBK   insider  CAMPANELLI JOSEPH P          senior exec (President & CEO) +15; $103,600 buy +10; fresh (<=3 days) +5
-[19:58:10] [trader] red-day brake: SPY -1.39%, no new buys today
-[19:58:10] [trader] skip GLXY: red-day brake (SPY -1.39%)
-[19:58:10] [trader] skip GLXY: red-day brake (SPY -1.39%)
-[19:58:10] [trader] skip GPRE: red-day brake (SPY -1.39%)
-[19:58:10] [trader] skip JBS: red-day brake (SPY -1.39%)
-[19:58:10] [trader] skip GPRE: red-day brake (SPY -1.39%)
-[19:58:10] [trader] skip GPRE: red-day brake (SPY -1.39%)
-[19:58:10] [trader] skip CWBC: red-day brake (SPY -1.39%)
-[19:58:10] [trader] skip NBBK: red-day brake (SPY -1.39%)
-[19:58:11] [network] run complete
+[20:13:13] [network] run start, mode=live
+[20:13:14] [house] 0 new electronic PTRs in the last 30 days
+[20:13:14] [house] 0 stock trades parsed
+[20:13:14] [senate] home 200, csrf found
+[20:13:14] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[20:13:15] [senate] 0 new electronic PTRs
+[20:13:15] [senate] 0 stock trades parsed
+[20:13:16] [insider] 186 recent Form 4 filings, 15 new
+[20:13:21] [insider] 4 open-market trades found (2 buys)
+[20:13:21] [network] 4 new signals saved
+[20:13:22] [network] 17 candidates scored, 8 cleared the bar of 65
+[20:13:22] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
+[20:13:22] [network]    90 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20
+[20:13:22] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[20:13:22] [network]    83 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[20:13:22] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[20:13:22] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[20:13:22] [network]    78 CWBC   insider  BARTLEIN ROBERT              director +8; $93,450 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[20:13:22] [network]    70 NBBK   insider  CAMPANELLI JOSEPH P          senior exec (President & CEO) +15; $103,600 buy +10; fresh (<=3 days) +5
+[20:13:24] [trader] red-day brake: SPY -1.53%, no new buys today
+[20:13:24] [trader] skip GLXY: red-day brake (SPY -1.53%)
+[20:13:24] [trader] skip GLXY: red-day brake (SPY -1.53%)
+[20:13:24] [trader] skip GPRE: red-day brake (SPY -1.53%)
+[20:13:24] [trader] skip JBS: red-day brake (SPY -1.53%)
+[20:13:24] [trader] skip GPRE: red-day brake (SPY -1.53%)
+[20:13:24] [trader] skip GPRE: red-day brake (SPY -1.53%)
+[20:13:24] [trader] skip CWBC: red-day brake (SPY -1.53%)
+[20:13:24] [trader] skip NBBK: red-day brake (SPY -1.53%)
+[20:13:25] [network] run complete

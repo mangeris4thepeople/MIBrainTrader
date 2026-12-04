@@ -1010,3 +1010,5 @@
 {"signal": "F4-0002152042-26-000002-buy", "ticker": "PAISX", "person": "Sheldon Nathan Patrick", "source": "insider", "score": 0, "reasons": ["too small ($5,000)"], "date": "2026-12-04"}
 {"signal": "F4-0001899399-26-000008-buy", "ticker": "OBK", "person": "McGee Derek", "source": "insider", "score": 0, "reasons": ["too small ($2,718)"], "date": "2026-12-04"}
 {"signal": "F4-0001193125-26-488229-buy", "ticker": "GLXZ", "person": "Waters Bryan W.", "source": "insider", "score": 0, "reasons": ["too small ($24,527)"], "date": "2026-12-04"}
+{"signal": "F4-0002119764-26-000044-buy", "ticker": "CRESY", "person": "Elsztain Alejandro Gustavo", "source": "insider", "score": 33, "reasons": ["director +8", "$56,991 buy +5", "fresh (<=3 days) +5", "already up 889% since trade -25"], "date": "2026-12-04"}
+{"signal": "F4-0001193125-26-488233-buy", "ticker": "FRST", "person": "Saunders Jason Brock", "source": "insider", "score": 0, "reasons": ["too small ($13,555)"], "date": "2026-12-04"}
