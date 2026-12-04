@@ -151,3 +151,7 @@
 {"date": "2026-12-03", "ticker": "BBCI", "score": 75, "source": "insider", "person": "LOO SEE YUEN", "reason": "sector cap: already 2 in Services and other"}
 {"date": "2026-12-04", "ticker": "GLXY", "score": 90, "source": "insider", "person": "Novogratz Michael", "reason": "sector cap: already 2 in Brokers and asset managers"}
 {"date": "2026-12-04", "ticker": "BBCI", "score": 65, "source": "insider", "person": "LOO SEE YUEN", "reason": "sector cap: already 2 in Services and other"}
+{"date": "2026-12-04", "ticker": "GLXY", "score": 90, "source": "insider", "person": "Novogratz Michael", "reason": "red-day brake (SPY -1.00%)"}
+{"date": "2026-12-04", "ticker": "GPRE", "score": 83, "source": "insider", "person": "GRASSI CARL J.", "reason": "red-day brake (SPY -1.00%)"}
+{"date": "2026-12-04", "ticker": "JBS", "score": 83, "source": "insider", "person": "Batista Joesley Mendonca", "reason": "red-day brake (SPY -1.00%)"}
+{"date": "2026-12-04", "ticker": "BBCI", "score": 65, "source": "insider", "person": "LOO SEE YUEN", "reason": "red-day brake (SPY -1.00%)"}

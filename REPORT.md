@@ -1,29 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-04 14:36 UTC. Paper account, no real money._
+_Updated 2026-12-04 14:51 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,459.32 | $+153.99 | $-2,540.68 (-2.54%) | $-97.72 | $100 |
+| $97,485.33 | $+180.00 | $-2,514.67 (-2.51%) | $-96.72 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $181.53 | $+57.04 | insider Szlosek Thomas A (score 90) |
-| EPSN | 266 | $5.58 | $5.32 | $-69.16 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $23.23 | $-0.82 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.10 | $-30.63 | insider Havasi Imre (score 85) |
-| KYN | 215 | $13.94 | $13.91 | $-6.45 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $82.41 | $+54.36 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $48.10 | $-130.98 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $53.22 | $+7.29 | insider Lynch Mark T (score 68) |
-| OCFC | 83 | $17.90 | $17.16 | $-61.42 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $37.46 | $+31.32 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCM | 236 | $6.24 | $6.10 | $-32.28 | insider Bilger Bruce R (score 68) |
+| AN | 16 | $177.97 | $178.66 | $+10.96 | insider Szlosek Thomas A (score 90) |
+| EPSN | 266 | $5.58 | $5.35 | $-61.18 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $23.29 | $+4.34 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.12 | $-26.11 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $13.26 | $+19.24 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.94 | $+0.00 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $82.61 | $+57.96 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $48.56 | $-103.84 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $53.25 | $+8.10 | insider Lynch Mark T (score 68) |
+| OCFC | 83 | $17.90 | $16.80 | $-91.30 | insider Barrett Patrick Sean (score 70) |
+| ROL | 54 | $36.88 | $37.52 | $+34.56 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCM | 236 | $6.24 | $6.11 | $-31.86 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.57 | $+263.25 | insider Hirsch Jeffrey (score 85) |
+| STRZ | 130 | $23.54 | $25.75 | $+286.65 | insider Hirsch Jeffrey (score 85) |
 | UTMD | 22 | $68.70 | $70.54 | $+40.48 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -63,8 +64,3 @@ _Updated 2026-12-04 14:36 UTC. Paper account, no real money._
 | 2026-12-03 | GPRE | 0 | Reis Ann | too small ($15,076) |
 | 2026-12-03 | GPRE | 85 | Havasi Imre | officer +10; $105,460 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20 |
 | 2026-12-03 | GPRE | 83 | GRASSI CARL J. | director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20 |
-
-## This run
-- closed BBTX stop or target hit
-- opened JBS (score 83)
-- opened NTHI (score 65)
