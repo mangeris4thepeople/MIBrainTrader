@@ -1,27 +1,22 @@
-[16:23:01] [network] run start, mode=live
-[16:23:01] [house] 0 new electronic PTRs in the last 30 days
-[16:23:01] [house] 0 stock trades parsed
-[16:23:01] [senate] home 200, csrf found
-[16:23:02] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[16:23:02] [senate] 0 new electronic PTRs
-[16:23:02] [senate] 0 stock trades parsed
-[16:23:14] [insider] 169 recent Form 4 filings, 19 new
-[16:23:23] [insider] 3 open-market trades found (0 buys)
-[16:23:23] [network] 3 new signals saved
-[16:23:24] [network] 14 candidates scored, 7 cleared the bar of 65
-[16:23:24] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
-[16:23:24] [network]    90 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20
-[16:23:24] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[16:23:24] [network]    83 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[16:23:24] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[16:23:24] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[16:23:24] [network]    65 BBCI   insider  LOO SEE YUEN                 senior exec (Chief Executive Officer) +15; $289,550 buy +15; fresh (<=3 days) +5; already up 8% -10
-[16:23:25] [trader] red-day brake: SPY -1.05%, no new buys today
-[16:23:25] [trader] skip GLXY: red-day brake (SPY -1.05%)
-[16:23:25] [trader] skip GLXY: red-day brake (SPY -1.05%)
-[16:23:25] [trader] skip GPRE: red-day brake (SPY -1.05%)
-[16:23:25] [trader] skip JBS: red-day brake (SPY -1.05%)
-[16:23:25] [trader] skip GPRE: red-day brake (SPY -1.05%)
-[16:23:25] [trader] skip GPRE: red-day brake (SPY -1.05%)
-[16:23:25] [trader] skip BBCI: red-day brake (SPY -1.05%)
-[16:23:26] [network] run complete
+[16:38:28] [network] run start, mode=live
+[16:38:28] [house] 0 new electronic PTRs in the last 30 days
+[16:38:28] [house] 0 stock trades parsed
+[16:38:29] [senate] home 200, csrf found
+[16:38:29] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[16:38:29] [senate] 0 new electronic PTRs
+[16:38:29] [senate] 0 stock trades parsed
+[16:38:43] [insider] 171 recent Form 4 filings, 19 new
+[16:38:50] [insider] 3 open-market trades found (0 buys)
+[16:38:50] [network] 3 new signals saved
+[16:38:51] [network] 14 candidates scored, 7 cleared the bar of 65
+[16:38:51] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
+[16:38:51] [network]    90 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20
+[16:38:51] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[16:38:51] [network]    83 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[16:38:51] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[16:38:51] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[16:38:51] [network]    65 BBCI   insider  LOO SEE YUEN                 senior exec (Chief Executive Officer) +15; $289,550 buy +15; fresh (<=3 days) +5; already up 8% -10
+[16:38:52] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[16:38:52] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[16:38:52] [trader] skip BBCI: sector cap: already 2 in Services and other
+[16:38:53] [network] run complete
