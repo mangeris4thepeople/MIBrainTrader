@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-04 17:40 UTC. Paper account, no real money._
+_Updated 2026-12-04 17:55 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,322.21 | $+16.88 | $-2,677.79 (-2.68%) | $-102.99 | $100 |
+| $97,350.25 | $+44.92 | $-2,649.75 (-2.65%) | $-101.91 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $180.18 | $+35.28 | insider Szlosek Thomas A (score 90) |
-| EPSN | 266 | $5.58 | $5.22 | $-95.76 | insider Stabell Jason (score 70) |
+| AN | 16 | $177.97 | $180.33 | $+37.76 | insider Szlosek Thomas A (score 90) |
+| EPSN | 266 | $5.58 | $5.17 | $-110.39 | insider Stabell Jason (score 70) |
 | FCPT | 86 | $23.24 | $23.17 | $-5.98 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.49 | $+61.95 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $13.11 | $-2.37 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.90 | $-8.60 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $83.28 | $+70.02 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $48.66 | $-97.94 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.50 | $-12.15 | insider Lynch Mark T (score 68) |
-| OCFC | 83 | $17.90 | $16.71 | $-98.36 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $37.31 | $+23.22 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCM | 236 | $6.24 | $6.04 | $-48.38 | insider Bilger Bruce R (score 68) |
+| GPRE | 238 | $12.23 | $12.53 | $+71.47 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $13.11 | $-3.70 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.89 | $-10.75 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $83.33 | $+70.92 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $48.86 | $-86.14 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.53 | $-11.21 | insider Lynch Mark T (score 68) |
+| OCFC | 83 | $17.90 | $16.73 | $-97.53 | insider Barrett Patrick Sean (score 70) |
+| ROL | 54 | $36.88 | $37.25 | $+19.98 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCM | 236 | $6.24 | $6.04 | $-46.02 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.46 | $+250.25 | insider Hirsch Jeffrey (score 85) |
-| UTMD | 22 | $68.70 | $71.61 | $+64.13 | insider CORNWELL KEVIN L (score 70) |
+| STRZ | 130 | $23.54 | $25.59 | $+266.50 | insider Hirsch Jeffrey (score 85) |
+| UTMD | 22 | $68.70 | $71.81 | $+68.44 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 45
@@ -33,12 +33,14 @@ _Updated 2026-12-04 17:40 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 40
-- Insider buys: 969
+- Insider buys: 971
 - Sells tracked: 2503
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-04 | FCCO | 0 | Berry Shell Knox | too small ($20,352) |
+| 2026-12-04 | CWBC | 78 | BARTLEIN ROBERT | director +8; $93,450 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-12-04 | JBS | 83 | Batista Joesley Mendonca | director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-04 | JBS | 83 | Batista Wesley Mendonca | director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-04 | NTHI | 65 | Heshmatpour Amir F | senior exec (CEO, President) +15; $80,921 buy +5; fresh (<=3 days) +5 |
@@ -62,5 +64,3 @@ _Updated 2026-12-04 17:40 UTC. Paper account, no real money._
 | 2026-12-03 | GPRE | 78 | Anderson James D | director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20 |
 | 2026-12-03 | GPRE | 80 | Osowski Chris | senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20 |
 | 2026-12-03 | GPRE | 0 | Reis Ann | too small ($15,076) |
-| 2026-12-03 | GPRE | 85 | Havasi Imre | officer +10; $105,460 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20 |
-| 2026-12-03 | GPRE | 83 | GRASSI CARL J. | director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20 |
