@@ -1007,3 +1007,5 @@
 {"signal": "H-20037952-1", "ticker": "PEP", "person": "Harriet Hageman", "source": "congress", "score": 35, "reasons": [], "date": "2026-12-04"}
 {"signal": "F4-0001464631-26-000012-buy", "ticker": "EMYB", "person": "Lobach David M Jr", "source": "insider", "score": 0, "reasons": ["too small ($2,050)"], "date": "2026-12-04"}
 {"signal": "F4-0001104659-26-134740-buy", "ticker": "NBBK", "person": "CAMPANELLI JOSEPH P", "source": "insider", "score": 70, "reasons": ["senior exec (President & CEO) +15", "$103,600 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-04"}
+{"signal": "F4-0002152042-26-000002-buy", "ticker": "PAISX", "person": "Sheldon Nathan Patrick", "source": "insider", "score": 0, "reasons": ["too small ($5,000)"], "date": "2026-12-04"}
+{"signal": "F4-0001899399-26-000008-buy", "ticker": "OBK", "person": "McGee Derek", "source": "insider", "score": 0, "reasons": ["too small ($2,718)"], "date": "2026-12-04"}
