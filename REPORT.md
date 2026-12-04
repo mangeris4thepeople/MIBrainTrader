@@ -1,27 +1,27 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-04 16:38 UTC. Paper account, no real money._
+_Updated 2026-12-04 16:39 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,496.70 | $+191.37 | $-2,503.30 (-2.50%) | $-96.28 | $100 |
+| $97,504.64 | $+199.31 | $-2,495.36 (-2.50%) | $-95.98 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 16 | $177.97 | $180.64 | $+42.72 | insider Szlosek Thomas A (score 90) |
 | EPSN | 266 | $5.58 | $5.23 | $-93.10 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $23.09 | $-12.86 | insider Lenehan William H (score 75) |
+| FCPT | 86 | $23.24 | $23.11 | $-11.14 | insider Lenehan William H (score 75) |
 | GPRE | 238 | $12.23 | $12.47 | $+57.19 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $13.15 | $+2.96 | insider Batista Wesley Mendonca (score 83) |
+| JBS | 148 | $13.13 | $13.14 | $+2.22 | insider Batista Wesley Mendonca (score 83) |
 | KYN | 215 | $13.94 | $13.88 | $-13.91 | insider Baker James C (score 85) |
 | LRN | 18 | $79.39 | $82.55 | $+56.79 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $48.43 | $-111.51 | insider Calvert Christopher P (score 95) |
 | NTB | 27 | $52.95 | $52.84 | $-2.97 | insider Lynch Mark T (score 68) |
-| NTHI | 436 | $3.40 | $3.42 | $+10.88 | insider Heshmatpour Amir F (score 65) |
-| OCFC | 83 | $17.90 | $16.82 | $-89.22 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $37.41 | $+28.62 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| NTHI | 436 | $3.40 | $3.44 | $+19.60 | insider Heshmatpour Amir F (score 65) |
+| OCFC | 83 | $17.90 | $16.82 | $-89.64 | insider Barrett Patrick Sean (score 70) |
+| ROL | 54 | $36.88 | $37.38 | $+27.27 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCM | 236 | $6.24 | $6.02 | $-51.92 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
