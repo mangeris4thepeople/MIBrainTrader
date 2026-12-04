@@ -8,15 +8,6 @@
   "signal": "F4-0001293167-26-000008-buy",
   "source": "insider"
  },
- "BBTX": {
-  "date": "2026-11-03",
-  "entry": 17.0,
-  "person": "Jeggle Helmut Wolfgang",
-  "qty": 125,
-  "score": 83,
-  "signal": "F4-0001982614-26-000004-buy",
-  "source": "insider"
- },
  "EPSN": {
   "date": "2026-12-02",
   "entry": 5.58,
@@ -42,6 +33,15 @@
   "qty": 238,
   "score": 85,
   "signal": "F4-0001628280-26-076933-buy",
+  "source": "insider"
+ },
+ "JBS": {
+  "date": "2026-12-04",
+  "entry": 13.1,
+  "person": "Batista Wesley Mendonca",
+  "qty": 148,
+  "score": 83,
+  "signal": "F4-0001213900-26-126614-buy",
   "source": "insider"
  },
  "KYN": {
@@ -78,6 +78,15 @@
   "qty": 27,
   "score": 68,
   "signal": "F4-0001653242-26-000171-buy",
+  "source": "insider"
+ },
+ "NTHI": {
+  "date": "2026-12-04",
+  "entry": 3.35,
+  "person": "Heshmatpour Amir F",
+  "qty": 436,
+  "score": 65,
+  "signal": "F4-0001213900-26-126624-buy",
   "source": "insider"
  },
  "OCFC": {

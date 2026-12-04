@@ -231,6 +231,10 @@
   "sector": "Materials and construction",
   "sic": "1623"
  },
+ "JBS": {
+  "sector": "Food and beverage",
+  "sic": "2011"
+ },
  "JYNT": {
   "sector": "Brokers and asset managers",
   "sic": "6794"
