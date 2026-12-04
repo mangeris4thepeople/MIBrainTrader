@@ -1003,3 +1003,7 @@
 {"signal": "F4-0001628280-26-077381-buy", "ticker": "CWBC", "person": "BARTLEIN ROBERT", "source": "insider", "score": 78, "reasons": ["director +8", "$93,450 buy +5", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-12-04"}
 {"signal": "F4-0000932781-26-000057-buy", "ticker": "FCCO", "person": "Berry Shell Knox", "source": "insider", "score": 0, "reasons": ["too small ($20,352)"], "date": "2026-12-04"}
 {"signal": "F4-0001174567-26-000005-buy", "ticker": "RVP", "person": "SHAW THOMAS J", "source": "insider", "score": 0, "reasons": ["too small ($1,580)"], "date": "2026-12-04"}
+{"signal": "H-20037952-0", "ticker": "PEP", "person": "Harriet Hageman", "source": "congress", "score": 40, "reasons": ["size $15,001 - $50,000 +5"], "date": "2026-12-04"}
+{"signal": "H-20037952-1", "ticker": "PEP", "person": "Harriet Hageman", "source": "congress", "score": 35, "reasons": [], "date": "2026-12-04"}
+{"signal": "F4-0001464631-26-000012-buy", "ticker": "EMYB", "person": "Lobach David M Jr", "source": "insider", "score": 0, "reasons": ["too small ($2,050)"], "date": "2026-12-04"}
+{"signal": "F4-0001104659-26-134740-buy", "ticker": "NBBK", "person": "CAMPANELLI JOSEPH P", "source": "insider", "score": 70, "reasons": ["senior exec (President & CEO) +15", "$103,600 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-04"}

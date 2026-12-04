@@ -1,27 +1,29 @@
-[18:56:52] [network] run start, mode=live
-[18:56:52] [house] 0 new electronic PTRs in the last 30 days
-[18:56:52] [house] 0 stock trades parsed
-[18:56:52] [senate] home 200, csrf found
-[18:56:53] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[18:56:53] [senate] 0 new electronic PTRs
-[18:56:53] [senate] 0 stock trades parsed
-[18:56:55] [insider] 192 recent Form 4 filings, 13 new
-[18:56:59] [insider] 1 open-market trades found (0 buys)
-[18:56:59] [network] 1 new signals saved
-[18:57:01] [network] 15 candidates scored, 7 cleared the bar of 65
-[18:57:01] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
-[18:57:01] [network]    90 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20
-[18:57:01] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[18:57:01] [network]    83 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[18:57:01] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[18:57:01] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[18:57:01] [network]    78 CWBC   insider  BARTLEIN ROBERT              director +8; $93,450 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[18:57:02] [trader] red-day brake: SPY -1.43%, no new buys today
-[18:57:02] [trader] skip GLXY: red-day brake (SPY -1.43%)
-[18:57:02] [trader] skip GLXY: red-day brake (SPY -1.43%)
-[18:57:02] [trader] skip GPRE: red-day brake (SPY -1.43%)
-[18:57:02] [trader] skip JBS: red-day brake (SPY -1.43%)
-[18:57:02] [trader] skip GPRE: red-day brake (SPY -1.43%)
-[18:57:02] [trader] skip GPRE: red-day brake (SPY -1.43%)
-[18:57:02] [trader] skip CWBC: red-day brake (SPY -1.43%)
-[18:57:03] [network] run complete
+[19:12:06] [network] run start, mode=live
+[19:12:06] [house] 5 new electronic PTRs in the last 30 days
+[19:12:07] [house] 2 stock trades parsed
+[19:12:07] [senate] home 200, csrf found
+[19:12:08] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[19:12:08] [senate] 0 new electronic PTRs
+[19:12:08] [senate] 0 stock trades parsed
+[19:12:09] [insider] 195 recent Form 4 filings, 14 new
+[19:12:15] [insider] 2 open-market trades found (2 buys)
+[19:12:15] [network] 4 new signals saved
+[19:12:17] [network] 18 candidates scored, 8 cleared the bar of 65
+[19:12:17] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
+[19:12:17] [network]    90 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20
+[19:12:17] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[19:12:17] [network]    83 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[19:12:17] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[19:12:17] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[19:12:17] [network]    78 CWBC   insider  BARTLEIN ROBERT              director +8; $93,450 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[19:12:17] [network]    70 NBBK   insider  CAMPANELLI JOSEPH P          senior exec (President & CEO) +15; $103,600 buy +10; fresh (<=3 days) +5
+[19:12:19] [trader] red-day brake: SPY -1.31%, no new buys today
+[19:12:19] [trader] skip GLXY: red-day brake (SPY -1.31%)
+[19:12:19] [trader] skip GLXY: red-day brake (SPY -1.31%)
+[19:12:19] [trader] skip GPRE: red-day brake (SPY -1.31%)
+[19:12:19] [trader] skip JBS: red-day brake (SPY -1.31%)
+[19:12:19] [trader] skip GPRE: red-day brake (SPY -1.31%)
+[19:12:19] [trader] skip GPRE: red-day brake (SPY -1.31%)
+[19:12:19] [trader] skip CWBC: red-day brake (SPY -1.31%)
+[19:12:19] [trader] skip NBBK: red-day brake (SPY -1.31%)
+[19:12:20] [network] run complete
