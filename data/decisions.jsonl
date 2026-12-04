@@ -1012,3 +1012,13 @@
 {"signal": "F4-0001193125-26-488229-buy", "ticker": "GLXZ", "person": "Waters Bryan W.", "source": "insider", "score": 0, "reasons": ["too small ($24,527)"], "date": "2026-12-04"}
 {"signal": "F4-0002119764-26-000044-buy", "ticker": "CRESY", "person": "Elsztain Alejandro Gustavo", "source": "insider", "score": 33, "reasons": ["director +8", "$56,991 buy +5", "fresh (<=3 days) +5", "already up 889% since trade -25"], "date": "2026-12-04"}
 {"signal": "F4-0001193125-26-488233-buy", "ticker": "FRST", "person": "Saunders Jason Brock", "source": "insider", "score": 0, "reasons": ["too small ($13,555)"], "date": "2026-12-04"}
+{"signal": "F4-0001193125-26-488362-buy", "ticker": "HSIC", "person": "DANIEL WILLIAM K", "source": "insider", "score": 68, "reasons": ["director +8", "$833,130 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-04"}
+{"signal": "F4-0001193125-26-488347-buy", "ticker": "WSBK", "person": "Snow John Ingalls III", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-04"}
+{"signal": "F4-0001683168-26-009309-buy", "ticker": "PHIO", "person": "Bitterman Robert J", "source": "insider", "score": 0, "reasons": ["too small ($3,849)"], "date": "2026-12-04"}
+{"signal": "F4-0001477932-26-007414-buy", "ticker": "CELZ", "person": "Warbington Timothy", "source": "insider", "score": 0, "reasons": ["too small ($11,600)"], "date": "2026-12-04"}
+{"signal": "F4-0001708035-26-000118-buy", "ticker": "ECVT", "person": "Althoff Donald L.", "source": "insider", "score": 73, "reasons": ["director +8", "$100,165 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-04"}
+{"signal": "F4-0001193125-26-488338-buy", "ticker": "PFLT", "person": "PENN ARTHUR H", "source": "insider", "score": 70, "reasons": ["senior exec (Chairman and CEO) +15", "$195,741 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-04"}
+{"signal": "F4-0001193125-26-488340-buy", "ticker": "PNNT", "person": "PENN ARTHUR H", "source": "insider", "score": 0, "reasons": ["price $2.89 under minimum"], "date": "2026-12-04"}
+{"signal": "F4-0001193125-26-488339-buy", "ticker": "FISI", "person": "HOLLIDAY SUSAN R", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-04"}
+{"signal": "F4-0001708035-26-000117-buy", "ticker": "ECVT", "person": "Brown Bryan K.", "source": "insider", "score": 0, "reasons": ["too small ($9,924)"], "date": "2026-12-04"}
+{"signal": "F4-0001193125-26-488327-buy", "ticker": "FLYX", "person": "Guina Michael", "source": "insider", "score": 0, "reasons": ["too small ($18,170)"], "date": "2026-12-04"}

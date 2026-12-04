@@ -1,29 +1,23 @@
-[20:58:54] [network] run start, mode=live
-[20:58:54] [house] 0 new electronic PTRs in the last 30 days
-[20:58:54] [house] 0 stock trades parsed
-[20:58:54] [senate] home 200, csrf found
-[20:58:55] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[20:58:55] [senate] 0 new electronic PTRs
-[20:58:55] [senate] 0 stock trades parsed
-[20:58:56] [insider] 185 recent Form 4 filings, 17 new
-[20:59:01] [insider] 0 open-market trades found (0 buys)
-[20:59:01] [network] 0 new signals saved
-[20:59:02] [network] 15 candidates scored, 8 cleared the bar of 65
-[20:59:02] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
-[20:59:02] [network]    90 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20
-[20:59:02] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[20:59:02] [network]    83 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[20:59:02] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[20:59:02] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[20:59:02] [network]    78 CWBC   insider  BARTLEIN ROBERT              director +8; $93,450 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[20:59:02] [network]    70 NBBK   insider  CAMPANELLI JOSEPH P          senior exec (President & CEO) +15; $103,600 buy +10; fresh (<=3 days) +5
-[20:59:04] [trader] red-day brake: SPY -1.39%, no new buys today
-[20:59:04] [trader] skip GLXY: red-day brake (SPY -1.39%)
-[20:59:04] [trader] skip GLXY: red-day brake (SPY -1.39%)
-[20:59:04] [trader] skip GPRE: red-day brake (SPY -1.39%)
-[20:59:04] [trader] skip JBS: red-day brake (SPY -1.39%)
-[20:59:04] [trader] skip GPRE: red-day brake (SPY -1.39%)
-[20:59:04] [trader] skip GPRE: red-day brake (SPY -1.39%)
-[20:59:04] [trader] skip CWBC: red-day brake (SPY -1.39%)
-[20:59:04] [trader] skip NBBK: red-day brake (SPY -1.39%)
-[20:59:05] [network] run complete
+[21:14:07] [network] run start, mode=live
+[21:14:07] [house] 0 new electronic PTRs in the last 30 days
+[21:14:07] [house] 0 stock trades parsed
+[21:14:07] [senate] home 200, csrf found
+[21:14:08] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[21:14:08] [senate] 1 new electronic PTRs
+[21:14:08] [senate] 0 stock trades parsed
+[21:14:10] [insider] 175 recent Form 4 filings, 90 new
+[21:14:56] [insider] 35 open-market trades found (10 buys)
+[21:14:56] [network] 35 new signals saved
+[21:14:59] [network] 25 candidates scored, 11 cleared the bar of 65
+[21:14:59] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
+[21:14:59] [network]    90 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20
+[21:14:59] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[21:14:59] [network]    83 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[21:14:59] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[21:14:59] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[21:14:59] [network]    78 CWBC   insider  BARTLEIN ROBERT              director +8; $93,450 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[21:14:59] [network]    73 ECVT   insider  Althoff Donald L.            director +8; $100,165 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[21:14:59] [network]    70 NBBK   insider  CAMPANELLI JOSEPH P          senior exec (President & CEO) +15; $103,600 buy +10; fresh (<=3 days) +5
+[21:14:59] [network]    70 PFLT   insider  PENN ARTHUR H                senior exec (Chairman and CEO) +15; $195,741 buy +10; fresh (<=3 days) +5
+[21:14:59] [network] market closed: scored only, no orders
+[21:15:00] [network] run complete
