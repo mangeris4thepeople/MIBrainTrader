@@ -1,29 +1,29 @@
-[17:55:27] [network] run start, mode=live
-[17:55:27] [house] 0 new electronic PTRs in the last 30 days
-[17:55:27] [house] 0 stock trades parsed
-[17:55:27] [senate] home 200, csrf found
-[17:55:28] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[17:55:28] [senate] 0 new electronic PTRs
-[17:55:28] [senate] 0 stock trades parsed
-[17:55:45] [insider] 197 recent Form 4 filings, 11 new
-[17:55:49] [insider] 2 open-market trades found (2 buys)
-[17:55:49] [network] 2 new signals saved
-[17:55:50] [network] 16 candidates scored, 8 cleared the bar of 65
-[17:55:50] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
-[17:55:50] [network]    90 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20
-[17:55:50] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[17:55:50] [network]    83 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[17:55:50] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[17:55:50] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[17:55:50] [network]    78 CWBC   insider  BARTLEIN ROBERT              director +8; $93,450 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[17:55:50] [network]    65 BBCI   insider  LOO SEE YUEN                 senior exec (Chief Executive Officer) +15; $289,550 buy +15; fresh (<=3 days) +5; already up 8% -10
-[17:55:52] [trader] red-day brake: SPY -1.28%, no new buys today
-[17:55:52] [trader] skip GLXY: red-day brake (SPY -1.28%)
-[17:55:52] [trader] skip GLXY: red-day brake (SPY -1.28%)
-[17:55:52] [trader] skip GPRE: red-day brake (SPY -1.28%)
-[17:55:52] [trader] skip JBS: red-day brake (SPY -1.28%)
-[17:55:52] [trader] skip GPRE: red-day brake (SPY -1.28%)
-[17:55:52] [trader] skip GPRE: red-day brake (SPY -1.28%)
-[17:55:52] [trader] skip CWBC: red-day brake (SPY -1.28%)
-[17:55:52] [trader] skip BBCI: red-day brake (SPY -1.28%)
-[17:55:53] [network] run complete
+[18:10:55] [network] run start, mode=live
+[18:10:56] [house] 0 new electronic PTRs in the last 30 days
+[18:10:56] [house] 0 stock trades parsed
+[18:10:56] [senate] home 200, csrf found
+[18:10:56] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[18:10:56] [senate] 0 new electronic PTRs
+[18:10:56] [senate] 0 stock trades parsed
+[18:11:13] [insider] 194 recent Form 4 filings, 5 new
+[18:11:15] [insider] 2 open-market trades found (1 buys)
+[18:11:15] [network] 2 new signals saved
+[18:11:17] [network] 16 candidates scored, 8 cleared the bar of 65
+[18:11:17] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
+[18:11:17] [network]    90 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20
+[18:11:17] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[18:11:17] [network]    83 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[18:11:17] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[18:11:17] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
+[18:11:17] [network]    78 CWBC   insider  BARTLEIN ROBERT              director +8; $93,450 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[18:11:17] [network]    65 BBCI   insider  LOO SEE YUEN                 senior exec (Chief Executive Officer) +15; $289,550 buy +15; fresh (<=3 days) +5; already up 8% -10
+[18:11:18] [trader] red-day brake: SPY -1.43%, no new buys today
+[18:11:18] [trader] skip GLXY: red-day brake (SPY -1.43%)
+[18:11:18] [trader] skip GLXY: red-day brake (SPY -1.43%)
+[18:11:18] [trader] skip GPRE: red-day brake (SPY -1.43%)
+[18:11:18] [trader] skip JBS: red-day brake (SPY -1.43%)
+[18:11:18] [trader] skip GPRE: red-day brake (SPY -1.43%)
+[18:11:18] [trader] skip GPRE: red-day brake (SPY -1.43%)
+[18:11:18] [trader] skip CWBC: red-day brake (SPY -1.43%)
+[18:11:18] [trader] skip BBCI: red-day brake (SPY -1.43%)
+[18:11:19] [network] run complete

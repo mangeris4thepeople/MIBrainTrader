@@ -1002,3 +1002,4 @@
 {"signal": "F4-0001213900-26-126612-buy", "ticker": "JBS", "person": "Batista Joesley Mendonca", "source": "insider", "score": 83, "reasons": ["director +8", "$4,746,105 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-04"}
 {"signal": "F4-0001628280-26-077381-buy", "ticker": "CWBC", "person": "BARTLEIN ROBERT", "source": "insider", "score": 78, "reasons": ["director +8", "$93,450 buy +5", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-12-04"}
 {"signal": "F4-0000932781-26-000057-buy", "ticker": "FCCO", "person": "Berry Shell Knox", "source": "insider", "score": 0, "reasons": ["too small ($20,352)"], "date": "2026-12-04"}
+{"signal": "F4-0001174567-26-000005-buy", "ticker": "RVP", "person": "SHAW THOMAS J", "source": "insider", "score": 0, "reasons": ["too small ($1,580)"], "date": "2026-12-04"}
