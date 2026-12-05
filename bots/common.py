@@ -17,8 +17,10 @@ WEB_UA = "Mozilla/5.0 (X11; Linux x86_64) MIBrainTrader/1.0"
 
 # ---------- risk settings (Risk Governor reads these; nothing overrides them) ----------
 RISK = {
-    "min_score_to_buy": 65,
-    "size_pct_by_score": [(85, 0.03), (75, 0.02), (65, 0.015)],  # % of equity per position
+    # 75 (was 65 until 2026-12-05): the 65 to 74 band went 1 win in 13 closed, -5.0% per dollar on 20 buys,
+    # vs +1.0% for 75 to 84. The 65 size tier is dropped so nothing under 75 can be sized by mistake.
+    "min_score_to_buy": 75,
+    "size_pct_by_score": [(85, 0.03), (75, 0.02)],  # % of equity per position
     "max_open_positions": 25,
     "max_invested_dollars": 40000,    # total money in stocks (held + buys still working); no buy may push past it
     "max_new_buys_per_day": 6,

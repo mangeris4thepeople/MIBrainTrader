@@ -136,3 +136,31 @@ def test_blocks_logged_once_per_day(monkeypatch, tmp_path):
         api.positions = lambda: [{"symbol": "H1", "market_value": "39900"}]
         trader.enter(api, True, [sig("A1", 1)])
     assert len(written) == 1 and written[0]["reason"].startswith("money cap")
+
+
+def test_min_score_is_75_and_nothing_under_75_gets_sized():
+    # 2026-12-05 review: the 65 to 74 band went 1 win in 13 closed, -5.0% per dollar
+    from bots.common import RISK
+    assert RISK["min_score_to_buy"] == 75
+    assert trader.size_pct(74) == 0 and trader.size_pct(65) == 0
+    assert trader.size_pct(75) == 0.02 and trader.size_pct(84) == 0.02
+    assert trader.size_pct(85) == 0.03 and trader.size_pct(100) == 0.03
+
+
+def test_score_under_75_is_never_bought(monkeypatch, tmp_path):
+    setup(monkeypatch, tmp_path, {})
+    api = FakeAPI(0.002, [])
+    low = ({"id": "x9", "ticker": "LOW1", "source": "insider", "person": "P9"}, 70, ["r"], 50.0)
+    trader.enter(api, True, [low])
+    assert api.orders == []
+
+
+def test_hard_limits_not_loosened():
+    from bots.common import RISK
+    assert RISK["stop_loss_pct"] <= 0.08
+    assert RISK["max_open_positions"] <= 25
+    assert RISK["max_new_buys_per_day"] <= 6
+    assert RISK["daily_loss_halt_pct"] <= 0.03
+    assert RISK["red_day_brake_pct"] <= 0.01
+    assert RISK["max_per_sector"] <= 2
+    assert RISK["max_entry_slippage_pct"] <= 0.015

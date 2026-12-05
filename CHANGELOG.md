@@ -2,6 +2,35 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2026-12-05 (week 2026-W49, Nov 30 to Dec 4)
+
+**One change: minimum score to buy raised from 65 to 75. No risk limit touched.**
+
+The numbers:
+- Week P&L $-297.40 vs a $400 target (4 trading days). Equity $97,607.65 to $97,310.25 (-0.30%). Since start $-2,689.75 over 26 days vs $2,600.
+- S&P 500 (SPY) Friday to Friday close 728.32 to 728.08, about flat (the tally says -0.10%). Friday alone -1.5%. The market does not explain the losing week; the account trailed it by about 0.3 points.
+- The bot traded in market hours again this week (8 buys, first buys since Nov 13).
+- Closed 8: 1 win (BBTX take profit $+262.50), 7 stop losses. Three of those stops (BPRE, CRBG, INTC, $-490.84) actually filled Nov 20 to 25 and were only written to the ledger on Dec 2. New stop losses this week: TBBK $-138.26, TEAM $-111.96, TMS $-214.59, NTHI $-150.42.
+- Lifetime closed 28: 4 wins, 24 losses (14%). Average win $+333.75 vs average loss $-172.81, so the break-even win rate is about 34%.
+
+Change 1 (minimum score): min_score_to_buy 65 to 75 in bots/common.py, and the 1.5% size tier for 65 to 74 is removed.
+- The 65 to 74 band is now the only score band with 10 or more closed trades: 13 closed, 1 win, $-1,317 realized. On all 20 filled buys in the band (closed plus open marked at Friday close): $-1,462 on $29,222 bought, -5.0% per dollar. Split: 65 to 69 -7.1% (8 buys, 0 wins in 6 closed), 70 to 74 -3.6% (12 buys, 1 win in 7 closed).
+- The 75 to 84 band on 11 buys: $+214 on $21,788, +1.0% (3 wins in 8 closed). 85+ on 12 buys: $-1,450 on $35,364, -4.1% (0 wins in 7 closed).
+- This week 6 of the 8 buys scored 65 to 73 (TMS, EPSN, SCM, TEAM, NTB, NTHI): $-624, three of them stopped out within 1 to 2 days. The two buys at 75+ (GPRE 85, JBS 83) are $+57 open. Replayed, the week would have been about $+327 instead of $-297.
+- Replayed on all 43 filled buys since Oct 28: skipping the 20 under 75 removes $1,462 of the $2,698 loss and cuts the money used by about a third.
+- This is the "buy only 75+" idea first proposed on Nov 14. It now has 13 closed trades behind it. To undo, set min_score_to_buy back to 65 and restore (65, 0.015).
+- Tests: tests/test_rules.py checks the new bar and sizes, checks a score of 70 never places an order, and checks no hard limit was loosened.
+
+Blocked buys (12 this week, 159 lifetime):
+- Sector cap 6 (GLXY 3 times, BBCI 3 times). GLXY closed 12.44 on Dec 2, the first block, and 10.36 on Dec 4, -16.7%. Helped.
+- Red-day brake 6, all on Dec 4 (SPY down 1.0% to 1.3% at run time, closed -1.5%): GLXY, BBCI, CWBC, NBBK, plus GPRE and JBS on a second insider's filing (both were bought anyway on another filing). Not price-checked: the bulk price download was refused by this session's permissions, only SPY and GLXY were pulled.
+- Cooldown 0, money cap 0.
+
+Not changed, and why:
+- 85+ band: 0 wins in 7 closed, -4.1% per dollar. Under 10 closed, so not evidence yet. First in line to look at next week.
+- Senior exec bonus (+15): 13 closed, 1 win. Both senior exec buys after the Nov 21 trim scored 65 (TEAM, NTHI) and lost; the new bar of 75 already removes buys like these, so a second cut now would double count.
+- Stops, take profit, sizes for 75+, sector cap, red-day brake, cooldown, money cap: no new evidence against any of them; every block that could be price-checked helped.
+
 ## 2026-11-28 (week 2026-W48, Nov 23 to Nov 27)
 
 **No changes. The network never ran while the market was open, so there is no new trading data to tune on.**
