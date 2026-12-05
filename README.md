@@ -18,7 +18,7 @@ GitHub Actions starts one session run each weekday morning. It stays alive throu
 
 ## Rules (in `bots/common.py`, `RISK`)
 
-- Buys only signals scoring 75+ out of 100 (65+ until 2026-12-05). Size 2% (75 to 84) or 3% (85+) of equity.
+- Buys only signals scoring 75+ out of 100 (65+ until 2026-12-05). Every buy is 2% of equity (85+ was 3% until 2026-12-05).
 - Every buy is a bracket order: 8% stop loss, 20% take profit.
 - Max 25 open positions, max 6 new buys a day, no new buys after a 3% down day.
 - Money cap: at most $40,000 in stocks at once (held plus buys still waiting to fill). A buy that would pass it is skipped and logged.

@@ -2,7 +2,23 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
-## 2026-12-05 (week 2026-W49, Nov 30 to Dec 4)
+## 2026-12-05, later the same day (Doug asked for more tweaks, few enough to test)
+
+**One more change: every buy is now 2% of equity (85+ was 3%). Tested ideas that did not hold up were left out.**
+
+Method: daily prices (Yahoo, Oct 23 to Dec 4) for all 43 filled buys, replayed day by day with the 8% stop and 20% target. The baseline replay matches the real ledger closely (for example SRRK $+292 vs $+285, DINO $-237 vs $-238, INTC $-240 vs $-249).
+
+Change 2 (size): size_pct_by_score is now [(75, 0.02)], so a score of 85+ no longer gets a bigger bet.
+- 85+ on 12 buys: 0 wins in 7 closed, -4.1% per dollar. 75 to 84 on 11 buys: +1.0%. A higher score has not meant a better trade.
+- Replay on the 23 buys at 75+: $-866 at the old sizes, $-435 with 85+ at 2%.
+- Under the usual 10 closed trades bar, but it only shrinks risk, and Doug asked for more changes.
+
+Tested and NOT applied:
+- Move the stop to the buy price once a stock is up 6, 8, 10 or 12%: replay on 75+ gave $-795, $-1,141, $-1,300, $-902 vs $-866 baseline. No pattern, no change.
+- Extra points when several insiders buy the same stock: on 75+, those buys did -1.6% per dollar (15 buys, 1 win in 8 closed) vs -1.2% for single buyers. Group buys were not better here, no change.
+- Sell a stock not up X% after N days: helps at 3 to 4 days and hurts at 7 to 8 (75+ with 2% sizes: 3 days and +2% gives $-15, 8 days and +2% gives $-667, vs $-435). The result flips with the setting, which points to noise on 23 trades. Kept on the list to recheck with more trades.
+
+Two things changed today (minimum score 75, every buy 2%). Nothing else will change until these have about two weeks of trades to judge.
 
 **One change: minimum score to buy raised from 65 to 75. No risk limit touched.**
 

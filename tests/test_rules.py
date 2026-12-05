@@ -144,7 +144,8 @@ def test_min_score_is_75_and_nothing_under_75_gets_sized():
     assert RISK["min_score_to_buy"] == 75
     assert trader.size_pct(74) == 0 and trader.size_pct(65) == 0
     assert trader.size_pct(75) == 0.02 and trader.size_pct(84) == 0.02
-    assert trader.size_pct(85) == 0.03 and trader.size_pct(100) == 0.03
+    # 2026-12-05, second change: 85+ no longer gets 3%, every buy is 2%
+    assert trader.size_pct(85) == 0.02 and trader.size_pct(100) == 0.02
 
 
 def test_score_under_75_is_never_bought(monkeypatch, tmp_path):
