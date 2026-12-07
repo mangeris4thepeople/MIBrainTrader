@@ -1,20 +1,19 @@
-[19:40:23] [network] run start, mode=live
-[19:40:23] [house] 3 new electronic PTRs in the last 30 days
-[19:40:24] [house] 1 stock trades parsed
-[19:40:24] [senate] home 200, csrf found
-[19:40:24] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[19:40:24] [senate] 0 new electronic PTRs
-[19:40:24] [senate] 0 stock trades parsed
-[19:40:26] [insider] 200 recent Form 4 filings, 19 new
-[19:40:32] [insider] 2 open-market trades found (0 buys)
-[19:40:32] [network] 3 new signals saved
-[19:40:32] [network] 10 candidates scored, 3 cleared the bar of 75
-[19:40:32] [network]    90 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[19:40:32] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
-[19:40:32] [network]    75 CUBI   insider  Sidhu Samvir S.              senior exec (CEO) +15; $359,845 buy +15; fresh (<=3 days) +5
-[19:40:32] [trader] CLOSED OCFC by bracket: exit 16.45, P&L -120.35, order {'type': 'stop', 'stop_price': '16.45', 'limit_price': None, 'filled_qty': '83', 'filled_avg_price': '16.45', 'filled_at': '2026-12-07T19:37:48.394685142Z', 'status': 'filled'}
-[19:40:32] [trader] red-day brake: SPY -1.23%, no new buys today
-[19:40:32] [trader] skip TMS: red-day brake (SPY -1.23%)
-[19:40:32] [trader] skip JBS: red-day brake (SPY -1.23%)
-[19:40:32] [trader] skip CUBI: red-day brake (SPY -1.23%)
-[19:40:33] [network] run complete
+[19:41:04] [network] run start, mode=live
+[19:41:04] [house] 0 new electronic PTRs in the last 30 days
+[19:41:04] [house] 0 stock trades parsed
+[19:41:04] [senate] home 200, csrf found
+[19:41:04] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[19:41:05] [senate] 0 new electronic PTRs
+[19:41:05] [senate] 0 stock trades parsed
+[19:41:15] [insider] 200 recent Form 4 filings, 1 new
+[19:41:15] [insider] 0 open-market trades found (0 buys)
+[19:41:15] [network] 0 new signals saved
+[19:41:16] [network] 9 candidates scored, 3 cleared the bar of 75
+[19:41:16] [network]    90 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[19:41:16] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[19:41:16] [network]    75 CUBI   insider  Sidhu Samvir S.              senior exec (CEO) +15; $359,845 buy +15; fresh (<=3 days) +5
+[19:41:18] [trader] red-day brake: SPY -1.20%, no new buys today
+[19:41:18] [trader] skip TMS: red-day brake (SPY -1.20%)
+[19:41:18] [trader] skip JBS: red-day brake (SPY -1.20%)
+[19:41:18] [trader] skip CUBI: red-day brake (SPY -1.20%)
+[19:41:20] [network] run complete

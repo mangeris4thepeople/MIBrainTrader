@@ -1,24 +1,24 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-07 19:40 UTC. Paper account, no real money._
+_Updated 2026-12-07 19:41 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,062.52 | $-278.46 | $-2,937.48 (-2.94%) | $-108.80 | $100 |
+| $97,063.21 | $-277.77 | $-2,936.79 (-2.94%) | $-108.77 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $179.10 | $+18.08 | insider Szlosek Thomas A (score 90) |
+| AN | 16 | $177.97 | $179.04 | $+17.12 | insider Szlosek Thomas A (score 90) |
 | EPSN | 266 | $5.58 | $5.26 | $-85.12 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.98 | $-22.23 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.38 | $+34.58 | insider Havasi Imre (score 85) |
+| FCPT | 86 | $23.24 | $22.98 | $-22.32 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.38 | $+36.96 | insider Havasi Imre (score 85) |
 | JBS | 148 | $13.13 | $13.09 | $-6.66 | insider Batista Wesley Mendonca (score 83) |
 | KYN | 215 | $13.94 | $13.83 | $-23.65 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $83.31 | $+70.56 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $48.92 | $-82.60 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.45 | $-13.50 | insider Lynch Mark T (score 68) |
+| LRN | 18 | $79.39 | $83.31 | $+70.61 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $48.96 | $-80.24 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.42 | $-14.18 | insider Lynch Mark T (score 68) |
 | ROL | 54 | $36.88 | $37.47 | $+31.86 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCM | 236 | $6.24 | $5.91 | $-77.88 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
@@ -63,6 +63,3 @@ _Updated 2026-12-07 19:40 UTC. Paper account, no real money._
 | 2026-12-07 | UXIN | 0 | Dai Kun | too small ($3,815) |
 | 2026-12-07 | ONEW | 60 | Singleton Philip Austin Jr. | senior exec (Executive Chairman) +15; $61,166 buy +5 |
 | 2026-12-07 | LUMN | 60 | Fowler James | officer +10; $99,972 buy +5; fresh (<=3 days) +5 |
-
-## This run
-- closed OCFC stop or target hit
