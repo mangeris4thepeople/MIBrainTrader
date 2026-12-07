@@ -1,44 +1,44 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-07 19:25 UTC. Paper account, no real money._
+_Updated 2026-12-07 19:40 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,098.46 | $-242.52 | $-2,901.54 (-2.90%) | $-107.46 | $100 |
+| $97,062.52 | $-278.46 | $-2,937.48 (-2.94%) | $-108.80 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $179.15 | $+18.88 | insider Szlosek Thomas A (score 90) |
-| EPSN | 266 | $5.58 | $5.33 | $-65.17 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $23.02 | $-18.45 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.41 | $+42.91 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $13.03 | $-15.54 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.84 | $-21.50 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $83.13 | $+67.32 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $49.17 | $-67.56 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.54 | $-11.07 | insider Lynch Mark T (score 68) |
-| OCFC | 83 | $17.90 | $16.48 | $-117.86 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $37.39 | $+27.54 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $179.10 | $+18.08 | insider Szlosek Thomas A (score 90) |
+| EPSN | 266 | $5.58 | $5.26 | $-85.12 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.98 | $-22.23 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.38 | $+34.58 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $13.09 | $-6.66 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.83 | $-23.65 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $83.31 | $+70.56 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $48.92 | $-82.60 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.45 | $-13.50 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.47 | $+31.86 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCM | 236 | $6.24 | $5.91 | $-77.88 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.45 | $+118.30 | insider Hirsch Jeffrey (score 85) |
+| STRZ | 130 | $23.54 | $24.47 | $+120.90 | insider Hirsch Jeffrey (score 85) |
 | UTMD | 22 | $68.70 | $70.14 | $+31.68 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 45
-- Trades closed: 28 (4 winners)
+- Trades closed: 29 (4 winners)
 
 ## Signal intake (last 60 days)
-- Congress buys: 41
+- Congress buys: 42
 - Insider buys: 1024
-- Sells tracked: 2595
+- Sells tracked: 2597
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-07 | PG | 43 | Lloyd Doggett | filed in 18d +8 |
 | 2026-12-07 | SCND | 0 | MOORE JOHN A | too small ($13,632) |
 | 2026-12-07 | MPB | 53 | Noone John E | director +8; fresh (<=3 days) +5 |
 | 2026-12-07 | CUBI | 75 | Sidhu Samvir S. | senior exec (CEO) +15; $359,845 buy +15; fresh (<=3 days) +5 |
@@ -63,4 +63,6 @@ _Updated 2026-12-07 19:25 UTC. Paper account, no real money._
 | 2026-12-07 | UXIN | 0 | Dai Kun | too small ($3,815) |
 | 2026-12-07 | ONEW | 60 | Singleton Philip Austin Jr. | senior exec (Executive Chairman) +15; $61,166 buy +5 |
 | 2026-12-07 | LUMN | 60 | Fowler James | officer +10; $99,972 buy +5; fresh (<=3 days) +5 |
-| 2026-12-07 | PED | 0 | DUKES REAGAN TUCK | too small ($19,000) |
+
+## This run
+- closed OCFC stop or target hit
