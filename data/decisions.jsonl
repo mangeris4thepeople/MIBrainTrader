@@ -1055,3 +1055,4 @@
 {"signal": "F4-0001667211-26-000034-buy", "ticker": "CZNC", "person": "Pellegrino Frank G", "source": "insider", "score": 0, "reasons": ["too small ($4,640)"], "date": "2026-12-07"}
 {"signal": "F4-0001870473-26-000036-buy", "ticker": "CZNC", "person": "Shattuck Katherine W", "source": "insider", "score": 0, "reasons": ["too small ($212)"], "date": "2026-12-07"}
 {"signal": "F4-0001749894-26-000009-buy", "ticker": "CUBI", "person": "Sidhu Samvir S.", "source": "insider", "score": 75, "reasons": ["senior exec (CEO) +15", "$359,845 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-07"}
+{"signal": "F4-0001557321-26-000008-buy", "ticker": "MPB", "person": "Noone John E", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-07"}
