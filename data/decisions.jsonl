@@ -1022,3 +1022,29 @@
 {"signal": "F4-0001193125-26-488339-buy", "ticker": "FISI", "person": "HOLLIDAY SUSAN R", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-04"}
 {"signal": "F4-0001708035-26-000117-buy", "ticker": "ECVT", "person": "Brown Bryan K.", "source": "insider", "score": 0, "reasons": ["too small ($9,924)"], "date": "2026-12-04"}
 {"signal": "F4-0001193125-26-488327-buy", "ticker": "FLYX", "person": "Guina Michael", "source": "insider", "score": 0, "reasons": ["too small ($18,170)"], "date": "2026-12-04"}
+{"signal": "F4-0001505732-26-000124-buy", "ticker": "BWFG", "person": "Porto Carl M", "source": "insider", "score": 0, "reasons": ["too small ($22,029)"], "date": "2026-12-07"}
+{"signal": "F4-0001026081-26-000028-buy", "ticker": "BWFG", "person": "SEIDMAN LAWRENCE B", "source": "insider", "score": 0, "reasons": ["too small ($24,418)"], "date": "2026-12-07"}
+{"signal": "F4-0001505732-26-000122-buy", "ticker": "BWFG", "person": "Dale Eric J", "source": "insider", "score": 73, "reasons": ["director +8", "fresh (<=3 days) +5", "4 other buyer(s) in 30d +20"], "date": "2026-12-07"}
+{"signal": "F4-0001505732-26-000120-buy", "ticker": "BWFG", "person": "Drexler Blake S", "source": "insider", "score": 0, "reasons": ["too small ($7,751)"], "date": "2026-12-07"}
+{"signal": "F4-0001505732-26-000118-buy", "ticker": "BWFG", "person": "Dunne Jeffrey R", "source": "insider", "score": 0, "reasons": ["too small ($17,541)"], "date": "2026-12-07"}
+{"signal": "F4-0000935596-26-000035-buy", "ticker": "DGICA", "person": "DONEGAL MUTUAL INSURANCE CO", "source": "insider", "score": 65, "reasons": ["10% owner +5", "$335,105 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-07"}
+{"signal": "F4-0001193125-26-488978-buy", "ticker": "GAIA", "person": "Sutherland Paul Howard", "source": "insider", "score": 0, "reasons": ["too small ($3,856)"], "date": "2026-12-07"}
+{"signal": "F4-0001539497-26-003194-buy", "ticker": "LNZA", "person": "TZENOV IVO LATCHEZAROV", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-07"}
+{"signal": "F4-0001539497-26-003193-buy", "ticker": "LNZA", "person": "SITEGROUND CAPITAL LTD", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-07"}
+{"signal": "F4-0001628280-26-077551-buy", "ticker": "TMS", "person": "Brown Michael Ashby Sutherland", "source": "insider", "score": 80, "reasons": ["senior exec (Chief Executive Officer) +15", "$194,665 buy +10", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20", "already up 11% -10"], "date": "2026-12-07"}
+{"signal": "F4-0001654954-26-010388-buy", "ticker": "PED", "person": "DUKES REAGAN TUCK", "source": "insider", "score": 0, "reasons": ["too small ($19,000)"], "date": "2026-12-07"}
+{"signal": "F4-0000018926-26-000082-buy", "ticker": "LUMN", "person": "Fowler James", "source": "insider", "score": 60, "reasons": ["officer +10", "$99,972 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-07"}
+{"signal": "F4-0001772921-26-000061-buy", "ticker": "ONEW", "person": "Singleton Philip Austin Jr.", "source": "insider", "score": 60, "reasons": ["senior exec (Executive Chairman) +15", "$61,166 buy +5"], "date": "2026-12-07"}
+{"signal": "F4-0001493152-26-055512-buy", "ticker": "UXIN", "person": "Dai Kun", "source": "insider", "score": 0, "reasons": ["too small ($3,815)"], "date": "2026-12-07"}
+{"signal": "F4-0001199552-26-000004-buy", "ticker": "GRAB", "person": "TISHMAN STEVEN", "source": "insider", "score": 0, "reasons": ["price $2.81 under minimum"], "date": "2026-12-07"}
+{"signal": "F4-0001493152-26-055505-buy", "ticker": "NTRP", "person": "Jiang David T", "source": "insider", "score": 0, "reasons": ["price $1.04 under minimum"], "date": "2026-12-07"}
+{"signal": "F4-0002150506-26-000005-buy", "ticker": "BHVN", "person": "Yetimoglu John", "source": "insider", "score": 73, "reasons": ["director +8", "$2,844,897 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-07"}
+{"signal": "F4-0001493152-26-055501-buy", "ticker": "BBCI", "person": "LOO SEE YUEN", "source": "insider", "score": 40, "reasons": ["senior exec (Chief Executive Officer) +15", "$246,839 buy +10", "already up 21% since trade -25"], "date": "2026-12-07"}
+{"signal": "F4-0002109337-26-000024-buy", "ticker": "OWLS", "person": "WANG CHUN KAI", "source": "insider", "score": 0, "reasons": ["too small ($12,406)"], "date": "2026-12-07"}
+{"signal": "F4-0001193125-26-488844-buy", "ticker": "YSG", "person": "Yang Donghao", "source": "insider", "score": 0, "reasons": ["price $2.41 under minimum"], "date": "2026-12-07"}
+{"signal": "F4-0001193125-26-488828-buy", "ticker": "MSC", "person": "HO LAWRENCE YAU LUNG", "source": "insider", "score": 0, "reasons": ["too small ($330)"], "date": "2026-12-07"}
+{"signal": "F4-0001178913-26-005539-buy", "ticker": "ELTK", "person": "Nissan Yitzhak", "source": "insider", "score": 0, "reasons": ["too small ($13,275)"], "date": "2026-12-07"}
+{"signal": "F4-0001213900-26-126999-buy", "ticker": "CIRC", "person": "Murphy Kevin James", "source": "insider", "score": 0, "reasons": ["too small ($13,407)"], "date": "2026-12-07"}
+{"signal": "F4-0001510281-26-000511-buy", "ticker": "DXYZ", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$3,505,294 buy +20"], "date": "2026-12-07"}
+{"signal": "F4-0001510281-26-000509-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($13,037)"], "date": "2026-12-07"}
+{"signal": "F4-0001510281-26-000508-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$419,055 buy +15"], "date": "2026-12-07"}

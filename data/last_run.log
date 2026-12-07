@@ -1,23 +1,15 @@
-[21:14:07] [network] run start, mode=live
-[21:14:07] [house] 0 new electronic PTRs in the last 30 days
-[21:14:07] [house] 0 stock trades parsed
-[21:14:07] [senate] home 200, csrf found
-[21:14:08] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[21:14:08] [senate] 1 new electronic PTRs
-[21:14:08] [senate] 0 stock trades parsed
-[21:14:10] [insider] 175 recent Form 4 filings, 90 new
-[21:14:56] [insider] 35 open-market trades found (10 buys)
-[21:14:56] [network] 35 new signals saved
-[21:14:59] [network] 25 candidates scored, 11 cleared the bar of 65
-[21:14:59] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $955,522 buy +15; 2 other buyer(s) in 30d +20
-[21:14:59] [network]    90 GLXY   insider  Paquette Anthony             senior exec (Chief Financial Officer) +15; $268,450 buy +15; 2 other buyer(s) in 30d +20
-[21:14:59] [network]    83 GPRE   insider  GRASSI CARL J.               director +8; $116,900 buy +10; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[21:14:59] [network]    83 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[21:14:59] [network]    80 GPRE   insider  Osowski Chris                senior exec (President and CEO) +15; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[21:14:59] [network]    78 GPRE   insider  Anderson James D             director +8; $59,350 buy +5; fresh (<=3 days) +5; 5 other buyer(s) in 30d +20
-[21:14:59] [network]    78 CWBC   insider  BARTLEIN ROBERT              director +8; $93,450 buy +5; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[21:14:59] [network]    73 ECVT   insider  Althoff Donald L.            director +8; $100,165 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[21:14:59] [network]    70 NBBK   insider  CAMPANELLI JOSEPH P          senior exec (President & CEO) +15; $103,600 buy +10; fresh (<=3 days) +5
-[21:14:59] [network]    70 PFLT   insider  PENN ARTHUR H                senior exec (Chairman and CEO) +15; $195,741 buy +10; fresh (<=3 days) +5
-[21:14:59] [network] market closed: scored only, no orders
-[21:15:00] [network] run complete
+[14:34:26] [network] run start, mode=live
+[14:34:26] [house] 0 new electronic PTRs in the last 30 days
+[14:34:26] [house] 0 stock trades parsed
+[14:34:26] [senate] home 200, csrf found
+[14:34:26] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[14:34:27] [senate] 0 new electronic PTRs
+[14:34:27] [senate] 0 stock trades parsed
+[14:34:34] [insider] 161 recent Form 4 filings, 161 new
+[14:35:27] [insider] 64 open-market trades found (26 buys)
+[14:35:27] [network] 64 new signals saved
+[14:35:28] [network] 42 candidates scored, 2 cleared the bar of 75
+[14:35:28] [network]    80 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20; already up 11% -10
+[14:35:28] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[14:35:28] [trader] skip TMS: cooldown: lost money on it in the last 7 days
+[14:35:28] [network] run complete
