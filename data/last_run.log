@@ -1,17 +1,15 @@
-[16:37:04] [network] run start, mode=live
-[16:37:04] [house] 0 new electronic PTRs in the last 30 days
-[16:37:04] [house] 0 stock trades parsed
-[16:37:04] [senate] home 200, csrf found
-[16:37:04] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[16:37:05] [senate] 0 new electronic PTRs
-[16:37:05] [senate] 0 stock trades parsed
-[16:37:06] [insider] 186 recent Form 4 filings, 16 new
-[16:37:10] [insider] 2 open-market trades found (1 buys)
-[16:37:10] [network] 2 new signals saved
-[16:37:10] [network] 9 candidates scored, 2 cleared the bar of 75
-[16:37:10] [network]    90 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[16:37:10] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
-[16:37:10] [trader] red-day brake: SPY -1.11%, no new buys today
-[16:37:10] [trader] skip TMS: red-day brake (SPY -1.11%)
-[16:37:10] [trader] skip JBS: red-day brake (SPY -1.11%)
-[16:37:11] [network] run complete
+[16:52:13] [network] run start, mode=live
+[16:52:13] [house] 0 new electronic PTRs in the last 30 days
+[16:52:13] [house] 0 stock trades parsed
+[16:52:13] [senate] home 200, csrf found
+[16:52:13] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[16:52:14] [senate] 0 new electronic PTRs
+[16:52:14] [senate] 0 stock trades parsed
+[16:52:19] [insider] 189 recent Form 4 filings, 18 new
+[16:52:24] [insider] 0 open-market trades found (0 buys)
+[16:52:24] [network] 0 new signals saved
+[16:52:24] [network] 8 candidates scored, 2 cleared the bar of 75
+[16:52:24] [network]    90 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[16:52:24] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[16:52:25] [trader] skip TMS: cooldown: lost money on it in the last 7 days
+[16:52:25] [network] run complete
