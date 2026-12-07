@@ -1048,3 +1048,4 @@
 {"signal": "F4-0001510281-26-000511-buy", "ticker": "DXYZ", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$3,505,294 buy +20"], "date": "2026-12-07"}
 {"signal": "F4-0001510281-26-000509-buy", "ticker": "GRX", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($13,037)"], "date": "2026-12-07"}
 {"signal": "F4-0001510281-26-000508-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$419,055 buy +15"], "date": "2026-12-07"}
+{"signal": "F4-0001374339-26-000012-buy", "ticker": "PMN", "person": "Milbury Max A.", "source": "insider", "score": 0, "reasons": ["too small ($16,919)"], "date": "2026-12-07"}
