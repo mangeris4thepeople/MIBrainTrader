@@ -1062,3 +1062,9 @@
 {"signal": "F4-0001193125-26-489628-buy", "ticker": "PBHC", "person": "Dowd James A.", "source": "insider", "score": 0, "reasons": ["too small ($5,785)"], "date": "2026-12-07"}
 {"signal": "F4-0001019966-26-000010-buy", "ticker": "CCB", "person": "HOVDE STEVEN D", "source": "insider", "score": 0, "reasons": ["too small ($6,726)"], "date": "2026-12-07"}
 {"signal": "F4-0001398344-26-021490-buy", "ticker": "BPRE", "person": "KAMFAR RAMIN", "source": "insider", "score": 73, "reasons": ["director +8", "$1,940,496 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-07"}
+{"signal": "F4-0001166573-26-000006-buy", "ticker": "GYRO", "person": "TOWERVIEW LLC", "source": "insider", "score": 0, "reasons": ["too small ($14,638)"], "date": "2026-12-07"}
+{"signal": "F4-0001178913-26-005568-buy", "ticker": "PRFX", "person": "GELLER EHUD", "source": "insider", "score": 0, "reasons": ["price $1.63 under minimum"], "date": "2026-12-07"}
+{"signal": "F4-0001178913-26-005567-buy", "ticker": "PRFX", "person": "GELLER EHUD", "source": "insider", "score": 0, "reasons": ["price $1.63 under minimum"], "date": "2026-12-07"}
+{"signal": "F4-0001493152-26-055613-buy", "ticker": "BOF", "person": "Healy Eric", "source": "insider", "score": 0, "reasons": ["too small ($14,900)"], "date": "2026-12-07"}
+{"signal": "F4-0001493152-26-055611-buy", "ticker": "ASPS", "person": "Benefit Street Partners LLC", "source": "insider", "score": 55, "reasons": ["fund 10% owner -10", "$402,939 buy +15", "1 other buyer(s) in 30d +10"], "date": "2026-12-07"}
+{"signal": "F4-0001398344-26-021498-buy", "ticker": "SPE", "person": "GOLDSTEIN PHILLIP", "source": "insider", "score": 70, "reasons": ["senior exec (Chairman and Secretary) +15", "$136,332 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-07"}
