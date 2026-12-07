@@ -119,6 +119,10 @@
   "sector": "Services and other",
   "sic": "7389"
  },
+ "CUBI": {
+  "sector": "Banks and lenders",
+  "sic": "6022"
+ },
  "CVS": {
   "sector": "Retail and distribution",
   "sic": "5912"
