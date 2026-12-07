@@ -158,3 +158,5 @@
 {"date": "2026-12-04", "ticker": "CWBC", "score": 78, "source": "insider", "person": "BARTLEIN ROBERT", "reason": "red-day brake (SPY -1.28%)"}
 {"date": "2026-12-04", "ticker": "NBBK", "score": 70, "source": "insider", "person": "CAMPANELLI JOSEPH P", "reason": "red-day brake (SPY -1.31%)"}
 {"date": "2026-12-07", "ticker": "TMS", "score": 80, "source": "insider", "person": "Brown Michael Ashby Sutherland", "reason": "cooldown: lost money on it in the last 7 days"}
+{"date": "2026-12-07", "ticker": "TMS", "score": 90, "source": "insider", "person": "Brown Michael Ashby Sutherland", "reason": "red-day brake (SPY -1.11%)"}
+{"date": "2026-12-07", "ticker": "JBS", "score": 78, "source": "insider", "person": "Batista Joesley Mendonca", "reason": "red-day brake (SPY -1.11%)"}

@@ -1,15 +1,17 @@
-[16:21:53] [network] run start, mode=live
-[16:21:53] [house] 0 new electronic PTRs in the last 30 days
-[16:21:53] [house] 0 stock trades parsed
-[16:21:53] [senate] home 200, csrf found
-[16:21:53] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[16:21:54] [senate] 0 new electronic PTRs
-[16:21:54] [senate] 0 stock trades parsed
-[16:21:55] [insider] 190 recent Form 4 filings, 22 new
-[16:22:00] [insider] 1 open-market trades found (1 buys)
-[16:22:00] [network] 1 new signals saved
-[16:22:00] [network] 9 candidates scored, 2 cleared the bar of 75
-[16:22:00] [network]    90 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[16:22:00] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
-[16:22:01] [trader] skip TMS: cooldown: lost money on it in the last 7 days
-[16:22:01] [network] run complete
+[16:37:04] [network] run start, mode=live
+[16:37:04] [house] 0 new electronic PTRs in the last 30 days
+[16:37:04] [house] 0 stock trades parsed
+[16:37:04] [senate] home 200, csrf found
+[16:37:04] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[16:37:05] [senate] 0 new electronic PTRs
+[16:37:05] [senate] 0 stock trades parsed
+[16:37:06] [insider] 186 recent Form 4 filings, 16 new
+[16:37:10] [insider] 2 open-market trades found (1 buys)
+[16:37:10] [network] 2 new signals saved
+[16:37:10] [network] 9 candidates scored, 2 cleared the bar of 75
+[16:37:10] [network]    90 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[16:37:10] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[16:37:10] [trader] red-day brake: SPY -1.11%, no new buys today
+[16:37:10] [trader] skip TMS: red-day brake (SPY -1.11%)
+[16:37:10] [trader] skip JBS: red-day brake (SPY -1.11%)
+[16:37:11] [network] run complete
