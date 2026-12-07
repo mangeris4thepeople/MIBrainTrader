@@ -1059,3 +1059,4 @@
 {"signal": "F4-0001182944-26-000010-buy", "ticker": "SCND", "person": "MOORE JOHN A", "source": "insider", "score": 0, "reasons": ["too small ($13,632)"], "date": "2026-12-07"}
 {"signal": "H-20037960-0", "ticker": "PG", "person": "Lloyd Doggett", "source": "congress", "score": 43, "reasons": ["filed in 18d +8"], "date": "2026-12-07"}
 {"signal": "F4-0002141866-26-000008-buy", "ticker": "TISI", "person": "Roeder Clinton William", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-07"}
+{"signal": "F4-0001193125-26-489628-buy", "ticker": "PBHC", "person": "Dowd James A.", "source": "insider", "score": 0, "reasons": ["too small ($5,785)"], "date": "2026-12-07"}
