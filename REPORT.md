@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-07 17:07 UTC. Paper account, no real money._
+_Updated 2026-12-07 17:23 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,237.08 | $-103.90 | $-2,762.92 (-2.76%) | $-102.33 | $100 |
+| $97,213.45 | $-127.53 | $-2,786.55 (-2.79%) | $-103.21 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $180.09 | $+33.92 | insider Szlosek Thomas A (score 90) |
-| EPSN | 266 | $5.58 | $5.36 | $-58.52 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $23.18 | $-5.12 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.45 | $+51.24 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.86 | $-39.96 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.91 | $-6.45 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $83.31 | $+70.57 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $49.31 | $-59.59 | insider Calvert Christopher P (score 95) |
+| AN | 16 | $177.97 | $179.93 | $+31.36 | insider Szlosek Thomas A (score 90) |
+| EPSN | 266 | $5.58 | $5.35 | $-62.48 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $23.14 | $-8.13 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.40 | $+40.53 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.84 | $-43.66 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.88 | $-12.47 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $83.09 | $+66.60 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $49.34 | $-58.12 | insider Calvert Christopher P (score 95) |
 | NTB | 27 | $52.95 | $52.75 | $-5.40 | insider Lynch Mark T (score 68) |
-| OCFC | 83 | $17.90 | $16.57 | $-110.39 | insider Barrett Patrick Sean (score 70) |
-| ROL | 54 | $36.88 | $37.25 | $+19.98 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| OCFC | 83 | $17.90 | $16.64 | $-104.58 | insider Barrett Patrick Sean (score 70) |
+| ROL | 54 | $36.88 | $37.20 | $+17.28 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCM | 236 | $6.24 | $5.91 | $-77.88 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.02 | $+192.40 | insider Hirsch Jeffrey (score 85) |
-| UTMD | 22 | $68.70 | $70.77 | $+45.43 | insider CORNWELL KEVIN L (score 70) |
+| STRZ | 130 | $23.54 | $25.01 | $+190.75 | insider Hirsch Jeffrey (score 85) |
+| UTMD | 22 | $68.70 | $71.10 | $+52.80 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 45
@@ -33,12 +33,15 @@ _Updated 2026-12-07 17:07 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 41
-- Insider buys: 1019
-- Sells tracked: 2584
+- Insider buys: 1022
+- Sells tracked: 2585
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-07 | CUBI | 75 | Sidhu Samvir S. | senior exec (CEO) +15; $359,845 buy +15; fresh (<=3 days) +5 |
+| 2026-12-07 | CZNC | 0 | Shattuck Katherine W | too small ($212) |
+| 2026-12-07 | CZNC | 0 | Pellegrino Frank G | too small ($4,640) |
 | 2026-12-07 | NRIM | 0 | HEGNA SHAUNA | too small ($1,086) |
 | 2026-12-07 | COSM | 65 | Siokas Grigorios | senior exec (Chief Executive Officer) +15; $72,000 buy +5; fresh (<=3 days) +5 |
 | 2026-12-07 | FCPT | 65 | Lenehan William H | senior exec (President and CEO) +15; $99,999 buy +5; fresh (<=3 days) +5 |
@@ -61,6 +64,3 @@ _Updated 2026-12-07 17:07 UTC. Paper account, no real money._
 | 2026-12-07 | PED | 0 | DUKES REAGAN TUCK | too small ($19,000) |
 | 2026-12-07 | TMS | 80 | Brown Michael Ashby Sutherland | senior exec (Chief Executive Officer) +15; $194,665 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20; already up 11% -10 |
 | 2026-12-07 | LNZA | 0 | SITEGROUND CAPITAL LTD | insider trade too old |
-| 2026-12-07 | LNZA | 0 | TZENOV IVO LATCHEZAROV | insider trade too old |
-| 2026-12-07 | GAIA | 0 | Sutherland Paul Howard | too small ($3,856) |
-| 2026-12-07 | DGICA | 65 | DONEGAL MUTUAL INSURANCE CO | 10% owner +5; $335,105 buy +15; fresh (<=3 days) +5 |

@@ -1052,3 +1052,6 @@
 {"signal": "F4-0001193125-26-489020-buy", "ticker": "FCPT", "person": "Lenehan William H", "source": "insider", "score": 65, "reasons": ["senior exec (President and CEO) +15", "$99,999 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-07"}
 {"signal": "F4-0001477932-26-007435-buy", "ticker": "COSM", "person": "Siokas Grigorios", "source": "insider", "score": 65, "reasons": ["senior exec (Chief Executive Officer) +15", "$72,000 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-07"}
 {"signal": "F4-0002048966-26-000004-buy", "ticker": "NRIM", "person": "HEGNA SHAUNA", "source": "insider", "score": 0, "reasons": ["too small ($1,086)"], "date": "2026-12-07"}
+{"signal": "F4-0001667211-26-000034-buy", "ticker": "CZNC", "person": "Pellegrino Frank G", "source": "insider", "score": 0, "reasons": ["too small ($4,640)"], "date": "2026-12-07"}
+{"signal": "F4-0001870473-26-000036-buy", "ticker": "CZNC", "person": "Shattuck Katherine W", "source": "insider", "score": 0, "reasons": ["too small ($212)"], "date": "2026-12-07"}
+{"signal": "F4-0001749894-26-000009-buy", "ticker": "CUBI", "person": "Sidhu Samvir S.", "source": "insider", "score": 75, "reasons": ["senior exec (CEO) +15", "$359,845 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-07"}
