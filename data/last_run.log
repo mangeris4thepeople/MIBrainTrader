@@ -1,19 +1,19 @@
-[19:09:54] [network] run start, mode=live
-[19:09:54] [house] 0 new electronic PTRs in the last 30 days
-[19:09:54] [house] 0 stock trades parsed
-[19:09:54] [senate] home 200, csrf found
-[19:09:54] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[19:09:55] [senate] 0 new electronic PTRs
-[19:09:55] [senate] 0 stock trades parsed
-[19:09:57] [insider] 197 recent Form 4 filings, 8 new
-[19:09:59] [insider] 0 open-market trades found (0 buys)
-[19:09:59] [network] 0 new signals saved
-[19:09:59] [network] 9 candidates scored, 3 cleared the bar of 75
-[19:09:59] [network]    90 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[19:09:59] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
-[19:09:59] [network]    75 CUBI   insider  Sidhu Samvir S.              senior exec (CEO) +15; $359,845 buy +15; fresh (<=3 days) +5
-[19:10:00] [trader] red-day brake: SPY -1.01%, no new buys today
-[19:10:00] [trader] skip TMS: red-day brake (SPY -1.01%)
-[19:10:00] [trader] skip JBS: red-day brake (SPY -1.01%)
-[19:10:00] [trader] skip CUBI: red-day brake (SPY -1.01%)
-[19:10:00] [network] run complete
+[19:25:03] [network] run start, mode=live
+[19:25:03] [house] 0 new electronic PTRs in the last 30 days
+[19:25:03] [house] 0 stock trades parsed
+[19:25:03] [senate] home 200, csrf found
+[19:25:03] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[19:25:03] [senate] 0 new electronic PTRs
+[19:25:03] [senate] 0 stock trades parsed
+[19:25:17] [insider] 202 recent Form 4 filings, 11 new
+[19:25:20] [insider] 0 open-market trades found (0 buys)
+[19:25:20] [network] 0 new signals saved
+[19:25:20] [network] 9 candidates scored, 3 cleared the bar of 75
+[19:25:20] [network]    90 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[19:25:20] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[19:25:20] [network]    75 CUBI   insider  Sidhu Samvir S.              senior exec (CEO) +15; $359,845 buy +15; fresh (<=3 days) +5
+[19:25:20] [trader] red-day brake: SPY -1.13%, no new buys today
+[19:25:20] [trader] skip TMS: red-day brake (SPY -1.13%)
+[19:25:20] [trader] skip JBS: red-day brake (SPY -1.13%)
+[19:25:20] [trader] skip CUBI: red-day brake (SPY -1.13%)
+[19:25:20] [network] run complete
