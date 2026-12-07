@@ -1050,3 +1050,4 @@
 {"signal": "F4-0001510281-26-000508-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$419,055 buy +15"], "date": "2026-12-07"}
 {"signal": "F4-0001374339-26-000012-buy", "ticker": "PMN", "person": "Milbury Max A.", "source": "insider", "score": 0, "reasons": ["too small ($16,919)"], "date": "2026-12-07"}
 {"signal": "F4-0001193125-26-489020-buy", "ticker": "FCPT", "person": "Lenehan William H", "source": "insider", "score": 65, "reasons": ["senior exec (President and CEO) +15", "$99,999 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-07"}
+{"signal": "F4-0001477932-26-007435-buy", "ticker": "COSM", "person": "Siokas Grigorios", "source": "insider", "score": 65, "reasons": ["senior exec (Chief Executive Officer) +15", "$72,000 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-07"}
