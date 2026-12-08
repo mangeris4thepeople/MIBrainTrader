@@ -5,7 +5,7 @@ _Updated 2026-12-08 18:51 UTC. Paper account, no real money._
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,940.03 | $-54.67 | $-3,059.97 (-3.06%) | $-109.28 | $100 |
+| $96,941.53 | $-53.17 | $-3,058.47 (-3.06%) | $-109.23 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -15,12 +15,12 @@ _Updated 2026-12-08 18:51 UTC. Paper account, no real money._
 | EPSN | 266 | $5.58 | $5.36 | $-58.52 | insider Stabell Jason (score 70) |
 | FCPT | 86 | $23.24 | $22.64 | $-51.56 | insider Lenehan William H (score 75) |
 | GPRE | 238 | $12.23 | $12.22 | $-1.12 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $13.00 | $-19.24 | insider Batista Wesley Mendonca (score 83) |
+| JBS | 148 | $13.13 | $13.01 | $-17.79 | insider Batista Wesley Mendonca (score 83) |
 | KYN | 215 | $13.94 | $14.03 | $+19.26 | insider Baker James C (score 85) |
 | LRN | 18 | $79.39 | $82.54 | $+56.70 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $48.54 | $-105.02 | insider Calvert Christopher P (score 95) |
+| MTDR | 59 | $50.32 | $48.55 | $-104.43 | insider Calvert Christopher P (score 95) |
 | NTB | 27 | $52.95 | $52.84 | $-2.83 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.92 | $+56.43 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $37.91 | $+55.89 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCM | 236 | $6.24 | $5.81 | $-101.48 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
