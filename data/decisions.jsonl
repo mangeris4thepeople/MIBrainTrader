@@ -1096,3 +1096,4 @@
 {"signal": "F4-0001035422-26-000023-buy", "ticker": "CTTH", "person": "CTT PHARMACEUTICAL HOLDINGS, INC.", "source": "insider", "score": 0, "reasons": ["too small ($180)"], "date": "2026-12-08"}
 {"signal": "F4-0001654954-26-010435-buy", "ticker": "IDR", "person": "Beaven Richard Scott", "source": "insider", "score": 0, "reasons": ["too small ($7,880)"], "date": "2026-12-08"}
 {"signal": "F4-0000070858-26-000625-buy", "ticker": "BMN", "person": "BANK OF AMERICA CORP /DE/", "source": "insider", "score": 0, "reasons": ["too small ($22,173)"], "date": "2026-12-08"}
+{"signal": "F4-0001628280-26-077908-buy", "ticker": "CWBC", "person": "BARTLEIN ROBERT", "source": "insider", "score": 73, "reasons": ["director +8", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-12-08"}
