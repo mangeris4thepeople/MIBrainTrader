@@ -1,15 +1,15 @@
-[19:06:55] [network] run start, mode=live
-[19:06:56] [house] 0 new electronic PTRs in the last 30 days
-[19:06:56] [house] 0 stock trades parsed
-[19:06:56] [senate] home 200, csrf found
-[19:06:56] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[19:06:56] [senate] 0 new electronic PTRs
-[19:06:56] [senate] 0 stock trades parsed
-[19:06:57] [insider] 219 recent Form 4 filings, 13 new
-[19:07:02] [insider] 2 open-market trades found (1 buys)
-[19:07:02] [network] 2 new signals saved
-[19:07:02] [network] 9 candidates scored, 2 cleared the bar of 75
-[19:07:02] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
-[19:07:02] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
-[19:07:03] [trader] skip TMS: cooldown: lost money on it in the last 7 days
-[19:07:03] [network] run complete
+[19:22:06] [network] run start, mode=live
+[19:22:06] [house] 0 new electronic PTRs in the last 30 days
+[19:22:06] [house] 0 stock trades parsed
+[19:22:06] [senate] home 200, csrf found
+[19:22:06] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[19:22:07] [senate] 0 new electronic PTRs
+[19:22:07] [senate] 0 stock trades parsed
+[19:22:08] [insider] 218 recent Form 4 filings, 11 new
+[19:22:12] [insider] 3 open-market trades found (0 buys)
+[19:22:12] [network] 3 new signals saved
+[19:22:12] [network] 8 candidates scored, 2 cleared the bar of 75
+[19:22:12] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
+[19:22:12] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[19:22:14] [trader] skip TMS: cooldown: lost money on it in the last 7 days
+[19:22:14] [network] run complete
