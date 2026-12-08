@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-08 18:05 UTC. Paper account, no real money._
+_Updated 2026-12-08 18:20 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,914.60 | $-80.10 | $-3,085.40 (-3.09%) | $-110.19 | $100 |
+| $96,921.22 | $-73.48 | $-3,078.78 (-3.08%) | $-109.96 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $175.59 | $-38.08 | insider Szlosek Thomas A (score 90) |
-| CUBI | 26 | $72.67 | $72.85 | $+4.68 | insider Sidhu Samvir S. (score 75) |
-| EPSN | 266 | $5.58 | $5.27 | $-82.43 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.64 | $-51.98 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.16 | $-16.59 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.91 | $-32.56 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $14.02 | $+17.20 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $82.98 | $+64.62 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $48.53 | $-105.31 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.96 | $+0.27 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.91 | $+55.89 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCM | 236 | $6.24 | $5.79 | $-106.20 | insider Bilger Bruce R (score 68) |
+| AN | 16 | $177.97 | $175.98 | $-31.84 | insider Szlosek Thomas A (score 90) |
+| CUBI | 26 | $72.67 | $73.05 | $+9.88 | insider Sidhu Samvir S. (score 75) |
+| EPSN | 266 | $5.58 | $5.27 | $-82.46 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.66 | $-50.27 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.19 | $-9.45 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.98 | $-22.20 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $14.00 | $+12.94 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $82.69 | $+59.31 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $48.56 | $-103.84 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.87 | $-2.16 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.88 | $+53.73 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCM | 236 | $6.24 | $5.81 | $-101.48 | insider Bilger Bruce R (score 68) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.40 | $+111.80 | insider Hirsch Jeffrey (score 85) |
-| UTMD | 22 | $68.70 | $69.92 | $+26.84 | insider CORNWELL KEVIN L (score 70) |
+| STRZ | 130 | $23.54 | $24.28 | $+96.20 | insider Hirsch Jeffrey (score 85) |
+| UTMD | 22 | $68.70 | $69.90 | $+26.40 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 46
@@ -33,12 +33,14 @@ _Updated 2026-12-08 18:05 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 42
-- Insider buys: 1054
-- Sells tracked: 2643
+- Insider buys: 1056
+- Sells tracked: 2644
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-08 | MOB | 0 | Elkayam Oren | too small ($6,710) |
+| 2026-12-08 | FRST | 0 | Saunders Jason Brock | too small ($6,580) |
 | 2026-12-08 | ESE | 68 | Abson Jeremy | director +8; $394,276 buy +15; fresh (<=3 days) +5 |
 | 2026-12-08 | FRST | 0 | Weichert Margaret M | too small ($3,825) |
 | 2026-12-08 | COSM | 0 | Siokas Grigorios | price $2.56 under minimum |
@@ -62,5 +64,3 @@ _Updated 2026-12-08 18:05 UTC. Paper account, no real money._
 | 2026-12-07 | SPE | 70 | GOLDSTEIN PHILLIP | senior exec (Chairman and Secretary) +15; $136,332 buy +10; fresh (<=3 days) +5 |
 | 2026-12-07 | ASPS | 55 | Benefit Street Partners LLC | fund 10% owner -10; $402,939 buy +15; 1 other buyer(s) in 30d +10 |
 | 2026-12-07 | BOF | 0 | Healy Eric | too small ($14,900) |
-| 2026-12-07 | PRFX | 0 | GELLER EHUD | price $1.63 under minimum |
-| 2026-12-07 | PRFX | 0 | GELLER EHUD | price $1.63 under minimum |

@@ -1088,3 +1088,5 @@
 {"signal": "F4-0001477932-26-007460-buy", "ticker": "COSM", "person": "Siokas Grigorios", "source": "insider", "score": 0, "reasons": ["price $2.56 under minimum"], "date": "2026-12-08"}
 {"signal": "F4-0001193125-26-490572-buy", "ticker": "FRST", "person": "Weichert Margaret M", "source": "insider", "score": 0, "reasons": ["too small ($3,825)"], "date": "2026-12-08"}
 {"signal": "F4-0001783201-26-000008-buy", "ticker": "ESE", "person": "Abson Jeremy", "source": "insider", "score": 68, "reasons": ["director +8", "$394,276 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-08"}
+{"signal": "F4-0001193125-26-490709-buy", "ticker": "FRST", "person": "Saunders Jason Brock", "source": "insider", "score": 0, "reasons": ["too small ($6,580)"], "date": "2026-12-08"}
+{"signal": "F4-0001213900-26-127545-buy", "ticker": "MOB", "person": "Elkayam Oren", "source": "insider", "score": 0, "reasons": ["too small ($6,710)"], "date": "2026-12-08"}
