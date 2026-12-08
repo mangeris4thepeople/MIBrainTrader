@@ -1097,3 +1097,8 @@
 {"signal": "F4-0001654954-26-010435-buy", "ticker": "IDR", "person": "Beaven Richard Scott", "source": "insider", "score": 0, "reasons": ["too small ($7,880)"], "date": "2026-12-08"}
 {"signal": "F4-0000070858-26-000625-buy", "ticker": "BMN", "person": "BANK OF AMERICA CORP /DE/", "source": "insider", "score": 0, "reasons": ["too small ($22,173)"], "date": "2026-12-08"}
 {"signal": "F4-0001628280-26-077908-buy", "ticker": "CWBC", "person": "BARTLEIN ROBERT", "source": "insider", "score": 73, "reasons": ["director +8", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-12-08"}
+{"signal": "F4-0001493152-26-055844-buy", "ticker": "ATCH", "person": "Patel Sandip I", "source": "insider", "score": 0, "reasons": ["price $0.08 under minimum"], "date": "2026-12-08"}
+{"signal": "F4-0000906131-26-000006-buy", "ticker": "DDS", "person": "CONNOR ROBERT C", "source": "insider", "score": 68, "reasons": ["director +8", "$515,000 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-08"}
+{"signal": "F4-0001398344-26-021599-buy", "ticker": "SWZ", "person": "GOLDSTEIN PHILLIP", "source": "insider", "score": 60, "reasons": ["officer +10", "$59,896 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-08"}
+{"signal": "F4-0001380615-26-000025-buy", "ticker": "GLXY", "person": "Novogratz Michael", "source": "insider", "score": 100, "reasons": ["senior exec (Chief Executive Officer) +15", "$4,017,013 buy +20", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-08"}
+{"signal": "F4-0001628280-26-077915-buy", "ticker": "OPAL", "person": "Comora Mark S", "source": "insider", "score": 0, "reasons": ["price $0.88 under minimum"], "date": "2026-12-08"}
