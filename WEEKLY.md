@@ -1,11 +1,11 @@
 # MIBrain Weekly Tally
 
-_Updated 2026-12-08 18:20 UTC. Paper account. Raw data: data/weekly/2026-W50.json_
+_Updated 2026-12-08 18:36 UTC. Paper account. Raw data: data/weekly/2026-W50.json_
 
 ## This week (2026-12-07 to 2026-12-11)
 
-- P&L $-389.03 over 2 trading days vs target $200
-- S&P 500 (SPY) this week: -0.61% (Friday to Friday close)
+- P&L $-391.85 over 2 trading days vs target $200
+- S&P 500 (SPY) this week: -0.67% (Friday to Friday close)
 - Trades opened 1, closed 1 (0 wins, 1 losses, win rate 0%), entries cancelled 0
 - Average win n/a, average loss $-120.35, realized $-120.35
 - Exits: stop loss 1
@@ -15,30 +15,30 @@ _Updated 2026-12-08 18:20 UTC. Paper account. Raw data: data/weekly/2026-W50.jso
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| 75-84 | 1 | 0 | 0 | $+0.00 | $+9.88 |
+| 75-84 | 1 | 0 | 0 | $+0.00 | $+11.96 |
 | 65-74 | 0 | 1 | 0 | $-120.35 | $+0.00 |
 
 **By source**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| insider | 1 | 1 | 0 | $-120.35 | $+9.88 |
+| insider | 1 | 1 | 0 | $-120.35 | $+11.96 |
 
 **By insider type**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Senior exec | 1 | 1 | 0 | $-120.35 | $+9.88 |
+| Senior exec | 1 | 1 | 0 | $-120.35 | $+11.96 |
 
 **By sector**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Banks and lenders | 1 | 1 | 0 | $-120.35 | $+9.88 |
+| Banks and lenders | 1 | 1 | 0 | $-120.35 | $+11.96 |
 
 ## Since start
 
-- P&L $-3,078.78 over 28 trading days vs target $2,800
+- P&L $-3,081.60 over 28 trading days vs target $2,800
 - Trades opened 46, closed 29 (4 wins, 25 losses, win rate 14%), entries cancelled 0
 - Average win $+333.75, average loss $-170.71, realized $-2,932.72
 - Exits: stop loss 25, take profit 4
@@ -48,25 +48,25 @@ _Updated 2026-12-08 18:20 UTC. Paper account. Raw data: data/weekly/2026-W50.jso
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| 65-74 | 22 | 14 | 1 | $-1,437.52 | $-100.39 |
-| 85+ | 12 | 5 | 0 | $-1,284.19 | $-67.83 |
-| 75-84 | 12 | 9 | 3 | $+22.31 | $-8.86 |
+| 65-74 | 22 | 14 | 1 | $-1,437.52 | $-102.41 |
+| 85+ | 12 | 5 | 0 | $-1,284.19 | $-66.42 |
+| 75-84 | 12 | 9 | 3 | $+22.31 | $-3.02 |
 | unknown | 0 | 1 | 0 | $-233.32 | $+0.00 |
 
 **By source**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| insider | 46 | 28 | 4 | $-2,699.40 | $-177.08 |
+| insider | 46 | 28 | 4 | $-2,699.40 | $-171.83 |
 | unknown | 0 | 1 | 0 | $-233.32 | $+0.00 |
 
 **By insider type**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Senior exec | 25 | 14 | 1 | $-2,052.60 | $-154.83 |
-| Director | 17 | 12 | 3 | $-379.48 | $-66.53 |
-| 10% owner | 3 | 2 | 0 | $-267.32 | $+53.73 |
+| Senior exec | 25 | 14 | 1 | $-2,052.60 | $-152.63 |
+| Director | 17 | 12 | 3 | $-379.48 | $-64.84 |
+| 10% owner | 3 | 2 | 0 | $-267.32 | $+55.08 |
 | Other officer | 1 | 0 | 0 | $+0.00 | $-9.45 |
 | Unknown | 0 | 1 | 0 | $-233.32 | $+0.00 |
 
@@ -75,17 +75,17 @@ _Updated 2026-12-08 18:20 UTC. Paper account. Raw data: data/weekly/2026-W50.jso
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
 | Technology | 7 | 6 | 1 | $-413.81 | $+0.00 |
-| Banks and lenders | 7 | 4 | 0 | $-491.34 | $+7.72 |
+| Banks and lenders | 7 | 4 | 0 | $-491.34 | $+9.40 |
 | Health care and biotech | 6 | 5 | 3 | $+635.16 | $+26.40 |
-| Retail and distribution | 5 | 4 | 0 | $-760.21 | $-63.68 |
-| Energy | 4 | 2 | 0 | $-517.59 | $-186.30 |
-| Real estate and REITs | 4 | 2 | 0 | $-418.58 | $-50.27 |
-| Unknown | 3 | 2 | 0 | $-355.53 | $-88.54 |
-| Services and other | 2 | 0 | 0 | $+0.00 | $+113.04 |
+| Retail and distribution | 5 | 4 | 0 | $-760.21 | $-46.08 |
+| Energy | 4 | 2 | 0 | $-517.59 | $-190.92 |
+| Real estate and REITs | 4 | 2 | 0 | $-418.58 | $-51.56 |
+| Unknown | 3 | 2 | 0 | $-355.53 | $-82.03 |
+| Services and other | 2 | 0 | 0 | $+0.00 | $+111.60 |
 | Industrials and manufacturing | 2 | 1 | 0 | $-201.60 | $-9.45 |
 | Insurance | 1 | 1 | 0 | $-119.70 | $+0.00 |
 | Brokers and asset managers | 1 | 0 | 0 | $+0.00 | $+0.00 |
-| Media and telecom | 1 | 0 | 0 | $+0.00 | $+96.20 |
+| Media and telecom | 1 | 0 | 0 | $+0.00 | $+79.30 |
 | Transport and autos | 1 | 1 | 0 | $-114.32 | $+0.00 |
 | Utilities | 1 | 1 | 0 | $-175.20 | $+0.00 |
-| Food and beverage | 1 | 0 | 0 | $+0.00 | $-22.20 |
+| Food and beverage | 1 | 0 | 0 | $+0.00 | $-18.50 |
