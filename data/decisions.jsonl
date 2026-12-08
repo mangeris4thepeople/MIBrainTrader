@@ -1083,3 +1083,4 @@
 {"signal": "F4-0001628280-26-077780-buy", "ticker": "FSBC", "person": "Perry-Smith Robert Truxtun", "source": "insider", "score": 63, "reasons": ["director +8", "$198,450 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-08"}
 {"signal": "F4-0000919574-26-008383-buy", "ticker": "LAB", "person": "Casdin Partners Master Fund, L.P.", "source": "insider", "score": 73, "reasons": ["director +8", "$1,597,921 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-08"}
 {"signal": "F4-0001493152-26-055727-buy", "ticker": "VENU", "person": "ROTH JAY W", "source": "insider", "score": 0, "reasons": ["too small ($10,000)"], "date": "2026-12-08"}
+{"signal": "F4-0000070858-26-000624-buy", "ticker": "BMN", "person": "BANK OF AMERICA CORP /DE/", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-08"}
