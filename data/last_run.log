@@ -1,17 +1,15 @@
-[14:44:41] [network] run start, mode=live
-[14:44:41] [house] 0 new electronic PTRs in the last 30 days
-[14:44:41] [house] 0 stock trades parsed
-[14:44:42] [senate] home 200, csrf found
-[14:44:42] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[14:44:42] [senate] 0 new electronic PTRs
-[14:44:42] [senate] 0 stock trades parsed
-[14:44:48] [insider] 157 recent Form 4 filings, 157 new
-[14:45:58] [insider] 33 open-market trades found (15 buys)
-[14:45:58] [network] 33 new signals saved
-[14:46:00] [network] 24 candidates scored, 3 cleared the bar of 75
-[14:46:00] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
-[14:46:00] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
-[14:46:00] [network]    75 CUBI   insider  Sidhu Samvir S.              senior exec (CEO) +15; $359,845 buy +15; fresh (<=3 days) +5
-[14:46:00] [trader] skip TMS: cooldown: lost money on it in the last 7 days
-[14:46:01] [trader] BUY 26 CUBI @~$72.55 ($1,886) score 75: insider Sidhu Samvir S.
-[14:46:01] [network] run complete
+[15:01:04] [network] run start, mode=live
+[15:01:04] [house] 0 new electronic PTRs in the last 30 days
+[15:01:04] [house] 0 stock trades parsed
+[15:01:04] [senate] home 200, csrf found
+[15:01:05] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[15:01:05] [senate] 0 new electronic PTRs
+[15:01:05] [senate] 0 stock trades parsed
+[15:01:09] [insider] 162 recent Form 4 filings, 19 new
+[15:01:16] [insider] 1 open-market trades found (0 buys)
+[15:01:16] [network] 1 new signals saved
+[15:01:17] [network] 8 candidates scored, 2 cleared the bar of 75
+[15:01:17] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
+[15:01:17] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[15:01:18] [trader] skip TMS: cooldown: lost money on it in the last 7 days
+[15:01:18] [network] run complete
