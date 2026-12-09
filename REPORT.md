@@ -1,29 +1,29 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-09 15:28 UTC. Paper account, no real money._
+_Updated 2026-12-09 15:43 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,102.46 | $+268.17 | $-2,897.54 (-2.90%) | $-99.92 | $100 |
+| $97,063.40 | $+229.11 | $-2,936.60 (-2.94%) | $-101.26 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $177.42 | $-8.80 | insider Szlosek Thomas A (score 90) |
-| CUBI | 26 | $72.67 | $73.71 | $+27.04 | insider Sidhu Samvir S. (score 75) |
-| EPSN | 266 | $5.58 | $5.54 | $-11.97 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.63 | $-52.30 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.39 | $+38.15 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $13.07 | $-8.14 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $14.07 | $+29.02 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $83.96 | $+82.26 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $47.79 | $-149.27 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.95 | $+0.00 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $38.27 | $+75.33 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $175.99 | $-31.68 | insider Szlosek Thomas A (score 90) |
+| CUBI | 26 | $72.67 | $73.76 | $+28.34 | insider Sidhu Samvir S. (score 75) |
+| EPSN | 266 | $5.58 | $5.53 | $-14.63 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.67 | $-48.98 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.37 | $+33.39 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $13.08 | $-7.40 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $14.07 | $+27.95 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $83.58 | $+75.42 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $47.74 | $-151.93 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $53.02 | $+1.89 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $38.12 | $+66.96 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.43 | $+115.70 | insider Hirsch Jeffrey (score 85) |
+| STRZ | 130 | $23.54 | $24.45 | $+118.62 | insider Hirsch Jeffrey (score 85) |
 | UTMD | 22 | $68.70 | $69.70 | $+22.11 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
