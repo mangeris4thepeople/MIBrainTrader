@@ -1155,3 +1155,4 @@
 {"signal": "F4-0001477932-26-007474-buy", "ticker": "COSM", "person": "Siokas Grigorios", "source": "insider", "score": 0, "reasons": ["price $2.27 under minimum"], "date": "2026-12-09"}
 {"signal": "F4-0001189422-26-000037-buy", "ticker": "LKFN", "person": "WELCH M SCOTT", "source": "insider", "score": 68, "reasons": ["director +8", "$278,000 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-09"}
 {"signal": "F4-0001104659-26-135857-buy", "ticker": "CTRN", "person": "Liu Chaoyang (Charles)", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-09"}
+{"signal": "F4-0002047774-26-000009-buy", "ticker": "BLBD", "person": "Thau Daniel Mark", "source": "insider", "score": 0, "reasons": ["too small ($21,363)"], "date": "2026-12-09"}
