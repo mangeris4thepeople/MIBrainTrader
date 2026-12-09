@@ -1,21 +1,19 @@
-[19:18:35] [network] run start, mode=live
-[19:18:35] [house] 0 new electronic PTRs in the last 30 days
-[19:18:35] [house] 0 stock trades parsed
-[19:18:36] [senate] home 200, csrf found
-[19:18:36] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[19:18:37] [senate] 0 new electronic PTRs
-[19:18:37] [senate] 0 stock trades parsed
-[19:18:45] [insider] 197 recent Form 4 filings, 18 new
-[19:18:52] [insider] 2 open-market trades found (2 buys)
-[19:18:52] [network] 2 new signals saved
-[19:18:53] [network] 12 candidates scored, 4 cleared the bar of 75
-[19:18:53] [network]   100 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[19:18:53] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
-[19:18:53] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
-[19:18:53] [network]    75 BULL   insider  Wang Anquan                  senior exec (Chief Executive Officer) +15; $777,500 buy +15; fresh (<=3 days) +5
-[19:18:55] [trader] red-day brake: SPY -1.05%, no new buys today
-[19:18:55] [trader] skip GLXY: red-day brake (SPY -1.05%)
-[19:18:55] [trader] skip TMS: red-day brake (SPY -1.05%)
-[19:18:55] [trader] skip JBS: red-day brake (SPY -1.05%)
-[19:18:55] [trader] skip BULL: red-day brake (SPY -1.05%)
-[19:18:57] [network] run complete
+[19:33:59] [network] run start, mode=live
+[19:33:59] [house] 0 new electronic PTRs in the last 30 days
+[19:33:59] [house] 0 stock trades parsed
+[19:33:59] [senate] home 200, csrf found
+[19:34:00] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[19:34:00] [senate] 0 new electronic PTRs
+[19:34:00] [senate] 0 stock trades parsed
+[19:34:10] [insider] 197 recent Form 4 filings, 7 new
+[19:34:12] [insider] 1 open-market trades found (1 buys)
+[19:34:12] [network] 1 new signals saved
+[19:34:13] [network] 11 candidates scored, 4 cleared the bar of 75
+[19:34:13] [network]   100 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[19:34:13] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
+[19:34:13] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[19:34:13] [network]    75 BULL   insider  Wang Anquan                  senior exec (Chief Executive Officer) +15; $777,500 buy +15; fresh (<=3 days) +5
+[19:34:15] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[19:34:15] [trader] skip TMS: cooldown: lost money on it in the last 7 days
+[19:34:15] [trader] skip BULL: sector cap: already 2 in Brokers and asset managers
+[19:34:17] [network] run complete
