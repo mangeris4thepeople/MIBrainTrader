@@ -1161,3 +1161,5 @@
 {"signal": "H-20037940-1", "ticker": "PFE", "person": "Maria Elvira Salazar", "source": "congress", "score": 35, "reasons": [], "date": "2026-12-09"}
 {"signal": "F4-0001193125-26-491874-buy", "ticker": "WSBK", "person": "Snow John Ingalls III", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-09"}
 {"signal": "F4-0001628280-26-078091-buy", "ticker": "GRNT", "person": "MCCARTNEY JOHN", "source": "insider", "score": 0, "reasons": ["too small ($10,660)"], "date": "2026-12-09"}
+{"signal": "F4-0001628280-26-078095-buy", "ticker": "CWGL", "person": "STEINBERG JOSEPH S", "source": "insider", "score": 63, "reasons": ["director +8", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-09"}
+{"signal": "F4-0001628280-26-078094-buy", "ticker": "CWGL", "person": "Cumming John D.", "source": "insider", "score": 63, "reasons": ["director +8", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-09"}
