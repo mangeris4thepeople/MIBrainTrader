@@ -1,29 +1,29 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-09 16:14 UTC. Paper account, no real money._
+_Updated 2026-12-09 16:29 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,974.70 | $+140.41 | $-3,025.30 (-3.03%) | $-104.32 | $100 |
+| $96,998.27 | $+163.98 | $-3,001.73 (-3.00%) | $-103.51 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $175.32 | $-42.32 | insider Szlosek Thomas A (score 90) |
-| CUBI | 26 | $72.67 | $73.42 | $+19.50 | insider Sidhu Samvir S. (score 75) |
-| EPSN | 266 | $5.58 | $5.46 | $-30.59 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.66 | $-49.41 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.40 | $+41.72 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $13.12 | $-2.22 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $14.07 | $+27.95 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $83.37 | $+71.64 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $48.01 | $-136.59 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.75 | $-5.40 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.31 | $+23.22 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $175.16 | $-45.04 | insider Szlosek Thomas A (score 90) |
+| CUBI | 26 | $72.67 | $73.67 | $+26.00 | insider Sidhu Samvir S. (score 75) |
+| EPSN | 266 | $5.58 | $5.38 | $-53.20 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.68 | $-48.55 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.45 | $+51.24 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $13.10 | $-4.44 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $14.10 | $+33.33 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $83.48 | $+73.71 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $48.04 | $-134.52 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.86 | $-2.43 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.73 | $+45.63 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.25 | $+91.65 | insider Hirsch Jeffrey (score 85) |
+| STRZ | 130 | $23.54 | $24.24 | $+91.00 | insider Hirsch Jeffrey (score 85) |
 | UTMD | 22 | $68.70 | $69.71 | $+22.22 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -32,12 +32,13 @@ _Updated 2026-12-09 16:14 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 42
-- Insider buys: 1117
+- Insider buys: 1118
 - Sells tracked: 2690
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-09 | SRTS | 0 | Sardano Joseph C | price $2.00 under minimum |
 | 2026-12-09 | XBIT | 0 | Kuendig Thomas Martin | price $2.23 under minimum |
 | 2026-12-09 | BY | 58 | Stewart Pamela C | director +8; $65,170 buy +5; fresh (<=3 days) +5 |
 | 2026-12-09 | ELTK | 0 | Nissan Yitzhak | too small ($3,946) |
@@ -62,4 +63,3 @@ _Updated 2026-12-09 16:14 UTC. Paper account, no real money._
 | 2026-12-09 | TSM | 0 | Ku Yao-Ching | too small ($3,437) |
 | 2026-12-09 | TSM | 0 | Lu Chin-Sheng | too small ($2,735) |
 | 2026-12-09 | TSM | 0 | Lin Shyue-Shyh | too small ($3,367) |
-| 2026-12-09 | TSM | 0 | Lu Lee-Chung | too small ($3,717) |
