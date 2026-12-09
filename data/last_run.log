@@ -1,17 +1,17 @@
-[16:29:27] [network] run start, mode=live
-[16:29:28] [house] 0 new electronic PTRs in the last 30 days
-[16:29:28] [house] 0 stock trades parsed
-[16:29:28] [senate] home 200, csrf found
-[16:29:28] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[16:29:29] [senate] 0 new electronic PTRs
-[16:29:29] [senate] 0 stock trades parsed
-[16:29:35] [insider] 211 recent Form 4 filings, 20 new
-[16:29:42] [insider] 1 open-market trades found (1 buys)
-[16:29:42] [network] 1 new signals saved
-[16:29:43] [network] 10 candidates scored, 3 cleared the bar of 75
-[16:29:43] [network]    90 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20; already up 8% -10
-[16:29:43] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
-[16:29:43] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
-[16:29:45] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[16:29:45] [trader] skip TMS: cooldown: lost money on it in the last 7 days
-[16:29:46] [network] run complete
+[16:44:50] [network] run start, mode=live
+[16:44:50] [house] 0 new electronic PTRs in the last 30 days
+[16:44:50] [house] 0 stock trades parsed
+[16:44:50] [senate] home 200, csrf found
+[16:44:51] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[16:44:51] [senate] 0 new electronic PTRs
+[16:44:51] [senate] 0 stock trades parsed
+[16:45:01] [insider] 220 recent Form 4 filings, 12 new
+[16:45:06] [insider] 3 open-market trades found (0 buys)
+[16:45:06] [network] 3 new signals saved
+[16:45:07] [network] 9 candidates scored, 3 cleared the bar of 75
+[16:45:07] [network]   100 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[16:45:07] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
+[16:45:07] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[16:45:11] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[16:45:11] [trader] skip TMS: cooldown: lost money on it in the last 7 days
+[16:45:12] [network] run complete
