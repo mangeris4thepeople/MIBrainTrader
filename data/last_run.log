@@ -1,16 +1,18 @@
-[21:08:43] [network] run start, mode=live
-[21:08:43] [house] 0 new electronic PTRs in the last 30 days
-[21:08:43] [house] 0 stock trades parsed
-[21:08:43] [senate] home 200, csrf found
-[21:08:43] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[21:08:44] [senate] 0 new electronic PTRs
-[21:08:44] [senate] 0 stock trades parsed
-[21:08:46] [insider] 166 recent Form 4 filings, 84 new
-[21:09:28] [insider] 26 open-market trades found (5 buys)
-[21:09:28] [network] 26 new signals saved
-[21:09:28] [network] 13 candidates scored, 3 cleared the bar of 75
-[21:09:28] [network]   100 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[21:09:28] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
-[21:09:28] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
-[21:09:28] [network] market closed: scored only, no orders
-[21:09:28] [network] run complete
+[14:40:34] [network] run start, mode=live
+[14:40:34] [house] 0 new electronic PTRs in the last 30 days
+[14:40:34] [house] 0 stock trades parsed
+[14:40:34] [senate] home 200, csrf found
+[14:40:35] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[14:40:35] [senate] 0 new electronic PTRs
+[14:40:35] [senate] 0 stock trades parsed
+[14:40:52] [insider] 171 recent Form 4 filings, 171 new
+[14:41:47] [insider] 57 open-market trades found (47 buys)
+[14:41:47] [network] 57 new signals saved
+[14:41:51] [network] 56 candidates scored, 3 cleared the bar of 75
+[14:41:51] [network]   100 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[14:41:51] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
+[14:41:51] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[14:41:52] [trader] CLOSED SCM by bracket: exit 5.72, P&L -122.72, order {'type': 'stop', 'stop_price': '5.72', 'limit_price': None, 'filled_qty': '236', 'filled_avg_price': '5.72', 'filled_at': '2026-12-08T20:55:53.591712Z', 'status': 'filled'}
+[14:41:53] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[14:41:53] [trader] skip TMS: cooldown: lost money on it in the last 7 days
+[14:41:54] [network] run complete

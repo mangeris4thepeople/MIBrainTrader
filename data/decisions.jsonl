@@ -1102,3 +1102,50 @@
 {"signal": "F4-0001398344-26-021599-buy", "ticker": "SWZ", "person": "GOLDSTEIN PHILLIP", "source": "insider", "score": 60, "reasons": ["officer +10", "$59,896 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-08"}
 {"signal": "F4-0001380615-26-000025-buy", "ticker": "GLXY", "person": "Novogratz Michael", "source": "insider", "score": 100, "reasons": ["senior exec (Chief Executive Officer) +15", "$4,017,013 buy +20", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-08"}
 {"signal": "F4-0001628280-26-077915-buy", "ticker": "OPAL", "person": "Comora Mark S", "source": "insider", "score": 0, "reasons": ["price $0.88 under minimum"], "date": "2026-12-08"}
+{"signal": "F4-0001094891-26-000341-buy", "ticker": "AMCI", "person": "Da Shengwei (Sean)", "source": "insider", "score": 0, "reasons": ["too small ($10,583)"], "date": "2026-12-09"}
+{"signal": "F4-0001193125-26-491593-buy", "ticker": "GAIA", "person": "Sutherland Paul Howard", "source": "insider", "score": 0, "reasons": ["too small ($2,330)"], "date": "2026-12-09"}
+{"signal": "F4-0000935596-26-000036-buy", "ticker": "DGICA", "person": "DONEGAL MUTUAL INSURANCE CO", "source": "insider", "score": 65, "reasons": ["10% owner +5", "$355,817 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-09"}
+{"signal": "F4-0001235110-26-000068-buy", "ticker": "BBW", "person": "Hurt J. Christopher", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$243,368 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-09"}
+{"signal": "F4-0002119764-26-000049-buy", "ticker": "CRESY", "person": "Elsztain Alejandro Gustavo", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-09"}
+{"signal": "F4-0002119764-26-000047-buy", "ticker": "CRESY", "person": "Elsztain Alejandro Gustavo", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-09"}
+{"signal": "F4-0001236030-26-000010-buy", "ticker": "CVM", "person": "KERSTEN GEERT R", "source": "insider", "score": 0, "reasons": ["price $1.05 under minimum"], "date": "2026-12-09"}
+{"signal": "F4-0001831269-26-000005-buy", "ticker": "LUMN", "person": "Johnson Kathleen E", "source": "insider", "score": 55, "reasons": ["senior exec (Chief Executive Officer) +15", "$201,210 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10", "already up 17% since trade -25"], "date": "2026-12-09"}
+{"signal": "F4-0001628280-26-078031-buy", "ticker": "OPAL", "person": "Comora Adam", "source": "insider", "score": 0, "reasons": ["price $0.88 under minimum"], "date": "2026-12-09"}
+{"signal": "F4-0001493152-26-055944-buy", "ticker": "UXIN", "person": "Dai Kun", "source": "insider", "score": 0, "reasons": ["too small ($4,992)"], "date": "2026-12-09"}
+{"signal": "F4-0000929638-26-004586-buy", "ticker": "FRHC", "person": "Lukyanov Sergey", "source": "insider", "score": 50, "reasons": ["officer +10", "$1,645,904 buy +20", "fresh (<=3 days) +5", "already up 21% since trade -25"], "date": "2026-12-09"}
+{"signal": "F4-0002109337-26-000025-buy", "ticker": "OWLS", "person": "WANG CHUN KAI", "source": "insider", "score": 0, "reasons": ["too small ($4,075)"], "date": "2026-12-09"}
+{"signal": "F4-0002150506-26-000009-buy", "ticker": "BHVN", "person": "Yetimoglu John", "source": "insider", "score": 73, "reasons": ["director +8", "$10,967,625 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000868-buy", "ticker": "TSM", "person": "Yuan Lipen", "source": "insider", "score": 0, "reasons": ["too small ($3,016)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000867-buy", "ticker": "TSM", "person": "Yoo Chue-San", "source": "insider", "score": 0, "reasons": ["too small ($3,788)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000866-buy", "ticker": "TSM", "person": "Yeap Choh Fei", "source": "insider", "score": 0, "reasons": ["too small ($4,068)"], "date": "2026-12-09"}
+{"signal": "F4-0001193125-26-491524-buy", "ticker": "YSG", "person": "Yang Donghao", "source": "insider", "score": 0, "reasons": ["price $2.46 under minimum"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000862-buy", "ticker": "TSM", "person": "Mii Yuh-Jier", "source": "insider", "score": 0, "reasons": ["too small ($5,190)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000861-buy", "ticker": "TSM", "person": "Tien Bor-Zen", "source": "insider", "score": 0, "reasons": ["too small ($3,577)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000860-buy", "ticker": "TSM", "person": "Wang Ying-Lang", "source": "insider", "score": 0, "reasons": ["too small ($3,998)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000859-buy", "ticker": "TSM", "person": "Wu Shien-Yang", "source": "insider", "score": 0, "reasons": ["too small ($4,068)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000858-buy", "ticker": "TSM", "person": "Wu Yi-Huang", "source": "insider", "score": 0, "reasons": ["too small ($2,946)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000857-buy", "ticker": "TSM", "person": "Wei Che-Chia", "source": "insider", "score": 0, "reasons": ["too small ($10,942)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000850-buy", "ticker": "TSM", "person": "Lin Chris Horng-Dar", "source": "insider", "score": 0, "reasons": ["too small ($3,437)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000849-buy", "ticker": "TSM", "person": "Lu Lee-Chung", "source": "insider", "score": 0, "reasons": ["too small ($3,717)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000848-buy", "ticker": "TSM", "person": "Lin Shyue-Shyh", "source": "insider", "score": 0, "reasons": ["too small ($3,367)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000847-buy", "ticker": "TSM", "person": "Lu Chin-Sheng", "source": "insider", "score": 0, "reasons": ["too small ($2,735)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000846-buy", "ticker": "TSM", "person": "Ku Yao-Ching", "source": "insider", "score": 0, "reasons": ["too small ($3,437)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000845-buy", "ticker": "TSM", "person": "Jang Syun-Ming", "source": "insider", "score": 0, "reasons": ["too small ($3,577)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000844-buy", "ticker": "TSM", "person": "Lee Chun-Hsien", "source": "insider", "score": 0, "reasons": ["too small ($3,858)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000836-buy", "ticker": "TSM", "person": "Hwang Yuan-Ko", "source": "insider", "score": 0, "reasons": ["too small ($3,016)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000835-buy", "ticker": "TSM", "person": "Huang Jen-Chau", "source": "insider", "score": 0, "reasons": ["too small ($2,104)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000834-buy", "ticker": "TSM", "person": "Hsu Kuo-Chin", "source": "insider", "score": 0, "reasons": ["too small ($4,068)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000833-buy", "ticker": "TSM", "person": "Hou Yung-Chin", "source": "insider", "score": 0, "reasons": ["too small ($4,489)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000832-buy", "ticker": "TSM", "person": "He Jun", "source": "insider", "score": 0, "reasons": ["too small ($3,437)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000831-buy", "ticker": "TSM", "person": "Fang Shu-Hua", "source": "insider", "score": 0, "reasons": ["too small ($3,998)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000824-buy", "ticker": "TSM", "person": "Chang Tzonz-Sheng", "source": "insider", "score": 0, "reasons": ["too small ($3,858)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000823-buy", "ticker": "TSM", "person": "Chen Chih-Ho", "source": "insider", "score": 0, "reasons": ["too small ($2,315)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000822-buy", "ticker": "TSM", "person": "Chuang Juiping", "source": "insider", "score": 0, "reasons": ["too small ($3,577)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000821-buy", "ticker": "TSM", "person": "Chen Pei-Hung", "source": "insider", "score": 0, "reasons": ["too small ($3,367)"], "date": "2026-12-09"}
+{"signal": "F4-0002115263-26-000002-buy", "ticker": "TSM", "person": "Zhang Kevin Xiaoqiang", "source": "insider", "score": 0, "reasons": ["too small ($4,489)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000816-buy", "ticker": "TSM", "person": "Chin Yung-Pei", "source": "insider", "score": 0, "reasons": ["too small ($5,190)"], "date": "2026-12-09"}
+{"signal": "F4-0001104659-26-135737-buy", "ticker": "BZUN", "person": "Wu Junhua", "source": "insider", "score": 70, "reasons": ["officer +10", "$62,400 buy +5", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000815-buy", "ticker": "TSM", "person": "Cao Min", "source": "insider", "score": 0, "reasons": ["too small ($4,068)"], "date": "2026-12-09"}
+{"signal": "F4-0001046179-26-000814-buy", "ticker": "TSM", "person": "Chuang Tzu-Sou", "source": "insider", "score": 0, "reasons": ["too small ($3,507)"], "date": "2026-12-09"}
+{"signal": "F4-0001493152-26-055922-buy", "ticker": "BBCI", "person": "LOO SEE YUEN", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$149,732 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-09"}
+{"signal": "F4-0001178913-26-005600-buy", "ticker": "ELTK", "person": "Nissan Yitzhak", "source": "insider", "score": 0, "reasons": ["too small ($3,946)"], "date": "2026-12-09"}
