@@ -1159,3 +1159,4 @@
 {"signal": "F4-0002061858-26-000009-buy", "ticker": "BULL", "person": "Wang Anquan", "source": "insider", "score": 75, "reasons": ["senior exec (Chief Executive Officer) +15", "$777,500 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-09"}
 {"signal": "H-20037940-0", "ticker": "PFE", "person": "Maria Elvira Salazar", "source": "congress", "score": 35, "reasons": [], "date": "2026-12-09"}
 {"signal": "H-20037940-1", "ticker": "PFE", "person": "Maria Elvira Salazar", "source": "congress", "score": 35, "reasons": [], "date": "2026-12-09"}
+{"signal": "F4-0001193125-26-491874-buy", "ticker": "WSBK", "person": "Snow John Ingalls III", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-09"}
