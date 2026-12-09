@@ -1165,3 +1165,4 @@
 {"signal": "F4-0001628280-26-078094-buy", "ticker": "CWGL", "person": "Cumming John D.", "source": "insider", "score": 63, "reasons": ["director +8", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-09"}
 {"signal": "F4-0001300111-26-000009-buy", "ticker": "SRTS", "person": "Sardano Joseph C", "source": "insider", "score": 0, "reasons": ["price $2.00 under minimum"], "date": "2026-12-09"}
 {"signal": "F4-0001976329-26-000006-buy", "ticker": "EQBK", "person": "Sems Richard M", "source": "insider", "score": 60, "reasons": ["senior exec (Chief Executive Officer, Bank) +15", "fresh (<=3 days) +5"], "date": "2026-12-09"}
+{"signal": "F4-0001317945-26-000012-buy", "ticker": "OFLX", "person": "Evans David K", "source": "insider", "score": 0, "reasons": ["too small ($5,907)"], "date": "2026-12-09"}
