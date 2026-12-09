@@ -1166,3 +1166,5 @@
 {"signal": "F4-0001300111-26-000009-buy", "ticker": "SRTS", "person": "Sardano Joseph C", "source": "insider", "score": 0, "reasons": ["price $2.00 under minimum"], "date": "2026-12-09"}
 {"signal": "F4-0001976329-26-000006-buy", "ticker": "EQBK", "person": "Sems Richard M", "source": "insider", "score": 60, "reasons": ["senior exec (Chief Executive Officer, Bank) +15", "fresh (<=3 days) +5"], "date": "2026-12-09"}
 {"signal": "F4-0001317945-26-000012-buy", "ticker": "OFLX", "person": "Evans David K", "source": "insider", "score": 0, "reasons": ["too small ($5,907)"], "date": "2026-12-09"}
+{"signal": "F4-0001111318-26-000014-buy", "ticker": "TEX", "person": "OCONNELL MAUREEN", "source": "insider", "score": 63, "reasons": ["director +8", "$135,852 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-09"}
+{"signal": "F4-0000950103-26-019036-buy", "ticker": "NE", "person": "APMH Invest A/S", "source": "insider", "score": 70, "reasons": ["10% owner +5", "$35,873,662 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-09"}
