@@ -1152,3 +1152,5 @@
 {"signal": "F4-0001978033-26-000004-buy", "ticker": "BY", "person": "Stewart Pamela C", "source": "insider", "score": 58, "reasons": ["director +8", "$65,170 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-09"}
 {"signal": "F4-0001193125-26-491640-buy", "ticker": "XBIT", "person": "Kuendig Thomas Martin", "source": "insider", "score": 0, "reasons": ["price $2.23 under minimum"], "date": "2026-12-09"}
 {"signal": "F4-0001300111-26-000007-buy", "ticker": "SRTS", "person": "Sardano Joseph C", "source": "insider", "score": 0, "reasons": ["price $2.00 under minimum"], "date": "2026-12-09"}
+{"signal": "F4-0001477932-26-007474-buy", "ticker": "COSM", "person": "Siokas Grigorios", "source": "insider", "score": 0, "reasons": ["price $2.27 under minimum"], "date": "2026-12-09"}
+{"signal": "F4-0001189422-26-000037-buy", "ticker": "LKFN", "person": "WELCH M SCOTT", "source": "insider", "score": 68, "reasons": ["director +8", "$278,000 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-09"}

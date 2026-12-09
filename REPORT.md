@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-09 16:45 UTC. Paper account, no real money._
+_Updated 2026-12-09 17:00 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $97,009.55 | $+175.26 | $-2,990.45 (-2.99%) | $-103.12 | $100 |
+| $96,991.37 | $+157.08 | $-3,008.63 (-3.01%) | $-103.75 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $175.40 | $-41.12 | insider Szlosek Thomas A (score 90) |
-| CUBI | 26 | $72.67 | $73.83 | $+30.16 | insider Sidhu Samvir S. (score 75) |
-| EPSN | 266 | $5.58 | $5.46 | $-33.25 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.66 | $-49.84 | insider Lenehan William H (score 75) |
+| AN | 16 | $177.97 | $175.58 | $-38.24 | insider Szlosek Thomas A (score 90) |
+| CUBI | 26 | $72.67 | $73.37 | $+18.20 | insider Sidhu Samvir S. (score 75) |
+| EPSN | 266 | $5.58 | $5.44 | $-37.24 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.74 | $-42.96 | insider Lenehan William H (score 75) |
 | GPRE | 238 | $12.23 | $12.31 | $+19.11 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $13.10 | $-4.44 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $14.12 | $+37.62 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $83.39 | $+72.00 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $48.08 | $-132.16 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.98 | $+0.88 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.68 | $+43.20 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| JBS | 148 | $13.13 | $13.11 | $-2.96 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $14.14 | $+43.00 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $83.34 | $+71.10 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $48.27 | $-120.95 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.89 | $-1.62 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.63 | $+40.50 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.32 | $+101.40 | insider Hirsch Jeffrey (score 85) |
-| UTMD | 22 | $68.70 | $69.73 | $+22.66 | insider CORNWELL KEVIN L (score 70) |
+| STRZ | 130 | $23.54 | $24.20 | $+85.80 | insider Hirsch Jeffrey (score 85) |
+| UTMD | 22 | $68.70 | $69.35 | $+14.30 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 46
@@ -32,12 +32,14 @@ _Updated 2026-12-09 16:45 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 42
-- Insider buys: 1118
+- Insider buys: 1120
 - Sells tracked: 2693
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-09 | LKFN | 68 | WELCH M SCOTT | director +8; $278,000 buy +15; fresh (<=3 days) +5 |
+| 2026-12-09 | COSM | 0 | Siokas Grigorios | price $2.27 under minimum |
 | 2026-12-09 | SRTS | 0 | Sardano Joseph C | price $2.00 under minimum |
 | 2026-12-09 | XBIT | 0 | Kuendig Thomas Martin | price $2.23 under minimum |
 | 2026-12-09 | BY | 58 | Stewart Pamela C | director +8; $65,170 buy +5; fresh (<=3 days) +5 |
@@ -61,5 +63,3 @@ _Updated 2026-12-09 16:45 UTC. Paper account, no real money._
 | 2026-12-09 | TSM | 0 | Lee Chun-Hsien | too small ($3,858) |
 | 2026-12-09 | TSM | 0 | Jang Syun-Ming | too small ($3,577) |
 | 2026-12-09 | TSM | 0 | Ku Yao-Ching | too small ($3,437) |
-| 2026-12-09 | TSM | 0 | Lu Chin-Sheng | too small ($2,735) |
-| 2026-12-09 | TSM | 0 | Lin Shyue-Shyh | too small ($3,367) |
