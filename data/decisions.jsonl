@@ -1150,3 +1150,4 @@
 {"signal": "F4-0001493152-26-055922-buy", "ticker": "BBCI", "person": "LOO SEE YUEN", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$149,732 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-09"}
 {"signal": "F4-0001178913-26-005600-buy", "ticker": "ELTK", "person": "Nissan Yitzhak", "source": "insider", "score": 0, "reasons": ["too small ($3,946)"], "date": "2026-12-09"}
 {"signal": "F4-0001978033-26-000004-buy", "ticker": "BY", "person": "Stewart Pamela C", "source": "insider", "score": 58, "reasons": ["director +8", "$65,170 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-09"}
+{"signal": "F4-0001193125-26-491640-buy", "ticker": "XBIT", "person": "Kuendig Thomas Martin", "source": "insider", "score": 0, "reasons": ["price $2.23 under minimum"], "date": "2026-12-09"}
