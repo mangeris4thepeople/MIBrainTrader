@@ -5,21 +5,21 @@
   "to": "2026-12-11",
   "trading_days": 3,
   "start_equity": 97310.25,
-  "end_equity": 96856.04,
-  "pnl": -454.21,
+  "end_equity": 97058.17,
+  "pnl": -252.08,
   "target": 300.0,
   "daily_equity": {
    "2026-12-07": 96995.12,
    "2026-12-08": 96811.53,
-   "2026-12-09": 96856.04
+   "2026-12-09": 97058.17
   },
   "spy_daily": {
    "2026-12-07": -0.0102,
    "2026-12-08": 0.0054,
-   "2026-12-09": 0.0001
+   "2026-12-09": 0.0031
   },
-  "spy_week_approx": -0.0048,
-  "spy_week_close": -0.0044,
+  "spy_week_approx": -0.0018,
+  "spy_week_close": -0.002,
   "risk_settings": {
    "min_score_to_buy": 75,
    "size_pct_by_score": [
@@ -52,7 +52,7 @@
   "avg_win": null,
   "avg_loss": -121.53,
   "realized": -243.07,
-  "unrealized_open": 16.38,
+  "unrealized_open": 37.96,
   "exits": {
    "stop loss": 2
   },
@@ -62,7 +62,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 16.38
+    "open_pnl": 37.96
    },
    "65-74": {
     "opened": 0,
@@ -78,7 +78,7 @@
     "closed": 2,
     "wins": 0,
     "realized": -243.07,
-    "open_pnl": 16.38
+    "open_pnl": 37.96
    }
   },
   "by_role": {
@@ -87,7 +87,7 @@
     "closed": 1,
     "wins": 0,
     "realized": -120.35,
-    "open_pnl": 16.38
+    "open_pnl": 37.96
    },
    "Director": {
     "opened": 0,
@@ -103,7 +103,7 @@
     "closed": 1,
     "wins": 0,
     "realized": -120.35,
-    "open_pnl": 16.38
+    "open_pnl": 37.96
    },
    "Unknown": {
     "opened": 0,
@@ -129,7 +129,7 @@
   "avg_win": 333.75,
   "avg_loss": -168.86,
   "realized": -3055.44,
-  "unrealized_open": -128.17,
+  "unrealized_open": 104.28,
   "exits": {
    "stop loss": 26,
    "take profit": 4
@@ -140,21 +140,21 @@
     "closed": 15,
     "wins": 1,
     "realized": -1560.24,
-    "open_pnl": 42.46
+    "open_pnl": 76.95
    },
    "85+": {
     "opened": 12,
     "closed": 5,
     "wins": 0,
     "realized": -1284.19,
-    "open_pnl": -158.77
+    "open_pnl": -6.68
    },
    "75-84": {
     "opened": 12,
     "closed": 9,
     "wins": 3,
     "realized": 22.31,
-    "open_pnl": -11.86
+    "open_pnl": 34.01
    },
    "unknown": {
     "opened": 0,
@@ -170,7 +170,7 @@
     "closed": 29,
     "wins": 4,
     "realized": -2822.12,
-    "open_pnl": -128.17
+    "open_pnl": 104.28
    },
    "unknown": {
     "opened": 0,
@@ -186,28 +186,28 @@
     "closed": 13,
     "wins": 3,
     "realized": -502.2,
-    "open_pnl": 25.62
+    "open_pnl": 56.13
    },
    "Senior exec": {
     "opened": 25,
     "closed": 14,
     "wins": 1,
     "realized": -2052.6,
-    "open_pnl": -193.66
+    "open_pnl": -11.66
    },
    "10% owner": {
     "opened": 3,
     "closed": 2,
     "wins": 0,
     "realized": -267.32,
-    "open_pnl": 70.74
+    "open_pnl": 82.35
    },
    "Other officer": {
     "opened": 1,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -30.87
+    "open_pnl": -22.54
    },
    "Unknown": {
     "opened": 0,
@@ -223,7 +223,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 136.62
+    "open_pnl": 164.79
    },
    "Health care and biotech": {
     "opened": 6,
@@ -237,7 +237,7 @@
     "closed": 4,
     "wins": 0,
     "realized": -760.21,
-    "open_pnl": -81.76
+    "open_pnl": -21.12
    },
    "Technology": {
     "opened": 7,
@@ -265,7 +265,7 @@
     "closed": 2,
     "wins": 0,
     "realized": -517.59,
-    "open_pnl": -166.18
+    "open_pnl": -180.32
    },
    "Brokers and asset managers": {
     "opened": 1,
@@ -279,21 +279,21 @@
     "closed": 4,
     "wins": 0,
     "realized": -491.34,
-    "open_pnl": 7.2
+    "open_pnl": 36.07
    },
    "Media and telecom": {
     "opened": 1,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 35.1
+    "open_pnl": 143.0
    },
    "Real estate and REITs": {
     "opened": 4,
     "closed": 2,
     "wins": 0,
     "realized": -418.58,
-    "open_pnl": -67.9
+    "open_pnl": -61.88
    },
    "Transport and autos": {
     "opened": 1,
@@ -307,7 +307,7 @@
     "closed": 1,
     "wins": 0,
     "realized": -201.6,
-    "open_pnl": -30.87
+    "open_pnl": -22.54
    },
    "Utilities": {
     "opened": 1,
@@ -321,7 +321,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -31.08
+    "open_pnl": -24.42
    }
   },
   "blocked": {
@@ -330,7 +330,7 @@
    "money cap": 16,
    "red-day brake": 105
   },
-  "pnl": -3143.96,
+  "pnl": -2941.83,
   "trading_days": 29
  }
 }
