@@ -1168,3 +1168,4 @@
 {"signal": "F4-0001317945-26-000012-buy", "ticker": "OFLX", "person": "Evans David K", "source": "insider", "score": 0, "reasons": ["too small ($5,907)"], "date": "2026-12-09"}
 {"signal": "F4-0001111318-26-000014-buy", "ticker": "TEX", "person": "OCONNELL MAUREEN", "source": "insider", "score": 63, "reasons": ["director +8", "$135,852 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-09"}
 {"signal": "F4-0000950103-26-019036-buy", "ticker": "NE", "person": "APMH Invest A/S", "source": "insider", "score": 70, "reasons": ["10% owner +5", "$35,873,662 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-09"}
+{"signal": "F4-0001193125-26-491974-buy", "ticker": "GLXZ", "person": "BOUSHY JOHN M", "source": "insider", "score": 63, "reasons": ["director +8", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-09"}
