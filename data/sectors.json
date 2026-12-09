@@ -87,6 +87,10 @@
   "sector": "Energy",
   "sic": "1311"
  },
+ "BULL": {
+  "sector": "Brokers and asset managers",
+  "sic": "6211"
+ },
  "BW": {
   "sector": "Industrials and manufacturing",
   "sic": "3433"
