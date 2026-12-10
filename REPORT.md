@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-10 20:47 UTC. Paper account, no real money._
+_Updated 2026-12-10 21:03 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,613.45 | $-389.03 | $-3,386.55 (-3.39%) | $-112.89 | $100 |
+| $96,580.83 | $-421.65 | $-3,419.17 (-3.42%) | $-113.97 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $178.69 | $+11.44 | insider Szlosek Thomas A (score 90) |
-| CTRN | 51 | $38.16 | $35.56 | $-132.60 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $71.48 | $-30.94 | insider Sidhu Samvir S. (score 75) |
+| AN | 16 | $177.97 | $179.17 | $+19.20 | insider Szlosek Thomas A (score 90) |
+| CTRN | 51 | $38.16 | $35.52 | $-134.64 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $71.34 | $-34.58 | insider Sidhu Samvir S. (score 75) |
 | EPSN | 266 | $5.58 | $5.39 | $-50.54 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.46 | $-67.04 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.34 | $+26.25 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.73 | $-58.46 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.93 | $-2.15 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $81.66 | $+40.86 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $47.14 | $-187.62 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.11 | $-22.68 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.38 | $-27.27 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| FCPT | 86 | $23.24 | $22.45 | $-67.90 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.27 | $+9.59 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.68 | $-66.60 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.89 | $-10.75 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $81.63 | $+40.32 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $47.18 | $-185.26 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.09 | $-23.22 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.46 | $-22.68 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.91 | $-11.92 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.68 | $+148.85 | insider Hirsch Jeffrey (score 85) |
-| UTMD | 22 | $68.70 | $69.65 | $+20.90 | insider CORNWELL KEVIN L (score 70) |
+| STRZ | 130 | $23.54 | $24.65 | $+144.30 | insider Hirsch Jeffrey (score 85) |
+| UTMD | 22 | $68.70 | $69.57 | $+19.14 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 48
@@ -33,12 +33,16 @@ _Updated 2026-12-10 20:47 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1173
-- Sells tracked: 2753
+- Insider buys: 1177
+- Sells tracked: 2757
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-10 | SCM | 80 | Ladd Robert T. | senior exec (President and CEO) +15; $115,900 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-12-10 | GREE | 0 | Rothschild Allan B. | price $2.84 under minimum |
+| 2026-12-10 | TRBG | 68 | Ari Izhak Natan Even | director +8; $59,393 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-12-10 | TRBG | 70 | Friedman Dov | officer +10; $59,393 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-10 | ELWT | 0 | McDonough Daniel JR | insider trade too old |
 | 2026-12-10 | ELWT | 58 | Josephs Glenn M. | director +8; 1 other buyer(s) in 30d +10 |
 | 2026-12-10 | BHRB | 58 | McLaughlin Shawn Patrick | director +8; $67,500 buy +5; fresh (<=3 days) +5 |
@@ -60,7 +64,3 @@ _Updated 2026-12-10 20:47 UTC. Paper account, no real money._
 | 2026-12-10 | MXF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $310,336 buy +15; fresh (<=3 days) +5 |
 | 2026-12-10 | UWMC | 0 | OCO Capital GP LLC | price $1.08 under minimum |
 | 2026-12-10 | REI | 0 | Johl Sundip Singh | price $1.04 under minimum |
-| 2026-12-10 | LEO | 60 | Saba Capital Management, L.P. | fund 10% owner -10; $372,371 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-12-10 | QTRX | 0 | Flynn Karen | price $2.57 under minimum |
-| 2026-12-10 | ELWT | 0 | Barton Scott Winter | too small ($9,315) |
-| 2026-12-10 | VENU | 0 | ROTH JAY W | too small ($10,900) |

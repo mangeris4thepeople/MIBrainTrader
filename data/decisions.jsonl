@@ -1209,3 +1209,7 @@
 {"signal": "F4-0001964493-26-000014-buy", "ticker": "BHRB", "person": "McLaughlin Shawn Patrick", "source": "insider", "score": 58, "reasons": ["director +8", "$67,500 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-10"}
 {"signal": "F4-0002086739-26-000003-buy", "ticker": "ELWT", "person": "Josephs Glenn M.", "source": "insider", "score": 58, "reasons": ["director +8", "1 other buyer(s) in 30d +10"], "date": "2026-12-10"}
 {"signal": "F4-0002087255-26-000003-buy", "ticker": "ELWT", "person": "McDonough Daniel JR", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-10"}
+{"signal": "F4-0001213900-26-128388-buy", "ticker": "TRBG", "person": "Friedman Dov", "source": "insider", "score": 70, "reasons": ["officer +10", "$59,393 buy +5", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-10"}
+{"signal": "F4-0001213900-26-128387-buy", "ticker": "TRBG", "person": "Ari Izhak Natan Even", "source": "insider", "score": 68, "reasons": ["director +8", "$59,393 buy +5", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-10"}
+{"signal": "F4-0001628280-26-078383-buy", "ticker": "GREE", "person": "Rothschild Allan B.", "source": "insider", "score": 0, "reasons": ["price $2.84 under minimum"], "date": "2026-12-10"}
+{"signal": "F4-0001104659-26-136241-buy", "ticker": "SCM", "person": "Ladd Robert T.", "source": "insider", "score": 80, "reasons": ["senior exec (President and CEO) +15", "$115,900 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-10"}
