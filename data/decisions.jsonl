@@ -1171,3 +1171,27 @@
 {"signal": "F4-0001193125-26-491974-buy", "ticker": "GLXZ", "person": "BOUSHY JOHN M", "source": "insider", "score": 63, "reasons": ["director +8", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-09"}
 {"signal": "F4-0001666120-26-000051-buy", "ticker": "TEAM", "person": "Cannon-Brookes Michael", "source": "insider", "score": 80, "reasons": ["senior exec (CEO, Co-Founder) +15", "$1,875,349 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-09"}
 {"signal": "F4-0001104659-26-135943-buy", "ticker": "BN", "person": "Goodman Nicholas Howard", "source": "insider", "score": 60, "reasons": ["senior exec (President and CFO) +15", "fresh (<=3 days) +5"], "date": "2026-12-09"}
+{"signal": "F4-0001697904-26-000009-buy", "ticker": "CDR", "person": "Franklin Michael Andrew", "source": "insider", "score": 0, "reasons": ["too small ($6,472)"], "date": "2026-12-10"}
+{"signal": "F4-0002007349-26-000002-buy", "ticker": "CADL", "person": "Schoch Charles", "source": "insider", "score": 0, "reasons": ["too small ($14,760)"], "date": "2026-12-10"}
+{"signal": "F4-0001753926-26-002370-buy", "ticker": "VANI", "person": "Williams Gregg", "source": "insider", "score": 0, "reasons": ["price $1.45 under minimum"], "date": "2026-12-10"}
+{"signal": "F4-0001493152-26-056106-buy", "ticker": "UXIN", "person": "Dai Kun", "source": "insider", "score": 0, "reasons": ["too small ($5,447)"], "date": "2026-12-10"}
+{"signal": "F4-0001628280-26-078289-buy", "ticker": "OPAL", "person": "Comora Adam", "source": "insider", "score": 0, "reasons": ["too small ($4,180)"], "date": "2026-12-10"}
+{"signal": "F4-0001540655-26-000043-buy", "ticker": "MTDR", "person": "Foran Joseph Wm", "source": "insider", "score": 65, "reasons": ["senior exec (Chairman and CEO) +15", "$95,480 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-10"}
+{"signal": "F4-0001493152-26-056099-buy", "ticker": "CLIK", "person": "Chan Chun Sing", "source": "insider", "score": 0, "reasons": ["too small ($327)"], "date": "2026-12-10"}
+{"signal": "F4-0001193125-26-492627-buy", "ticker": "API", "person": "Zhao Bin", "source": "insider", "score": 75, "reasons": ["senior exec (Chief Executive Officer) +15", "$255,067 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-10"}
+{"signal": "F4-0001104659-26-136076-buy", "ticker": "BZUN", "person": "Qiu Wenbin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-10"}
+{"signal": "F4-0001104659-26-136068-buy", "ticker": "ECX", "person": "Shen Ziyu", "source": "insider", "score": 0, "reasons": ["price $0.90 under minimum"], "date": "2026-12-10"}
+{"signal": "F4-0001193125-26-492567-buy", "ticker": "MSC", "person": "HO LAWRENCE YAU LUNG", "source": "insider", "score": 0, "reasons": ["too small ($972)"], "date": "2026-12-10"}
+{"signal": "F4-0001104659-26-136044-buy", "ticker": "CTRN", "person": "Heath David A", "source": "insider", "score": 68, "reasons": ["director +8", "2 other buyer(s) in 30d +20"], "date": "2026-12-10"}
+{"signal": "F4-0001104659-26-136043-buy", "ticker": "CTRN", "person": "Faw Benjamin Taylor", "source": "insider", "score": 78, "reasons": ["director +8", "$185,000 buy +10", "2 other buyer(s) in 30d +20"], "date": "2026-12-10"}
+{"signal": "F4-0001493152-26-056076-buy", "ticker": "VENU", "person": "ROTH JAY W", "source": "insider", "score": 0, "reasons": ["too small ($10,900)"], "date": "2026-12-10"}
+{"signal": "F4-0002089246-26-000003-buy", "ticker": "ELWT", "person": "Barton Scott Winter", "source": "insider", "score": 0, "reasons": ["too small ($9,315)"], "date": "2026-12-10"}
+{"signal": "F4-0001553599-26-000004-buy", "ticker": "QTRX", "person": "Flynn Karen", "source": "insider", "score": 0, "reasons": ["price $2.57 under minimum"], "date": "2026-12-10"}
+{"signal": "F4-0001510281-26-000525-buy", "ticker": "LEO", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 60, "reasons": ["fund 10% owner -10", "$372,371 buy +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-10"}
+{"signal": "F4-0001628280-26-078252-buy", "ticker": "REI", "person": "Johl Sundip Singh", "source": "insider", "score": 0, "reasons": ["price $1.04 under minimum"], "date": "2026-12-10"}
+{"signal": "F4-0000945621-26-001516-buy", "ticker": "UWMC", "person": "OCO Capital GP LLC", "source": "insider", "score": 0, "reasons": ["price $1.08 under minimum"], "date": "2026-12-10"}
+{"signal": "F4-0001510281-26-000524-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$310,336 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-10"}
+{"signal": "F4-0001213900-26-128106-buy", "ticker": "NTHI", "person": "CHEN THOMAS C", "source": "insider", "score": 0, "reasons": ["too small ($14,820)"], "date": "2026-12-10"}
+{"signal": "F4-0001123292-26-001622-buy", "ticker": "THM", "person": "Parrow Shane Edward", "source": "insider", "score": 0, "reasons": ["too small ($19,932)"], "date": "2026-12-10"}
+{"signal": "F4-0000895345-26-000513-buy", "ticker": "SKYD", "person": "Cardinale Gerald J.", "source": "insider", "score": 68, "reasons": ["director +8", "$500,630 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-10"}
+{"signal": "F4-0001398344-26-021648-buy", "ticker": "BPRE", "person": "KAMFAR RAMIN", "source": "insider", "score": 73, "reasons": ["director +8", "$3,059,005 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-10"}

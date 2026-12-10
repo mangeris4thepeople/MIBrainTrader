@@ -123,6 +123,10 @@
   "sector": "Services and other",
   "sic": "7389"
  },
+ "CTRN": {
+  "sector": "Retail and distribution",
+  "sic": "5600"
+ },
  "CUBI": {
   "sector": "Banks and lenders",
   "sic": "6022"
