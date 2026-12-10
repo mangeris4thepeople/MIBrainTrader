@@ -1204,3 +1204,4 @@
 {"signal": "F4-0000027996-26-000143-buy", "ticker": "DLX", "person": "McCarthy Barry C", "source": "insider", "score": 70, "reasons": ["senior exec (President & CEO) +15", "$100,009 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-10"}
 {"signal": "F4-0000832480-26-000031-buy", "ticker": "UTGN", "person": "FIRST SOUTHERN FUNDING LLC", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$53,072 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-10"}
 {"signal": "F4-0000832480-26-000032-buy", "ticker": "UTGN", "person": "CORRELL JESSE T", "source": "insider", "score": 75, "reasons": ["senior exec (Chairman & CEO) +15", "$53,072 buy +5", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-10"}
+{"signal": "F4-0001104659-26-136190-buy", "ticker": "BFC", "person": "LeMahieu Kevin M.", "source": "insider", "score": 60, "reasons": ["senior exec (Chief Financial Officer) +15", "fresh (<=3 days) +5"], "date": "2026-12-10"}
