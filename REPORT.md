@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-10 18:14 UTC. Paper account, no real money._
+_Updated 2026-12-10 18:29 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,765.15 | $-237.33 | $-3,234.85 (-3.23%) | $-107.83 | $100 |
+| $96,691.12 | $-311.36 | $-3,308.88 (-3.31%) | $-110.30 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $178.93 | $+15.38 | insider Szlosek Thomas A (score 90) |
-| CTRN | 51 | $38.16 | $36.39 | $-90.27 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $72.03 | $-16.64 | insider Sidhu Samvir S. (score 75) |
-| EPSN | 266 | $5.58 | $5.38 | $-53.20 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.64 | $-51.56 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.52 | $+69.09 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.68 | $-67.34 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.91 | $-5.38 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $81.16 | $+31.86 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $47.52 | $-165.50 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.34 | $-16.61 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.13 | $-40.50 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $178.56 | $+9.36 | insider Szlosek Thomas A (score 90) |
+| CTRN | 51 | $38.16 | $36.41 | $-89.00 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $71.69 | $-25.48 | insider Sidhu Samvir S. (score 75) |
+| EPSN | 266 | $5.58 | $5.39 | $-50.54 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.61 | $-53.71 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.45 | $+52.43 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.62 | $-76.22 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.90 | $-8.60 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $80.95 | $+28.05 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $47.19 | $-184.67 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.27 | $-18.50 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.12 | $-41.31 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.91 | $-11.92 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.00 | $+189.80 | insider Hirsch Jeffrey (score 85) |
+| STRZ | 130 | $23.54 | $24.95 | $+183.30 | insider Hirsch Jeffrey (score 85) |
 | UTMD | 22 | $68.70 | $69.68 | $+21.56 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -33,12 +33,13 @@ _Updated 2026-12-10 18:14 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1169
-- Sells tracked: 2745
+- Insider buys: 1170
+- Sells tracked: 2746
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-10 | BY | 63 | KENT STEVEN P. | director +8; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-10 | BFC | 60 | LeMahieu Kevin M. | senior exec (Chief Financial Officer) +15; fresh (<=3 days) +5 |
 | 2026-12-10 | UTGN | 75 | CORRELL JESSE T | senior exec (Chairman & CEO) +15; $53,072 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-10 | UTGN | 40 | FIRST SOUTHERN FUNDING LLC | fund 10% owner -10; $53,072 buy +5; fresh (<=3 days) +5 |
@@ -63,4 +64,3 @@ _Updated 2026-12-10 18:14 UTC. Paper account, no real money._
 | 2026-12-10 | CTRN | 78 | Faw Benjamin Taylor | director +8; $185,000 buy +10; 2 other buyer(s) in 30d +20 |
 | 2026-12-10 | CTRN | 68 | Heath David A | director +8; 2 other buyer(s) in 30d +20 |
 | 2026-12-10 | MSC | 0 | HO LAWRENCE YAU LUNG | too small ($972) |
-| 2026-12-10 | ECX | 0 | Shen Ziyu | price $0.90 under minimum |
