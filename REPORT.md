@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-10 17:12 UTC. Paper account, no real money._
+_Updated 2026-12-10 17:13 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,805.85 | $-196.63 | $-3,194.15 (-3.19%) | $-106.47 | $100 |
+| $96,807.28 | $-195.20 | $-3,192.72 (-3.19%) | $-106.42 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 16 | $177.97 | $178.04 | $+1.12 | insider Szlosek Thomas A (score 90) |
 | CTRN | 51 | $38.16 | $36.68 | $-75.48 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $72.33 | $-8.84 | insider Sidhu Samvir S. (score 75) |
+| CUBI | 26 | $72.67 | $72.32 | $-9.10 | insider Sidhu Samvir S. (score 75) |
 | EPSN | 266 | $5.58 | $5.42 | $-41.23 | insider Stabell Jason (score 70) |
 | FCPT | 86 | $23.24 | $22.58 | $-56.72 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.38 | $+35.77 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.62 | $-75.30 | insider Batista Wesley Mendonca (score 83) |
+| GPRE | 238 | $12.23 | $12.40 | $+40.53 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.61 | $-76.96 | insider Batista Wesley Mendonca (score 83) |
 | KYN | 215 | $13.94 | $13.94 | $-1.07 | insider Baker James C (score 85) |
 | LRN | 18 | $79.39 | $81.65 | $+40.68 | insider Haggart Dylan G. (score 73) |
 | MTDR | 59 | $50.32 | $47.84 | $-146.62 | insider Calvert Christopher P (score 95) |
 | NTB | 27 | $52.95 | $52.55 | $-10.80 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.09 | $-42.93 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $36.08 | $-43.20 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.91 | $-11.92 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.25 | $+222.14 | insider Hirsch Jeffrey (score 85) |
+| STRZ | 130 | $23.54 | $25.24 | $+221.00 | insider Hirsch Jeffrey (score 85) |
 | UTMD | 22 | $68.70 | $69.64 | $+20.68 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
