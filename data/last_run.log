@@ -1,29 +1,29 @@
-[19:00:17] [network] run start, mode=live
-[19:00:18] [house] 0 new electronic PTRs in the last 30 days
-[19:00:18] [house] 0 stock trades parsed
-[19:00:18] [senate] home 200, csrf found
-[19:00:19] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[19:00:19] [senate] 0 new electronic PTRs
-[19:00:19] [senate] 0 stock trades parsed
-[19:00:20] [insider] 186 recent Form 4 filings, 14 new
-[19:00:25] [insider] 1 open-market trades found (0 buys)
-[19:00:25] [network] 1 new signals saved
-[19:00:26] [network] 16 candidates scored, 8 cleared the bar of 75
-[19:00:26] [network]   100 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[19:00:26] [network]   100 CLF    insider  GONCALVES LOURENCO           senior exec (Chairman and CEO) +15; $1,112,870 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[19:00:26] [network]   100 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $1,104,040 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[19:00:26] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
-[19:00:26] [network]    85 CLF    insider  Koci Keith                   senior exec (EVP & President, CC Services) +15; $99,591 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[19:00:26] [network]    80 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,875,349 buy +20; fresh (<=3 days) +5
-[19:00:26] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
-[19:00:26] [network]    75 BULL   insider  Wang Anquan                  senior exec (Chief Executive Officer) +15; $777,500 buy +15; fresh (<=3 days) +5
-[19:00:29] [trader] red-day brake: SPY -2.51%, no new buys today
-[19:00:29] [trader] skip GLXY: red-day brake (SPY -2.51%)
-[19:00:29] [trader] skip CLF: red-day brake (SPY -2.51%)
-[19:00:29] [trader] skip CLF: red-day brake (SPY -2.51%)
-[19:00:29] [trader] skip TMS: red-day brake (SPY -2.51%)
-[19:00:29] [trader] skip CLF: red-day brake (SPY -2.51%)
-[19:00:29] [trader] skip TEAM: red-day brake (SPY -2.51%)
-[19:00:29] [trader] skip JBS: red-day brake (SPY -2.51%)
-[19:00:29] [trader] skip BULL: red-day brake (SPY -2.51%)
-[19:00:30] [network] run complete
+[19:15:33] [network] run start, mode=live
+[19:15:33] [house] 0 new electronic PTRs in the last 30 days
+[19:15:33] [house] 0 stock trades parsed
+[19:15:33] [senate] home 200, csrf found
+[19:15:34] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[19:15:34] [senate] 0 new electronic PTRs
+[19:15:34] [senate] 0 stock trades parsed
+[19:15:38] [insider] 187 recent Form 4 filings, 16 new
+[19:15:43] [insider] 1 open-market trades found (0 buys)
+[19:15:43] [network] 1 new signals saved
+[19:15:45] [network] 16 candidates scored, 8 cleared the bar of 75
+[19:15:45] [network]   100 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[19:15:45] [network]   100 CLF    insider  GONCALVES LOURENCO           senior exec (Chairman and CEO) +15; $1,112,870 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[19:15:45] [network]   100 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $1,104,040 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[19:15:45] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
+[19:15:45] [network]    85 CLF    insider  Koci Keith                   senior exec (EVP & President, CC Services) +15; $99,591 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[19:15:45] [network]    80 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,875,349 buy +20; fresh (<=3 days) +5
+[19:15:45] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[19:15:45] [network]    75 BULL   insider  Wang Anquan                  senior exec (Chief Executive Officer) +15; $777,500 buy +15; fresh (<=3 days) +5
+[19:15:47] [trader] red-day brake: SPY -2.69%, no new buys today
+[19:15:47] [trader] skip GLXY: red-day brake (SPY -2.69%)
+[19:15:47] [trader] skip CLF: red-day brake (SPY -2.69%)
+[19:15:47] [trader] skip CLF: red-day brake (SPY -2.69%)
+[19:15:47] [trader] skip TMS: red-day brake (SPY -2.69%)
+[19:15:47] [trader] skip CLF: red-day brake (SPY -2.69%)
+[19:15:47] [trader] skip TEAM: red-day brake (SPY -2.69%)
+[19:15:47] [trader] skip JBS: red-day brake (SPY -2.69%)
+[19:15:47] [trader] skip BULL: red-day brake (SPY -2.69%)
+[19:15:48] [network] run complete
