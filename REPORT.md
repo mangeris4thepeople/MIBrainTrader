@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-10 16:11 UTC. Paper account, no real money._
+_Updated 2026-12-10 16:26 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,794.25 | $-208.23 | $-3,205.75 (-3.21%) | $-106.86 | $100 |
+| $96,811.58 | $-190.90 | $-3,188.42 (-3.19%) | $-106.28 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $177.65 | $-5.20 | insider Szlosek Thomas A (score 90) |
-| CTRN | 51 | $38.16 | $36.76 | $-71.40 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $70.71 | $-50.96 | insider Sidhu Samvir S. (score 75) |
-| EPSN | 266 | $5.58 | $5.46 | $-31.92 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.51 | $-62.74 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.51 | $+66.71 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.64 | $-71.78 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.86 | $-16.81 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $81.73 | $+42.12 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $47.71 | $-153.99 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.60 | $-9.45 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.16 | $-38.61 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
+| AN | 16 | $177.97 | $177.23 | $-11.84 | insider Szlosek Thomas A (score 90) |
+| CTRN | 51 | $38.16 | $36.65 | $-77.01 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $71.49 | $-30.68 | insider Sidhu Samvir S. (score 75) |
+| EPSN | 266 | $5.58 | $5.49 | $-25.27 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.52 | $-61.45 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.48 | $+60.76 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.68 | $-67.34 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.88 | $-11.82 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $81.57 | $+39.24 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $47.77 | $-150.45 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.65 | $-8.10 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.08 | $-43.20 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQC | 149 | $9.99 | $9.91 | $-11.92 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.30 | $+228.15 | insider Hirsch Jeffrey (score 85) |
+| STRZ | 130 | $23.54 | $25.31 | $+230.10 | insider Hirsch Jeffrey (score 85) |
 | UTMD | 22 | $68.70 | $69.80 | $+24.20 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -33,12 +33,16 @@ _Updated 2026-12-10 16:11 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1159
-- Sells tracked: 2743
+- Insider buys: 1163
+- Sells tracked: 2744
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-10 | CLF | 100 | Goncalves Celso L Jr | senior exec (President and CFO) +15; $1,104,040 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
+| 2026-12-10 | CLF | 100 | GONCALVES LOURENCO | senior exec (Chairman and CEO) +15; $1,112,870 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
+| 2026-12-10 | CLF | 85 | Koci Keith | senior exec (EVP & President, CC Services) +15; $99,591 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
+| 2026-12-10 | RVP | 0 | SHAW THOMAS J | too small ($5,656) |
 | 2026-12-10 | BPRE | 73 | KAMFAR RAMIN | director +8; $3,059,005 buy +20; fresh (<=3 days) +5 |
 | 2026-12-10 | SKYD | 68 | Cardinale Gerald J. | director +8; $500,630 buy +15; fresh (<=3 days) +5 |
 | 2026-12-10 | THM | 0 | Parrow Shane Edward | too small ($19,932) |
@@ -60,7 +64,3 @@ _Updated 2026-12-10 16:11 UTC. Paper account, no real money._
 | 2026-12-10 | MTDR | 65 | Foran Joseph Wm | senior exec (Chairman and CEO) +15; $95,480 buy +5; fresh (<=3 days) +5 |
 | 2026-12-10 | OPAL | 0 | Comora Adam | too small ($4,180) |
 | 2026-12-10 | UXIN | 0 | Dai Kun | too small ($5,447) |
-| 2026-12-10 | VANI | 0 | Williams Gregg | price $1.45 under minimum |
-| 2026-12-10 | CADL | 0 | Schoch Charles | too small ($14,760) |
-| 2026-12-10 | CDR | 0 | Franklin Michael Andrew | too small ($6,472) |
-| 2026-12-09 | BN | 60 | Goodman Nicholas Howard | senior exec (President and CFO) +15; fresh (<=3 days) +5 |
