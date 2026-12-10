@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-10 16:57 UTC. Paper account, no real money._
+_Updated 2026-12-10 17:12 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,857.78 | $-144.70 | $-3,142.22 (-3.14%) | $-104.74 | $100 |
+| $96,805.85 | $-196.63 | $-3,194.15 (-3.19%) | $-106.47 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $177.16 | $-12.96 | insider Szlosek Thomas A (score 90) |
-| CTRN | 51 | $38.16 | $36.91 | $-64.00 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $72.53 | $-3.77 | insider Sidhu Samvir S. (score 75) |
-| EPSN | 266 | $5.58 | $5.47 | $-27.93 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.69 | $-47.26 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.44 | $+50.05 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.66 | $-68.82 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.90 | $-7.53 | insider Baker James C (score 85) |
+| AN | 16 | $177.97 | $178.04 | $+1.12 | insider Szlosek Thomas A (score 90) |
+| CTRN | 51 | $38.16 | $36.68 | $-75.48 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $72.33 | $-8.84 | insider Sidhu Samvir S. (score 75) |
+| EPSN | 266 | $5.58 | $5.42 | $-41.23 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.58 | $-56.72 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.38 | $+35.77 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.62 | $-75.30 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.94 | $-1.07 | insider Baker James C (score 85) |
 | LRN | 18 | $79.39 | $81.65 | $+40.68 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $47.75 | $-151.63 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.62 | $-8.91 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.20 | $-36.99 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| MTDR | 59 | $50.32 | $47.84 | $-146.62 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.55 | $-10.80 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.09 | $-42.93 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.91 | $-11.92 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.38 | $+239.20 | insider Hirsch Jeffrey (score 85) |
-| UTMD | 22 | $68.70 | $69.30 | $+13.20 | insider CORNWELL KEVIN L (score 70) |
+| STRZ | 130 | $23.54 | $25.25 | $+222.14 | insider Hirsch Jeffrey (score 85) |
+| UTMD | 22 | $68.70 | $69.64 | $+20.68 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 48
@@ -33,12 +33,13 @@ _Updated 2026-12-10 16:57 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1164
+- Insider buys: 1165
 - Sells tracked: 2745
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-10 | PRTA | 65 | SCULLY WILLIAM P | 10% owner +5; $732,033 buy +15; fresh (<=3 days) +5 |
 | 2026-12-10 | N | 80 | Partners Group Finance (USD) AG | $10,000,000 buy +20; 6 other buyer(s) in 30d +20 |
 | 2026-12-10 | CLF | 100 | Goncalves Celso L Jr | senior exec (President and CFO) +15; $1,104,040 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-12-10 | CLF | 100 | GONCALVES LOURENCO | senior exec (Chairman and CEO) +15; $1,112,870 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
@@ -63,4 +64,3 @@ _Updated 2026-12-10 16:57 UTC. Paper account, no real money._
 | 2026-12-10 | API | 75 | Zhao Bin | senior exec (Chief Executive Officer) +15; $255,067 buy +15; fresh (<=3 days) +5 |
 | 2026-12-10 | CLIK | 0 | Chan Chun Sing | too small ($327) |
 | 2026-12-10 | MTDR | 65 | Foran Joseph Wm | senior exec (Chairman and CEO) +15; $95,480 buy +5; fresh (<=3 days) +5 |
-| 2026-12-10 | OPAL | 0 | Comora Adam | too small ($4,180) |
