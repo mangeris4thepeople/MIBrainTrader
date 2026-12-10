@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-10 17:13 UTC. Paper account, no real money._
+_Updated 2026-12-10 17:28 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,807.28 | $-195.20 | $-3,192.72 (-3.19%) | $-106.42 | $100 |
+| $96,826.39 | $-176.09 | $-3,173.61 (-3.17%) | $-105.79 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $178.04 | $+1.12 | insider Szlosek Thomas A (score 90) |
-| CTRN | 51 | $38.16 | $36.68 | $-75.48 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $72.32 | $-9.10 | insider Sidhu Samvir S. (score 75) |
-| EPSN | 266 | $5.58 | $5.42 | $-41.23 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.58 | $-56.72 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.40 | $+40.53 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.61 | $-76.96 | insider Batista Wesley Mendonca (score 83) |
+| AN | 16 | $177.97 | $178.21 | $+3.84 | insider Szlosek Thomas A (score 90) |
+| CTRN | 51 | $38.16 | $36.61 | $-79.05 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $72.06 | $-15.86 | insider Sidhu Samvir S. (score 75) |
+| EPSN | 266 | $5.58 | $5.41 | $-46.55 | insider Stabell Jason (score 70) |
+| FCPT | 86 | $23.24 | $22.57 | $-58.01 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.51 | $+65.52 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.68 | $-66.60 | insider Batista Wesley Mendonca (score 83) |
 | KYN | 215 | $13.94 | $13.94 | $-1.07 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $81.65 | $+40.68 | insider Haggart Dylan G. (score 73) |
-| MTDR | 59 | $50.32 | $47.84 | $-146.62 | insider Calvert Christopher P (score 95) |
-| NTB | 27 | $52.95 | $52.55 | $-10.80 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.08 | $-43.20 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| LRN | 18 | $79.39 | $81.38 | $+35.82 | insider Haggart Dylan G. (score 73) |
+| MTDR | 59 | $50.32 | $47.94 | $-140.42 | insider Calvert Christopher P (score 95) |
+| NTB | 27 | $52.95 | $52.48 | $-12.69 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.04 | $-45.36 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.91 | $-11.92 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.24 | $+221.00 | insider Hirsch Jeffrey (score 85) |
-| UTMD | 22 | $68.70 | $69.64 | $+20.68 | insider CORNWELL KEVIN L (score 70) |
+| STRZ | 130 | $23.54 | $25.33 | $+232.70 | insider Hirsch Jeffrey (score 85) |
+| UTMD | 22 | $68.70 | $69.14 | $+9.68 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 48
@@ -33,12 +33,14 @@ _Updated 2026-12-10 17:13 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1165
+- Insider buys: 1167
 - Sells tracked: 2745
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-10 | UTGN | 40 | FIRST SOUTHERN FUNDING LLC | fund 10% owner -10; $53,072 buy +5; fresh (<=3 days) +5 |
+| 2026-12-10 | DLX | 70 | McCarthy Barry C | senior exec (President & CEO) +15; $100,009 buy +10; fresh (<=3 days) +5 |
 | 2026-12-10 | PRTA | 65 | SCULLY WILLIAM P | 10% owner +5; $732,033 buy +15; fresh (<=3 days) +5 |
 | 2026-12-10 | N | 80 | Partners Group Finance (USD) AG | $10,000,000 buy +20; 6 other buyer(s) in 30d +20 |
 | 2026-12-10 | CLF | 100 | Goncalves Celso L Jr | senior exec (President and CFO) +15; $1,104,040 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
@@ -62,5 +64,3 @@ _Updated 2026-12-10 17:13 UTC. Paper account, no real money._
 | 2026-12-10 | ECX | 0 | Shen Ziyu | price $0.90 under minimum |
 | 2026-12-10 | BZUN | 70 | Qiu Wenbin | senior exec (Chief Executive Officer) +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-10 | API | 75 | Zhao Bin | senior exec (Chief Executive Officer) +15; $255,067 buy +15; fresh (<=3 days) +5 |
-| 2026-12-10 | CLIK | 0 | Chan Chun Sing | too small ($327) |
-| 2026-12-10 | MTDR | 65 | Foran Joseph Wm | senior exec (Chairman and CEO) +15; $95,480 buy +5; fresh (<=3 days) +5 |
