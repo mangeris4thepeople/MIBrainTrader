@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-11 18:57 UTC. Paper account, no real money._
+_Updated 2026-12-11 19:13 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,261.40 | $-319.79 | $-3,738.60 (-3.74%) | $-120.60 | $100 |
+| $96,245.81 | $-335.38 | $-3,754.19 (-3.75%) | $-121.10 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $183.67 | $+91.20 | insider Szlosek Thomas A (score 90) |
-| CLF | 178 | $10.79 | $10.38 | $-73.87 | insider GONCALVES LOURENCO (score 100) |
-| CTRN | 51 | $38.16 | $36.74 | $-72.17 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $71.29 | $-35.93 | insider Sidhu Samvir S. (score 75) |
-| FCPT | 86 | $23.24 | $22.70 | $-45.97 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.23 | $+0.07 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.59 | $-80.66 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.49 | $-96.75 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $81.69 | $+41.40 | insider Haggart Dylan G. (score 73) |
-| NTB | 27 | $52.95 | $51.45 | $-40.50 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.47 | $+31.59 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $183.13 | $+82.64 | insider Szlosek Thomas A (score 90) |
+| CLF | 178 | $10.79 | $10.41 | $-66.96 | insider GONCALVES LOURENCO (score 100) |
+| CTRN | 51 | $38.16 | $36.88 | $-65.28 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $71.32 | $-35.10 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.70 | $-46.40 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.20 | $-7.07 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.57 | $-82.88 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.47 | $-99.97 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $81.67 | $+40.95 | insider Haggart Dylan G. (score 73) |
+| NTB | 27 | $52.95 | $51.37 | $-42.66 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.45 | $+30.51 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.43 | $+115.70 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $123.86 | $-55.80 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $24.40 | $+111.80 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $123.79 | $-56.85 | insider Cannon-Brookes Michael (score 80) |
 | UTMD | 22 | $68.70 | $70.51 | $+39.82 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -33,12 +33,14 @@ _Updated 2026-12-11 18:57 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1210
-- Sells tracked: 2785
+- Insider buys: 1212
+- Sells tracked: 2787
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-11 | CWGL | 73 | STEINBERG JOSEPH S | director +8; $197,835 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-12-11 | CWGL | 73 | Cumming John D. | director +8; $197,827 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-11 | SF | 80 | KRUSZEWSKI RONALD J | senior exec (Chief Executive Officer) +15; $1,000,000 buy +20; fresh (<=3 days) +5 |
 | 2026-12-11 | ECF | 0 | Dinsmore James Andrew | too small ($10,250) |
 | 2026-12-11 | QCRH | 63 | Griesemer John F | director +8; $181,018 buy +10; fresh (<=3 days) +5 |
@@ -62,5 +64,3 @@ _Updated 2026-12-11 18:57 UTC. Paper account, no real money._
 | 2026-12-11 | OSTX | 0 | Francis Knuettel II | price $0.81 under minimum |
 | 2026-12-11 | OSTX | 0 | Clem Kerry M | price $0.81 under minimum |
 | 2026-12-11 | OSTX | 0 | Romness Paul A. | price $0.81 under minimum |
-| 2026-12-11 | ECX | 0 | Shen Ziyu | price $0.95 under minimum |
-| 2026-12-11 | YSG | 0 | Yang Donghao | price $2.48 under minimum |
