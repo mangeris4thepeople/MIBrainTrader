@@ -35,15 +35,6 @@
   "signal": "F4-0001749894-26-000009-buy",
   "source": "insider"
  },
- "EPSN": {
-  "date": "2026-12-02",
-  "entry": 5.58,
-  "person": "Stabell Jason",
-  "qty": 266,
-  "score": 70,
-  "signal": "F4-0001104659-26-133488-buy",
-  "source": "insider"
- },
  "FCPT": {
   "date": "2026-11-03",
   "entry": 23.2395,
@@ -127,7 +118,7 @@
  },
  "TEAM": {
   "date": "2026-12-11",
-  "entry": 127.08,
+  "entry": 127.58,
   "person": "Cannon-Brookes Michael",
   "qty": 15,
   "score": 80,

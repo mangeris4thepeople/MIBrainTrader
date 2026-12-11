@@ -1,43 +1,45 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-11 14:36 UTC. Paper account, no real money._
+_Updated 2026-12-11 14:51 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,371.70 | $-209.49 | $-3,628.30 (-3.63%) | $-117.04 | $100 |
+| $96,388.58 | $-192.61 | $-3,611.42 (-3.61%) | $-116.50 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $181.07 | $+49.60 | insider Szlosek Thomas A (score 90) |
-| CTRN | 51 | $38.16 | $35.52 | $-134.64 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $71.41 | $-32.76 | insider Sidhu Samvir S. (score 75) |
-| EPSN | 266 | $5.58 | $5.30 | $-75.41 | insider Stabell Jason (score 70) |
-| FCPT | 86 | $23.24 | $22.57 | $-57.15 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $11.94 | $-68.95 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $13.10 | $-4.44 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.56 | $-82.34 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $81.86 | $+44.37 | insider Haggart Dylan G. (score 73) |
-| NTB | 27 | $52.95 | $51.62 | $-35.91 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.21 | $+17.82 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $181.92 | $+63.20 | insider Szlosek Thomas A (score 90) |
+| CLF | 178 | $10.79 | $10.74 | $-8.90 | insider GONCALVES LOURENCO (score 100) |
+| CTRN | 51 | $38.16 | $36.09 | $-105.31 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $70.52 | $-55.90 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.70 | $-46.40 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.05 | $-42.53 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $13.16 | $+5.18 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.52 | $-90.30 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $82.20 | $+50.67 | insider Haggart Dylan G. (score 73) |
+| NTB | 27 | $52.95 | $51.48 | $-39.55 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.06 | $+9.72 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.91 | $-11.92 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.65 | $+144.30 | insider Hirsch Jeffrey (score 85) |
+| STRZ | 130 | $23.54 | $25.02 | $+193.05 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $127.23 | $-5.25 | insider Cannon-Brookes Michael (score 80) |
 | UTMD | 22 | $68.70 | $69.57 | $+19.14 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 50
-- Trades closed: 31 (4 winners)
+- Trades closed: 32 (4 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1193
+- Insider buys: 1194
 - Sells tracked: 2778
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-11 | YPF | 40 | Marin Horacio Daniel | senior exec (Board Chairman and CEO) +15; $90,825 buy +5; fresh (<=3 days) +5; already up 809% since trade -25 |
 | 2026-12-11 | LAB | 68 | Casdin Partners Master Fund, L.P. | director +8; $829,753 buy +15; fresh (<=3 days) +5 |
 | 2026-12-11 | NTHI | 0 | Heshmatpour Amir F | price $2.89 under minimum |
 | 2026-12-11 | ELTK | 0 | Nissan Yitzhak | too small ($2,687) |
@@ -62,9 +64,6 @@ _Updated 2026-12-11 14:36 UTC. Paper account, no real money._
 | 2026-12-10 | ELWT | 58 | Josephs Glenn M. | director +8; 1 other buyer(s) in 30d +10 |
 | 2026-12-10 | BHRB | 58 | McLaughlin Shawn Patrick | director +8; $67,500 buy +5; fresh (<=3 days) +5 |
 | 2026-12-10 | BY | 63 | KENT STEVEN P. | director +8; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-12-10 | BFC | 60 | LeMahieu Kevin M. | senior exec (Chief Financial Officer) +15; fresh (<=3 days) +5 |
 
 ## This run
-- closed MTDR stop or target hit
-- opened CLF (score 100)
-- opened TEAM (score 80)
+- closed EPSN stop or target hit
