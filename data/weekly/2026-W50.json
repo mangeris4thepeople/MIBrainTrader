@@ -5,25 +5,25 @@
   "to": "2026-12-11",
   "trading_days": 5,
   "start_equity": 97310.25,
-  "end_equity": 96388.58,
-  "pnl": -921.67,
+  "end_equity": 96327.87,
+  "pnl": -982.38,
   "target": 500.0,
   "daily_equity": {
    "2026-12-07": 96995.12,
    "2026-12-08": 96811.53,
    "2026-12-09": 97027.4,
    "2026-12-10": 96580.83,
-   "2026-12-11": 96388.58
+   "2026-12-11": 96327.87
   },
   "spy_daily": {
    "2026-12-07": -0.0102,
    "2026-12-08": 0.0054,
    "2026-12-09": -0.004,
    "2026-12-10": -0.0266,
-   "2026-12-11": 0.0003
+   "2026-12-11": -0.001
   },
-  "spy_week_approx": -0.0349,
-  "spy_week_close": -0.0335,
+  "spy_week_approx": -0.0362,
+  "spy_week_close": -0.0347,
   "risk_settings": {
    "min_score_to_buy": 75,
    "size_pct_by_score": [
@@ -56,7 +56,7 @@
   "avg_win": null,
   "avg_loss": -186.43,
   "realized": -745.73,
-  "unrealized_open": -175.37,
+  "unrealized_open": -203.5,
   "exits": {
    "stop loss": 4
   },
@@ -66,14 +66,14 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -166.47
+    "open_pnl": -180.36
    },
    "85+": {
     "opened": 1,
     "closed": 1,
     "wins": 0,
     "realized": -356.36,
-    "open_pnl": -8.9
+    "open_pnl": -23.14
    },
    "65-74": {
     "opened": 0,
@@ -89,7 +89,7 @@
     "closed": 4,
     "wins": 0,
     "realized": -745.73,
-    "open_pnl": -175.37
+    "open_pnl": -203.5
    }
   },
   "by_role": {
@@ -98,14 +98,14 @@
     "closed": 3,
     "wins": 0,
     "realized": -623.01,
-    "open_pnl": -70.05
+    "open_pnl": -92.32
    },
    "Director": {
     "opened": 1,
     "closed": 1,
     "wins": 0,
     "realized": -122.72,
-    "open_pnl": -105.31
+    "open_pnl": -111.18
    }
   },
   "by_sector": {
@@ -114,28 +114,28 @@
     "closed": 1,
     "wins": 0,
     "realized": -120.35,
-    "open_pnl": -55.9
+    "open_pnl": -51.48
    },
    "Retail and distribution": {
     "opened": 1,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -105.31
+    "open_pnl": -111.18
    },
    "Technology": {
     "opened": 2,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -5.25
+    "open_pnl": -17.7
    },
    "Materials and construction": {
     "opened": 1,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -8.9
+    "open_pnl": -23.14
    },
    "Unknown": {
     "opened": 0,
@@ -168,7 +168,7 @@
   "avg_win": 333.75,
   "avg_loss": -174.75,
   "realized": -3558.1,
-  "unrealized_open": -0.49,
+  "unrealized_open": -59.45,
   "exits": {
    "stop loss": 28,
    "take profit": 4
@@ -179,21 +179,21 @@
     "closed": 14,
     "wins": 1,
     "realized": -1470.68,
-    "open_pnl": 25.01
+    "open_pnl": 4.54
    },
    "85+": {
     "opened": 13,
     "closed": 6,
     "wins": 0,
     "realized": -1640.55,
-    "open_pnl": 172.47
+    "open_pnl": 148.61
    },
    "75-84": {
     "opened": 15,
     "closed": 9,
     "wins": 3,
     "realized": 22.31,
-    "open_pnl": -197.97
+    "open_pnl": -212.6
    },
    "unknown": {
     "opened": 0,
@@ -209,7 +209,7 @@
     "closed": 29,
     "wins": 4,
     "realized": -3088.92,
-    "open_pnl": -0.49
+    "open_pnl": -59.44
    },
    "unknown": {
     "opened": 0,
@@ -225,28 +225,28 @@
     "closed": 13,
     "wins": 3,
     "realized": -502.2,
-    "open_pnl": -89.02
+    "open_pnl": -106.54
    },
    "Senior exec": {
     "opened": 28,
     "closed": 14,
     "wins": 1,
     "realized": -2319.4,
-    "open_pnl": 121.34
+    "open_pnl": 114.77
    },
    "10% owner": {
     "opened": 3,
     "closed": 2,
     "wins": 0,
     "realized": -267.32,
-    "open_pnl": 9.72
+    "open_pnl": 16.74
    },
    "Other officer": {
     "opened": 1,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -42.53
+    "open_pnl": -84.42
    },
    "Unknown": {
     "opened": 0,
@@ -262,35 +262,35 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 60.39
+    "open_pnl": 66.87
    },
    "Health care and biotech": {
     "opened": 6,
     "closed": 5,
     "wins": 3,
     "realized": 635.16,
-    "open_pnl": 19.14
+    "open_pnl": 17.6
    },
    "Retail and distribution": {
     "opened": 6,
     "closed": 4,
     "wins": 0,
     "realized": -760.21,
-    "open_pnl": 21.09
+    "open_pnl": 69.62
    },
    "Technology": {
     "opened": 9,
     "closed": 4,
     "wins": 1,
     "realized": -177.95,
-    "open_pnl": -15.75
+    "open_pnl": -53.1
    },
    "Unknown": {
     "opened": 3,
     "closed": 5,
     "wins": 0,
     "realized": -714.11,
-    "open_pnl": -90.3
+    "open_pnl": -99.97
    },
    "Insurance": {
     "opened": 1,
@@ -318,7 +318,7 @@
     "closed": 4,
     "wins": 0,
     "realized": -491.34,
-    "open_pnl": -95.45
+    "open_pnl": -96.97
    },
    "Media and telecom": {
     "opened": 1,
@@ -332,7 +332,7 @@
     "closed": 2,
     "wins": 0,
     "realized": -418.58,
-    "open_pnl": -46.4
+    "open_pnl": -48.98
    },
    "Transport and autos": {
     "opened": 1,
@@ -346,7 +346,7 @@
     "closed": 1,
     "wins": 0,
     "realized": -201.6,
-    "open_pnl": -42.53
+    "open_pnl": -84.42
    },
    "Utilities": {
     "opened": 1,
@@ -360,14 +360,14 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 5.18
+    "open_pnl": 0.0
    },
    "Materials and construction": {
     "opened": 1,
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -8.9
+    "open_pnl": -23.14
    }
   },
   "blocked": {
@@ -376,7 +376,7 @@
    "money cap": 16,
    "red-day brake": 115
   },
-  "pnl": -3611.42,
+  "pnl": -3672.13,
   "trading_days": 31
  }
 }
