@@ -435,6 +435,10 @@
   "sector": "Technology",
   "sic": "7372"
  },
+ "TISI": {
+  "sector": "Services and other",
+  "sic": "7600"
+ },
  "TMS": {
   "sector": "Retail and distribution",
   "sic": "5900"
