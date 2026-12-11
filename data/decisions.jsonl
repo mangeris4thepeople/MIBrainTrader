@@ -1240,3 +1240,4 @@
 {"signal": "F4-0001193125-26-494074-buy", "ticker": "FRST", "person": "Weichert Margaret M", "source": "insider", "score": 0, "reasons": ["too small ($20,680)"], "date": "2026-12-11"}
 {"signal": "F4-0001193125-26-494073-buy", "ticker": "XBIT", "person": "Kuendig Thomas Martin", "source": "insider", "score": 0, "reasons": ["price $2.15 under minimum"], "date": "2026-12-11"}
 {"signal": "F4-0001915471-26-000004-buy", "ticker": "RRBI", "person": "Crowell Michael D.", "source": "insider", "score": 58, "reasons": ["director +8", "$95,310 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-11"}
+{"signal": "F4-0002123122-26-000005-buy", "ticker": "CMCL", "person": "Ndlovu July", "source": "insider", "score": 63, "reasons": ["director +8", "$104,005 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-11"}
