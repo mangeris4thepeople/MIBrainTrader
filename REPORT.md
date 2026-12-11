@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-11 15:07 UTC. Paper account, no real money._
+_Updated 2026-12-11 15:22 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,327.87 | $-253.32 | $-3,672.13 (-3.67%) | $-118.46 | $100 |
+| $96,260.29 | $-320.90 | $-3,739.71 (-3.74%) | $-120.64 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $183.62 | $+90.40 | insider Szlosek Thomas A (score 90) |
-| CLF | 178 | $10.79 | $10.66 | $-23.14 | insider GONCALVES LOURENCO (score 100) |
-| CTRN | 51 | $38.16 | $35.98 | $-111.18 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $70.69 | $-51.48 | insider Sidhu Samvir S. (score 75) |
+| AN | 16 | $177.97 | $184.38 | $+102.48 | insider Szlosek Thomas A (score 90) |
+| CLF | 178 | $10.79 | $10.61 | $-32.93 | insider GONCALVES LOURENCO (score 100) |
+| CTRN | 51 | $38.16 | $35.84 | $-118.32 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $70.53 | $-55.51 | insider Sidhu Samvir S. (score 75) |
 | FCPT | 86 | $23.24 | $22.67 | $-48.98 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $11.88 | $-84.42 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $13.13 | $+0.00 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.47 | $-99.97 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $82.17 | $+50.13 | insider Haggart Dylan G. (score 73) |
-| NTB | 27 | $52.95 | $51.27 | $-45.49 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.20 | $+17.28 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQC | 149 | $9.99 | $9.91 | $-11.92 |   (score ?) |
+| GPRE | 238 | $12.23 | $11.89 | $-80.85 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $13.08 | $-7.40 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.45 | $-106.42 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $81.91 | $+45.36 | insider Haggart Dylan G. (score 73) |
+| NTB | 27 | $52.95 | $51.69 | $-34.02 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.27 | $+21.06 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQC | 149 | $9.99 | $9.89 | $-14.90 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.02 | $+193.05 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $126.40 | $-17.70 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $24.75 | $+157.30 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $125.06 | $-37.88 | insider Cannon-Brookes Michael (score 80) |
 | UTMD | 22 | $68.70 | $69.50 | $+17.60 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -33,12 +33,13 @@ _Updated 2026-12-11 15:07 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1194
+- Insider buys: 1195
 - Sells tracked: 2779
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-11 | FRST | 73 | Diaz Deborah | director +8; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-12-11 | YPF | 40 | Marin Horacio Daniel | senior exec (Board Chairman and CEO) +15; $90,825 buy +5; fresh (<=3 days) +5; already up 809% since trade -25 |
 | 2026-12-11 | LAB | 68 | Casdin Partners Master Fund, L.P. | director +8; $829,753 buy +15; fresh (<=3 days) +5 |
 | 2026-12-11 | NTHI | 0 | Heshmatpour Amir F | price $2.89 under minimum |
@@ -63,4 +64,3 @@ _Updated 2026-12-11 15:07 UTC. Paper account, no real money._
 | 2026-12-10 | ELWT | 0 | McDonough Daniel JR | insider trade too old |
 | 2026-12-10 | ELWT | 58 | Josephs Glenn M. | director +8; 1 other buyer(s) in 30d +10 |
 | 2026-12-10 | BHRB | 58 | McLaughlin Shawn Patrick | director +8; $67,500 buy +5; fresh (<=3 days) +5 |
-| 2026-12-10 | BY | 63 | KENT STEVEN P. | director +8; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
