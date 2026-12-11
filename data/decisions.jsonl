@@ -1248,3 +1248,6 @@
 {"signal": "F4-0001193125-26-494199-buy", "ticker": "SF", "person": "KRUSZEWSKI RONALD J", "source": "insider", "score": 80, "reasons": ["senior exec (Chief Executive Officer) +15", "$1,000,000 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-11"}
 {"signal": "F4-0001628280-26-078587-buy", "ticker": "CWGL", "person": "Cumming John D.", "source": "insider", "score": 73, "reasons": ["director +8", "$197,827 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-11"}
 {"signal": "F4-0001628280-26-078586-buy", "ticker": "CWGL", "person": "STEINBERG JOSEPH S", "source": "insider", "score": 73, "reasons": ["director +8", "$197,835 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-11"}
+{"signal": "F4-0001193125-26-494344-buy", "ticker": "AVD", "person": "McDougal Rubin J", "source": "insider", "score": 0, "reasons": ["price $0.69 under minimum"], "date": "2026-12-11"}
+{"signal": "F4-0001683168-26-009442-buy", "ticker": "AHNRF", "person": "POWER JOHN C /CA/", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-11"}
+{"signal": "F4-0001628280-26-078596-buy", "ticker": "TG", "person": "PRATT GREGORY A", "source": "insider", "score": 58, "reasons": ["director +8", "$108,800 buy +10"], "date": "2026-12-11"}
