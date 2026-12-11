@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-11 15:22 UTC. Paper account, no real money._
+_Updated 2026-12-11 15:37 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,260.29 | $-320.90 | $-3,739.71 (-3.74%) | $-120.64 | $100 |
+| $96,368.04 | $-213.15 | $-3,631.96 (-3.63%) | $-117.16 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $184.38 | $+102.48 | insider Szlosek Thomas A (score 90) |
-| CLF | 178 | $10.79 | $10.61 | $-32.93 | insider GONCALVES LOURENCO (score 100) |
-| CTRN | 51 | $38.16 | $35.84 | $-118.32 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $70.53 | $-55.51 | insider Sidhu Samvir S. (score 75) |
-| FCPT | 86 | $23.24 | $22.67 | $-48.98 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $11.89 | $-80.85 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $13.08 | $-7.40 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.45 | $-106.42 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $81.91 | $+45.36 | insider Haggart Dylan G. (score 73) |
-| NTB | 27 | $52.95 | $51.69 | $-34.02 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.27 | $+21.06 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $185.23 | $+116.16 | insider Szlosek Thomas A (score 90) |
+| CLF | 178 | $10.79 | $10.59 | $-35.60 | insider GONCALVES LOURENCO (score 100) |
+| CTRN | 51 | $38.16 | $36.75 | $-71.91 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $70.69 | $-51.48 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.71 | $-45.11 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.02 | $-49.91 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $13.10 | $-4.44 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.44 | $-108.32 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $81.68 | $+41.22 | insider Haggart Dylan G. (score 73) |
+| NTB | 27 | $52.95 | $51.48 | $-39.55 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.41 | $+28.89 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.89 | $-14.90 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.75 | $+157.30 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $125.06 | $-37.88 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $24.83 | $+167.70 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $125.18 | $-36.00 | insider Cannon-Brookes Michael (score 80) |
 | UTMD | 22 | $68.70 | $69.50 | $+17.60 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -34,7 +34,7 @@ _Updated 2026-12-11 15:22 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 44
 - Insider buys: 1195
-- Sells tracked: 2779
+- Sells tracked: 2780
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
