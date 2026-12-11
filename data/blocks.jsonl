@@ -180,3 +180,7 @@
 {"date": "2026-12-10", "ticker": "JBS", "score": 78, "source": "insider", "person": "Batista Joesley Mendonca", "reason": "red-day brake (SPY -1.50%)"}
 {"date": "2026-12-10", "ticker": "BULL", "score": 75, "source": "insider", "person": "Wang Anquan", "reason": "red-day brake (SPY -1.50%)"}
 {"date": "2026-12-10", "ticker": "CLF", "score": 100, "source": "insider", "person": "GONCALVES LOURENCO", "reason": "red-day brake (SPY -1.71%)"}
+{"date": "2026-12-11", "ticker": "GLXY", "score": 100, "source": "insider", "person": "Novogratz Michael", "reason": "sector cap: already 2 in Brokers and asset managers"}
+{"date": "2026-12-11", "ticker": "TMS", "score": 85, "source": "insider", "person": "Brown Michael Ashby Sutherland", "reason": "sector cap: already 2 in Retail and distribution"}
+{"date": "2026-12-11", "ticker": "SCM", "score": 80, "source": "insider", "person": "Ladd Robert T.", "reason": "cooldown: lost money on it in the last 7 days"}
+{"date": "2026-12-11", "ticker": "BULL", "score": 75, "source": "insider", "person": "Wang Anquan", "reason": "sector cap: already 2 in Brokers and asset managers"}

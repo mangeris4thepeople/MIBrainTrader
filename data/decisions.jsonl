@@ -1213,3 +1213,19 @@
 {"signal": "F4-0001213900-26-128387-buy", "ticker": "TRBG", "person": "Ari Izhak Natan Even", "source": "insider", "score": 68, "reasons": ["director +8", "$59,393 buy +5", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-10"}
 {"signal": "F4-0001628280-26-078383-buy", "ticker": "GREE", "person": "Rothschild Allan B.", "source": "insider", "score": 0, "reasons": ["price $2.84 under minimum"], "date": "2026-12-10"}
 {"signal": "F4-0001104659-26-136241-buy", "ticker": "SCM", "person": "Ladd Robert T.", "source": "insider", "score": 80, "reasons": ["senior exec (President and CEO) +15", "$115,900 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-10"}
+{"signal": "F4-0001511696-26-000012-buy", "ticker": "MPB", "person": "Abel Robert A", "source": "insider", "score": 63, "reasons": ["director +8", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-11"}
+{"signal": "F4-0001193125-26-493932-buy", "ticker": "GAIA", "person": "Sutherland Paul Howard", "source": "insider", "score": 0, "reasons": ["too small ($3,420)"], "date": "2026-12-11"}
+{"signal": "F4-0001493152-26-056310-buy", "ticker": "UXIN", "person": "Dai Kun", "source": "insider", "score": 0, "reasons": ["too small ($2,577)"], "date": "2026-12-11"}
+{"signal": "F4-0001445826-26-000023-buy", "ticker": "AGMB", "person": "Epstein David R", "source": "insider", "score": 58, "reasons": ["director +8", "$52,645 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-11"}
+{"signal": "F4-0001628280-26-078521-buy", "ticker": "OPAL", "person": "Comora Mark S", "source": "insider", "score": 0, "reasons": ["too small ($13,858)"], "date": "2026-12-11"}
+{"signal": "F4-0001628280-26-078518-buy", "ticker": "OPAL", "person": "Comora Adam", "source": "insider", "score": 0, "reasons": ["too small ($2,646)"], "date": "2026-12-11"}
+{"signal": "F4-0001628280-26-078516-buy", "ticker": "OPAL", "person": "Nisar Nadeem", "source": "insider", "score": 0, "reasons": ["price $0.88 under minimum"], "date": "2026-12-11"}
+{"signal": "F4-0001493152-26-056295-buy", "ticker": "PESI", "person": "Shelton Larry", "source": "insider", "score": 0, "reasons": ["too small ($11,870)"], "date": "2026-12-11"}
+{"signal": "F4-0001193125-26-493814-buy", "ticker": "YSG", "person": "Yang Donghao", "source": "insider", "score": 0, "reasons": ["price $2.48 under minimum"], "date": "2026-12-11"}
+{"signal": "F4-0001104659-26-136384-buy", "ticker": "ECX", "person": "Shen Ziyu", "source": "insider", "score": 0, "reasons": ["price $0.95 under minimum"], "date": "2026-12-11"}
+{"signal": "F4-0001213900-26-128640-buy", "ticker": "OSTX", "person": "Romness Paul A.", "source": "insider", "score": 0, "reasons": ["price $0.81 under minimum"], "date": "2026-12-11"}
+{"signal": "F4-0001213900-26-128639-buy", "ticker": "OSTX", "person": "Clem Kerry M", "source": "insider", "score": 0, "reasons": ["price $0.81 under minimum"], "date": "2026-12-11"}
+{"signal": "F4-0001213900-26-128638-buy", "ticker": "OSTX", "person": "Francis Knuettel II", "source": "insider", "score": 0, "reasons": ["price $0.81 under minimum"], "date": "2026-12-11"}
+{"signal": "F4-0001178913-26-005657-buy", "ticker": "ELTK", "person": "Nissan Yitzhak", "source": "insider", "score": 0, "reasons": ["too small ($2,687)"], "date": "2026-12-11"}
+{"signal": "F4-0001213900-26-128617-buy", "ticker": "NTHI", "person": "Heshmatpour Amir F", "source": "insider", "score": 0, "reasons": ["price $2.89 under minimum"], "date": "2026-12-11"}
+{"signal": "F4-0000919574-26-008421-buy", "ticker": "LAB", "person": "Casdin Partners Master Fund, L.P.", "source": "insider", "score": 68, "reasons": ["director +8", "$829,753 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-11"}

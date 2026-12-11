@@ -8,6 +8,15 @@
   "signal": "F4-0001293167-26-000008-buy",
   "source": "insider"
  },
+ "CLF": {
+  "date": "2026-12-11",
+  "entry": 10.79,
+  "person": "GONCALVES LOURENCO",
+  "qty": 178,
+  "score": 100,
+  "signal": "F4-0000764065-26-000123-buy",
+  "source": "insider"
+ },
  "CTRN": {
   "date": "2026-12-10",
   "entry": 38.16,
@@ -80,15 +89,6 @@
   "signal": "F4-0001213900-26-113031-buy",
   "source": "insider"
  },
- "MTDR": {
-  "date": "2026-11-06",
-  "entry": 50.32,
-  "person": "Calvert Christopher P",
-  "qty": 59,
-  "score": 95,
-  "signal": "F4-0002020286-26-000011-buy",
-  "source": "insider"
- },
  "NTB": {
   "date": "2026-12-03",
   "entry": 52.95,
@@ -123,6 +123,15 @@
   "qty": 130,
   "score": 85,
   "signal": "F4-0001647660-26-000019-buy",
+  "source": "insider"
+ },
+ "TEAM": {
+  "date": "2026-12-11",
+  "entry": 127.08,
+  "person": "Cannon-Brookes Michael",
+  "qty": 15,
+  "score": 80,
+  "signal": "F4-0001666120-26-000051-buy",
   "source": "insider"
  },
  "UTMD": {

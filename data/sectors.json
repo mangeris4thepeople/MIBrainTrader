@@ -103,6 +103,10 @@
   "sector": "Banks and lenders",
   "sic": "6141"
  },
+ "CLF": {
+  "sector": "Materials and construction",
+  "sic": "1000"
+ },
  "CNXN": {
   "sector": "Retail and distribution",
   "sic": "5045"
