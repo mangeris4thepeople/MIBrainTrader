@@ -1234,3 +1234,4 @@
 {"signal": "F4-0001964476-26-000006-buy", "ticker": "BHRB", "person": "Riojas Jose David", "source": "insider", "score": 68, "reasons": ["director +8", "$67,250 buy +5", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-11"}
 {"signal": "F4-0000935596-26-000037-buy", "ticker": "DGICA", "person": "DONEGAL MUTUAL INSURANCE CO", "source": "insider", "score": 60, "reasons": ["10% owner +5", "$176,935 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-11"}
 {"signal": "F4-0001628280-26-078546-buy", "ticker": "BORR", "person": "Vaaler Magnus", "source": "insider", "score": 50, "reasons": ["senior exec (Chief Financial Officer) +15", "$913,000 buy +15", "fresh (<=3 days) +5", "already up 170% since trade -25"], "date": "2026-12-11"}
+{"signal": "F4-0001104659-26-136467-buy", "ticker": "SKAS", "person": "Eriksen Howard Timothy", "source": "insider", "score": 0, "reasons": ["too small ($10,140)"], "date": "2026-12-11"}

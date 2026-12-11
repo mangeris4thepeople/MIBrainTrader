@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-11 15:53 UTC. Paper account, no real money._
+_Updated 2026-12-11 16:08 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,396.51 | $-184.68 | $-3,603.49 (-3.60%) | $-116.24 | $100 |
+| $96,393.00 | $-188.19 | $-3,607.00 (-3.61%) | $-116.35 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $185.79 | $+125.12 | insider Szlosek Thomas A (score 90) |
-| CLF | 178 | $10.79 | $10.68 | $-20.47 | insider GONCALVES LOURENCO (score 100) |
-| CTRN | 51 | $38.16 | $36.76 | $-71.40 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $70.84 | $-47.58 | insider Sidhu Samvir S. (score 75) |
-| FCPT | 86 | $23.24 | $22.68 | $-47.69 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $11.96 | $-64.19 | insider Havasi Imre (score 85) |
+| AN | 16 | $177.97 | $184.74 | $+108.32 | insider Szlosek Thomas A (score 90) |
+| CLF | 178 | $10.79 | $10.57 | $-38.27 | insider GONCALVES LOURENCO (score 100) |
+| CTRN | 51 | $38.16 | $36.48 | $-85.42 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $70.92 | $-45.63 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.70 | $-46.40 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.07 | $-38.01 | insider Havasi Imre (score 85) |
 | JBS | 148 | $13.13 | $13.06 | $-10.36 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.46 | $-103.20 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $82.31 | $+52.56 | insider Haggart Dylan G. (score 73) |
-| NTB | 27 | $52.95 | $51.47 | $-39.96 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.40 | $+28.08 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| KYN | 215 | $13.94 | $13.49 | $-96.75 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $81.67 | $+41.13 | insider Haggart Dylan G. (score 73) |
+| NTB | 27 | $52.95 | $51.29 | $-44.82 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.31 | $+23.22 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.89 | $-14.90 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.83 | $+167.70 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $125.68 | $-28.50 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $25.05 | $+196.30 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $125.80 | $-26.70 | insider Cannon-Brookes Michael (score 80) |
 | UTMD | 22 | $68.70 | $69.50 | $+17.60 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
@@ -33,12 +33,13 @@ _Updated 2026-12-11 15:53 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1198
+- Insider buys: 1199
 - Sells tracked: 2782
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-11 | SKAS | 0 | Eriksen Howard Timothy | too small ($10,140) |
 | 2026-12-11 | BORR | 50 | Vaaler Magnus | senior exec (Chief Financial Officer) +15; $913,000 buy +15; fresh (<=3 days) +5; already up 170% since trade -25 |
 | 2026-12-11 | DGICA | 60 | DONEGAL MUTUAL INSURANCE CO | 10% owner +5; $176,935 buy +10; fresh (<=3 days) +5 |
 | 2026-12-11 | BHRB | 68 | Riojas Jose David | director +8; $67,250 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
@@ -63,4 +64,3 @@ _Updated 2026-12-11 15:53 UTC. Paper account, no real money._
 | 2026-12-10 | SCM | 80 | Ladd Robert T. | senior exec (President and CEO) +15; $115,900 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-10 | GREE | 0 | Rothschild Allan B. | price $2.84 under minimum |
 | 2026-12-10 | TRBG | 68 | Ari Izhak Natan Even | director +8; $59,393 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-12-10 | TRBG | 70 | Friedman Dov | officer +10; $59,393 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
