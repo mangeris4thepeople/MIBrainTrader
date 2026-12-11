@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-11 18:11 UTC. Paper account, no real money._
+_Updated 2026-12-11 18:27 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,269.26 | $-311.93 | $-3,730.74 (-3.73%) | $-120.35 | $100 |
+| $96,286.14 | $-295.05 | $-3,713.86 (-3.71%) | $-119.80 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $184.04 | $+97.20 | insider Szlosek Thomas A (score 90) |
-| CLF | 178 | $10.79 | $10.34 | $-80.99 | insider GONCALVES LOURENCO (score 100) |
-| CTRN | 51 | $38.16 | $36.65 | $-77.27 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $71.52 | $-29.90 | insider Sidhu Samvir S. (score 75) |
-| FCPT | 86 | $23.24 | $22.68 | $-48.12 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.07 | $-38.01 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.73 | $-58.46 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.48 | $-98.90 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $81.95 | $+46.08 | insider Haggart Dylan G. (score 73) |
-| NTB | 27 | $52.95 | $51.38 | $-42.52 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.59 | $+38.34 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
+| AN | 16 | $177.97 | $184.42 | $+103.20 | insider Szlosek Thomas A (score 90) |
+| CLF | 178 | $10.79 | $10.35 | $-79.21 | insider GONCALVES LOURENCO (score 100) |
+| CTRN | 51 | $38.16 | $36.65 | $-77.01 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $71.34 | $-34.58 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.70 | $-45.97 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.18 | $-11.83 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.65 | $-70.30 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.46 | $-102.12 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $81.93 | $+45.72 | insider Haggart Dylan G. (score 73) |
+| NTB | 27 | $52.95 | $51.41 | $-41.72 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.55 | $+36.45 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.64 | $+143.00 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $124.75 | $-42.38 | insider Cannon-Brookes Michael (score 80) |
-| UTMD | 22 | $68.70 | $69.65 | $+20.90 | insider CORNWELL KEVIN L (score 70) |
+| STRZ | 130 | $23.54 | $24.55 | $+131.30 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $123.88 | $-55.50 | insider Cannon-Brookes Michael (score 80) |
+| UTMD | 22 | $68.70 | $70.72 | $+44.44 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 50
@@ -33,12 +33,14 @@ _Updated 2026-12-11 18:11 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1206
+- Insider buys: 1208
 - Sells tracked: 2784
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-11 | QCRH | 63 | Griesemer John F | director +8; $181,018 buy +10; fresh (<=3 days) +5 |
+| 2026-12-11 | ASYS | 0 | Shechter Guy | insider trade too old |
 | 2026-12-11 | ELWT | 0 | Jones Taylor P. | insider trade too old |
 | 2026-12-11 | CMCL | 63 | Ndlovu July | director +8; $104,005 buy +10; fresh (<=3 days) +5 |
 | 2026-12-11 | RRBI | 58 | Crowell Michael D. | director +8; $95,310 buy +5; fresh (<=3 days) +5 |
@@ -62,5 +64,3 @@ _Updated 2026-12-11 18:11 UTC. Paper account, no real money._
 | 2026-12-11 | YSG | 0 | Yang Donghao | price $2.48 under minimum |
 | 2026-12-11 | PESI | 0 | Shelton Larry | too small ($11,870) |
 | 2026-12-11 | OPAL | 0 | Nisar Nadeem | price $0.88 under minimum |
-| 2026-12-11 | OPAL | 0 | Comora Adam | too small ($2,646) |
-| 2026-12-11 | OPAL | 0 | Comora Mark S | too small ($13,858) |
