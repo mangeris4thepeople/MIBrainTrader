@@ -1251,3 +1251,14 @@
 {"signal": "F4-0001193125-26-494344-buy", "ticker": "AVD", "person": "McDougal Rubin J", "source": "insider", "score": 0, "reasons": ["price $0.69 under minimum"], "date": "2026-12-11"}
 {"signal": "F4-0001683168-26-009442-buy", "ticker": "AHNRF", "person": "POWER JOHN C /CA/", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-11"}
 {"signal": "F4-0001628280-26-078596-buy", "ticker": "TG", "person": "PRATT GREGORY A", "source": "insider", "score": 58, "reasons": ["director +8", "$108,800 buy +10"], "date": "2026-12-11"}
+{"signal": "F4-0001712741-26-000013-buy", "ticker": "KLXE", "person": "Bouthillette Max", "source": "insider", "score": 0, "reasons": ["too small ($12,750)"], "date": "2026-12-11"}
+{"signal": "F4-0001225208-26-009592-buy", "ticker": "VYLR", "person": "Kalathur Rajesh", "source": "insider", "score": 68, "reasons": ["director +8", "$502,343 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-11"}
+{"signal": "F4-0001079973-26-001611-buy", "ticker": "ASTI", "person": "Warley Paul P.", "source": "insider", "score": 0, "reasons": ["too small ($6,144)"], "date": "2026-12-11"}
+{"signal": "F4-0001729837-26-000004-buy", "ticker": "AROW", "person": "Wise Andrew J", "source": "insider", "score": 70, "reasons": ["officer +10", "$84,229 buy +5", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-11"}
+{"signal": "F4-0001193125-26-494443-buy", "ticker": "SUPA", "person": "Metaplanet Holdings, Inc.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$2,500,000 buy +20", "fresh (<=3 days) +5", "down -97% since trade -10"], "date": "2026-12-11"}
+{"signal": "F4-0001628280-26-078612-buy", "ticker": "BG", "person": "Isman Adrian", "source": "insider", "score": 73, "reasons": ["director +8", "$149,617 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-11"}
+{"signal": "F4-0001193125-26-494424-buy", "ticker": "PFLT", "person": "Briones Jose A", "source": "insider", "score": 0, "reasons": ["too small ($25,000)"], "date": "2026-12-11"}
+{"signal": "F4-0001193125-26-494421-buy", "ticker": "PNNT", "person": "PENN ARTHUR H", "source": "insider", "score": 0, "reasons": ["price $2.80 under minimum"], "date": "2026-12-11"}
+{"signal": "F4-0002026030-26-000007-buy", "ticker": "UCB", "person": "Davis Sally Pope", "source": "insider", "score": 58, "reasons": ["director +8", "$51,085 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-11"}
+{"signal": "F4-0001493152-26-056384-buy", "ticker": "MIRA", "person": "Del Giudice Matthew Paul", "source": "insider", "score": 0, "reasons": ["too small ($10,000)"], "date": "2026-12-11"}
+{"signal": "F4-0001493152-26-056383-buy", "ticker": "GAME", "person": "Porter Stuart D", "source": "insider", "score": 0, "reasons": ["price $1.54 under minimum"], "date": "2026-12-11"}

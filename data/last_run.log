@@ -1,27 +1,22 @@
-[20:59:24] [network] run start, mode=live
-[20:59:24] [house] 0 new electronic PTRs in the last 30 days
-[20:59:24] [house] 0 stock trades parsed
-[20:59:24] [senate] home 200, csrf found
-[20:59:25] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[20:59:25] [senate] 0 new electronic PTRs
-[20:59:25] [senate] 0 stock trades parsed
-[20:59:26] [insider] 186 recent Form 4 filings, 8 new
-[20:59:28] [insider] 0 open-market trades found (0 buys)
-[20:59:28] [network] 0 new signals saved
-[20:59:28] [network] 11 candidates scored, 9 cleared the bar of 75
-[20:59:28] [network]   100 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[20:59:28] [network]   100 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $1,104,040 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[20:59:28] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
-[20:59:28] [network]    85 CLF    insider  Koci Keith                   senior exec (EVP & President, CC Services) +15; $99,591 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[20:59:28] [network]    80 SCM    insider  Ladd Robert T.               senior exec (President and CEO) +15; $115,900 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[20:59:28] [network]    80 SF     insider  KRUSZEWSKI RONALD J          senior exec (Chief Executive Officer) +15; $1,000,000 buy +20; fresh (<=3 days) +5
-[20:59:28] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
-[20:59:28] [network]    75 BULL   insider  Wang Anquan                  senior exec (Chief Executive Officer) +15; $777,500 buy +15; fresh (<=3 days) +5
-[20:59:28] [network]    75 TISI   insider  Roeder Clinton William       senior exec (Chief Financial Officer) +15; $275,312 buy +15; fresh (<=3 days) +5
-[20:59:28] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[20:59:28] [trader] skip TMS: sector cap: already 2 in Retail and distribution
-[20:59:28] [trader] skip SCM: cooldown: lost money on it in the last 7 days
-[20:59:28] [trader] skip SF: sector cap: already 2 in Brokers and asset managers
-[20:59:28] [trader] skip BULL: sector cap: already 2 in Brokers and asset managers
-[20:59:28] [trader] skip TISI: sector cap: already 2 in Services and other
-[20:59:29] [network] run complete
+[21:14:30] [network] run start, mode=live
+[21:14:30] [house] 0 new electronic PTRs in the last 30 days
+[21:14:30] [house] 0 stock trades parsed
+[21:14:31] [senate] home 200, csrf found
+[21:14:31] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[21:14:31] [senate] 0 new electronic PTRs
+[21:14:31] [senate] 0 stock trades parsed
+[21:14:34] [insider] 150 recent Form 4 filings, 136 new
+[21:15:19] [insider] 46 open-market trades found (11 buys)
+[21:15:19] [network] 46 new signals saved
+[21:15:20] [network] 22 candidates scored, 9 cleared the bar of 75
+[21:15:20] [network]   100 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[21:15:20] [network]   100 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $1,104,040 buy +20; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[21:15:20] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
+[21:15:20] [network]    85 CLF    insider  Koci Keith                   senior exec (EVP & President, CC Services) +15; $99,591 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[21:15:20] [network]    80 SCM    insider  Ladd Robert T.               senior exec (President and CEO) +15; $115,900 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
+[21:15:20] [network]    80 SF     insider  KRUSZEWSKI RONALD J          senior exec (Chief Executive Officer) +15; $1,000,000 buy +20; fresh (<=3 days) +5
+[21:15:20] [network]    78 JBS    insider  Batista Joesley Mendonca     director +8; $4,746,105 buy +20; 1 other buyer(s) in 30d +10
+[21:15:20] [network]    75 BULL   insider  Wang Anquan                  senior exec (Chief Executive Officer) +15; $777,500 buy +15; fresh (<=3 days) +5
+[21:15:20] [network]    75 TISI   insider  Roeder Clinton William       senior exec (Chief Financial Officer) +15; $275,312 buy +15; fresh (<=3 days) +5
+[21:15:20] [network] market closed: scored only, no orders
+[21:15:21] [network] run complete
