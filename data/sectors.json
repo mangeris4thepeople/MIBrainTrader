@@ -395,6 +395,10 @@
   "sector": "Real estate and REITs",
   "sic": "6798"
  },
+ "SF": {
+  "sector": "Brokers and asset managers",
+  "sic": "6211"
+ },
  "SITE": {
   "sector": "Retail and distribution",
   "sic": "5040"

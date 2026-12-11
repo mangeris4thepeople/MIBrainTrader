@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-11 18:42 UTC. Paper account, no real money._
+_Updated 2026-12-11 18:57 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,284.49 | $-296.70 | $-3,715.51 (-3.72%) | $-119.86 | $100 |
+| $96,261.40 | $-319.79 | $-3,738.60 (-3.74%) | $-120.60 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $183.94 | $+95.60 | insider Szlosek Thomas A (score 90) |
-| CLF | 178 | $10.79 | $10.37 | $-75.65 | insider GONCALVES LOURENCO (score 100) |
-| CTRN | 51 | $38.16 | $36.78 | $-70.38 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $71.41 | $-32.76 | insider Sidhu Samvir S. (score 75) |
-| FCPT | 86 | $23.24 | $22.72 | $-44.68 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.23 | $+1.26 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.66 | $-68.82 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.48 | $-98.90 | insider Baker James C (score 85) |
-| LRN | 18 | $79.39 | $81.68 | $+41.22 | insider Haggart Dylan G. (score 73) |
-| NTB | 27 | $52.95 | $51.33 | $-43.88 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.56 | $+36.72 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $183.67 | $+91.20 | insider Szlosek Thomas A (score 90) |
+| CLF | 178 | $10.79 | $10.38 | $-73.87 | insider GONCALVES LOURENCO (score 100) |
+| CTRN | 51 | $38.16 | $36.74 | $-72.17 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $71.29 | $-35.93 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.70 | $-45.97 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.23 | $+0.07 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.59 | $-80.66 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.49 | $-96.75 | insider Baker James C (score 85) |
+| LRN | 18 | $79.39 | $81.69 | $+41.40 | insider Haggart Dylan G. (score 73) |
+| NTB | 27 | $52.95 | $51.45 | $-40.50 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.47 | $+31.59 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
 | STRZ | 130 | $23.54 | $24.43 | $+115.70 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $123.67 | $-58.65 | insider Cannon-Brookes Michael (score 80) |
-| UTMD | 22 | $68.70 | $70.72 | $+44.44 | insider CORNWELL KEVIN L (score 70) |
+| TEAM | 15 | $127.58 | $123.86 | $-55.80 | insider Cannon-Brookes Michael (score 80) |
+| UTMD | 22 | $68.70 | $70.51 | $+39.82 | insider CORNWELL KEVIN L (score 70) |
 
 ## Track record
 - Trades opened: 50
@@ -33,12 +33,14 @@ _Updated 2026-12-11 18:42 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1208
+- Insider buys: 1210
 - Sells tracked: 2785
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-11 | SF | 80 | KRUSZEWSKI RONALD J | senior exec (Chief Executive Officer) +15; $1,000,000 buy +20; fresh (<=3 days) +5 |
+| 2026-12-11 | ECF | 0 | Dinsmore James Andrew | too small ($10,250) |
 | 2026-12-11 | QCRH | 63 | Griesemer John F | director +8; $181,018 buy +10; fresh (<=3 days) +5 |
 | 2026-12-11 | ASYS | 0 | Shechter Guy | insider trade too old |
 | 2026-12-11 | ELWT | 0 | Jones Taylor P. | insider trade too old |
@@ -62,5 +64,3 @@ _Updated 2026-12-11 18:42 UTC. Paper account, no real money._
 | 2026-12-11 | OSTX | 0 | Romness Paul A. | price $0.81 under minimum |
 | 2026-12-11 | ECX | 0 | Shen Ziyu | price $0.95 under minimum |
 | 2026-12-11 | YSG | 0 | Yang Donghao | price $2.48 under minimum |
-| 2026-12-11 | PESI | 0 | Shelton Larry | too small ($11,870) |
-| 2026-12-11 | OPAL | 0 | Nisar Nadeem | price $0.88 under minimum |

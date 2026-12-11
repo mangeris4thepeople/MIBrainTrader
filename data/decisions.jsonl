@@ -1244,3 +1244,5 @@
 {"signal": "F4-0002086074-26-000003-buy", "ticker": "ELWT", "person": "Jones Taylor P.", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-11"}
 {"signal": "F4-0002136935-26-000007-buy", "ticker": "ASYS", "person": "Shechter Guy", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-11"}
 {"signal": "F4-0000906465-26-000069-buy", "ticker": "QCRH", "person": "Griesemer John F", "source": "insider", "score": 63, "reasons": ["director +8", "$181,018 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-11"}
+{"signal": "F4-0001476425-26-000005-buy", "ticker": "ECF", "person": "Dinsmore James Andrew", "source": "insider", "score": 0, "reasons": ["too small ($10,250)"], "date": "2026-12-11"}
+{"signal": "F4-0001193125-26-494199-buy", "ticker": "SF", "person": "KRUSZEWSKI RONALD J", "source": "insider", "score": 80, "reasons": ["senior exec (Chief Executive Officer) +15", "$1,000,000 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-11"}
