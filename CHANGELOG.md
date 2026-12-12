@@ -2,6 +2,36 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2026-12-12 (week 2026-W50, Dec 7 to Dec 11)
+
+**No changes. The market explains most of the loss, every blocked buy that could be checked fell, and the one slice that looks bad loses most of its gap once the market is taken out.**
+
+The numbers:
+- Week P&L $-1,230.98 vs a $500 target (5 trading days). Equity $97,310.25 to $96,079.27 (-1.27%). Since start $-3,920.73 over 31 days vs $3,100.
+- S&P 500 (SPY) Friday to Friday close 728.08 to 705.29, -3.13%. Dec 10 alone was -2.9% (724.75 to 703.50). About $30,900 of the $96,000 was in stocks (16 positions at Friday close), so a market move of -3.13% on that money is about $-970. The account lost $-1,231, so the market explains roughly four fifths of the week; the picks trailed by about $260.
+- Opened 5 (CUBI 75, CTRN 78, CLF 100, TEAM 80, API 75 which did not fill and was cancelled), closed 4: 0 wins, 4 stop losses. Average loss $-186.43, realized $-745.73, open P&L $-275.56.
+- Three of the four stop losses were buys from before the Dec 5 rule change, scored under 75: OCFC 70 ($-120.35), SCM 68 ($-122.72), EPSN 70 ($-146.30). The fourth was MTDR 95 from Nov 6 ($-356.36, gapped through its $46.11 stop and filled at $44.28).
+- Lifetime closed 32: 4 wins, 28 losses (12%). Average win $+333.75 vs average loss $-174.75, so the break-even win rate is about 34%.
+
+Buys made under the new rules (75+, all 2%) so far: CUBI, CTRN, CLF, TEAM, all open, together $-244 on $7,636 (-3.2%) at Friday close while SPY fell 2.6% over CUBI's hold, rose 0.3% over CTRN's, and was flat for the two Friday buys. Four open trades in one down week is not enough to judge the 75 bar or the 2% size. The Dec 5 plan to give those about two weeks stands.
+
+Blocked buys (29 this week, 188 lifetime): every block that could be price checked was a stock that fell. Move from the block day close to the Friday Dec 11 close (Yahoo daily prices):
+- Red-day brake 13 blocks on 7 stocks: TMS -13.1%, GLXY -15.2%, BULL -6.3%, TEAM -4.9%, CLF -3.9%, JBS -3.5%, CUBI -2.2%. Average -7.0%. Helped. (CLF and CUBI were bought anyway on a later day, at lower prices.)
+- Sector cap 10 blocks: GLXY -15.2%, BULL -6.3%, CUBI -2.2% (the Dec 11 blocks on TMS, TISI, SF have no later close yet). Helped.
+- Cooldown 6 blocks: TMS -13.1%, TEAM -4.9% (SCM blocked Dec 11, no later close yet). Helped.
+
+Slices (lifetime, closed plus open marked at the Dec 11 close, per dollar bought):
+- 65 to 74: 22 buys, 1 win in 16 closed, -5.2%. Already removed on Dec 5.
+- 75 to 84: 14 buys, 3 wins in 8 closed, -0.4%. 85+: 13 buys, 0 wins in 8 closed, -5.4%. 85+ is still under 10 closed and has been sized down to 2% already.
+- Senior exec at 75+: 19 buys, 1 win in 12 closed, -4.8%. Directors at 75+: 9 buys, 2 wins in 4 closed, about +1.6%. This is the one slice at 75+ with 10 or more closed trades.
+
+Tested and NOT applied:
+- Cut the senior exec bonus from +15 to +8 (same as a director). A replay on all 75+ buys would have skipped 13 senior exec buys worth $-1,275 together, including both big winners in the slice (ENPH $+402, STRZ $+170 open). But against SPY over the same days, senior exec buys at 75+ trailed the market by only about 1.3 points on average; most of their loss is the market falling while they were held. Directors beat the market by about 3.4 points, but on 9 buys with only 4 closed. The gap is not yet clear of noise, and the scorer already cut this bonus once (20 to 15 on Nov 21). Recheck next week with market adjusted numbers.
+- Other score parts at 75+ (cluster buyers, buy size, freshness): every bucket lost money per dollar, none stood out from the others by more than a few points, and most are under 10 closed. No change.
+- Stops, take profit, red-day brake, sector cap, cooldown, money cap, sizes: no evidence against any of them this week, and every checked block helped.
+
+Tests: no code changed. python -m pytest -q, 22 passed.
+
 ## 2026-12-05, later the same day (Doug asked for more tweaks, few enough to test)
 
 **One more change: every buy is now 2% of equity (85+ was 3%). Tested ideas that did not hold up were left out.**
