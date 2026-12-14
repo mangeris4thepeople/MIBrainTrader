@@ -1293,3 +1293,4 @@
 {"signal": "F4-0001628280-26-078808-buy", "ticker": "GRNT", "person": "Miller Matthew Reade", "source": "insider", "score": 73, "reasons": ["director +8", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-14"}
 {"signal": "F4-0001189422-26-000039-buy", "ticker": "LKFN", "person": "WELCH M SCOTT", "source": "insider", "score": 68, "reasons": ["director +8", "$542,897 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-14"}
 {"signal": "F4-0001628280-26-078814-buy", "ticker": "BBT", "person": "NOWAK BOGDAN", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-14"}
+{"signal": "F4-0000895345-26-000521-buy", "ticker": "SKYD", "person": "Cardinale Gerald J.", "source": "insider", "score": 58, "reasons": ["director +8", "$4,161,592 buy +20", "already up 13% -10"], "date": "2026-12-14"}
