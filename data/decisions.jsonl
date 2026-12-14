@@ -1303,3 +1303,10 @@
 {"signal": "F4-0001512301-26-000006-buy", "ticker": "VGI", "person": "Drummond F Ford", "source": "insider", "score": 0, "reasons": ["too small ($5,000)"], "date": "2026-12-14"}
 {"signal": "F4-0001512301-26-000004-buy", "ticker": "NCZ", "person": "Drummond F Ford", "source": "insider", "score": 0, "reasons": ["too small ($5,000)"], "date": "2026-12-14"}
 {"signal": "F4-0001292814-26-005526-buy", "ticker": "CSANY", "person": "Cordes Burkhard Otto", "source": "insider", "score": 63, "reasons": ["director +8", "$502,400 buy +15"], "date": "2026-12-14"}
+{"signal": "F4-0001890219-26-000003-buy", "ticker": "AKBA", "person": "FRIESON RON", "source": "insider", "score": 0, "reasons": ["too small ($340)"], "date": "2026-12-14"}
+{"signal": "F4-0001178913-26-005698-buy", "ticker": "PRFX", "person": "Cohen-Arazi Efraim", "source": "insider", "score": 0, "reasons": ["price $1.14 under minimum"], "date": "2026-12-14"}
+{"signal": "F4-0001213900-26-129303-buy", "ticker": "ZEO", "person": "Ellis Charles Arthur", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-14"}
+{"signal": "F4-0002033535-26-000006-buy", "ticker": "CMDB", "person": "Eleftheriou Katerina", "source": "insider", "score": 0, "reasons": ["too small ($1,466)"], "date": "2026-12-14"}
+{"signal": "F4-0001213900-26-129296-buy", "ticker": "ZEO", "person": "Bush Neil", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-14"}
+{"signal": "F4-0002066930-26-000006-buy", "ticker": "EVLV", "person": "Kutsor George C", "source": "insider", "score": 0, "reasons": ["too small ($20,480)"], "date": "2026-12-14"}
+{"signal": "F4-0000079879-26-000350-buy", "ticker": "PPG", "person": "Hefel Juliane M.", "source": "insider", "score": 0, "reasons": ["too small ($1,419)"], "date": "2026-12-14"}
