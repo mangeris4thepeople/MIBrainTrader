@@ -1283,3 +1283,6 @@
 {"signal": "F4-0001510281-26-000536-buy", "ticker": "LEO", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$163,864 buy +10", "1 other buyer(s) in 30d +10"], "date": "2026-12-14"}
 {"signal": "F4-0001510281-26-000535-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$492,850 buy +15"], "date": "2026-12-14"}
 {"signal": "F4-0001510281-26-000534-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($994)"], "date": "2026-12-14"}
+{"signal": "F4-0001225208-26-009652-buy", "ticker": "BBDC", "person": "Mulhern Mark F", "source": "insider", "score": 63, "reasons": ["director +8", "$248,107 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-14"}
+{"signal": "F4-0001373604-26-000089-buy", "ticker": "LENZ", "person": "Leonard Braden Michael", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-14"}
+{"signal": "F4-0001493152-26-056613-buy", "ticker": "AIM", "person": "Equels Thomas K", "source": "insider", "score": 0, "reasons": ["too small ($7,250)"], "date": "2026-12-14"}

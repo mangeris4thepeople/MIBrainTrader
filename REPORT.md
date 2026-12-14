@@ -1,29 +1,29 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-14 14:56 UTC. Paper account, no real money._
+_Updated 2026-12-14 15:11 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,331.06 | $+275.25 | $-3,668.94 (-3.67%) | $-114.65 | $100 |
+| $96,183.23 | $+127.42 | $-3,816.77 (-3.82%) | $-119.27 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $183.06 | $+81.52 | insider Szlosek Thomas A (score 90) |
-| CLF | 178 | $10.79 | $10.23 | $-98.79 | insider GONCALVES LOURENCO (score 100) |
-| CTRN | 51 | $38.16 | $36.67 | $-75.99 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $71.50 | $-30.42 | insider Sidhu Samvir S. (score 75) |
-| FCPT | 86 | $23.24 | $22.65 | $-50.70 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.56 | $+78.61 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.71 | $-62.90 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.41 | $-113.95 | insider Baker James C (score 85) |
+| AN | 16 | $177.97 | $182.71 | $+75.84 | insider Szlosek Thomas A (score 90) |
+| CLF | 178 | $10.79 | $10.15 | $-113.90 | insider GONCALVES LOURENCO (score 100) |
+| CTRN | 51 | $38.16 | $37.13 | $-52.27 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $71.26 | $-36.66 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.74 | $-42.96 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.63 | $+95.27 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.74 | $-56.98 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.44 | $-108.58 | insider Baker James C (score 85) |
 | NTB | 27 | $52.95 | $51.44 | $-40.77 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.30 | $+22.68 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $37.26 | $+20.52 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.94 | $-7.45 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $25.05 | $+196.95 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $126.27 | $-19.65 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $23.75 | $+27.30 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $125.71 | $-28.05 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 50
@@ -31,12 +31,15 @@ _Updated 2026-12-14 14:56 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 42
-- Insider buys: 1247
-- Sells tracked: 2845
+- Insider buys: 1250
+- Sells tracked: 2846
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-14 | AIM | 0 | Equels Thomas K | too small ($7,250) |
+| 2026-12-14 | LENZ | 0 | Leonard Braden Michael | insider trade too old |
+| 2026-12-14 | BBDC | 63 | Mulhern Mark F | director +8; $248,107 buy +10; fresh (<=3 days) +5 |
 | 2026-12-14 | GF | 0 | Saba Capital Management, L.P. | too small ($994) |
 | 2026-12-14 | JOF | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $492,850 buy +15 |
 | 2026-12-14 | LEO | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $163,864 buy +10; 1 other buyer(s) in 30d +10 |
@@ -59,6 +62,3 @@ _Updated 2026-12-14 14:56 UTC. Paper account, no real money._
 | 2026-12-14 | ECX | 0 | Shen Ziyu | price $0.97 under minimum |
 | 2026-12-14 | CTTH | 0 | CTT PHARMACEUTICAL HOLDINGS, INC. | too small ($190) |
 | 2026-12-11 | GAME | 0 | Porter Stuart D | price $1.54 under minimum |
-| 2026-12-11 | MIRA | 0 | Del Giudice Matthew Paul | too small ($10,000) |
-| 2026-12-11 | UCB | 58 | Davis Sally Pope | director +8; $51,085 buy +5; fresh (<=3 days) +5 |
-| 2026-12-11 | PNNT | 0 | PENN ARTHUR H | price $2.80 under minimum |
