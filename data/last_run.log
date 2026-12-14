@@ -1,27 +1,26 @@
-[18:00:56] [network] run start, mode=live
-[18:00:56] [house] 0 new electronic PTRs in the last 30 days
-[18:00:56] [house] 0 stock trades parsed
-[18:00:56] [senate] home 200, csrf found
-[18:00:57] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[18:00:57] [senate] report list failed: 403
-[18:00:57] [senate] 0 new electronic PTRs
-[18:00:57] [senate] 0 stock trades parsed
-[18:00:58] [insider] 199 recent Form 4 filings, 21 new
-[18:01:07] [insider] 2 open-market trades found (2 buys)
-[18:01:07] [network] 2 new signals saved
-[18:01:08] [network] 9 candidates scored, 7 cleared the bar of 75
-[18:01:08] [network]    95 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; 2 other buyer(s) in 30d +20
-[18:01:08] [network]    95 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $1,104,040 buy +20; 2 other buyer(s) in 30d +20
-[18:01:08] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
-[18:01:08] [network]    80 CLF    insider  Koci Keith                   senior exec (EVP & President, CC Services) +15; $99,591 buy +5; 2 other buyer(s) in 30d +20
-[18:01:08] [network]    80 SF     insider  KRUSZEWSKI RONALD J          senior exec (Chief Executive Officer) +15; $1,000,000 buy +20; fresh (<=3 days) +5
-[18:01:08] [network]    75 SCM    insider  Ladd Robert T.               senior exec (President and CEO) +15; $115,900 buy +10; 1 other buyer(s) in 30d +10
-[18:01:08] [network]    75 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $641,640 buy +15; fresh (<=3 days) +5
-[18:01:10] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[18:01:10] [trader] skip CLF: cooldown: lost money on it in the last 7 days
-[18:01:10] [trader] skip TMS: sector cap: already 2 in Retail and distribution
-[18:01:10] [trader] skip CLF: cooldown: lost money on it in the last 7 days
-[18:01:10] [trader] skip SF: sector cap: already 2 in Brokers and asset managers
-[18:01:10] [trader] skip SCM: cooldown: lost money on it in the last 7 days
-[18:01:10] [trader] skip MTDR: cooldown: lost money on it in the last 7 days
-[18:01:11] [network] run complete
+[18:16:13] [network] run start, mode=live
+[18:16:14] [house] 0 new electronic PTRs in the last 30 days
+[18:16:14] [house] 0 stock trades parsed
+[18:16:14] [senate] home 200, csrf found
+[18:16:14] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[18:16:15] [senate] 0 new electronic PTRs
+[18:16:15] [senate] 0 stock trades parsed
+[18:16:20] [insider] 196 recent Form 4 filings, 12 new
+[18:16:28] [insider] 2 open-market trades found (1 buys)
+[18:16:28] [network] 2 new signals saved
+[18:16:29] [network] 8 candidates scored, 7 cleared the bar of 75
+[18:16:29] [network]    95 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; 2 other buyer(s) in 30d +20
+[18:16:29] [network]    95 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $1,104,040 buy +20; 2 other buyer(s) in 30d +20
+[18:16:29] [network]    85 TMS    insider  Brown Michael Ashby Sutherla senior exec (Chief Executive Officer) +15; $194,665 buy +10; 2 other buyer(s) in 30d +20
+[18:16:29] [network]    80 CLF    insider  Koci Keith                   senior exec (EVP & President, CC Services) +15; $99,591 buy +5; 2 other buyer(s) in 30d +20
+[18:16:29] [network]    80 SF     insider  KRUSZEWSKI RONALD J          senior exec (Chief Executive Officer) +15; $1,000,000 buy +20; fresh (<=3 days) +5
+[18:16:29] [network]    75 SCM    insider  Ladd Robert T.               senior exec (President and CEO) +15; $115,900 buy +10; 1 other buyer(s) in 30d +10
+[18:16:29] [network]    75 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $641,640 buy +15; fresh (<=3 days) +5
+[18:16:30] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[18:16:30] [trader] skip CLF: cooldown: lost money on it in the last 7 days
+[18:16:30] [trader] skip TMS: sector cap: already 2 in Retail and distribution
+[18:16:30] [trader] skip CLF: cooldown: lost money on it in the last 7 days
+[18:16:30] [trader] skip SF: sector cap: already 2 in Brokers and asset managers
+[18:16:30] [trader] skip SCM: cooldown: lost money on it in the last 7 days
+[18:16:30] [trader] skip MTDR: cooldown: lost money on it in the last 7 days
+[18:16:31] [network] run complete
