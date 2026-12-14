@@ -1302,3 +1302,4 @@
 {"signal": "F4-0001193125-26-495838-buy", "ticker": "NWFL", "person": "Carroll Joseph W", "source": "insider", "score": 63, "reasons": ["director +8", "$127,372 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-14"}
 {"signal": "F4-0001512301-26-000006-buy", "ticker": "VGI", "person": "Drummond F Ford", "source": "insider", "score": 0, "reasons": ["too small ($5,000)"], "date": "2026-12-14"}
 {"signal": "F4-0001512301-26-000004-buy", "ticker": "NCZ", "person": "Drummond F Ford", "source": "insider", "score": 0, "reasons": ["too small ($5,000)"], "date": "2026-12-14"}
+{"signal": "F4-0001292814-26-005526-buy", "ticker": "CSANY", "person": "Cordes Burkhard Otto", "source": "insider", "score": 63, "reasons": ["director +8", "$502,400 buy +15"], "date": "2026-12-14"}

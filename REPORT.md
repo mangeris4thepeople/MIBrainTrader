@@ -1,29 +1,29 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-14 20:37 UTC. Paper account, no real money._
+_Updated 2026-12-14 20:52 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,000.53 | $-55.28 | $-3,999.47 (-4.00%) | $-124.98 | $100 |
+| $95,979.87 | $-75.94 | $-4,020.13 (-4.02%) | $-125.63 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $179.55 | $+25.28 | insider Szlosek Thomas A (score 90) |
-| CTRN | 51 | $38.16 | $36.18 | $-100.98 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $69.24 | $-89.18 | insider Sidhu Samvir S. (score 75) |
-| FCPT | 86 | $23.24 | $22.66 | $-49.41 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.45 | $+52.43 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.83 | $+10.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $12.90 | $-34.04 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.41 | $-112.88 | insider Baker James C (score 85) |
-| NTB | 27 | $52.95 | $50.74 | $-59.67 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.66 | $+42.12 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $179.12 | $+18.32 | insider Szlosek Thomas A (score 90) |
+| CTRN | 51 | $38.16 | $36.10 | $-105.06 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $68.91 | $-97.89 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.64 | $-51.56 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.35 | $+27.44 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.86 | $+20.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $12.96 | $-24.42 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.40 | $-115.03 | insider Baker James C (score 85) |
+| NTB | 27 | $52.95 | $50.72 | $-60.21 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.70 | $+44.55 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.34 | $+104.00 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $122.86 | $-70.80 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $24.34 | $+103.35 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $123.41 | $-62.62 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 51
@@ -31,12 +31,13 @@ _Updated 2026-12-14 20:37 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 42
-- Insider buys: 1266
+- Insider buys: 1267
 - Sells tracked: 2860
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-14 | CSANY | 63 | Cordes Burkhard Otto | director +8; $502,400 buy +15 |
 | 2026-12-14 | NCZ | 0 | Drummond F Ford | too small ($5,000) |
 | 2026-12-14 | VGI | 0 | Drummond F Ford | too small ($5,000) |
 | 2026-12-14 | NWFL | 63 | Carroll Joseph W | director +8; $127,372 buy +10; fresh (<=3 days) +5 |
@@ -61,4 +62,3 @@ _Updated 2026-12-14 20:37 UTC. Paper account, no real money._
 | 2026-12-14 | LEO | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $163,864 buy +10; 1 other buyer(s) in 30d +10 |
 | 2026-12-14 | TCPC | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $1,463,337 buy +20 |
 | 2026-12-14 | MXF | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $288,487 buy +15 |
-| 2026-12-14 | API | 70 | Zhao Bin | senior exec (Chief Executive Officer) +15; $205,576 buy +10; fresh (<=3 days) +5 |
