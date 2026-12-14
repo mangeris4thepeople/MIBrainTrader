@@ -1294,3 +1294,6 @@
 {"signal": "F4-0001189422-26-000039-buy", "ticker": "LKFN", "person": "WELCH M SCOTT", "source": "insider", "score": 68, "reasons": ["director +8", "$542,897 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-14"}
 {"signal": "F4-0001628280-26-078814-buy", "ticker": "BBT", "person": "NOWAK BOGDAN", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-14"}
 {"signal": "F4-0000895345-26-000521-buy", "ticker": "SKYD", "person": "Cardinale Gerald J.", "source": "insider", "score": 58, "reasons": ["director +8", "$4,161,592 buy +20", "already up 13% -10"], "date": "2026-12-14"}
+{"signal": "F4-0000040417-26-000061-buy", "ticker": "GAM", "person": "DAVIDSON SPENCER", "source": "insider", "score": 20, "reasons": ["fresh (<=3 days) +5", "already up 149% since trade -25"], "date": "2026-12-14"}
+{"signal": "F4-0001628280-26-078850-buy", "ticker": "AZTA", "person": "Lin Lawrence Y.", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-14"}
+{"signal": "F4-0001628280-26-078846-buy", "ticker": "CWBC", "person": "BARTLEIN ROBERT", "source": "insider", "score": 73, "reasons": ["director +8", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-12-14"}
