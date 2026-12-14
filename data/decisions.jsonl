@@ -1262,3 +1262,24 @@
 {"signal": "F4-0002026030-26-000007-buy", "ticker": "UCB", "person": "Davis Sally Pope", "source": "insider", "score": 58, "reasons": ["director +8", "$51,085 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-11"}
 {"signal": "F4-0001493152-26-056384-buy", "ticker": "MIRA", "person": "Del Giudice Matthew Paul", "source": "insider", "score": 0, "reasons": ["too small ($10,000)"], "date": "2026-12-11"}
 {"signal": "F4-0001493152-26-056383-buy", "ticker": "GAME", "person": "Porter Stuart D", "source": "insider", "score": 0, "reasons": ["price $1.54 under minimum"], "date": "2026-12-11"}
+{"signal": "F4-0001035422-26-000024-buy", "ticker": "CTTH", "person": "CTT PHARMACEUTICAL HOLDINGS, INC.", "source": "insider", "score": 0, "reasons": ["too small ($190)"], "date": "2026-12-14"}
+{"signal": "F4-0001104659-26-136794-buy", "ticker": "ECX", "person": "Shen Ziyu", "source": "insider", "score": 0, "reasons": ["price $0.97 under minimum"], "date": "2026-12-14"}
+{"signal": "F4-0001493152-26-056603-buy", "ticker": "ONCY", "person": "Kelly Jared", "source": "insider", "score": 0, "reasons": ["price $0.23 under minimum"], "date": "2026-12-14"}
+{"signal": "F4-0001493152-26-056601-buy", "ticker": "UXIN", "person": "Dai Kun", "source": "insider", "score": 0, "reasons": ["too small ($2,000)"], "date": "2026-12-14"}
+{"signal": "F4-0001213900-26-129129-buy", "ticker": "VTIX", "person": "McGinnis Thomas Lynn", "source": "insider", "score": 0, "reasons": ["too small ($7,028)"], "date": "2026-12-14"}
+{"signal": "F4-0001753926-26-002406-buy", "ticker": "VANI", "person": "Williams Gregg", "source": "insider", "score": 0, "reasons": ["price $1.43 under minimum"], "date": "2026-12-14"}
+{"signal": "F4-0001581001-26-000014-buy", "ticker": "STKS", "person": "Segal Jonathan", "source": "insider", "score": 0, "reasons": ["too small ($9,500)"], "date": "2026-12-14"}
+{"signal": "F4-0001193125-26-495264-buy", "ticker": "QSI", "person": "Kummeth Charles R.", "source": "insider", "score": 0, "reasons": ["price $1.15 under minimum"], "date": "2026-12-14"}
+{"signal": "F4-0001540655-26-000045-buy", "ticker": "MTDR", "person": "Foran Joseph Wm", "source": "insider", "score": 75, "reasons": ["senior exec (Chairman and CEO) +15", "$641,640 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-14"}
+{"signal": "F4-0001628280-26-078719-buy", "ticker": "OPAL", "person": "Comora Mark S", "source": "insider", "score": 0, "reasons": ["too small ($15,900)"], "date": "2026-12-14"}
+{"signal": "F4-0001628280-26-078717-buy", "ticker": "OPAL", "person": "Comora Adam", "source": "insider", "score": 0, "reasons": ["too small ($12,177)"], "date": "2026-12-14"}
+{"signal": "F4-0001445826-26-000024-buy", "ticker": "AGMB", "person": "Epstein David R", "source": "insider", "score": 0, "reasons": ["too small ($3,322)"], "date": "2026-12-14"}
+{"signal": "F4-0001104659-26-136732-buy", "ticker": "ECX", "person": "Shen Ziyu", "source": "insider", "score": 0, "reasons": ["price $0.97 under minimum"], "date": "2026-12-14"}
+{"signal": "F4-0001104659-26-136711-buy", "ticker": "BZUN", "person": "Qiu Wenbin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-14"}
+{"signal": "F4-0001213900-26-129083-buy", "ticker": "NTHI", "person": "Heshmatpour Amir F", "source": "insider", "score": 0, "reasons": ["too small ($22,430)"], "date": "2026-12-14"}
+{"signal": "F4-0001193125-26-494930-buy", "ticker": "API", "person": "Zhao Bin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$205,576 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-14"}
+{"signal": "F4-0001510281-26-000538-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$288,487 buy +15"], "date": "2026-12-14"}
+{"signal": "F4-0001510281-26-000537-buy", "ticker": "TCPC", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$1,463,337 buy +20"], "date": "2026-12-14"}
+{"signal": "F4-0001510281-26-000536-buy", "ticker": "LEO", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$163,864 buy +10", "1 other buyer(s) in 30d +10"], "date": "2026-12-14"}
+{"signal": "F4-0001510281-26-000535-buy", "ticker": "JOF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$492,850 buy +15"], "date": "2026-12-14"}
+{"signal": "F4-0001510281-26-000534-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($994)"], "date": "2026-12-14"}

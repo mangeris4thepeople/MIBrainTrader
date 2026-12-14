@@ -71,15 +71,6 @@
   "signal": "F4-0001331674-26-000005-buy",
   "source": "insider"
  },
- "LRN": {
-  "date": "2026-10-28",
-  "entry": 79.39,
-  "person": "Haggart Dylan G.",
-  "qty": 18,
-  "score": 73,
-  "signal": "F4-0001213900-26-113031-buy",
-  "source": "insider"
- },
  "NTB": {
   "date": "2026-12-03",
   "entry": 52.95,
@@ -123,15 +114,6 @@
   "qty": 15,
   "score": 80,
   "signal": "F4-0001666120-26-000051-buy",
-  "source": "insider"
- },
- "UTMD": {
-  "date": "2026-10-30",
-  "entry": 68.7,
-  "person": "CORNWELL KEVIN L",
-  "qty": 22,
-  "score": 70,
-  "signal": "F4-0001733614-26-000005-buy",
   "source": "insider"
  }
 }
