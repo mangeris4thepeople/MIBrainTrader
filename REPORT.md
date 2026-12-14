@@ -1,29 +1,29 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-14 15:11 UTC. Paper account, no real money._
+_Updated 2026-12-14 15:26 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,183.23 | $+127.42 | $-3,816.77 (-3.82%) | $-119.27 | $100 |
+| $96,192.40 | $+136.59 | $-3,807.60 (-3.81%) | $-118.99 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $182.71 | $+75.84 | insider Szlosek Thomas A (score 90) |
-| CLF | 178 | $10.79 | $10.15 | $-113.90 | insider GONCALVES LOURENCO (score 100) |
-| CTRN | 51 | $38.16 | $37.13 | $-52.27 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $71.26 | $-36.66 | insider Sidhu Samvir S. (score 75) |
+| AN | 16 | $177.97 | $182.05 | $+65.28 | insider Szlosek Thomas A (score 90) |
+| CLF | 178 | $10.79 | $10.16 | $-111.25 | insider GONCALVES LOURENCO (score 100) |
+| CTRN | 51 | $38.16 | $37.18 | $-49.98 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $71.20 | $-38.22 | insider Sidhu Samvir S. (score 75) |
 | FCPT | 86 | $23.24 | $22.74 | $-42.96 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.63 | $+95.27 | insider Havasi Imre (score 85) |
-| JBS | 148 | $13.13 | $12.74 | $-56.98 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.44 | $-108.58 | insider Baker James C (score 85) |
+| GPRE | 238 | $12.23 | $12.61 | $+90.51 | insider Havasi Imre (score 85) |
+| JBS | 148 | $13.13 | $12.72 | $-59.94 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.47 | $-101.29 | insider Baker James C (score 85) |
 | NTB | 27 | $52.95 | $51.44 | $-40.77 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.26 | $+20.52 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQC | 149 | $9.99 | $9.94 | $-7.45 |   (score ?) |
+| ROL | 54 | $36.88 | $37.32 | $+23.76 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
 | STRZ | 130 | $23.54 | $23.75 | $+27.30 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $125.71 | $-28.05 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $127.01 | $-8.55 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 50
