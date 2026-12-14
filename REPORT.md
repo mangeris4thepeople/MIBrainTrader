@@ -1,29 +1,29 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-14 17:45 UTC. Paper account, no real money._
+_Updated 2026-12-14 18:01 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,083.45 | $+27.64 | $-3,916.55 (-3.92%) | $-122.39 | $100 |
+| $96,086.06 | $+30.25 | $-3,913.94 (-3.91%) | $-122.31 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $180.71 | $+43.76 | insider Szlosek Thomas A (score 90) |
-| CTRN | 51 | $38.16 | $36.33 | $-93.33 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $69.84 | $-73.58 | insider Sidhu Samvir S. (score 75) |
-| FCPT | 86 | $23.24 | $22.59 | $-55.86 | insider Lenehan William H (score 75) |
+| AN | 16 | $177.97 | $180.20 | $+35.68 | insider Szlosek Thomas A (score 90) |
+| CTRN | 51 | $38.16 | $36.52 | $-83.64 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $70.19 | $-64.61 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.62 | $-52.85 | insider Lenehan William H (score 75) |
 | GPRE | 238 | $12.23 | $12.51 | $+66.71 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.83 | $+8.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $12.78 | $-51.53 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.39 | $-118.25 | insider Baker James C (score 85) |
-| NTB | 27 | $52.95 | $50.53 | $-65.34 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.88 | $+53.73 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| GRNT | 400 | $4.81 | $4.83 | $+6.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $12.83 | $-44.40 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.38 | $-119.33 | insider Baker James C (score 85) |
+| NTB | 27 | $52.95 | $50.69 | $-61.02 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.79 | $+49.14 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.90 | $-12.66 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $24.59 | $+136.50 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $124.13 | $-51.75 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $24.50 | $+124.80 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $123.92 | $-54.83 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 51
@@ -31,12 +31,14 @@ _Updated 2026-12-14 17:45 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 42
-- Insider buys: 1254
+- Insider buys: 1256
 - Sells tracked: 2852
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-14 | LKFN | 68 | WELCH M SCOTT | director +8; $542,897 buy +15; fresh (<=3 days) +5 |
+| 2026-12-14 | GRNT | 73 | Miller Matthew Reade | director +8; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-12-14 | PRTA | 60 | SCULLY WILLIAM P | 10% owner +5; $403,250 buy +15 |
 | 2026-12-14 | NCV | 0 | Drummond F Ford | too small ($5,000) |
 | 2026-12-14 | BGH | 68 | Mulhern Mark F | director +8; $250,110 buy +15; fresh (<=3 days) +5 |
@@ -60,5 +62,3 @@ _Updated 2026-12-14 17:45 UTC. Paper account, no real money._
 | 2026-12-14 | QSI | 0 | Kummeth Charles R. | price $1.15 under minimum |
 | 2026-12-14 | STKS | 0 | Segal Jonathan | too small ($9,500) |
 | 2026-12-14 | VANI | 0 | Williams Gregg | price $1.43 under minimum |
-| 2026-12-14 | VTIX | 0 | McGinnis Thomas Lynn | too small ($7,028) |
-| 2026-12-14 | UXIN | 0 | Dai Kun | too small ($2,000) |

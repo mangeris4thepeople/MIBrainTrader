@@ -1290,3 +1290,5 @@
 {"signal": "F4-0001225208-26-009654-buy", "ticker": "BGH", "person": "Mulhern Mark F", "source": "insider", "score": 68, "reasons": ["director +8", "$250,110 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-14"}
 {"signal": "F4-0001512301-26-000002-buy", "ticker": "NCV", "person": "Drummond F Ford", "source": "insider", "score": 0, "reasons": ["too small ($5,000)"], "date": "2026-12-14"}
 {"signal": "F4-0001045463-26-000029-buy", "ticker": "PRTA", "person": "SCULLY WILLIAM P", "source": "insider", "score": 60, "reasons": ["10% owner +5", "$403,250 buy +15"], "date": "2026-12-14"}
+{"signal": "F4-0001628280-26-078808-buy", "ticker": "GRNT", "person": "Miller Matthew Reade", "source": "insider", "score": 73, "reasons": ["director +8", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-14"}
+{"signal": "F4-0001189422-26-000039-buy", "ticker": "LKFN", "person": "WELCH M SCOTT", "source": "insider", "score": 68, "reasons": ["director +8", "$542,897 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-14"}
