@@ -5,17 +5,17 @@
   "to": "2026-12-18",
   "trading_days": 1,
   "start_equity": 96079.27,
-  "end_equity": 96063.76,
-  "pnl": -15.51,
+  "end_equity": 96062.91,
+  "pnl": -16.36,
   "target": 100.0,
   "daily_equity": {
-   "2026-12-14": 96063.76
+   "2026-12-14": 96062.91
   },
   "spy_daily": {
-   "2026-12-14": -0.0046
+   "2026-12-14": -0.0043
   },
-  "spy_week_approx": -0.0046,
-  "spy_week_close": -0.0047,
+  "spy_week_approx": -0.0043,
+  "spy_week_close": -0.0045,
   "risk_settings": {
    "min_score_to_buy": 75,
    "size_pct_by_score": [
@@ -147,7 +147,7 @@
   "avg_win": 232.97,
   "avg_loss": -174.07,
   "realized": -3650.14,
-  "unrealized_open": -304.53,
+  "unrealized_open": -303.58,
   "exits": {
    "stop loss": 29,
    "take profit": 4,
@@ -160,21 +160,21 @@
     "closed": 16,
     "wins": 3,
     "realized": -1407.86,
-    "open_pnl": -111.36
+    "open_pnl": -110.46
    },
    "85+": {
     "opened": 13,
     "closed": 7,
     "wins": 0,
     "realized": -1795.41,
-    "open_pnl": 74.66
+    "open_pnl": 75.56
    },
    "75-84": {
     "opened": 16,
     "closed": 9,
     "wins": 3,
     "realized": 22.31,
-    "open_pnl": -267.83
+    "open_pnl": -268.68
    },
    "unknown": {
     "opened": 0,
@@ -190,7 +190,7 @@
     "closed": 32,
     "wins": 6,
     "realized": -3180.96,
-    "open_pnl": -304.53
+    "open_pnl": -303.58
    },
    "unknown": {
     "opened": 0,
@@ -206,21 +206,21 @@
     "closed": 14,
     "wins": 4,
     "realized": -487.08,
-    "open_pnl": -175.94
+    "open_pnl": -177.42
    },
    "Senior exec": {
     "opened": 28,
     "closed": 16,
     "wins": 2,
     "realized": -2426.56,
-    "open_pnl": -233.31
+    "open_pnl": -230.61
    },
    "10% owner": {
     "opened": 3,
     "closed": 2,
     "wins": 0,
     "realized": -267.32,
-    "open_pnl": 41.58
+    "open_pnl": 41.31
    },
    "Other officer": {
     "opened": 1,
@@ -243,7 +243,7 @@
     "closed": 1,
     "wins": 1,
     "realized": 15.12,
-    "open_pnl": 41.58
+    "open_pnl": 41.31
    },
    "Health care and biotech": {
     "opened": 6,
@@ -264,7 +264,7 @@
     "closed": 4,
     "wins": 1,
     "realized": -177.95,
-    "open_pnl": -165.6
+    "open_pnl": -162.9
    },
    "Unknown": {
     "opened": 3,
@@ -341,7 +341,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": -31.08
+    "open_pnl": -32.56
    },
    "Materials and construction": {
     "opened": 1,
@@ -357,7 +357,7 @@
    "money cap": 16,
    "red-day brake": 115
   },
-  "pnl": -3936.24,
+  "pnl": -3937.09,
   "trading_days": 32
  }
 }
