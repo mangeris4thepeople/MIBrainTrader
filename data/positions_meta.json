@@ -53,6 +53,15 @@
   "signal": "F4-0001628280-26-076933-buy",
   "source": "insider"
  },
+ "GRNT": {
+  "date": "2026-12-14",
+  "entry": 4.81,
+  "person": "Perry Griffin",
+  "qty": 400,
+  "score": 78,
+  "signal": "F4-0001628280-26-078761-buy",
+  "source": "insider"
+ },
  "JBS": {
   "date": "2026-12-04",
   "entry": 13.13,

@@ -1286,3 +1286,7 @@
 {"signal": "F4-0001225208-26-009652-buy", "ticker": "BBDC", "person": "Mulhern Mark F", "source": "insider", "score": 63, "reasons": ["director +8", "$248,107 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-14"}
 {"signal": "F4-0001373604-26-000089-buy", "ticker": "LENZ", "person": "Leonard Braden Michael", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-14"}
 {"signal": "F4-0001493152-26-056613-buy", "ticker": "AIM", "person": "Equels Thomas K", "source": "insider", "score": 0, "reasons": ["too small ($7,250)"], "date": "2026-12-14"}
+{"signal": "F4-0001628280-26-078761-buy", "ticker": "GRNT", "person": "Perry Griffin", "source": "insider", "score": 78, "reasons": ["director +8", "$643,800 buy +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-14"}
+{"signal": "F4-0001225208-26-009654-buy", "ticker": "BGH", "person": "Mulhern Mark F", "source": "insider", "score": 68, "reasons": ["director +8", "$250,110 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-14"}
+{"signal": "F4-0001512301-26-000002-buy", "ticker": "NCV", "person": "Drummond F Ford", "source": "insider", "score": 0, "reasons": ["too small ($5,000)"], "date": "2026-12-14"}
+{"signal": "F4-0001045463-26-000029-buy", "ticker": "PRTA", "person": "SCULLY WILLIAM P", "source": "insider", "score": 60, "reasons": ["10% owner +5", "$403,250 buy +15"], "date": "2026-12-14"}

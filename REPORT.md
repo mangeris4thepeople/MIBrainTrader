@@ -1,42 +1,46 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-14 15:42 UTC. Paper account, no real money._
+_Updated 2026-12-14 15:57 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,141.53 | $+85.72 | $-3,858.47 (-3.86%) | $-120.58 | $100 |
+| $96,239.19 | $+183.38 | $-3,760.81 (-3.76%) | $-117.53 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $182.27 | $+68.80 | insider Szlosek Thomas A (score 90) |
-| CLF | 178 | $10.79 | $10.13 | $-118.26 | insider GONCALVES LOURENCO (score 100) |
-| CTRN | 51 | $38.16 | $37.06 | $-56.10 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $71.32 | $-35.10 | insider Sidhu Samvir S. (score 75) |
-| FCPT | 86 | $23.24 | $22.76 | $-41.24 | insider Lenehan William H (score 75) |
+| AN | 16 | $177.97 | $181.89 | $+62.72 | insider Szlosek Thomas A (score 90) |
+| CLF | 178 | $10.79 | $10.05 | $-130.83 | insider GONCALVES LOURENCO (score 100) |
+| CTRN | 51 | $38.16 | $36.61 | $-79.05 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $71.28 | $-36.14 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.77 | $-39.95 | insider Lenehan William H (score 75) |
 | GPRE | 238 | $12.23 | $12.59 | $+85.75 | insider Havasi Imre (score 85) |
 | JBS | 148 | $13.13 | $12.80 | $-48.10 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.36 | $-125.54 | insider Baker James C (score 85) |
-| NTB | 27 | $52.95 | $51.44 | $-40.77 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $37.38 | $+26.73 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| KYN | 215 | $13.94 | $13.36 | $-124.70 | insider Baker James C (score 85) |
+| NTB | 27 | $52.95 | $51.13 | $-49.14 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $37.51 | $+34.02 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.90 | $-13.41 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| STRZ | 130 | $23.54 | $23.50 | $-5.20 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $127.05 | $-7.95 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $24.63 | $+141.70 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $126.54 | $-15.60 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
-- Trades opened: 50
+- Trades opened: 51
 - Trades closed: 34 (6 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 42
-- Insider buys: 1250
-- Sells tracked: 2846
+- Insider buys: 1254
+- Sells tracked: 2847
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-14 | PRTA | 60 | SCULLY WILLIAM P | 10% owner +5; $403,250 buy +15 |
+| 2026-12-14 | NCV | 0 | Drummond F Ford | too small ($5,000) |
+| 2026-12-14 | BGH | 68 | Mulhern Mark F | director +8; $250,110 buy +15; fresh (<=3 days) +5 |
+| 2026-12-14 | GRNT | 78 | Perry Griffin | director +8; $643,800 buy +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-14 | AIM | 0 | Equels Thomas K | too small ($7,250) |
 | 2026-12-14 | LENZ | 0 | Leonard Braden Michael | insider trade too old |
 | 2026-12-14 | BBDC | 63 | Mulhern Mark F | director +8; $248,107 buy +10; fresh (<=3 days) +5 |
@@ -58,7 +62,6 @@ _Updated 2026-12-14 15:42 UTC. Paper account, no real money._
 | 2026-12-14 | VANI | 0 | Williams Gregg | price $1.43 under minimum |
 | 2026-12-14 | VTIX | 0 | McGinnis Thomas Lynn | too small ($7,028) |
 | 2026-12-14 | UXIN | 0 | Dai Kun | too small ($2,000) |
-| 2026-12-14 | ONCY | 0 | Kelly Jared | price $0.23 under minimum |
-| 2026-12-14 | ECX | 0 | Shen Ziyu | price $0.97 under minimum |
-| 2026-12-14 | CTTH | 0 | CTT PHARMACEUTICAL HOLDINGS, INC. | too small ($190) |
-| 2026-12-11 | GAME | 0 | Porter Stuart D | price $1.54 under minimum |
+
+## This run
+- opened GRNT (score 78)

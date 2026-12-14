@@ -227,6 +227,10 @@
   "sector": "Industrials and manufacturing",
   "sic": "2860"
  },
+ "GRNT": {
+  "sector": "Energy",
+  "sic": "1311"
+ },
  "HGV": {
   "sector": "Services and other",
   "sic": "7000"
