@@ -1339,3 +1339,5 @@
 {"signal": "F4-0001193125-26-496949-buy", "ticker": "WSBK", "person": "Snow John Ingalls III", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-15"}
 {"signal": "F4-0001803365-26-000011-buy", "ticker": "LMND", "person": "Wininger Shai", "source": "insider", "score": 80, "reasons": ["senior exec (President) +15", "$1,010,240 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-15"}
 {"signal": "F4-0002026965-26-000004-buy", "ticker": "NKSH", "person": "Sweet Alan Jeffrey", "source": "insider", "score": 0, "reasons": ["too small ($6,580)"], "date": "2026-12-15"}
+{"signal": "F4-0001732485-26-000004-buy", "ticker": "CHMG", "person": "STREETER JEFFREY B", "source": "insider", "score": 68, "reasons": ["director +8", "$423,132 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-15"}
+{"signal": "F4-0002141866-26-000012-buy", "ticker": "TISI", "person": "Roeder Clinton William", "source": "insider", "score": 60, "reasons": ["senior exec (Chief Financial Officer) +15", "$95,712 buy +5"], "date": "2026-12-15"}
