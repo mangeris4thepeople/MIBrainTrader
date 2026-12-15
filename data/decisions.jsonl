@@ -1354,3 +1354,5 @@
 {"signal": "F4-0001193125-26-497294-buy", "ticker": "MGEE", "person": "Berbee James G", "source": "insider", "score": 0, "reasons": ["too small ($21,251)"], "date": "2026-12-15"}
 {"signal": "F4-0001761460-26-000003-buy", "ticker": "EMYB", "person": "Skumin Jeffrey C.", "source": "insider", "score": 0, "reasons": ["too small ($5,065)"], "date": "2026-12-15"}
 {"signal": "F4-0001464630-26-000003-buy", "ticker": "EMYB", "person": "Yurconic John T", "source": "insider", "score": 0, "reasons": ["too small ($10,130)"], "date": "2026-12-15"}
+{"signal": "F4-0001556587-26-000002-buy", "ticker": "CAPL", "person": "Topper Joseph V. Jr.", "source": "insider", "score": 73, "reasons": ["director +8", "$190,073 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-15"}
+{"signal": "F4-0001964243-26-000002-buy", "ticker": "CAPL", "person": "Kelso Thomas E", "source": "insider", "score": 0, "reasons": ["too small ($4,993)"], "date": "2026-12-15"}
