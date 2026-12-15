@@ -1,45 +1,46 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-15 19:17 UTC. Paper account, no real money._
+_Updated 2026-12-15 19:32 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,470.93 | $-534.70 | $-4,529.07 (-4.53%) | $-137.24 | $100 |
+| $95,493.40 | $-512.23 | $-4,506.60 (-4.51%) | $-136.56 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $173.32 | $-74.40 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $38.65 | $-26.46 | insider Penn Kevin S. (score 78) |
-| CTRN | 51 | $38.16 | $34.81 | $-170.85 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $69.85 | $-73.32 | insider Sidhu Samvir S. (score 75) |
-| DAKT | 124 | $15.49 | $14.72 | $-95.79 | insider Jayaraman Ramesh (score 75) |
-| FCPT | 86 | $23.24 | $22.37 | $-74.78 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.40 | $+40.53 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.84 | $+14.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.46 | $+49.58 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.14 | $-170.93 | insider Baker James C (score 85) |
-| LMND | 51 | $37.20 | $37.16 | $-2.04 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $50.53 | $-65.34 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.65 | $-12.42 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $173.56 | $-70.56 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $38.50 | $-33.82 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $69.72 | $-76.83 | insider Sidhu Samvir S. (score 75) |
+| DAKT | 124 | $15.49 | $14.77 | $-89.90 | insider Jayaraman Ramesh (score 75) |
+| FCPT | 86 | $23.24 | $22.42 | $-70.48 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.43 | $+46.48 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.83 | $+6.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.55 | $+62.83 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.15 | $-169.85 | insider Baker James C (score 85) |
+| LMND | 51 | $37.20 | $37.90 | $+35.70 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $50.61 | $-63.18 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.69 | $-10.53 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.89 | $-14.90 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.77 |   (score ?) |
-| STRZ | 130 | $23.54 | $22.94 | $-78.00 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $122.90 | $-70.20 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $22.85 | $-89.70 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $122.66 | $-73.88 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 54
-- Trades closed: 35 (6 winners)
+- Trades closed: 36 (6 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 41
-- Insider buys: 1314
+- Insider buys: 1316
 - Sells tracked: 2894
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-15 | MGEE | 0 | Berbee James G | too small ($21,251) |
+| 2026-12-15 | EMYB | 0 | Lesavoy Bernard M | too small ($10,130) |
 | 2026-12-15 | EMYB | 65 | Lobach David M Jr | senior exec (Chairman, President and CEO) +15; 1 other buyer(s) in 30d +10 |
 | 2026-12-15 | COPR | 0 | Atzmon Gil | too small ($15,400) |
 | 2026-12-15 | COPR | 0 | Herskovits David Herman | too small ($7,056) |
@@ -63,5 +64,6 @@ _Updated 2026-12-15 19:17 UTC. Paper account, no real money._
 | 2026-12-15 | SKAS | 0 | Eriksen Howard Timothy | too small ($6,198) |
 | 2026-12-15 | BLBD | 0 | Wyskiel John | too small ($19,750) |
 | 2026-12-15 | BLBD | 78 | Penn Kevin S. | director +8; $95,275 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-12-15 | TEAM | 75 | Cannon-Brookes Michael | senior exec (CEO, Co-Founder) +15; $1,688,594 buy +20 |
-| 2026-12-15 | NMM | 70 | Frangou Angeliki | officer +10; $1,481,286 buy +20 |
+
+## This run
+- closed CTRN stop or target hit

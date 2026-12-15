@@ -1350,3 +1350,5 @@
 {"signal": "F4-0001493152-26-056821-buy", "ticker": "COPR", "person": "Herskovits David Herman", "source": "insider", "score": 0, "reasons": ["too small ($7,056)"], "date": "2026-12-15"}
 {"signal": "F4-0001493152-26-056820-buy", "ticker": "COPR", "person": "Atzmon Gil", "source": "insider", "score": 0, "reasons": ["too small ($15,400)"], "date": "2026-12-15"}
 {"signal": "F4-0001464631-26-000014-buy", "ticker": "EMYB", "person": "Lobach David M Jr", "source": "insider", "score": 65, "reasons": ["senior exec (Chairman, President and CEO) +15", "1 other buyer(s) in 30d +10"], "date": "2026-12-15"}
+{"signal": "F4-0001464633-26-000005-buy", "ticker": "EMYB", "person": "Lesavoy Bernard M", "source": "insider", "score": 0, "reasons": ["too small ($10,130)"], "date": "2026-12-15"}
+{"signal": "F4-0001193125-26-497294-buy", "ticker": "MGEE", "person": "Berbee James G", "source": "insider", "score": 0, "reasons": ["too small ($21,251)"], "date": "2026-12-15"}
