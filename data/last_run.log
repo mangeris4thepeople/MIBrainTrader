@@ -1,28 +1,25 @@
-[15:26:18] [network] run start, mode=live
-[15:26:18] [house] 0 new electronic PTRs in the last 30 days
-[15:26:18] [house] 0 stock trades parsed
-[15:26:18] [senate] home 200, csrf found
-[15:26:19] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[15:26:19] [senate] 0 new electronic PTRs
-[15:26:19] [senate] 0 stock trades parsed
-[15:26:20] [insider] 173 recent Form 4 filings, 24 new
-[15:26:30] [insider] 3 open-market trades found (3 buys)
-[15:26:30] [network] 3 new signals saved
-[15:26:30] [network] 10 candidates scored, 8 cleared the bar of 75
-[15:26:30] [network]    95 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; 2 other buyer(s) in 30d +20
-[15:26:30] [network]    95 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $1,104,040 buy +20; 2 other buyer(s) in 30d +20
-[15:26:30] [network]    80 CLF    insider  Koci Keith                   senior exec (EVP & President, CC Services) +15; $99,591 buy +5; 2 other buyer(s) in 30d +20
-[15:26:30] [network]    80 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $641,640 buy +15; 1 other buyer(s) in 30d +10
-[15:26:30] [network]    75 SCM    insider  Ladd Robert T.               senior exec (President and CEO) +15; $115,900 buy +10; 1 other buyer(s) in 30d +10
-[15:26:30] [network]    75 SF     insider  KRUSZEWSKI RONALD J          senior exec (Chief Executive Officer) +15; $1,000,000 buy +20
-[15:26:30] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,688,594 buy +20
-[15:26:30] [network]    75 DAKT   insider  Jayaraman Ramesh             senior exec (President and CEO) +15; $51,200 buy +5; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10
-[15:26:31] [sectors] DAKT: SIC 3990 -> Industrials and manufacturing
-[15:26:31] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[15:26:31] [trader] skip CLF: cooldown: lost money on it in the last 7 days
-[15:26:31] [trader] skip CLF: cooldown: lost money on it in the last 7 days
-[15:26:31] [trader] skip MTDR: cooldown: lost money on it in the last 7 days
-[15:26:31] [trader] skip SCM: cooldown: lost money on it in the last 7 days
-[15:26:31] [trader] skip SF: sector cap: already 2 in Brokers and asset managers
-[15:26:31] [trader] BUY 124 DAKT @~$15.36 ($1,905) score 75: insider Jayaraman Ramesh
-[15:26:31] [network] run complete
+[15:41:33] [network] run start, mode=live
+[15:41:34] [house] 0 new electronic PTRs in the last 30 days
+[15:41:34] [house] 0 stock trades parsed
+[15:41:34] [senate] home 200, csrf found
+[15:41:34] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[15:41:34] [senate] 0 new electronic PTRs
+[15:41:34] [senate] 0 stock trades parsed
+[15:41:41] [insider] 181 recent Form 4 filings, 15 new
+[15:42:00] [insider] 1 open-market trades found (1 buys)
+[15:42:00] [network] 1 new signals saved
+[15:42:00] [network] 8 candidates scored, 7 cleared the bar of 75
+[15:42:00] [network]    95 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; 2 other buyer(s) in 30d +20
+[15:42:00] [network]    95 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $1,104,040 buy +20; 2 other buyer(s) in 30d +20
+[15:42:00] [network]    80 CLF    insider  Koci Keith                   senior exec (EVP & President, CC Services) +15; $99,591 buy +5; 2 other buyer(s) in 30d +20
+[15:42:00] [network]    80 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $641,640 buy +15; 1 other buyer(s) in 30d +10
+[15:42:00] [network]    75 SCM    insider  Ladd Robert T.               senior exec (President and CEO) +15; $115,900 buy +10; 1 other buyer(s) in 30d +10
+[15:42:00] [network]    75 SF     insider  KRUSZEWSKI RONALD J          senior exec (Chief Executive Officer) +15; $1,000,000 buy +20
+[15:42:00] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,688,594 buy +20
+[15:42:01] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[15:42:01] [trader] skip CLF: cooldown: lost money on it in the last 7 days
+[15:42:01] [trader] skip CLF: cooldown: lost money on it in the last 7 days
+[15:42:01] [trader] skip MTDR: cooldown: lost money on it in the last 7 days
+[15:42:01] [trader] skip SCM: cooldown: lost money on it in the last 7 days
+[15:42:01] [trader] skip SF: sector cap: already 2 in Brokers and asset managers
+[15:42:02] [network] run complete
