@@ -1356,3 +1356,7 @@
 {"signal": "F4-0001464630-26-000003-buy", "ticker": "EMYB", "person": "Yurconic John T", "source": "insider", "score": 0, "reasons": ["too small ($10,130)"], "date": "2026-12-15"}
 {"signal": "F4-0001556587-26-000002-buy", "ticker": "CAPL", "person": "Topper Joseph V. Jr.", "source": "insider", "score": 73, "reasons": ["director +8", "$190,073 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-15"}
 {"signal": "F4-0001964243-26-000002-buy", "ticker": "CAPL", "person": "Kelso Thomas E", "source": "insider", "score": 0, "reasons": ["too small ($4,993)"], "date": "2026-12-15"}
+{"signal": "S-8025fb1f-7af2-4781-8bfc-4e6baa319996-0", "ticker": "WFC", "person": "A. Mitchell McConnell, Jr.", "source": "congress", "score": 48, "reasons": ["size $15,001 - $50,000 +5", "filed in 14d +8"], "date": "2026-12-15"}
+{"signal": "F4-0001841761-26-000137-buy", "ticker": "GROV", "person": "Karp Jason H.", "source": "insider", "score": 0, "reasons": ["price $0.39 under minimum"], "date": "2026-12-15"}
+{"signal": "F4-0001493152-26-056835-buy", "ticker": "DXR", "person": "Michel Robert J", "source": "insider", "score": 0, "reasons": ["too small ($8,100)"], "date": "2026-12-15"}
+{"signal": "F4-0001732485-26-000006-buy", "ticker": "CHMG", "person": "STREETER JEFFREY B", "source": "insider", "score": 58, "reasons": ["director +8", "$63,976 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-15"}

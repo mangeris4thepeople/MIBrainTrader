@@ -1,44 +1,48 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-15 20:02 UTC. Paper account, no real money._
+_Updated 2026-12-15 20:18 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,464.49 | $-541.13 | $-4,535.51 (-4.54%) | $-137.44 | $100 |
+| $95,375.54 | $-630.09 | $-4,624.46 (-4.62%) | $-140.14 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $173.71 | $-68.24 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $38.55 | $-31.36 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $69.74 | $-76.18 | insider Sidhu Samvir S. (score 75) |
-| DAKT | 124 | $15.49 | $14.72 | $-95.48 | insider Jayaraman Ramesh (score 75) |
-| FCPT | 86 | $23.24 | $22.34 | $-77.79 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.40 | $+40.53 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.79 | $-8.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.57 | $+65.86 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.13 | $-174.11 | insider Baker James C (score 85) |
-| LMND | 51 | $37.20 | $37.63 | $+21.93 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $50.65 | $-62.10 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.72 | $-8.64 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $173.16 | $-76.88 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $38.39 | $-39.20 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $69.42 | $-84.50 | insider Sidhu Samvir S. (score 75) |
+| DAKT | 124 | $15.49 | $14.64 | $-105.40 | insider Jayaraman Ramesh (score 75) |
+| FCPT | 86 | $23.24 | $22.32 | $-79.08 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.38 | $+34.58 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.78 | $-14.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.52 | $+56.98 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.10 | $-181.68 | insider Baker James C (score 85) |
+| LMND | 51 | $37.20 | $37.50 | $+15.30 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $50.54 | $-65.07 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.58 | $-16.19 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.89 | $-14.90 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.77 |   (score ?) |
-| STRZ | 130 | $23.54 | $22.79 | $-98.15 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $123.92 | $-54.90 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $22.77 | $-100.75 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $123.60 | $-59.70 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 54
 - Trades closed: 36 (6 winners)
 
 ## Signal intake (last 60 days)
-- Congress buys: 41
-- Insider buys: 1320
-- Sells tracked: 2897
+- Congress buys: 42
+- Insider buys: 1323
+- Sells tracked: 2898
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-15 | CHMG | 58 | STREETER JEFFREY B | director +8; $63,976 buy +5; fresh (<=3 days) +5 |
+| 2026-12-15 | DXR | 0 | Michel Robert J | too small ($8,100) |
+| 2026-12-15 | GROV | 0 | Karp Jason H. | price $0.39 under minimum |
+| 2026-12-15 | WFC | 48 | A. Mitchell McConnell, Jr. | size $15,001 - $50,000 +5; filed in 14d +8 |
 | 2026-12-15 | CAPL | 0 | Kelso Thomas E | too small ($4,993) |
 | 2026-12-15 | CAPL | 73 | Topper Joseph V. Jr. | director +8; $190,073 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-15 | EMYB | 0 | Yurconic John T | too small ($10,130) |
@@ -60,7 +64,3 @@ _Updated 2026-12-15 20:02 UTC. Paper account, no real money._
 | 2026-12-15 | LMND | 80 | Wininger Shai | senior exec (President) +15; $1,010,240 buy +20; fresh (<=3 days) +5 |
 | 2026-12-15 | WSBK | 53 | Snow John Ingalls III | director +8; fresh (<=3 days) +5 |
 | 2026-12-15 | EQBK | 73 | Schlehuber Lisa Ann | director +8; $200,196 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-12-15 | ASB | 53 | Jones-Tyson Rodney | director +8; $91,998 buy +5 |
-| 2026-12-15 | FPF | 0 | WEAVER ERIC DAVID | too small ($22,740) |
-| 2026-12-15 | CLFD | 53 | Jones Walter Louis JR | director +8; fresh (<=3 days) +5 |
-| 2026-12-15 | DAKT | 0 | Sriram Vandana | too small ($20,370) |
