@@ -299,6 +299,10 @@
   "sector": "Media and telecom",
   "sic": "4841"
  },
+ "LMND": {
+  "sector": "Insurance",
+  "sic": "6331"
+ },
  "LPG": {
   "sector": "Transport and autos",
   "sic": "4412"

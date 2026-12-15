@@ -89,6 +89,15 @@
   "signal": "F4-0001331674-26-000005-buy",
   "source": "insider"
  },
+ "LMND": {
+  "date": "2026-12-15",
+  "entry": 37.18,
+  "person": "Wininger Shai",
+  "qty": 51,
+  "score": 80,
+  "signal": "F4-0001803365-26-000011-buy",
+  "source": "insider"
+ },
  "NTB": {
   "date": "2026-12-03",
   "entry": 52.95,

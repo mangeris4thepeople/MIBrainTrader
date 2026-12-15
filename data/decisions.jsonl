@@ -1337,3 +1337,5 @@
 {"signal": "F4-0000007789-26-000273-buy", "ticker": "ASB", "person": "Jones-Tyson Rodney", "source": "insider", "score": 53, "reasons": ["director +8", "$91,998 buy +5"], "date": "2026-12-15"}
 {"signal": "F4-0002133572-26-000005-buy", "ticker": "EQBK", "person": "Schlehuber Lisa Ann", "source": "insider", "score": 73, "reasons": ["director +8", "$200,196 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-15"}
 {"signal": "F4-0001193125-26-496949-buy", "ticker": "WSBK", "person": "Snow John Ingalls III", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-15"}
+{"signal": "F4-0001803365-26-000011-buy", "ticker": "LMND", "person": "Wininger Shai", "source": "insider", "score": 80, "reasons": ["senior exec (President) +15", "$1,010,240 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-15"}
+{"signal": "F4-0002026965-26-000004-buy", "ticker": "NKSH", "person": "Sweet Alan Jeffrey", "source": "insider", "score": 0, "reasons": ["too small ($6,580)"], "date": "2026-12-15"}
