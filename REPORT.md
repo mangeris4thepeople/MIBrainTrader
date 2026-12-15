@@ -1,32 +1,32 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-15 18:30 UTC. Paper account, no real money._
+_Updated 2026-12-15 18:45 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,594.22 | $-411.40 | $-4,405.78 (-4.41%) | $-133.51 | $100 |
+| $95,531.54 | $-474.09 | $-4,468.46 (-4.47%) | $-135.41 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $174.56 | $-54.48 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $38.93 | $-12.74 | insider Penn Kevin S. (score 78) |
-| CTRN | 51 | $38.16 | $34.98 | $-162.18 | insider Faw Benjamin Taylor (score 78) |
-| CUBI | 26 | $72.67 | $69.73 | $-76.44 | insider Sidhu Samvir S. (score 75) |
-| DAKT | 124 | $15.49 | $14.81 | $-84.32 | insider Jayaraman Ramesh (score 75) |
+| AN | 16 | $177.97 | $173.77 | $-67.20 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $38.85 | $-16.66 | insider Penn Kevin S. (score 78) |
+| CTRN | 51 | $38.16 | $34.95 | $-163.71 | insider Faw Benjamin Taylor (score 78) |
+| CUBI | 26 | $72.67 | $69.70 | $-77.22 | insider Sidhu Samvir S. (score 75) |
+| DAKT | 124 | $15.49 | $14.77 | $-89.90 | insider Jayaraman Ramesh (score 75) |
 | FCPT | 86 | $23.24 | $22.39 | $-73.06 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.49 | $+61.95 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.84 | $+14.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.32 | $+28.48 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.18 | $-163.40 | insider Baker James C (score 85) |
-| LMND | 51 | $37.20 | $37.28 | $+4.08 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $50.50 | $-66.28 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.73 | $-7.83 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| GPRE | 238 | $12.23 | $12.45 | $+51.24 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.81 | $+0.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.40 | $+39.96 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.15 | $-169.08 | insider Baker James C (score 85) |
+| LMND | 51 | $37.20 | $37.26 | $+3.06 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $50.49 | $-66.28 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.69 | $-10.26 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.89 | $-14.90 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.77 |   (score ?) |
-| STRZ | 130 | $23.54 | $23.41 | $-16.90 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $122.38 | $-78.00 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $23.29 | $-33.15 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $122.41 | $-77.55 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 54
@@ -34,12 +34,17 @@ _Updated 2026-12-15 18:30 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 41
-- Insider buys: 1309
+- Insider buys: 1314
 - Sells tracked: 2892
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-15 | EMYB | 65 | Lobach David M Jr | senior exec (Chairman, President and CEO) +15; 1 other buyer(s) in 30d +10 |
+| 2026-12-15 | COPR | 0 | Atzmon Gil | too small ($15,400) |
+| 2026-12-15 | COPR | 0 | Herskovits David Herman | too small ($7,056) |
+| 2026-12-15 | SMID | 0 | Bruner James Russell | too small ($24,772) |
+| 2026-12-15 | EMYB | 0 | Stefanov Brandi | too small ($1,013) |
 | 2026-12-15 | NTB | 63 | Lynch Mark T | director +8; $102,000 buy +10; fresh (<=3 days) +5 |
 | 2026-12-15 | COFS | 83 | Burrough Eric E | director +8; $160,654 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-12-15 | BBCI | 70 | LOO SEE YUEN | senior exec (Chief Executive Officer) +15; $154,100 buy +10; fresh (<=3 days) +5 |
@@ -60,8 +65,3 @@ _Updated 2026-12-15 18:30 UTC. Paper account, no real money._
 | 2026-12-15 | BLBD | 78 | Penn Kevin S. | director +8; $95,275 buy +5; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-12-15 | TEAM | 75 | Cannon-Brookes Michael | senior exec (CEO, Co-Founder) +15; $1,688,594 buy +20 |
 | 2026-12-15 | NMM | 70 | Frangou Angeliki | officer +10; $1,481,286 buy +20 |
-| 2026-12-15 | SYM | 68 | PAGLIUCA STEPHEN G | director +8; $3,196,452 buy +20 |
-| 2026-12-15 | YSG | 0 | Yang Donghao | price $2.50 under minimum |
-| 2026-12-15 | OPAL | 0 | Unger David C | price $0.67 under minimum |
-| 2026-12-15 | OPAL | 0 | Birck Darrell | too small ($4,450) |
-| 2026-12-15 | OPAL | 0 | Comora Mark S | too small ($22,750) |
