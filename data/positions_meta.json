@@ -10,7 +10,7 @@
  },
  "BLBD": {
   "date": "2026-12-15",
-  "entry": 39.08,
+  "entry": 39.19,
   "person": "Penn Kevin S.",
   "qty": 49,
   "score": 78,
@@ -33,6 +33,15 @@
   "qty": 26,
   "score": 75,
   "signal": "F4-0001749894-26-000009-buy",
+  "source": "insider"
+ },
+ "DAKT": {
+  "date": "2026-12-15",
+  "entry": 15.36,
+  "person": "Jayaraman Ramesh",
+  "qty": 124,
+  "score": 75,
+  "signal": "F4-0001628280-26-079098-buy",
   "source": "insider"
  },
  "FCPT": {

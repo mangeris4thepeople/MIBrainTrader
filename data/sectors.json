@@ -147,6 +147,10 @@
   "sector": "Industrials and manufacturing",
   "sic": "3559"
  },
+ "DAKT": {
+  "sector": "Industrials and manufacturing",
+  "sic": "3990"
+ },
  "DGICA": {
   "sector": "Insurance",
   "sic": "6331"
