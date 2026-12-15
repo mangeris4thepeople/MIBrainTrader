@@ -1342,3 +1342,6 @@
 {"signal": "F4-0001732485-26-000004-buy", "ticker": "CHMG", "person": "STREETER JEFFREY B", "source": "insider", "score": 68, "reasons": ["director +8", "$423,132 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-15"}
 {"signal": "F4-0002141866-26-000012-buy", "ticker": "TISI", "person": "Roeder Clinton William", "source": "insider", "score": 60, "reasons": ["senior exec (Chief Financial Officer) +15", "$95,712 buy +5"], "date": "2026-12-15"}
 {"signal": "F4-0001294280-26-000008-buy", "ticker": "CULP", "person": "CULP ROBERT GEORGE IV", "source": "insider", "score": 0, "reasons": ["too small ($18,440)"], "date": "2026-12-15"}
+{"signal": "F4-0001493152-26-056804-buy", "ticker": "BBCI", "person": "LOO SEE YUEN", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$154,100 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-15"}
+{"signal": "F4-0001140361-26-048128-buy", "ticker": "COFS", "person": "Burrough Eric E", "source": "insider", "score": 83, "reasons": ["director +8", "$160,654 buy +10", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-15"}
+{"signal": "F4-0001653242-26-000189-buy", "ticker": "NTB", "person": "Lynch Mark T", "source": "insider", "score": 63, "reasons": ["director +8", "$102,000 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-15"}

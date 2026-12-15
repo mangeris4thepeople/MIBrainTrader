@@ -115,6 +115,10 @@
   "sector": "Retail and distribution",
   "sic": "5045"
  },
+ "COFS": {
+  "sector": "Banks and lenders",
+  "sic": "6022"
+ },
  "CRBG": {
   "sector": "Insurance",
   "sic": "6311"
