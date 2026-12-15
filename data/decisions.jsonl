@@ -1310,3 +1310,20 @@
 {"signal": "F4-0001213900-26-129296-buy", "ticker": "ZEO", "person": "Bush Neil", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-14"}
 {"signal": "F4-0002066930-26-000006-buy", "ticker": "EVLV", "person": "Kutsor George C", "source": "insider", "score": 0, "reasons": ["too small ($20,480)"], "date": "2026-12-14"}
 {"signal": "F4-0000079879-26-000350-buy", "ticker": "PPG", "person": "Hefel Juliane M.", "source": "insider", "score": 0, "reasons": ["too small ($1,419)"], "date": "2026-12-14"}
+{"signal": "F4-0001593260-26-000014-buy", "ticker": "FRME", "person": "Halderman Howard", "source": "insider", "score": 48, "reasons": ["director +8"], "date": "2026-12-15"}
+{"signal": "F4-0001654954-26-010547-buy", "ticker": "SCWO", "person": "McKnight Stephen H.", "source": "insider", "score": 0, "reasons": ["too small ($12,440)"], "date": "2026-12-15"}
+{"signal": "F4-0001628280-26-079086-buy", "ticker": "KLTR", "person": "Dracon Gregory C.", "source": "insider", "score": 0, "reasons": ["too small ($5,175)"], "date": "2026-12-15"}
+{"signal": "F4-0001140361-26-048100-buy", "ticker": "COFS", "person": "McConnell Gregory A", "source": "insider", "score": 58, "reasons": ["director +8", "1 other buyer(s) in 30d +10"], "date": "2026-12-15"}
+{"signal": "F4-0001140361-26-048098-buy", "ticker": "COFS", "person": "Burke Michael J. Jr.", "source": "insider", "score": 0, "reasons": ["too small ($4,815)"], "date": "2026-12-15"}
+{"signal": "F4-0001628280-26-079082-buy", "ticker": "KLTR", "person": "Levandov Richard", "source": "insider", "score": 0, "reasons": ["too small ($11,000)"], "date": "2026-12-15"}
+{"signal": "F4-0001213900-26-129473-buy", "ticker": "MOB", "person": "Elkayam Oren", "source": "insider", "score": 0, "reasons": ["too small ($7,119)"], "date": "2026-12-15"}
+{"signal": "F4-0000912282-26-001669-buy", "ticker": "LFMD", "person": "MACRAE CALUM ARCHIBALD", "source": "insider", "score": 0, "reasons": ["too small ($14,600)"], "date": "2026-12-15"}
+{"signal": "F4-0000912282-26-001667-buy", "ticker": "LFMD", "person": "DiTrolio Joseph", "source": "insider", "score": 0, "reasons": ["price $1.55 under minimum"], "date": "2026-12-15"}
+{"signal": "F4-0002020289-26-000011-buy", "ticker": "MTDR", "person": "Stetson Glenn W", "source": "insider", "score": 65, "reasons": ["senior exec (EVP and COO) +15", "1 other buyer(s) in 30d +10"], "date": "2026-12-15"}
+{"signal": "F4-0001628280-26-079074-buy", "ticker": "OPAL", "person": "Comora Mark S", "source": "insider", "score": 0, "reasons": ["too small ($22,750)"], "date": "2026-12-15"}
+{"signal": "F4-0001628280-26-079072-buy", "ticker": "OPAL", "person": "Birck Darrell", "source": "insider", "score": 0, "reasons": ["too small ($4,450)"], "date": "2026-12-15"}
+{"signal": "F4-0001628280-26-079070-buy", "ticker": "OPAL", "person": "Unger David C", "source": "insider", "score": 0, "reasons": ["price $0.67 under minimum"], "date": "2026-12-15"}
+{"signal": "F4-0001193125-26-496653-buy", "ticker": "YSG", "person": "Yang Donghao", "source": "insider", "score": 0, "reasons": ["price $2.50 under minimum"], "date": "2026-12-15"}
+{"signal": "F4-0001628280-26-079062-buy", "ticker": "SYM", "person": "PAGLIUCA STEPHEN G", "source": "insider", "score": 68, "reasons": ["director +8", "$3,196,452 buy +20"], "date": "2026-12-15"}
+{"signal": "F4-0001193125-26-496528-buy", "ticker": "NMM", "person": "Frangou Angeliki", "source": "insider", "score": 70, "reasons": ["officer +10", "$1,481,286 buy +20"], "date": "2026-12-15"}
+{"signal": "F4-0001666120-26-000054-buy", "ticker": "TEAM", "person": "Cannon-Brookes Michael", "source": "insider", "score": 75, "reasons": ["senior exec (CEO, Co-Founder) +15", "$1,688,594 buy +20"], "date": "2026-12-15"}
