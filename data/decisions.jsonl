@@ -1341,3 +1341,4 @@
 {"signal": "F4-0002026965-26-000004-buy", "ticker": "NKSH", "person": "Sweet Alan Jeffrey", "source": "insider", "score": 0, "reasons": ["too small ($6,580)"], "date": "2026-12-15"}
 {"signal": "F4-0001732485-26-000004-buy", "ticker": "CHMG", "person": "STREETER JEFFREY B", "source": "insider", "score": 68, "reasons": ["director +8", "$423,132 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-15"}
 {"signal": "F4-0002141866-26-000012-buy", "ticker": "TISI", "person": "Roeder Clinton William", "source": "insider", "score": 60, "reasons": ["senior exec (Chief Financial Officer) +15", "$95,712 buy +5"], "date": "2026-12-15"}
+{"signal": "F4-0001294280-26-000008-buy", "ticker": "CULP", "person": "CULP ROBERT GEORGE IV", "source": "insider", "score": 0, "reasons": ["too small ($18,440)"], "date": "2026-12-15"}
