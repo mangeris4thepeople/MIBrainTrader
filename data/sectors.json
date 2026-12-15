@@ -67,6 +67,10 @@
   "sector": "Health care and biotech",
   "sic": "8050"
  },
+ "BLBD": {
+  "sector": "Transport and autos",
+  "sic": "3713"
+ },
  "BLMN": {
   "sector": "Retail and distribution",
   "sic": "5812"

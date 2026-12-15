@@ -1327,3 +1327,6 @@
 {"signal": "F4-0001628280-26-079062-buy", "ticker": "SYM", "person": "PAGLIUCA STEPHEN G", "source": "insider", "score": 68, "reasons": ["director +8", "$3,196,452 buy +20"], "date": "2026-12-15"}
 {"signal": "F4-0001193125-26-496528-buy", "ticker": "NMM", "person": "Frangou Angeliki", "source": "insider", "score": 70, "reasons": ["officer +10", "$1,481,286 buy +20"], "date": "2026-12-15"}
 {"signal": "F4-0001666120-26-000054-buy", "ticker": "TEAM", "person": "Cannon-Brookes Michael", "source": "insider", "score": 75, "reasons": ["senior exec (CEO, Co-Founder) +15", "$1,688,594 buy +20"], "date": "2026-12-15"}
+{"signal": "F4-0001626076-26-000007-buy", "ticker": "BLBD", "person": "Penn Kevin S.", "source": "insider", "score": 78, "reasons": ["director +8", "$95,275 buy +5", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-15"}
+{"signal": "F4-0002055903-26-000004-buy", "ticker": "BLBD", "person": "Wyskiel John", "source": "insider", "score": 0, "reasons": ["too small ($19,750)"], "date": "2026-12-15"}
+{"signal": "F4-0001104659-26-137196-buy", "ticker": "SKAS", "person": "Eriksen Howard Timothy", "source": "insider", "score": 0, "reasons": ["too small ($6,198)"], "date": "2026-12-15"}
