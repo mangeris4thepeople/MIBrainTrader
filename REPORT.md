@@ -1,31 +1,31 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-15 20:48 UTC. Paper account, no real money._
+_Updated 2026-12-15 21:04 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,232.24 | $-773.38 | $-4,767.76 (-4.77%) | $-144.48 | $100 |
+| $95,213.25 | $-792.38 | $-4,786.75 (-4.79%) | $-145.05 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $172.47 | $-88.00 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $38.06 | $-55.37 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $69.06 | $-93.73 | insider Sidhu Samvir S. (score 75) |
-| DAKT | 124 | $15.49 | $14.47 | $-126.48 | insider Jayaraman Ramesh (score 75) |
-| FCPT | 86 | $23.24 | $22.32 | $-79.51 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.31 | $+20.30 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.75 | $-22.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.44 | $+45.88 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.11 | $-178.45 | insider Baker James C (score 85) |
-| LMND | 51 | $37.20 | $37.70 | $+25.50 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $50.40 | $-68.85 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.58 | $-16.47 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQC | 149 | $9.99 | $9.89 | $-14.90 |   (score ?) |
+| AN | 16 | $177.97 | $172.17 | $-92.80 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $38.13 | $-51.94 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $69.07 | $-93.60 | insider Sidhu Samvir S. (score 75) |
+| DAKT | 124 | $15.49 | $14.48 | $-125.24 | insider Jayaraman Ramesh (score 75) |
+| FCPT | 86 | $23.24 | $22.33 | $-78.22 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.34 | $+26.25 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.77 | $-16.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.39 | $+39.19 | insider Batista Wesley Mendonca (score 83) |
+| KYN | 215 | $13.94 | $13.00 | $-202.10 | insider Baker James C (score 85) |
+| LMND | 51 | $37.20 | $37.81 | $+31.11 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $50.32 | $-71.01 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.51 | $-19.98 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.77 |   (score ?) |
-| STRZ | 130 | $23.54 | $22.34 | $-156.00 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $123.20 | $-65.70 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $22.25 | $-167.70 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $123.56 | $-60.30 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 54
@@ -33,12 +33,15 @@ _Updated 2026-12-15 20:48 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 42
-- Insider buys: 1323
-- Sells tracked: 2900
+- Insider buys: 1326
+- Sells tracked: 2907
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-15 | AOMC | 70 | Justh Mark B | senior exec (CEO) +15; $124,773 buy +10; fresh (<=3 days) +5 |
+| 2026-12-15 | RDZN | 0 | Carlson Steven J. | too small ($18,630) |
+| 2026-12-15 | VOGX | 63 | Toombs Kenneth John | director +8; $140,000 buy +10; fresh (<=3 days) +5 |
 | 2026-12-15 | CHMG | 58 | STREETER JEFFREY B | director +8; $63,976 buy +5; fresh (<=3 days) +5 |
 | 2026-12-15 | DXR | 0 | Michel Robert J | too small ($8,100) |
 | 2026-12-15 | GROV | 0 | Karp Jason H. | price $0.39 under minimum |
@@ -61,6 +64,3 @@ _Updated 2026-12-15 20:48 UTC. Paper account, no real money._
 | 2026-12-15 | TISI | 60 | Roeder Clinton William | senior exec (Chief Financial Officer) +15; $95,712 buy +5 |
 | 2026-12-15 | CHMG | 68 | STREETER JEFFREY B | director +8; $423,132 buy +15; fresh (<=3 days) +5 |
 | 2026-12-15 | NKSH | 0 | Sweet Alan Jeffrey | too small ($6,580) |
-| 2026-12-15 | LMND | 80 | Wininger Shai | senior exec (President) +15; $1,010,240 buy +20; fresh (<=3 days) +5 |
-| 2026-12-15 | WSBK | 53 | Snow John Ingalls III | director +8; fresh (<=3 days) +5 |
-| 2026-12-15 | EQBK | 73 | Schlehuber Lisa Ann | director +8; $200,196 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |

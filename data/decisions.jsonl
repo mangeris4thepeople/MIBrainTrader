@@ -1360,3 +1360,6 @@
 {"signal": "F4-0001841761-26-000137-buy", "ticker": "GROV", "person": "Karp Jason H.", "source": "insider", "score": 0, "reasons": ["price $0.39 under minimum"], "date": "2026-12-15"}
 {"signal": "F4-0001493152-26-056835-buy", "ticker": "DXR", "person": "Michel Robert J", "source": "insider", "score": 0, "reasons": ["too small ($8,100)"], "date": "2026-12-15"}
 {"signal": "F4-0001732485-26-000006-buy", "ticker": "CHMG", "person": "STREETER JEFFREY B", "source": "insider", "score": 58, "reasons": ["director +8", "$63,976 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-15"}
+{"signal": "F4-0001185185-26-006051-buy", "ticker": "VOGX", "person": "Toombs Kenneth John", "source": "insider", "score": 63, "reasons": ["director +8", "$140,000 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-15"}
+{"signal": "F4-0001493152-26-056841-buy", "ticker": "RDZN", "person": "Carlson Steven J.", "source": "insider", "score": 0, "reasons": ["too small ($18,630)"], "date": "2026-12-15"}
+{"signal": "F4-0001193125-26-497439-buy", "ticker": "AOMC", "person": "Justh Mark B", "source": "insider", "score": 70, "reasons": ["senior exec (CEO) +15", "$124,773 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-15"}
