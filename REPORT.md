@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-16 20:46 UTC. Paper account, no real money._
+_Updated 2026-12-16 21:02 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,308.37 | $+94.10 | $-4,691.63 (-4.69%) | $-137.99 | $100 |
+| $95,203.95 | $-10.32 | $-4,796.05 (-4.80%) | $-141.06 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $170.17 | $-124.80 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $37.10 | $-102.41 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $70.06 | $-67.86 | insider Sidhu Samvir S. (score 75) |
-| DAKT | 124 | $15.49 | $14.69 | $-99.20 | insider Jayaraman Ramesh (score 75) |
-| FCPT | 86 | $23.24 | $22.34 | $-77.36 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.44 | $+50.05 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.80 | $-2.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.82 | $+102.86 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $40.17 | $+151.47 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $50.73 | $-60.08 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.26 | $-33.75 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCQC | 149 | $9.99 | $9.91 | $-11.92 |   (score ?) |
+| AN | 16 | $177.97 | $170.20 | $-124.32 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $36.85 | $-114.66 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $69.66 | $-78.26 | insider Sidhu Samvir S. (score 75) |
+| DAKT | 124 | $15.49 | $14.62 | $-107.88 | insider Jayaraman Ramesh (score 75) |
+| FCPT | 86 | $23.24 | $22.45 | $-67.90 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.36 | $+31.01 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.76 | $-20.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.80 | $+99.16 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $39.35 | $+109.65 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $50.69 | $-61.02 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.20 | $-36.72 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.77 |   (score ?) |
 | STRZ | 130 | $23.54 | $21.88 | $-215.80 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $122.32 | $-78.90 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $122.45 | $-76.95 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 54
@@ -32,12 +32,16 @@ _Updated 2026-12-16 20:46 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1365
-- Sells tracked: 2930
+- Insider buys: 1369
+- Sells tracked: 2931
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-16 | CULP | 0 | CULP ROBERT GEORGE IV | too small ($13,802) |
+| 2026-12-16 | DLHC | 0 | Oroho Steven Vincent Jr | price $1.40 under minimum |
+| 2026-12-16 | DLHC | 0 | JohnBull Kathryn M. | price $1.40 under minimum |
+| 2026-12-16 | CULP | 0 | Hunsberger Mary Elizabeth | too small ($17,800) |
 | 2026-12-16 | UMH | 0 | Miller Kevin S. | too small ($1,000) |
 | 2026-12-16 | UMH | 0 | Mitchell William Edward | too small ($1,000) |
 | 2026-12-16 | CULP | 0 | Heatherton Lynn D | too small ($7,240) |
@@ -59,7 +63,3 @@ _Updated 2026-12-16 20:46 UTC. Paper account, no real money._
 | 2026-12-16 | MYE | 58 | Ludwig Helmuth | director +8; $51,820 buy +5; fresh (<=3 days) +5 |
 | 2026-12-16 | KLXE | 0 | Edmonds Franklin S. Jr. | price $0.82 under minimum |
 | 2026-12-16 | EDRY | 53 | Pittas Aristeidis P | director +8; fresh (<=3 days) +5 |
-| 2026-12-16 | ONEW | 65 | Singleton Philip Austin Jr. | senior exec (Executive Chairman) +15; $206,598 buy +10 |
-| 2026-12-16 | CVGI | 0 | Niew Jeffrey | price $2.44 under minimum |
-| 2026-12-16 | CNTN | 0 | Radkowski Angela Dominy | too small ($23,966) |
-| 2026-12-16 | CNTN | 0 | Wendland Mark Paul | price $1.29 under minimum |
