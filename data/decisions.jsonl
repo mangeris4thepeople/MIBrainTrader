@@ -1403,3 +1403,5 @@
 {"signal": "F4-0001225208-26-009691-buy", "ticker": "NMZ", "person": "Doshi Parth", "source": "insider", "score": 0, "reasons": ["too small ($12,570)"], "date": "2026-12-16"}
 {"signal": "F4-0001193125-26-499270-buy", "ticker": "WSBK", "person": "Snow John Ingalls III", "source": "insider", "score": 0, "reasons": ["too small ($12,996)"], "date": "2026-12-16"}
 {"signal": "F4-0002090144-26-000002-buy", "ticker": "CULP", "person": "Heatherton Lynn D", "source": "insider", "score": 0, "reasons": ["too small ($7,240)"], "date": "2026-12-16"}
+{"signal": "F4-0000752642-26-000143-buy", "ticker": "UMH", "person": "Mitchell William Edward", "source": "insider", "score": 0, "reasons": ["too small ($1,000)"], "date": "2026-12-16"}
+{"signal": "F4-0000752642-26-000142-buy", "ticker": "UMH", "person": "Miller Kevin S.", "source": "insider", "score": 0, "reasons": ["too small ($1,000)"], "date": "2026-12-16"}
