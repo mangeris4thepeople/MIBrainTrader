@@ -1396,3 +1396,6 @@
 {"signal": "F4-0001620942-26-000002-buy", "ticker": "CAPL", "person": "Gannon Justin A.", "source": "insider", "score": 0, "reasons": ["too small ($15,280)"], "date": "2026-12-16"}
 {"signal": "F4-0001445546-26-009485-buy", "ticker": "FPF", "person": "WOLF ROBERT A", "source": "insider", "score": 55, "reasons": ["fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-16"}
 {"signal": "F4-0000912282-26-001676-buy", "ticker": "LFMD", "person": "Schreiber Justin", "source": "insider", "score": 0, "reasons": ["price $1.57 under minimum"], "date": "2026-12-16"}
+{"signal": "F4-0002081604-26-000016-buy", "ticker": "GABC", "person": "Seger Andrew M", "source": "insider", "score": 0, "reasons": ["too small ($1,200)"], "date": "2026-12-16"}
+{"signal": "F4-0001791771-26-000008-buy", "ticker": "GABC", "person": "Ryan Christina M", "source": "insider", "score": 0, "reasons": ["too small ($1,200)"], "date": "2026-12-16"}
+{"signal": "F4-0001746448-26-000012-buy", "ticker": "GABC", "person": "Bawel Zachary W", "source": "insider", "score": 0, "reasons": ["too small ($1,200)"], "date": "2026-12-16"}
