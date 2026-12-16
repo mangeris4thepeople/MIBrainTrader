@@ -1399,3 +1399,7 @@
 {"signal": "F4-0002081604-26-000016-buy", "ticker": "GABC", "person": "Seger Andrew M", "source": "insider", "score": 0, "reasons": ["too small ($1,200)"], "date": "2026-12-16"}
 {"signal": "F4-0001791771-26-000008-buy", "ticker": "GABC", "person": "Ryan Christina M", "source": "insider", "score": 0, "reasons": ["too small ($1,200)"], "date": "2026-12-16"}
 {"signal": "F4-0001746448-26-000012-buy", "ticker": "GABC", "person": "Bawel Zachary W", "source": "insider", "score": 0, "reasons": ["too small ($1,200)"], "date": "2026-12-16"}
+{"signal": "F4-0001225208-26-009692-buy", "ticker": "NMZ", "person": "LAMB DAVID J", "source": "insider", "score": 65, "reasons": ["officer +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-16"}
+{"signal": "F4-0001225208-26-009691-buy", "ticker": "NMZ", "person": "Doshi Parth", "source": "insider", "score": 0, "reasons": ["too small ($12,570)"], "date": "2026-12-16"}
+{"signal": "F4-0001193125-26-499270-buy", "ticker": "WSBK", "person": "Snow John Ingalls III", "source": "insider", "score": 0, "reasons": ["too small ($12,996)"], "date": "2026-12-16"}
+{"signal": "F4-0002090144-26-000002-buy", "ticker": "CULP", "person": "Heatherton Lynn D", "source": "insider", "score": 0, "reasons": ["too small ($7,240)"], "date": "2026-12-16"}
