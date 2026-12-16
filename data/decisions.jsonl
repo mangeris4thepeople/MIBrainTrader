@@ -1395,3 +1395,4 @@
 {"signal": "F4-0001078587-26-000002-buy", "ticker": "RBCAA", "person": "TRAGER STEVE", "source": "insider", "score": 80, "reasons": ["senior exec (EXECUTIVE CHAIR & CEO) +15", "$46,345,351 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-16"}
 {"signal": "F4-0001620942-26-000002-buy", "ticker": "CAPL", "person": "Gannon Justin A.", "source": "insider", "score": 0, "reasons": ["too small ($15,280)"], "date": "2026-12-16"}
 {"signal": "F4-0001445546-26-009485-buy", "ticker": "FPF", "person": "WOLF ROBERT A", "source": "insider", "score": 55, "reasons": ["fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-16"}
+{"signal": "F4-0000912282-26-001676-buy", "ticker": "LFMD", "person": "Schreiber Justin", "source": "insider", "score": 0, "reasons": ["price $1.57 under minimum"], "date": "2026-12-16"}
