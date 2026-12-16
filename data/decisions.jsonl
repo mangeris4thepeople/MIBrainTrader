@@ -1385,3 +1385,4 @@
 {"signal": "F4-0001628280-26-079425-buy", "ticker": "CVGI", "person": "Niew Jeffrey", "source": "insider", "score": 0, "reasons": ["price $2.44 under minimum"], "date": "2026-12-16"}
 {"signal": "F4-0001772921-26-000088-buy", "ticker": "ONEW", "person": "Singleton Philip Austin Jr.", "source": "insider", "score": 65, "reasons": ["senior exec (Executive Chairman) +15", "$206,598 buy +10"], "date": "2026-12-16"}
 {"signal": "F4-0002127484-26-000028-buy", "ticker": "EDRY", "person": "Pittas Aristeidis P", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-16"}
+{"signal": "F4-0001845216-26-000012-buy", "ticker": "KLXE", "person": "Edmonds Franklin S. Jr.", "source": "insider", "score": 0, "reasons": ["price $0.82 under minimum"], "date": "2026-12-16"}
