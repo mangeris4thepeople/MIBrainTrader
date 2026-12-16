@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-16 14:37 UTC. Paper account, no real money._
+_Updated 2026-12-16 14:52 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,226.29 | $+12.02 | $-4,773.71 (-4.77%) | $-140.40 | $100 |
+| $95,104.46 | $-109.81 | $-4,895.54 (-4.90%) | $-143.99 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $169.84 | $-130.08 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $37.39 | $-88.20 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $69.90 | $-72.02 | insider Sidhu Samvir S. (score 75) |
-| DAKT | 124 | $15.49 | $14.90 | $-73.16 | insider Jayaraman Ramesh (score 75) |
-| FCPT | 86 | $23.24 | $22.17 | $-91.69 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.51 | $+66.71 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.86 | $+20.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.21 | $+12.58 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $38.23 | $+52.37 | insider Wininger Shai (score 80) |
+| AN | 16 | $177.97 | $167.78 | $-163.04 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $37.02 | $-106.43 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $69.00 | $-95.42 | insider Sidhu Samvir S. (score 75) |
+| DAKT | 124 | $15.49 | $14.95 | $-67.58 | insider Jayaraman Ramesh (score 75) |
+| FCPT | 86 | $23.24 | $22.25 | $-85.10 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.38 | $+34.58 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.80 | $-2.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.22 | $+13.32 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $38.02 | $+41.82 | insider Wininger Shai (score 80) |
 | NTB | 27 | $52.95 | $50.50 | $-66.15 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.26 | $-33.48 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| ROL | 54 | $36.88 | $35.94 | $-51.03 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.77 |   (score ?) |
-| STRZ | 130 | $23.54 | $22.03 | $-196.30 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $124.78 | $-41.92 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $22.13 | $-183.30 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $125.39 | $-32.85 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 54
@@ -32,12 +32,13 @@ _Updated 2026-12-16 14:37 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 41
-- Insider buys: 1347
+- Insider buys: 1348
 - Sells tracked: 2916
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-16 | EDRY | 53 | Pittas Aristeidis P | director +8; fresh (<=3 days) +5 |
 | 2026-12-16 | ONEW | 65 | Singleton Philip Austin Jr. | senior exec (Executive Chairman) +15; $206,598 buy +10 |
 | 2026-12-16 | CVGI | 0 | Niew Jeffrey | price $2.44 under minimum |
 | 2026-12-16 | CNTN | 0 | Radkowski Angela Dominy | too small ($23,966) |
@@ -62,7 +63,3 @@ _Updated 2026-12-16 14:37 UTC. Paper account, no real money._
 | 2026-12-15 | AOMC | 70 | Justh Mark B | senior exec (CEO) +15; $124,773 buy +10; fresh (<=3 days) +5 |
 | 2026-12-15 | RDZN | 0 | Carlson Steven J. | too small ($18,630) |
 | 2026-12-15 | VOGX | 63 | Toombs Kenneth John | director +8; $140,000 buy +10; fresh (<=3 days) +5 |
-| 2026-12-15 | CHMG | 58 | STREETER JEFFREY B | director +8; $63,976 buy +5; fresh (<=3 days) +5 |
-
-## This run
-- closed KYN stop or target hit
