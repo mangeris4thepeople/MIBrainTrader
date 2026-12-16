@@ -1387,3 +1387,8 @@
 {"signal": "F4-0002127484-26-000028-buy", "ticker": "EDRY", "person": "Pittas Aristeidis P", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-16"}
 {"signal": "F4-0001845216-26-000012-buy", "ticker": "KLXE", "person": "Edmonds Franklin S. Jr.", "source": "insider", "score": 0, "reasons": ["price $0.82 under minimum"], "date": "2026-12-16"}
 {"signal": "F4-0001193125-26-498888-buy", "ticker": "MYE", "person": "Ludwig Helmuth", "source": "insider", "score": 58, "reasons": ["director +8", "$51,820 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-16"}
+{"signal": "H-20038026-0", "ticker": "KMX", "person": "Gilbert Cisneros", "source": "congress", "score": 35, "reasons": [], "date": "2026-12-16"}
+{"signal": "H-20038026-1", "ticker": "COHR", "person": "Gilbert Cisneros", "source": "congress", "score": 10, "reasons": ["already up 34% since trade -25"], "date": "2026-12-16"}
+{"signal": "H-20038026-3", "ticker": "MOS", "person": "Gilbert Cisneros", "source": "congress", "score": 25, "reasons": ["already up 10% -10"], "date": "2026-12-16"}
+{"signal": "F4-0001438327-26-000005-buy", "ticker": "NUTX", "person": "Hosseinion Warren", "source": "insider", "score": 0, "reasons": ["too small ($19,842)"], "date": "2026-12-16"}
+{"signal": "F4-0001199835-26-000439-buy", "ticker": "WVVI", "person": "Voorhies Gregory William", "source": "insider", "score": 0, "reasons": ["too small ($4,060)"], "date": "2026-12-16"}
