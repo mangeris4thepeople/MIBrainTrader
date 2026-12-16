@@ -1363,3 +1363,24 @@
 {"signal": "F4-0001185185-26-006051-buy", "ticker": "VOGX", "person": "Toombs Kenneth John", "source": "insider", "score": 63, "reasons": ["director +8", "$140,000 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-15"}
 {"signal": "F4-0001493152-26-056841-buy", "ticker": "RDZN", "person": "Carlson Steven J.", "source": "insider", "score": 0, "reasons": ["too small ($18,630)"], "date": "2026-12-15"}
 {"signal": "F4-0001193125-26-497439-buy", "ticker": "AOMC", "person": "Justh Mark B", "source": "insider", "score": 70, "reasons": ["senior exec (CEO) +15", "$124,773 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-15"}
+{"signal": "F4-0001683168-26-009560-buy", "ticker": "APCX", "person": "LORD ALBERT L", "source": "insider", "score": 0, "reasons": ["too small ($0)"], "date": "2026-12-16"}
+{"signal": "F4-0001094891-26-000344-buy", "ticker": "AMCI", "person": "Da Shengwei (Sean)", "source": "insider", "score": 0, "reasons": ["too small ($21,066)"], "date": "2026-12-16"}
+{"signal": "F4-0000764065-26-000127-buy", "ticker": "CLF", "person": "Goncalves Celso L Jr", "source": "insider", "score": 95, "reasons": ["senior exec (President and CFO) +15", "$510,875 buy +15", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-16"}
+{"signal": "F4-0001193125-26-498589-buy", "ticker": "YQ", "person": "Liu Chang", "source": "insider", "score": 0, "reasons": ["too small ($2,430)"], "date": "2026-12-16"}
+{"signal": "F4-0001477932-26-007583-buy", "ticker": "VNRX", "person": "Reynolds Cameron John", "source": "insider", "score": 0, "reasons": ["too small ($3,260)"], "date": "2026-12-16"}
+{"signal": "F4-0001683168-26-009553-buy", "ticker": "ACON", "person": "Wesemann William", "source": "insider", "score": 0, "reasons": ["too small ($2,440)"], "date": "2026-12-16"}
+{"signal": "F4-0001493152-26-056959-buy", "ticker": "UXIN", "person": "Dai Kun", "source": "insider", "score": 0, "reasons": ["too small ($5,133)"], "date": "2026-12-16"}
+{"signal": "F4-0001753926-26-002433-buy", "ticker": "VANI", "person": "Williams Gregg", "source": "insider", "score": 0, "reasons": ["price $1.41 under minimum"], "date": "2026-12-16"}
+{"signal": "F4-0001786877-26-000009-buy", "ticker": "MTDR", "person": "Ehrman Monika U", "source": "insider", "score": 0, "reasons": ["too small ($18,245)"], "date": "2026-12-16"}
+{"signal": "F4-0001540655-26-000047-buy", "ticker": "MTDR", "person": "Foran Joseph Wm", "source": "insider", "score": 90, "reasons": ["senior exec (Chairman and CEO) +15", "$190,475 buy +10", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-16"}
+{"signal": "F4-0002033535-26-000008-buy", "ticker": "CMDB", "person": "Eleftheriou Katerina", "source": "insider", "score": 0, "reasons": ["too small ($819)"], "date": "2026-12-16"}
+{"signal": "F4-0001619762-26-000087-buy", "ticker": "BRSL", "person": "Drago Enrico", "source": "insider", "score": 73, "reasons": ["director +8", "$3,943,800 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-16"}
+{"signal": "F4-0001628280-26-079454-buy", "ticker": "OPAL", "person": "Comora Mark S", "source": "insider", "score": 0, "reasons": ["too small ($19,514)"], "date": "2026-12-16"}
+{"signal": "F4-0001104659-26-137550-buy", "ticker": "BZUN", "person": "Qiu Wenbin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-16"}
+{"signal": "F4-0001193125-26-498370-buy", "ticker": "MSC", "person": "HO LAWRENCE YAU LUNG", "source": "insider", "score": 0, "reasons": ["too small ($6,688)"], "date": "2026-12-16"}
+{"signal": "F4-0001178913-26-005737-buy", "ticker": "ELTK", "person": "Nissan Yitzhak", "source": "insider", "score": 0, "reasons": ["too small ($12,157)"], "date": "2026-12-16"}
+{"signal": "F4-0001193125-26-498098-buy", "ticker": "NMM", "person": "Frangou Angeliki", "source": "insider", "score": 70, "reasons": ["officer +10", "$1,454,069 buy +20"], "date": "2026-12-16"}
+{"signal": "F4-0001493152-26-056933-buy", "ticker": "CNTN", "person": "Wendland Mark Paul", "source": "insider", "score": 0, "reasons": ["price $1.29 under minimum"], "date": "2026-12-16"}
+{"signal": "F4-0001493152-26-056932-buy", "ticker": "CNTN", "person": "Radkowski Angela Dominy", "source": "insider", "score": 0, "reasons": ["too small ($23,966)"], "date": "2026-12-16"}
+{"signal": "F4-0001628280-26-079425-buy", "ticker": "CVGI", "person": "Niew Jeffrey", "source": "insider", "score": 0, "reasons": ["price $2.44 under minimum"], "date": "2026-12-16"}
+{"signal": "F4-0001772921-26-000088-buy", "ticker": "ONEW", "person": "Singleton Philip Austin Jr.", "source": "insider", "score": 65, "reasons": ["senior exec (Executive Chairman) +15", "$206,598 buy +10"], "date": "2026-12-16"}

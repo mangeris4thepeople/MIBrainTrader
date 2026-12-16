@@ -1,66 +1,68 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-15 21:04 UTC. Paper account, no real money._
+_Updated 2026-12-16 14:37 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,213.25 | $-792.38 | $-4,786.75 (-4.79%) | $-145.05 | $100 |
+| $95,226.29 | $+12.02 | $-4,773.71 (-4.77%) | $-140.40 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $172.17 | $-92.80 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $38.13 | $-51.94 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $69.07 | $-93.60 | insider Sidhu Samvir S. (score 75) |
-| DAKT | 124 | $15.49 | $14.48 | $-125.24 | insider Jayaraman Ramesh (score 75) |
-| FCPT | 86 | $23.24 | $22.33 | $-78.22 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $12.34 | $+26.25 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.77 | $-16.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.39 | $+39.19 | insider Batista Wesley Mendonca (score 83) |
-| KYN | 215 | $13.94 | $13.00 | $-202.10 | insider Baker James C (score 85) |
-| LMND | 51 | $37.20 | $37.81 | $+31.11 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $50.32 | $-71.01 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.51 | $-19.98 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $169.84 | $-130.08 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $37.39 | $-88.20 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $69.90 | $-72.02 | insider Sidhu Samvir S. (score 75) |
+| DAKT | 124 | $15.49 | $14.90 | $-73.16 | insider Jayaraman Ramesh (score 75) |
+| FCPT | 86 | $23.24 | $22.17 | $-91.69 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $12.51 | $+66.71 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.86 | $+20.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.21 | $+12.58 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $38.23 | $+52.37 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $50.50 | $-66.15 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.26 | $-33.48 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.77 |   (score ?) |
-| STRZ | 130 | $23.54 | $22.25 | $-167.70 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $123.56 | $-60.30 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $22.03 | $-196.30 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $124.78 | $-41.92 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 54
-- Trades closed: 36 (6 winners)
+- Trades closed: 37 (6 winners)
 
 ## Signal intake (last 60 days)
-- Congress buys: 42
-- Insider buys: 1326
-- Sells tracked: 2907
+- Congress buys: 41
+- Insider buys: 1347
+- Sells tracked: 2916
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-16 | ONEW | 65 | Singleton Philip Austin Jr. | senior exec (Executive Chairman) +15; $206,598 buy +10 |
+| 2026-12-16 | CVGI | 0 | Niew Jeffrey | price $2.44 under minimum |
+| 2026-12-16 | CNTN | 0 | Radkowski Angela Dominy | too small ($23,966) |
+| 2026-12-16 | CNTN | 0 | Wendland Mark Paul | price $1.29 under minimum |
+| 2026-12-16 | NMM | 70 | Frangou Angeliki | officer +10; $1,454,069 buy +20 |
+| 2026-12-16 | ELTK | 0 | Nissan Yitzhak | too small ($12,157) |
+| 2026-12-16 | MSC | 0 | HO LAWRENCE YAU LUNG | too small ($6,688) |
+| 2026-12-16 | BZUN | 70 | Qiu Wenbin | senior exec (Chief Executive Officer) +15; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
+| 2026-12-16 | OPAL | 0 | Comora Mark S | too small ($19,514) |
+| 2026-12-16 | BRSL | 73 | Drago Enrico | director +8; $3,943,800 buy +20; fresh (<=3 days) +5 |
+| 2026-12-16 | CMDB | 0 | Eleftheriou Katerina | too small ($819) |
+| 2026-12-16 | MTDR | 90 | Foran Joseph Wm | senior exec (Chairman and CEO) +15; $190,475 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
+| 2026-12-16 | MTDR | 0 | Ehrman Monika U | too small ($18,245) |
+| 2026-12-16 | VANI | 0 | Williams Gregg | price $1.41 under minimum |
+| 2026-12-16 | UXIN | 0 | Dai Kun | too small ($5,133) |
+| 2026-12-16 | ACON | 0 | Wesemann William | too small ($2,440) |
+| 2026-12-16 | VNRX | 0 | Reynolds Cameron John | too small ($3,260) |
+| 2026-12-16 | YQ | 0 | Liu Chang | too small ($2,430) |
+| 2026-12-16 | CLF | 95 | Goncalves Celso L Jr | senior exec (President and CFO) +15; $510,875 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
+| 2026-12-16 | AMCI | 0 | Da Shengwei (Sean) | too small ($21,066) |
+| 2026-12-16 | APCX | 0 | LORD ALBERT L | too small ($0) |
 | 2026-12-15 | AOMC | 70 | Justh Mark B | senior exec (CEO) +15; $124,773 buy +10; fresh (<=3 days) +5 |
 | 2026-12-15 | RDZN | 0 | Carlson Steven J. | too small ($18,630) |
 | 2026-12-15 | VOGX | 63 | Toombs Kenneth John | director +8; $140,000 buy +10; fresh (<=3 days) +5 |
 | 2026-12-15 | CHMG | 58 | STREETER JEFFREY B | director +8; $63,976 buy +5; fresh (<=3 days) +5 |
-| 2026-12-15 | DXR | 0 | Michel Robert J | too small ($8,100) |
-| 2026-12-15 | GROV | 0 | Karp Jason H. | price $0.39 under minimum |
-| 2026-12-15 | WFC | 48 | A. Mitchell McConnell, Jr. | size $15,001 - $50,000 +5; filed in 14d +8 |
-| 2026-12-15 | CAPL | 0 | Kelso Thomas E | too small ($4,993) |
-| 2026-12-15 | CAPL | 73 | Topper Joseph V. Jr. | director +8; $190,073 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
-| 2026-12-15 | EMYB | 0 | Yurconic John T | too small ($10,130) |
-| 2026-12-15 | EMYB | 0 | Skumin Jeffrey C. | too small ($5,065) |
-| 2026-12-15 | MGEE | 0 | Berbee James G | too small ($21,251) |
-| 2026-12-15 | EMYB | 0 | Lesavoy Bernard M | too small ($10,130) |
-| 2026-12-15 | EMYB | 65 | Lobach David M Jr | senior exec (Chairman, President and CEO) +15; 1 other buyer(s) in 30d +10 |
-| 2026-12-15 | COPR | 0 | Atzmon Gil | too small ($15,400) |
-| 2026-12-15 | COPR | 0 | Herskovits David Herman | too small ($7,056) |
-| 2026-12-15 | SMID | 0 | Bruner James Russell | too small ($24,772) |
-| 2026-12-15 | EMYB | 0 | Stefanov Brandi | too small ($1,013) |
-| 2026-12-15 | NTB | 63 | Lynch Mark T | director +8; $102,000 buy +10; fresh (<=3 days) +5 |
-| 2026-12-15 | COFS | 83 | Burrough Eric E | director +8; $160,654 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-12-15 | BBCI | 70 | LOO SEE YUEN | senior exec (Chief Executive Officer) +15; $154,100 buy +10; fresh (<=3 days) +5 |
-| 2026-12-15 | CULP | 0 | CULP ROBERT GEORGE IV | too small ($18,440) |
-| 2026-12-15 | TISI | 60 | Roeder Clinton William | senior exec (Chief Financial Officer) +15; $95,712 buy +5 |
-| 2026-12-15 | CHMG | 68 | STREETER JEFFREY B | director +8; $423,132 buy +15; fresh (<=3 days) +5 |
-| 2026-12-15 | NKSH | 0 | Sweet Alan Jeffrey | too small ($6,580) |
+
+## This run
+- closed KYN stop or target hit
