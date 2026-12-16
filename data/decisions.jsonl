@@ -1392,3 +1392,4 @@
 {"signal": "H-20038026-3", "ticker": "MOS", "person": "Gilbert Cisneros", "source": "congress", "score": 25, "reasons": ["already up 10% -10"], "date": "2026-12-16"}
 {"signal": "F4-0001438327-26-000005-buy", "ticker": "NUTX", "person": "Hosseinion Warren", "source": "insider", "score": 0, "reasons": ["too small ($19,842)"], "date": "2026-12-16"}
 {"signal": "F4-0001199835-26-000439-buy", "ticker": "WVVI", "person": "Voorhies Gregory William", "source": "insider", "score": 0, "reasons": ["too small ($4,060)"], "date": "2026-12-16"}
+{"signal": "F4-0001078587-26-000002-buy", "ticker": "RBCAA", "person": "TRAGER STEVE", "source": "insider", "score": 80, "reasons": ["senior exec (EXECUTIVE CHAIR & CEO) +15", "$46,345,351 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-16"}

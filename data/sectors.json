@@ -379,6 +379,10 @@
   "sector": "Health care and biotech",
   "sic": "2834"
  },
+ "RBCAA": {
+  "sector": "Banks and lenders",
+  "sic": "6022"
+ },
  "RDW": {
   "sector": "Transport and autos",
   "sic": "3760"
