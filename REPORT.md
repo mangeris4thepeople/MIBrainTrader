@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-17 18:25 UTC. Paper account, no real money._
+_Updated 2026-12-17 18:41 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,582.29 | $+347.65 | $-4,417.71 (-4.42%) | $-126.22 | $100 |
+| $95,563.13 | $+328.49 | $-4,436.87 (-4.44%) | $-126.77 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $170.69 | $-116.56 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $36.88 | $-112.94 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $72.64 | $-0.78 | insider Sidhu Samvir S. (score 75) |
-| FCPT | 86 | $23.24 | $22.41 | $-71.77 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $13.15 | $+220.22 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.84 | $+14.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.02 | $-17.02 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $41.97 | $+243.27 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $51.44 | $-40.77 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.56 | $-17.01 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
-| SCM | 341 | $5.67 | $5.68 | $+3.41 | insider Ladd Robert T. (score 75) |
+| AN | 16 | $177.97 | $171.25 | $-107.52 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $36.88 | $-113.44 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $72.63 | $-1.04 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.40 | $-72.20 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $13.16 | $+222.60 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.83 | $+6.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.04 | $-13.32 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $41.75 | $+232.05 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $51.34 | $-43.47 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.58 | $-16.20 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| SCM | 341 | $5.67 | $5.69 | $+6.82 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.77 |   (score ?) |
-| STRZ | 130 | $23.54 | $21.91 | $-211.90 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $127.16 | $-6.30 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $21.80 | $-226.85 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $127.13 | $-6.75 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 57
