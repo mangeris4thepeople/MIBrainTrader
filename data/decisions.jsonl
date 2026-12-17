@@ -1444,3 +1444,9 @@
 {"signal": "F4-0000031107-26-000054-buy", "ticker": "EML", "person": "MITAROTONDA JAMES A", "source": "insider", "score": 73, "reasons": ["director +8", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-17"}
 {"signal": "F4-0000912282-26-001687-buy", "ticker": "BGDE", "person": "Endeavor Blockchain, LLC", "source": "insider", "score": 0, "reasons": ["price $1.98 under minimum"], "date": "2026-12-17"}
 {"signal": "F4-0000031107-26-000052-buy", "ticker": "EML", "person": "Scott Peggy", "source": "insider", "score": 73, "reasons": ["director +8", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-17"}
+{"signal": "F4-0002119764-26-000059-buy", "ticker": "LND", "person": "Elsztain Alejandro Gustavo", "source": "insider", "score": 0, "reasons": ["price $2.82 under minimum"], "date": "2026-12-17"}
+{"signal": "F4-0001193125-26-501306-buy", "ticker": "FISI", "person": "DORN ANDREW W JR", "source": "insider", "score": 73, "reasons": ["director +8", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-17"}
+{"signal": "F4-0001193125-26-501304-buy", "ticker": "FISI", "person": "Bovenzi David", "source": "insider", "score": 0, "reasons": ["too small ($13,964)"], "date": "2026-12-17"}
+{"signal": "F4-0001672688-26-000162-buy", "ticker": "ABSI", "person": "Pangalos Menelas N", "source": "insider", "score": 38, "reasons": ["director +8", "$150,833 buy +10", "fresh (<=3 days) +5", "already up 23% since trade -25"], "date": "2026-12-17"}
+{"signal": "F4-0001193125-26-501286-buy", "ticker": "LFVN", "person": "Lewis Darwin", "source": "insider", "score": 0, "reasons": ["too small ($6,893)"], "date": "2026-12-17"}
+{"signal": "F4-0001178913-26-005769-buy", "ticker": "PRFX", "person": "GELLER EHUD", "source": "insider", "score": 0, "reasons": ["too small ($12,500)"], "date": "2026-12-17"}
