@@ -335,6 +335,10 @@
   "sector": "Energy",
   "sic": "1311"
  },
+ "NMM": {
+  "sector": "Transport and autos",
+  "sic": "4412"
+ },
  "NOMD": {
   "sector": "Food and beverage",
   "sic": "2000"

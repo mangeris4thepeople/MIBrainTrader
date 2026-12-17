@@ -1409,3 +1409,18 @@
 {"signal": "F4-0001628280-26-079656-buy", "ticker": "DLHC", "person": "JohnBull Kathryn M.", "source": "insider", "score": 0, "reasons": ["price $1.40 under minimum"], "date": "2026-12-16"}
 {"signal": "F4-0001628280-26-079654-buy", "ticker": "DLHC", "person": "Oroho Steven Vincent Jr", "source": "insider", "score": 0, "reasons": ["price $1.40 under minimum"], "date": "2026-12-16"}
 {"signal": "F4-0001294280-26-000009-buy", "ticker": "CULP", "person": "CULP ROBERT GEORGE IV", "source": "insider", "score": 0, "reasons": ["too small ($13,802)"], "date": "2026-12-16"}
+{"signal": "F4-0002060188-26-000011-buy", "ticker": "USAR", "person": "Steele William Robert Jr", "source": "insider", "score": 0, "reasons": ["too small ($22,000)"], "date": "2026-12-17"}
+{"signal": "F4-0001140361-26-048431-buy", "ticker": "STK", "person": "Clarke Michael G", "source": "insider", "score": 0, "reasons": ["too small ($4,812)"], "date": "2026-12-17"}
+{"signal": "F4-0001140361-26-048428-buy", "ticker": "TY", "person": "Clarke Michael G", "source": "insider", "score": 0, "reasons": ["too small ($2,873)"], "date": "2026-12-17"}
+{"signal": "F4-0001628280-26-079967-buy", "ticker": "ACNB", "person": "ELSNER FRANK III", "source": "insider", "score": 0, "reasons": ["too small ($250)"], "date": "2026-12-17"}
+{"signal": "F4-0001878313-26-000109-buy", "ticker": "MAIA", "person": "Guerrero Ramiro", "source": "insider", "score": 0, "reasons": ["price $1.01 under minimum"], "date": "2026-12-17"}
+{"signal": "F4-0001493152-26-057131-buy", "ticker": "UXIN", "person": "Dai Kun", "source": "insider", "score": 0, "reasons": ["too small ($1,001)"], "date": "2026-12-17"}
+{"signal": "F4-0001193125-26-500273-buy", "ticker": "YSG", "person": "Yang Donghao", "source": "insider", "score": 0, "reasons": ["price $2.51 under minimum"], "date": "2026-12-17"}
+{"signal": "F4-0001458423-26-000014-buy", "ticker": "USAR", "person": "BLITZER MICHAEL", "source": "insider", "score": 73, "reasons": ["director +8", "$2,796,000 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10", "already up 10% -10"], "date": "2026-12-17"}
+{"signal": "F4-0001213900-26-130243-buy", "ticker": "XTIA", "person": "Evans Allan Thomas", "source": "insider", "score": 0, "reasons": ["price $0.60 under minimum"], "date": "2026-12-17"}
+{"signal": "F4-0001493152-26-057100-buy", "ticker": "LOBO", "person": "Xu Huajian", "source": "insider", "score": 0, "reasons": ["price $0.76 under minimum"], "date": "2026-12-17"}
+{"signal": "F4-0001628280-26-079897-buy", "ticker": "REI", "person": "McKinney Paul D.", "source": "insider", "score": 0, "reasons": ["price $0.91 under minimum"], "date": "2026-12-17"}
+{"signal": "F4-0001213900-26-130234-buy", "ticker": "ZEO", "person": "BRIDGEWATER TIMOTHY A", "source": "insider", "score": 0, "reasons": ["too small ($21,044)"], "date": "2026-12-17"}
+{"signal": "F4-0001193125-26-500151-buy", "ticker": "NMM", "person": "Frangou Angeliki", "source": "insider", "score": 75, "reasons": ["officer +10", "$1,157,199 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-17"}
+{"signal": "F4-0001193125-26-500096-buy", "ticker": "API", "person": "Zhao Bin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$153,227 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-17"}
+{"signal": "F4-0002000660-26-000006-buy", "ticker": "CE", "person": "Kyrish Chuck", "source": "insider", "score": 70, "reasons": ["senior exec (SVP & CFO) +15", "$124,515 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-17"}
