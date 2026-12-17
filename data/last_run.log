@@ -1,31 +1,31 @@
-[19:27:10] [network] run start, mode=live
-[19:27:11] [house] 0 new electronic PTRs in the last 30 days
-[19:27:11] [house] 0 stock trades parsed
-[19:27:11] [senate] home 200, csrf found
-[19:27:12] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[19:27:12] [senate] 0 new electronic PTRs
-[19:27:12] [senate] 0 stock trades parsed
-[19:27:13] [insider] 173 recent Form 4 filings, 27 new
-[19:27:25] [insider] 2 open-market trades found (1 buys)
-[19:27:25] [network] 2 new signals saved
-[19:27:26] [network] 11 candidates scored, 10 cleared the bar of 75
-[19:27:26] [network]    95 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $1,104,040 buy +20; 2 other buyer(s) in 30d +20
-[19:27:26] [network]    95 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $510,875 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[19:27:26] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $641,640 buy +15; 2 other buyer(s) in 30d +20
-[19:27:26] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[19:27:26] [network]    85 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; 1 other buyer(s) in 30d +10
-[19:27:26] [network]    83 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[19:27:26] [network]    80 CLF    insider  Koci Keith                   senior exec (EVP & President, CC Services) +15; $99,591 buy +5; 2 other buyer(s) in 30d +20
-[19:27:26] [network]    80 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20; fresh (<=3 days) +5
-[19:27:26] [network]    75 SF     insider  KRUSZEWSKI RONALD J          senior exec (Chief Executive Officer) +15; $1,000,000 buy +20
-[19:27:26] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,688,594 buy +20
-[19:27:28] [trader] skip CLF: cooldown: lost money on it in the last 7 days
-[19:27:28] [trader] skip CLF: cooldown: lost money on it in the last 7 days
-[19:27:28] [trader] skip MTDR: cooldown: lost money on it in the last 7 days
-[19:27:28] [trader] skip MTDR: cooldown: lost money on it in the last 7 days
-[19:27:28] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
-[19:27:28] [trader] skip COFS: sector cap: already 2 in Banks and lenders
-[19:27:28] [trader] skip CLF: cooldown: lost money on it in the last 7 days
-[19:27:28] [trader] skip RBCAA: sector cap: already 2 in Banks and lenders
-[19:27:28] [trader] skip SF: sector cap: already 2 in Brokers and asset managers
-[19:27:29] [network] run complete
+[19:42:31] [network] run start, mode=live
+[19:42:31] [house] 0 new electronic PTRs in the last 30 days
+[19:42:31] [house] 0 stock trades parsed
+[19:42:31] [senate] home 200, csrf found
+[19:42:32] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[19:42:32] [senate] 0 new electronic PTRs
+[19:42:32] [senate] 0 stock trades parsed
+[19:42:34] [insider] 174 recent Form 4 filings, 28 new
+[19:42:51] [insider] 1 open-market trades found (1 buys)
+[19:42:51] [network] 1 new signals saved
+[19:42:52] [network] 11 candidates scored, 10 cleared the bar of 75
+[19:42:52] [network]    95 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $1,104,040 buy +20; 2 other buyer(s) in 30d +20
+[19:42:52] [network]    95 CLF    insider  Goncalves Celso L Jr         senior exec (President and CFO) +15; $510,875 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[19:42:52] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $641,640 buy +15; 2 other buyer(s) in 30d +20
+[19:42:52] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[19:42:52] [network]    85 GLXY   insider  Novogratz Michael            senior exec (Chief Executive Officer) +15; $4,017,013 buy +20; 1 other buyer(s) in 30d +10
+[19:42:52] [network]    83 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[19:42:52] [network]    80 CLF    insider  Koci Keith                   senior exec (EVP & President, CC Services) +15; $99,591 buy +5; 2 other buyer(s) in 30d +20
+[19:42:52] [network]    80 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20; fresh (<=3 days) +5
+[19:42:52] [network]    75 SF     insider  KRUSZEWSKI RONALD J          senior exec (Chief Executive Officer) +15; $1,000,000 buy +20
+[19:42:52] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,688,594 buy +20
+[19:42:53] [trader] skip CLF: cooldown: lost money on it in the last 7 days
+[19:42:53] [trader] skip CLF: cooldown: lost money on it in the last 7 days
+[19:42:53] [trader] skip MTDR: cooldown: lost money on it in the last 7 days
+[19:42:53] [trader] skip MTDR: cooldown: lost money on it in the last 7 days
+[19:42:53] [trader] skip GLXY: sector cap: already 2 in Brokers and asset managers
+[19:42:53] [trader] skip COFS: sector cap: already 2 in Banks and lenders
+[19:42:53] [trader] skip CLF: cooldown: lost money on it in the last 7 days
+[19:42:53] [trader] skip RBCAA: sector cap: already 2 in Banks and lenders
+[19:42:53] [trader] skip SF: sector cap: already 2 in Brokers and asset managers
+[19:42:54] [network] run complete
