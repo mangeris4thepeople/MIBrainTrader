@@ -17,6 +17,15 @@
   "signal": "F4-0001626076-26-000007-buy",
   "source": "insider"
  },
+ "CMCL": {
+  "date": "2026-12-17",
+  "entry": 17.46,
+  "person": "Gapare Victor",
+  "qty": 109,
+  "score": 83,
+  "signal": "F4-0002118983-26-000003-buy",
+  "source": "insider"
+ },
  "CUBI": {
   "date": "2026-12-08",
   "entry": 72.67,

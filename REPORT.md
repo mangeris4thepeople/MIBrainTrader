@@ -1,44 +1,46 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-17 15:36 UTC. Paper account, no real money._
+_Updated 2026-12-17 15:51 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,492.82 | $+258.18 | $-4,507.18 (-4.51%) | $-128.78 | $100 |
+| $95,634.88 | $+400.24 | $-4,365.12 (-4.37%) | $-124.72 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $168.93 | $-144.64 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $37.06 | $-104.37 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $72.03 | $-16.51 | insider Sidhu Samvir S. (score 75) |
-| DAKT | 124 | $15.49 | $14.20 | $-159.96 | insider Jayaraman Ramesh (score 75) |
-| FCPT | 86 | $23.24 | $22.38 | $-73.92 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $13.01 | $+185.71 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.86 | $+18.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.21 | $+11.84 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $41.41 | $+214.46 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $51.28 | $-45.09 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.19 | $-37.26 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $171.14 | $-109.28 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $37.13 | $-100.94 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $72.05 | $-16.25 | insider Sidhu Samvir S. (score 75) |
+| DAKT | 124 | $15.49 | $14.25 | $-153.76 | insider Jayaraman Ramesh (score 75) |
+| FCPT | 86 | $23.24 | $22.35 | $-76.50 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $13.09 | $+203.56 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.87 | $+22.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.22 | $+13.32 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $41.72 | $+230.52 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $51.27 | $-45.23 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.16 | $-38.88 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCM | 341 | $5.67 | $5.67 | $+0.00 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.77 |   (score ?) |
-| STRZ | 130 | $23.54 | $22.00 | $-200.20 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $126.06 | $-22.80 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $22.43 | $-144.30 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $126.45 | $-16.95 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
-- Trades opened: 56
+- Trades opened: 57
 - Trades closed: 37 (6 winners)
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1386
+- Insider buys: 1388
 - Sells tracked: 2965
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-17 | CMCL | 83 | Gapare Victor | director +8; $249,998 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
+| 2026-12-17 | NTB | 58 | Lynch Mark T | director +8; $59,543 buy +5; fresh (<=3 days) +5 |
 | 2026-12-17 | CMCL | 65 | Chester Adam David Mark | officer +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-17 | LKFN | 68 | WELCH M SCOTT | director +8; $519,600 buy +15; fresh (<=3 days) +5 |
 | 2026-12-17 | CE | 70 | Kyrish Chuck | senior exec (SVP & CFO) +15; $124,515 buy +10; fresh (<=3 days) +5 |
@@ -62,5 +64,6 @@ _Updated 2026-12-17 15:36 UTC. Paper account, no real money._
 | 2026-12-16 | CULP | 0 | Hunsberger Mary Elizabeth | too small ($17,800) |
 | 2026-12-16 | UMH | 0 | Miller Kevin S. | too small ($1,000) |
 | 2026-12-16 | UMH | 0 | Mitchell William Edward | too small ($1,000) |
-| 2026-12-16 | CULP | 0 | Heatherton Lynn D | too small ($7,240) |
-| 2026-12-16 | WSBK | 0 | Snow John Ingalls III | too small ($12,996) |
+
+## This run
+- opened CMCL (score 83)

@@ -111,6 +111,10 @@
   "sector": "Materials and construction",
   "sic": "1000"
  },
+ "CMCL": {
+  "sector": "Materials and construction",
+  "sic": "1040"
+ },
  "CNXN": {
   "sector": "Retail and distribution",
   "sic": "5045"
