@@ -187,6 +187,10 @@
   "sector": "Energy",
   "sic": "1311"
  },
+ "EQBK": {
+  "sector": "Banks and lenders",
+  "sic": "6022"
+ },
  "EQPT": {
   "sector": "Services and other",
   "sic": "7359"
