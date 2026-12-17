@@ -1425,3 +1425,4 @@
 {"signal": "F4-0001193125-26-500096-buy", "ticker": "API", "person": "Zhao Bin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$153,227 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-17"}
 {"signal": "F4-0002000660-26-000006-buy", "ticker": "CE", "person": "Kyrish Chuck", "source": "insider", "score": 70, "reasons": ["senior exec (SVP & CFO) +15", "$124,515 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-17"}
 {"signal": "F4-0001189422-26-000041-buy", "ticker": "LKFN", "person": "WELCH M SCOTT", "source": "insider", "score": 68, "reasons": ["director +8", "$519,600 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-17"}
+{"signal": "F4-0002112450-26-000003-buy", "ticker": "CMCL", "person": "Chester Adam David Mark", "source": "insider", "score": 65, "reasons": ["officer +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-17"}
