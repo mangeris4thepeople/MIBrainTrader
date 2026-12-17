@@ -5,19 +5,19 @@ _Updated 2026-12-17 17:08 UTC. Paper account, no real money._
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,628.30 | $+393.66 | $-4,371.70 (-4.37%) | $-124.91 | $100 |
+| $95,624.17 | $+389.53 | $-4,375.83 (-4.38%) | $-125.02 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $170.95 | $-112.32 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $36.88 | $-113.19 | insider Penn Kevin S. (score 78) |
+| AN | 16 | $177.97 | $170.90 | $-113.12 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $36.84 | $-115.15 | insider Penn Kevin S. (score 78) |
 | CUBI | 26 | $72.67 | $72.43 | $-6.24 | insider Sidhu Samvir S. (score 75) |
 | DAKT | 124 | $15.49 | $14.17 | $-163.68 | insider Jayaraman Ramesh (score 75) |
 | FCPT | 86 | $23.24 | $22.36 | $-75.57 | insider Lenehan William H (score 75) |
 | GPRE | 238 | $12.23 | $13.11 | $+208.32 | insider Havasi Imre (score 85) |
 | GRNT | 400 | $4.81 | $4.87 | $+22.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.03 | $-14.77 | insider Batista Wesley Mendonca (score 83) |
+| JBS | 148 | $13.13 | $13.03 | $-15.54 | insider Batista Wesley Mendonca (score 83) |
 | LMND | 51 | $37.20 | $41.86 | $+237.66 | insider Wininger Shai (score 80) |
 | NTB | 27 | $52.95 | $51.52 | $-38.61 | insider Lynch Mark T (score 68) |
 | ROL | 54 | $36.88 | $36.58 | $-16.47 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
@@ -25,7 +25,7 @@ _Updated 2026-12-17 17:08 UTC. Paper account, no real money._
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.77 |   (score ?) |
 | STRZ | 130 | $23.54 | $22.57 | $-126.10 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $126.03 | $-23.25 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $125.99 | $-23.85 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 57
