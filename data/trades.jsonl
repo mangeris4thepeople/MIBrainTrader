@@ -95,3 +95,4 @@
 {"event": "cancelled", "ticker": "NMM", "date": "2026-12-17", "limit": "89.85", "age_min": 31, "dry_run": false}
 {"event": "opened", "ticker": "CMCL", "qty": 109, "price": 17.46, "score": 83, "reasons": ["director +8", "$249,998 buy +10", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "person": "Gapare Victor", "source": "insider", "role": "Director", "sector": "Materials and construction", "signal": "F4-0002118983-26-000003-buy", "date": "2026-12-17", "spy_day": 0.0237, "dry_run": false}
 {"event": "cancelled", "ticker": "CMCL", "date": "2026-12-17", "limit": "17.72", "age_min": 31, "dry_run": false}
+{"event": "closed", "ticker": "DAKT", "person": "Jayaraman Ramesh", "reason": "stop or target hit", "pnl": -171.12, "exit": 14.11, "date": "2026-12-17", "entry": 15.49, "order": {"type": "stop", "stop_price": "14.13", "limit_price": null, "filled_qty": "124", "filled_avg_price": "14.11", "filled_at": "2026-12-17T17:11:59.263102811Z", "status": "filled"}}
