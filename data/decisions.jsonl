@@ -1432,3 +1432,4 @@
 {"signal": "F4-0001223192-26-000008-buy", "ticker": "ASYS", "person": "SABOL THOMAS B", "source": "insider", "score": 45, "reasons": ["senior exec (Chief Financial Officer) +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10", "already up 26% since trade -25"], "date": "2026-12-17"}
 {"signal": "F4-0002136935-26-000010-buy", "ticker": "ASYS", "person": "Shechter Guy", "source": "insider", "score": 45, "reasons": ["senior exec (President & CEO) +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10", "already up 24% since trade -25"], "date": "2026-12-17"}
 {"signal": "F4-0001936663-26-000012-buy", "ticker": "TFSL", "person": "Weir Daniel F", "source": "insider", "score": 63, "reasons": ["director +8", "$231,165 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-17"}
+{"signal": "F4-0001171843-26-008131-buy", "ticker": "AGPU", "person": "MIGLINO CHRISTOPHER", "source": "insider", "score": 0, "reasons": ["too small ($23,850)"], "date": "2026-12-17"}
