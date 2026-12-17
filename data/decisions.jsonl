@@ -1428,3 +1428,4 @@
 {"signal": "F4-0002112450-26-000003-buy", "ticker": "CMCL", "person": "Chester Adam David Mark", "source": "insider", "score": 65, "reasons": ["officer +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-17"}
 {"signal": "F4-0001653242-26-000190-buy", "ticker": "NTB", "person": "Lynch Mark T", "source": "insider", "score": 58, "reasons": ["director +8", "$59,543 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-17"}
 {"signal": "F4-0002118983-26-000003-buy", "ticker": "CMCL", "person": "Gapare Victor", "source": "insider", "score": 83, "reasons": ["director +8", "$249,998 buy +10", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-17"}
+{"signal": "F4-0001654954-26-010619-buy", "ticker": "SCWO", "person": "McKnight Stephen H.", "source": "insider", "score": 0, "reasons": ["too small ($5,083)"], "date": "2026-12-17"}

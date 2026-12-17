@@ -94,3 +94,4 @@
 {"event": "opened", "ticker": "NMM", "qty": 21, "price": 88.52, "score": 75, "reasons": ["officer +10", "$1,157,199 buy +20", "fresh (<=3 days) +5"], "person": "Frangou Angeliki", "source": "insider", "role": "See Remarks", "sector": "Transport and autos", "signal": "F4-0001193125-26-500151-buy", "date": "2026-12-17", "spy_day": 0.0148, "dry_run": false}
 {"event": "cancelled", "ticker": "NMM", "date": "2026-12-17", "limit": "89.85", "age_min": 31, "dry_run": false}
 {"event": "opened", "ticker": "CMCL", "qty": 109, "price": 17.46, "score": 83, "reasons": ["director +8", "$249,998 buy +10", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "person": "Gapare Victor", "source": "insider", "role": "Director", "sector": "Materials and construction", "signal": "F4-0002118983-26-000003-buy", "date": "2026-12-17", "spy_day": 0.0237, "dry_run": false}
+{"event": "cancelled", "ticker": "CMCL", "date": "2026-12-17", "limit": "17.72", "age_min": 31, "dry_run": false}
