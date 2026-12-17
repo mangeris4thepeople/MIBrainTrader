@@ -1434,3 +1434,4 @@
 {"signal": "F4-0001936663-26-000012-buy", "ticker": "TFSL", "person": "Weir Daniel F", "source": "insider", "score": 63, "reasons": ["director +8", "$231,165 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-17"}
 {"signal": "F4-0001171843-26-008131-buy", "ticker": "AGPU", "person": "MIGLINO CHRISTOPHER", "source": "insider", "score": 0, "reasons": ["too small ($23,850)"], "date": "2026-12-17"}
 {"signal": "F4-0002116336-26-000004-buy", "ticker": "VDTA", "person": "Soni Deven", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-17"}
+{"signal": "F4-0001193125-26-500974-buy", "ticker": "NWFL", "person": "Matergia Ralph A", "source": "insider", "score": 63, "reasons": ["director +8", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-17"}

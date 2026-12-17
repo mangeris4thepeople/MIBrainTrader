@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-17 19:12 UTC. Paper account, no real money._
+_Updated 2026-12-17 19:27 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,582.50 | $+347.86 | $-4,417.50 (-4.42%) | $-126.21 | $100 |
+| $95,567.12 | $+332.48 | $-4,432.88 (-4.43%) | $-126.65 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $171.31 | $-106.56 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $36.58 | $-128.13 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $72.70 | $+0.78 | insider Sidhu Samvir S. (score 75) |
-| FCPT | 86 | $23.24 | $22.37 | $-74.78 | insider Lenehan William H (score 75) |
-| GPRE | 238 | $12.23 | $13.28 | $+249.97 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.83 | $+6.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $12.98 | $-21.46 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $41.45 | $+216.75 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $51.20 | $-47.25 | insider Lynch Mark T (score 68) |
-| ROL | 54 | $36.88 | $36.55 | $-17.82 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
+| AN | 16 | $177.97 | $170.69 | $-116.48 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $36.55 | $-129.36 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $72.65 | $-0.52 | insider Sidhu Samvir S. (score 75) |
+| FCPT | 86 | $23.24 | $22.43 | $-69.19 | insider Lenehan William H (score 75) |
+| GPRE | 238 | $12.23 | $13.23 | $+238.07 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.83 | $+10.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $12.96 | $-25.90 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $41.37 | $+212.67 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $51.32 | $-44.01 | insider Lynch Mark T (score 68) |
+| ROL | 54 | $36.88 | $36.49 | $-21.06 | insider R. Randall Rollins Voting Trust U/A dated August 25, 1994 (score 75) |
 | SCM | 341 | $5.67 | $5.70 | $+10.23 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.77 |   (score ?) |
-| STRZ | 130 | $23.54 | $21.98 | $-202.80 | insider Hirsch Jeffrey (score 85) |
-| TEAM | 15 | $127.58 | $127.66 | $+1.12 | insider Cannon-Brookes Michael (score 80) |
+| STRZ | 130 | $23.54 | $22.07 | $-191.75 | insider Hirsch Jeffrey (score 85) |
+| TEAM | 15 | $127.58 | $127.44 | $-2.02 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 57
@@ -32,12 +32,13 @@ _Updated 2026-12-17 19:12 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1394
-- Sells tracked: 2977
+- Insider buys: 1395
+- Sells tracked: 2978
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-17 | NWFL | 63 | Matergia Ralph A | director +8; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10 |
 | 2026-12-17 | VDTA | 0 | Soni Deven | insider trade too old |
 | 2026-12-17 | AGPU | 0 | MIGLINO CHRISTOPHER | too small ($23,850) |
 | 2026-12-17 | TFSL | 63 | Weir Daniel F | director +8; $231,165 buy +10; fresh (<=3 days) +5 |
@@ -62,4 +63,3 @@ _Updated 2026-12-17 19:12 UTC. Paper account, no real money._
 | 2026-12-17 | ACNB | 0 | ELSNER FRANK III | too small ($250) |
 | 2026-12-17 | TY | 0 | Clarke Michael G | too small ($2,873) |
 | 2026-12-17 | STK | 0 | Clarke Michael G | too small ($4,812) |
-| 2026-12-17 | USAR | 0 | Steele William Robert Jr | too small ($22,000) |
