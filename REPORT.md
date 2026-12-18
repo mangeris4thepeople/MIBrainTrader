@@ -1,40 +1,42 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-18 20:28 UTC. Paper account, no real money._
+_Updated 2026-12-18 20:44 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,626.37 | $+63.60 | $-4,373.63 (-4.37%) | $-121.49 | $100 |
+| $95,643.63 | $+80.86 | $-4,356.37 (-4.36%) | $-121.01 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $174.98 | $-47.84 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $38.07 | $-54.88 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $71.26 | $-36.66 | insider Sidhu Samvir S. (score 75) |
-| GPRE | 238 | $12.23 | $12.71 | $+114.31 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.93 | $+50.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.44 | $+45.88 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $43.03 | $+297.33 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $51.30 | $-44.69 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $5.99 | $+109.12 | insider Ladd Robert T. (score 75) |
+| AN | 16 | $177.97 | $175.52 | $-39.20 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $38.02 | $-57.58 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $71.15 | $-39.52 | insider Sidhu Samvir S. (score 75) |
+| GPRE | 238 | $12.23 | $12.67 | $+104.79 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.93 | $+48.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.45 | $+46.62 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $43.27 | $+309.57 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $51.22 | $-46.84 | insider Lynch Mark T (score 68) |
+| SCM | 341 | $5.67 | $6.02 | $+119.35 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.46 |   (score ?) |
-| TEAM | 15 | $127.58 | $125.62 | $-29.32 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $125.94 | $-24.68 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 57
 - Trades closed: 41 (6 winners)
 
 ## Signal intake (last 60 days)
-- Congress buys: 44
-- Insider buys: 1434
-- Sells tracked: 3046
+- Congress buys: 45
+- Insider buys: 1435
+- Sells tracked: 3047
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-18 | LAC | 0 | BROWN MICHAEL JOHN | too small ($2,060) |
+| 2026-12-18 | TLN | 15 | Thomas H. Kean Jr | slow filer (37d) -10; already up 13% -10 |
 | 2026-12-18 | FMFG | 70 | RENBAUM BARRY J. | 10% owner +5; $13,065,266 buy +20; fresh (<=3 days) +5 |
 | 2026-12-18 | RVP | 0 | SHAW THOMAS J | too small ($10,909) |
 | 2026-12-18 | FRAF | 0 | Kerlin Stanley J | too small ($12,816) |
@@ -58,5 +60,3 @@ _Updated 2026-12-18 20:28 UTC. Paper account, no real money._
 | 2026-12-18 | PYPD | 0 | Akselbrad Dikla Czaczkes | too small ($15,289) |
 | 2026-12-18 | LIS | 55 | Liebenberg Christo Johannes | senior exec (President) +15; $246,000 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10; already up 61% since trade -25 |
 | 2026-12-18 | LIS | 55 | Yu Jiang | senior exec (CEO and Chairman) +15; $246,000 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10; already up 61% since trade -25 |
-| 2026-12-18 | ELUT | 0 | Ferguson Matthew | price $1.02 under minimum |
-| 2026-12-17 | PRFX | 0 | GELLER EHUD | too small ($12,500) |

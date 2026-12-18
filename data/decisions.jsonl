@@ -1474,3 +1474,5 @@
 {"signal": "F4-0001370014-26-000006-buy", "ticker": "FRAF", "person": "Kerlin Stanley J", "source": "insider", "score": 0, "reasons": ["too small ($12,816)"], "date": "2026-12-18"}
 {"signal": "F4-0001174567-26-000007-buy", "ticker": "RVP", "person": "SHAW THOMAS J", "source": "insider", "score": 0, "reasons": ["too small ($10,909)"], "date": "2026-12-18"}
 {"signal": "F4-0001631680-26-000002-buy", "ticker": "FMFG", "person": "RENBAUM BARRY J.", "source": "insider", "score": 70, "reasons": ["10% owner +5", "$13,065,266 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-18"}
+{"signal": "H-20038047-0", "ticker": "TLN", "person": "Thomas H. Kean Jr", "source": "congress", "score": 15, "reasons": ["slow filer (37d) -10", "already up 13% -10"], "date": "2026-12-18"}
+{"signal": "F4-0000912282-26-001703-buy", "ticker": "LAC", "person": "BROWN MICHAEL JOHN", "source": "insider", "score": 0, "reasons": ["too small ($2,060)"], "date": "2026-12-18"}
