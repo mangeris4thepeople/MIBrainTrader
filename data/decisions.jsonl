@@ -1450,3 +1450,15 @@
 {"signal": "F4-0001672688-26-000162-buy", "ticker": "ABSI", "person": "Pangalos Menelas N", "source": "insider", "score": 38, "reasons": ["director +8", "$150,833 buy +10", "fresh (<=3 days) +5", "already up 23% since trade -25"], "date": "2026-12-17"}
 {"signal": "F4-0001193125-26-501286-buy", "ticker": "LFVN", "person": "Lewis Darwin", "source": "insider", "score": 0, "reasons": ["too small ($6,893)"], "date": "2026-12-17"}
 {"signal": "F4-0001178913-26-005769-buy", "ticker": "PRFX", "person": "GELLER EHUD", "source": "insider", "score": 0, "reasons": ["too small ($12,500)"], "date": "2026-12-17"}
+{"signal": "F4-0001304079-26-000016-buy", "ticker": "ELUT", "person": "Ferguson Matthew", "source": "insider", "score": 0, "reasons": ["price $1.02 under minimum"], "date": "2026-12-18"}
+{"signal": "F4-0001493152-26-057296-buy", "ticker": "LIS", "person": "Yu Jiang", "source": "insider", "score": 55, "reasons": ["senior exec (CEO and Chairman) +15", "$246,000 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10", "already up 61% since trade -25"], "date": "2026-12-18"}
+{"signal": "F4-0001493152-26-057295-buy", "ticker": "LIS", "person": "Liebenberg Christo Johannes", "source": "insider", "score": 55, "reasons": ["senior exec (President) +15", "$246,000 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10", "already up 61% since trade -25"], "date": "2026-12-18"}
+{"signal": "F4-0001213900-26-130687-buy", "ticker": "PYPD", "person": "Akselbrad Dikla Czaczkes", "source": "insider", "score": 0, "reasons": ["too small ($15,289)"], "date": "2026-12-18"}
+{"signal": "F4-0001193125-26-502157-buy", "ticker": "YQ", "person": "Liu Chang", "source": "insider", "score": 0, "reasons": ["too small ($1,066)"], "date": "2026-12-18"}
+{"signal": "F4-0001178913-26-005783-buy", "ticker": "ELTK", "person": "Nissan Yitzhak", "source": "insider", "score": 0, "reasons": ["too small ($1,641)"], "date": "2026-12-18"}
+{"signal": "F4-0001178913-26-005781-buy", "ticker": "INVZ", "person": "Luski Ido", "source": "insider", "score": 0, "reasons": ["too small ($15,250)"], "date": "2026-12-18"}
+{"signal": "F4-0001193125-26-502104-buy", "ticker": "SPTX", "person": "Torres Denice", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
+{"signal": "F4-0001193125-26-502102-buy", "ticker": "SPTX", "person": "HOMBACH ROBERT J.", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
+{"signal": "F4-0001193125-26-502099-buy", "ticker": "SPTX", "person": "PETERSON SANDRA E", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
+{"signal": "F4-0001193125-26-502097-buy", "ticker": "SPTX", "person": "Gladstein Lana", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
+{"signal": "F4-0001104659-26-138835-buy", "ticker": "BZUN", "person": "Qiu Wenbin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-18"}

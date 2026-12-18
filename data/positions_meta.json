@@ -26,15 +26,6 @@
   "signal": "F4-0001749894-26-000009-buy",
   "source": "insider"
  },
- "FCPT": {
-  "date": "2026-11-03",
-  "entry": 23.2395,
-  "person": "Lenehan William H",
-  "qty": 86,
-  "score": 75,
-  "signal": "F4-0001193125-26-443902-buy",
-  "source": "insider"
- },
  "GPRE": {
   "date": "2026-12-03",
   "entry": 12.2297,
@@ -80,15 +71,6 @@
   "signal": "F4-0001653242-26-000171-buy",
   "source": "insider"
  },
- "ROL": {
-  "date": "2026-11-03",
-  "entry": 36.88,
-  "person": "R. Randall Rollins Voting Trust U/A dated August 25, 1994",
-  "qty": 54,
-  "score": 75,
-  "signal": "F4-0001104659-26-121503-buy",
-  "source": "insider"
- },
  "SCM": {
   "date": "2026-12-17",
   "entry": 5.67,
@@ -105,15 +87,6 @@
   "qty": 149,
   "score": 73,
   "signal": "F4-0001185185-26-005072-buy",
-  "source": "insider"
- },
- "STRZ": {
-  "date": "2026-11-03",
-  "entry": 23.54,
-  "person": "Hirsch Jeffrey",
-  "qty": 130,
-  "score": 85,
-  "signal": "F4-0001647660-26-000019-buy",
   "source": "insider"
  },
  "TEAM": {
