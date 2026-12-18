@@ -1,27 +1,27 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-18 15:19 UTC. Paper account, no real money._
+_Updated 2026-12-18 15:35 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,570.08 | $+7.31 | $-4,429.92 (-4.43%) | $-123.05 | $100 |
+| $95,566.42 | $+3.65 | $-4,433.58 (-4.43%) | $-123.16 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $173.55 | $-70.72 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $37.83 | $-66.64 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $72.53 | $-3.64 | insider Sidhu Samvir S. (score 75) |
-| GPRE | 238 | $12.23 | $13.00 | $+183.33 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.84 | $+12.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.14 | $+2.22 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $42.09 | $+249.39 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $51.51 | $-38.88 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $5.83 | $+56.27 | insider Ladd Robert T. (score 75) |
+| AN | 16 | $177.97 | $174.58 | $-54.24 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $37.69 | $-73.75 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $72.48 | $-4.94 | insider Sidhu Samvir S. (score 75) |
+| GPRE | 238 | $12.23 | $12.88 | $+155.96 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.87 | $+22.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.15 | $+3.70 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $42.30 | $+260.36 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $51.23 | $-46.30 | insider Lynch Mark T (score 68) |
+| SCM | 341 | $5.67 | $5.87 | $+68.20 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| TEAM | 15 | $127.58 | $129.16 | $+23.62 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $128.40 | $+12.30 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 57
