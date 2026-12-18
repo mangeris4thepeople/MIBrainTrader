@@ -5,7 +5,7 @@ _Updated 2026-12-18 16:22 UTC. Paper account, no real money._
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,595.63 | $+32.86 | $-4,404.37 (-4.40%) | $-122.34 | $100 |
+| $95,609.66 | $+46.89 | $-4,390.34 (-4.39%) | $-121.95 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -14,14 +14,14 @@ _Updated 2026-12-18 16:22 UTC. Paper account, no real money._
 | BLBD | 49 | $39.19 | $38.17 | $-49.73 | insider Penn Kevin S. (score 78) |
 | CUBI | 26 | $72.67 | $72.38 | $-7.54 | insider Sidhu Samvir S. (score 75) |
 | GPRE | 238 | $12.23 | $12.87 | $+152.39 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.87 | $+22.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.19 | $+8.14 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $42.27 | $+258.31 | insider Wininger Shai (score 80) |
+| GRNT | 400 | $4.81 | $4.86 | $+18.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.19 | $+8.88 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $42.59 | $+274.63 | insider Wininger Shai (score 80) |
 | NTB | 27 | $52.95 | $51.41 | $-41.58 | insider Lynch Mark T (score 68) |
 | SCM | 341 | $5.67 | $5.93 | $+87.81 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| TEAM | 15 | $127.58 | $127.60 | $+0.30 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $127.67 | $+1.27 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 57
