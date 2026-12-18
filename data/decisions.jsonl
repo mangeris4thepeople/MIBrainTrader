@@ -1476,3 +1476,13 @@
 {"signal": "F4-0001631680-26-000002-buy", "ticker": "FMFG", "person": "RENBAUM BARRY J.", "source": "insider", "score": 70, "reasons": ["10% owner +5", "$13,065,266 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-18"}
 {"signal": "H-20038047-0", "ticker": "TLN", "person": "Thomas H. Kean Jr", "source": "congress", "score": 15, "reasons": ["slow filer (37d) -10", "already up 13% -10"], "date": "2026-12-18"}
 {"signal": "F4-0000912282-26-001703-buy", "ticker": "LAC", "person": "BROWN MICHAEL JOHN", "source": "insider", "score": 0, "reasons": ["too small ($2,060)"], "date": "2026-12-18"}
+{"signal": "F4-0001315319-26-000004-buy", "ticker": "PSEC", "person": "Stark Eugene S", "source": "insider", "score": 0, "reasons": ["price $1.24 under minimum"], "date": "2026-12-18"}
+{"signal": "F4-0001123292-26-001707-buy", "ticker": "THM", "person": "Wiens David Victor", "source": "insider", "score": 0, "reasons": ["too small ($11,700)"], "date": "2026-12-18"}
+{"signal": "F4-0001770402-26-000004-buy", "ticker": "CBAN", "person": "Reed Matthew D.", "source": "insider", "score": 0, "reasons": ["too small ($2,257)"], "date": "2026-12-18"}
+{"signal": "F4-0001493152-26-057399-buy", "ticker": "MIRA", "person": "MacPherson Edward Clouston", "source": "insider", "score": 0, "reasons": ["too small ($5,200)"], "date": "2026-12-18"}
+{"signal": "F4-0001628280-26-080377-buy", "ticker": "TLSI", "person": "Stansky Michael P", "source": "insider", "score": 0, "reasons": ["price $2.07 under minimum"], "date": "2026-12-18"}
+{"signal": "F4-0001569187-26-000190-buy", "ticker": "AHRT", "person": "Hirsh David Z.", "source": "insider", "score": 0, "reasons": ["too small ($12,453)"], "date": "2026-12-18"}
+{"signal": "F4-0001213900-26-130902-buy", "ticker": "MDAI", "person": "DiMaio John Michael", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
+{"signal": "F4-0001213900-26-130901-buy", "ticker": "MDAI", "person": "DiMaio John Michael", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
+{"signal": "F4-0001213900-26-130900-buy", "ticker": "MDAI", "person": "DiMaio John Michael", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
+{"signal": "F4-0001213900-26-130899-buy", "ticker": "MDAI", "person": "DiMaio John Michael", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
