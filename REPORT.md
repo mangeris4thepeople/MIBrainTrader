@@ -1,27 +1,27 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-18 17:55 UTC. Paper account, no real money._
+_Updated 2026-12-18 18:10 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,564.30 | $+1.53 | $-4,435.70 (-4.44%) | $-123.21 | $100 |
+| $95,597.65 | $+34.88 | $-4,402.35 (-4.40%) | $-122.29 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $173.82 | $-66.40 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $38.19 | $-49.00 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $71.62 | $-27.30 | insider Sidhu Samvir S. (score 75) |
+| AN | 16 | $177.97 | $174.75 | $-51.52 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $37.87 | $-64.68 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $71.78 | $-23.14 | insider Sidhu Samvir S. (score 75) |
 | GPRE | 238 | $12.23 | $13.01 | $+185.71 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.89 | $+34.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.17 | $+5.92 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $42.66 | $+278.46 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $51.35 | $-43.20 | insider Lynch Mark T (score 68) |
+| GRNT | 400 | $4.81 | $4.88 | $+30.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.24 | $+16.66 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $43.17 | $+304.47 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $51.18 | $-47.79 | insider Lynch Mark T (score 68) |
 | SCM | 341 | $5.67 | $5.92 | $+85.25 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.46 |   (score ?) |
-| TEAM | 15 | $127.58 | $123.43 | $-62.25 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $123.55 | $-60.43 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 57
@@ -30,7 +30,7 @@ _Updated 2026-12-18 17:55 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 44
 - Insider buys: 1431
-- Sells tracked: 3038
+- Sells tracked: 3039
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
