@@ -1472,3 +1472,4 @@
 {"signal": "F4-0002138285-26-000006-buy", "ticker": "CLNE", "person": "Frabotta Bartolomeo A.", "source": "insider", "score": 0, "reasons": ["too small ($16,948)"], "date": "2026-12-18"}
 {"signal": "F4-0001628280-26-080305-buy", "ticker": "BORR", "person": "Snowling Harvey Edward", "source": "insider", "score": 65, "reasons": ["senior exec (Chief Operating Officer) +15", "$249,000 buy +10", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20", "already up 184% since trade -25"], "date": "2026-12-18"}
 {"signal": "F4-0001370014-26-000006-buy", "ticker": "FRAF", "person": "Kerlin Stanley J", "source": "insider", "score": 0, "reasons": ["too small ($12,816)"], "date": "2026-12-18"}
+{"signal": "F4-0001174567-26-000007-buy", "ticker": "RVP", "person": "SHAW THOMAS J", "source": "insider", "score": 0, "reasons": ["too small ($10,909)"], "date": "2026-12-18"}

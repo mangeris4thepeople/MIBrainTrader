@@ -1,27 +1,27 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-18 19:11 UTC. Paper account, no real money._
+_Updated 2026-12-18 19:26 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,603.33 | $+40.56 | $-4,396.67 (-4.40%) | $-122.13 | $100 |
+| $95,558.41 | $-4.36 | $-4,441.59 (-4.44%) | $-123.38 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $173.72 | $-67.92 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $37.92 | $-61.98 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $71.48 | $-30.94 | insider Sidhu Samvir S. (score 75) |
-| GPRE | 238 | $12.23 | $13.02 | $+186.90 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.91 | $+38.00 | insider Perry Griffin (score 78) |
+| AN | 16 | $177.97 | $173.50 | $-71.44 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $37.85 | $-65.66 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $71.40 | $-33.02 | insider Sidhu Samvir S. (score 75) |
+| GPRE | 238 | $12.23 | $12.90 | $+158.46 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.89 | $+34.00 | insider Perry Griffin (score 78) |
 | JBS | 148 | $13.13 | $13.36 | $+33.30 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $43.28 | $+310.07 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $51.12 | $-49.41 | insider Lynch Mark T (score 68) |
+| LMND | 51 | $37.20 | $43.20 | $+306.00 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $51.17 | $-48.09 | insider Lynch Mark T (score 68) |
 | SCM | 341 | $5.67 | $5.92 | $+83.55 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.46 |   (score ?) |
-| TEAM | 15 | $127.58 | $123.49 | $-61.35 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $123.46 | $-61.80 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 57
@@ -29,12 +29,13 @@ _Updated 2026-12-18 19:11 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1432
+- Insider buys: 1433
 - Sells tracked: 3039
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-18 | RVP | 0 | SHAW THOMAS J | too small ($10,909) |
 | 2026-12-18 | FRAF | 0 | Kerlin Stanley J | too small ($12,816) |
 | 2026-12-18 | BORR | 65 | Snowling Harvey Edward | senior exec (Chief Operating Officer) +15; $249,000 buy +10; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20; already up 184% since trade -25 |
 | 2026-12-18 | CLNE | 0 | Frabotta Bartolomeo A. | too small ($16,948) |
@@ -59,4 +60,3 @@ _Updated 2026-12-18 19:11 UTC. Paper account, no real money._
 | 2026-12-18 | ELUT | 0 | Ferguson Matthew | price $1.02 under minimum |
 | 2026-12-17 | PRFX | 0 | GELLER EHUD | too small ($12,500) |
 | 2026-12-17 | LFVN | 0 | Lewis Darwin | too small ($6,893) |
-| 2026-12-17 | ABSI | 38 | Pangalos Menelas N | director +8; $150,833 buy +10; fresh (<=3 days) +5; already up 23% since trade -25 |
