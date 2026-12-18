@@ -1,27 +1,27 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-18 16:22 UTC. Paper account, no real money._
+_Updated 2026-12-18 16:38 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,609.66 | $+46.89 | $-4,390.34 (-4.39%) | $-121.95 | $100 |
+| $95,652.97 | $+90.20 | $-4,347.03 (-4.35%) | $-120.75 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $174.37 | $-57.60 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $38.17 | $-49.73 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $72.38 | $-7.54 | insider Sidhu Samvir S. (score 75) |
-| GPRE | 238 | $12.23 | $12.87 | $+152.39 | insider Havasi Imre (score 85) |
+| AN | 16 | $177.97 | $174.96 | $-48.16 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $38.15 | $-51.20 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $72.24 | $-11.18 | insider Sidhu Samvir S. (score 75) |
+| GPRE | 238 | $12.23 | $13.07 | $+199.99 | insider Havasi Imre (score 85) |
 | GRNT | 400 | $4.81 | $4.86 | $+18.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.19 | $+8.88 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $42.59 | $+274.63 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $51.41 | $-41.58 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $5.93 | $+87.81 | insider Ladd Robert T. (score 75) |
+| JBS | 148 | $13.13 | $13.21 | $+12.58 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $42.64 | $+277.44 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $51.63 | $-35.64 | insider Lynch Mark T (score 68) |
+| SCM | 341 | $5.67 | $5.95 | $+95.48 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
-| SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| TEAM | 15 | $127.58 | $127.67 | $+1.27 | insider Cannon-Brookes Michael (score 80) |
+| SCQCW | 149 | $0.00 | $0.03 | $+4.46 |   (score ?) |
+| TEAM | 15 | $127.58 | $125.75 | $-27.45 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 57
