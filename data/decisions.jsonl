@@ -1462,3 +1462,4 @@
 {"signal": "F4-0001193125-26-502099-buy", "ticker": "SPTX", "person": "PETERSON SANDRA E", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
 {"signal": "F4-0001193125-26-502097-buy", "ticker": "SPTX", "person": "Gladstein Lana", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
 {"signal": "F4-0001104659-26-138835-buy", "ticker": "BZUN", "person": "Qiu Wenbin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-18"}
+{"signal": "F4-0001850778-26-000004-buy", "ticker": "FMBM", "person": "Wilkerson Aubrey M.", "source": "insider", "score": 0, "reasons": ["too small ($5,999)"], "date": "2026-12-18"}
