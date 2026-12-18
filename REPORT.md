@@ -1,27 +1,27 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-18 17:08 UTC. Paper account, no real money._
+_Updated 2026-12-18 17:23 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,652.40 | $+89.63 | $-4,347.60 (-4.35%) | $-120.77 | $100 |
+| $95,651.73 | $+88.96 | $-4,348.27 (-4.35%) | $-120.79 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $174.46 | $-56.16 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $38.45 | $-36.02 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $72.01 | $-17.16 | insider Sidhu Samvir S. (score 75) |
-| GPRE | 238 | $12.23 | $13.04 | $+192.85 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.88 | $+30.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.19 | $+8.14 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $42.62 | $+276.42 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $51.59 | $-36.85 | insider Lynch Mark T (score 68) |
+| AN | 16 | $177.97 | $174.72 | $-52.08 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $38.47 | $-35.52 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $71.92 | $-19.50 | insider Sidhu Samvir S. (score 75) |
+| GPRE | 238 | $12.23 | $13.05 | $+196.42 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.89 | $+34.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.18 | $+6.66 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $42.62 | $+276.68 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $51.49 | $-39.42 | insider Lynch Mark T (score 68) |
 | SCM | 341 | $5.67 | $5.98 | $+105.71 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.46 |   (score ?) |
-| TEAM | 15 | $127.58 | $125.07 | $-37.65 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $124.62 | $-44.33 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 57
@@ -30,7 +30,7 @@ _Updated 2026-12-18 17:08 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 44
 - Insider buys: 1427
-- Sells tracked: 3035
+- Sells tracked: 3036
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
