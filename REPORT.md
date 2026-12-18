@@ -1,27 +1,27 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-18 17:23 UTC. Paper account, no real money._
+_Updated 2026-12-18 17:39 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,651.73 | $+88.96 | $-4,348.27 (-4.35%) | $-120.79 | $100 |
+| $95,653.97 | $+91.20 | $-4,346.03 (-4.35%) | $-120.72 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $174.72 | $-52.08 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $38.47 | $-35.52 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $71.92 | $-19.50 | insider Sidhu Samvir S. (score 75) |
-| GPRE | 238 | $12.23 | $13.05 | $+196.42 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.89 | $+34.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.18 | $+6.66 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $42.62 | $+276.68 | insider Wininger Shai (score 80) |
-| NTB | 27 | $52.95 | $51.49 | $-39.42 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $5.98 | $+105.71 | insider Ladd Robert T. (score 75) |
+| AN | 16 | $177.97 | $174.45 | $-56.32 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $38.36 | $-40.67 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $71.93 | $-19.24 | insider Sidhu Samvir S. (score 75) |
+| GPRE | 238 | $12.23 | $13.04 | $+192.85 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.90 | $+36.04 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.21 | $+11.84 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $42.73 | $+282.29 | insider Wininger Shai (score 80) |
+| NTB | 27 | $52.95 | $51.30 | $-44.55 | insider Lynch Mark T (score 68) |
+| SCM | 341 | $5.67 | $5.99 | $+109.12 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.46 |   (score ?) |
-| TEAM | 15 | $127.58 | $124.62 | $-44.33 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $124.88 | $-40.50 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 57
@@ -29,12 +29,13 @@ _Updated 2026-12-18 17:23 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 44
-- Insider buys: 1427
+- Insider buys: 1428
 - Sells tracked: 3036
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-18 | PRTA | 70 | SCULLY WILLIAM P | 10% owner +5; $1,027,420 buy +20; fresh (<=3 days) +5 |
 | 2026-12-18 | BORR | 50 | Mawjee Jehan | officer +10; $166,000 buy +10; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10; already up 186% since trade -25 |
 | 2026-12-18 | CLNE | 0 | Corbus Barclay | price $1.20 under minimum |
 | 2026-12-18 | BBCI | 50 | LOO SEE YUEN | senior exec (Chief Executive Officer) +15; $665,180 buy +15; fresh (<=3 days) +5; already up 23% since trade -25 |
@@ -59,4 +60,3 @@ _Updated 2026-12-18 17:23 UTC. Paper account, no real money._
 | 2026-12-17 | FISI | 73 | DORN ANDREW W JR | director +8; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
 | 2026-12-17 | LND | 0 | Elsztain Alejandro Gustavo | price $2.82 under minimum |
 | 2026-12-17 | EML | 73 | Scott Peggy | director +8; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-12-17 | BGDE | 0 | Endeavor Blockchain, LLC | price $1.98 under minimum |
