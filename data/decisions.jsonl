@@ -1466,3 +1466,4 @@
 {"signal": "F4-0000919574-26-008500-buy", "ticker": "PYXS", "person": "GordonMD Global Investments LP", "source": "insider", "score": 0, "reasons": ["price $2.26 under minimum"], "date": "2026-12-18"}
 {"signal": "F4-0001493152-26-057312-buy", "ticker": "BBCI", "person": "LOO SEE YUEN", "source": "insider", "score": 50, "reasons": ["senior exec (Chief Executive Officer) +15", "$665,180 buy +15", "fresh (<=3 days) +5", "already up 23% since trade -25"], "date": "2026-12-18"}
 {"signal": "F4-0001411833-26-000016-buy", "ticker": "CLNE", "person": "Corbus Barclay", "source": "insider", "score": 0, "reasons": ["price $1.20 under minimum"], "date": "2026-12-18"}
+{"signal": "F4-0001628280-26-080296-buy", "ticker": "BORR", "person": "Mawjee Jehan", "source": "insider", "score": 50, "reasons": ["officer +10", "$166,000 buy +10", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10", "already up 186% since trade -25"], "date": "2026-12-18"}
