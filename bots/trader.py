@@ -9,7 +9,8 @@ BOT = "trader"
 
 
 def size_pct(score):
-    for floor, pct in RISK["size_pct_by_score"]:
+    # highest floor first, so the order of the table in RISK can never pick the wrong size
+    for floor, pct in sorted(RISK["size_pct_by_score"], reverse=True):
         if score >= floor:
             return pct
     return 0

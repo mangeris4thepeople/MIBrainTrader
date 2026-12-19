@@ -144,8 +144,21 @@ def test_min_score_is_75_and_nothing_under_75_gets_sized():
     assert RISK["min_score_to_buy"] == 75
     assert trader.size_pct(74) == 0 and trader.size_pct(65) == 0
     assert trader.size_pct(75) == 0.02 and trader.size_pct(84) == 0.02
-    # 2026-12-05, second change: 85+ no longer gets 3%, every buy is 2%
-    assert trader.size_pct(85) == 0.02 and trader.size_pct(100) == 0.02
+    # 2026-12-19: 85+ is sized at 1% (0 wins in 11 closed, -6.6% per dollar)
+    assert trader.size_pct(85) == 0.01 and trader.size_pct(100) == 0.01
+
+
+def test_85_plus_is_half_the_size_of_75_to_84():
+    assert trader.size_pct(85) == 0.01 and trader.size_pct(95) == 0.01
+    assert trader.size_pct(84) == 0.02 and trader.size_pct(75) == 0.02
+    # no score ever gets more than 2% of equity
+    assert max(trader.size_pct(s) for s in range(0, 101)) == 0.02
+
+
+def test_size_table_order_does_not_matter(monkeypatch):
+    from bots.common import RISK
+    monkeypatch.setitem(RISK, "size_pct_by_score", [(75, 0.02), (85, 0.01)])
+    assert trader.size_pct(90) == 0.01 and trader.size_pct(80) == 0.02 and trader.size_pct(70) == 0
 
 
 def test_score_under_75_is_never_bought(monkeypatch, tmp_path):

@@ -20,9 +20,11 @@ RISK = {
     # 75 (was 65 until 2026-12-05): the 65 to 74 band went 1 win in 13 closed, -5.0% per dollar on 20 buys,
     # vs +1.0% for 75 to 84. The 65 size tier is dropped so nothing under 75 can be sized by mistake.
     "min_score_to_buy": 75,
-    # every buy 2% (85+ was 3% until 2026-12-05): 85+ went 0 wins in 7 closed, -4.1% per dollar on 12 buys,
-    # worse than 75 to 84 (+1.0%), so a higher score no longer earns a bigger bet
-    "size_pct_by_score": [(75, 0.02)],  # % of equity per position
+    # 75 to 84 is 2% of equity. 85+ is 1% (since 2026-12-19; it was 3% until 2026-12-05, then 2%):
+    # 85+ went 0 wins in 11 closed, -6.6% per dollar on 13 buys, 4.3 points behind SPY on average,
+    # vs 75 to 84 at +0.6% per dollar and 1.1 points ahead of SPY (19 buys, 12 closed, 3 wins).
+    # The highest floor a score reaches decides its size.
+    "size_pct_by_score": [(85, 0.01), (75, 0.02)],  # % of equity per position
     "max_open_positions": 25,
     "max_invested_dollars": 40000,    # total money in stocks (held + buys still working); no buy may push past it
     "max_new_buys_per_day": 6,

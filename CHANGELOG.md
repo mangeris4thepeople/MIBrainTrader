@@ -2,6 +2,47 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2026-12-19 (week 2026-W51, Dec 14 to Dec 18)
+
+**One change: buys scoring 85+ are now 1% of equity instead of 2%. No risk limit touched.**
+
+The numbers:
+- Week P&L $-435.36 vs a $500 target (5 trading days). Equity $96,079.27 to $95,643.91 (-0.45%). Since start $-4,356.09 over 36 days vs $3,600.
+- S&P 500 (SPY) Friday to Friday close 705.29 to 727.39, +3.11%. Mon and Tue fell about 0.8% each, then Wed to Fri rallied (+1.1%, +3.3%, +1.1%). About $22,500 to $25,000 was in stocks, so the market alone would have added roughly $+700 to $+800. The account lost $435, so the picks trailed the market by roughly $1,100 to $1,200. The market does not explain this week.
+- Opened 7 (GRNT 78, BLBD 78, DAKT 75, LMND 80, SCM 75 filled; NMM 75 and CMCL 83 did not fill inside the 1.5% cap and were cancelled), closed 9: 2 wins, 7 losses (22%).
+- Exits: 4 stop losses on Mon to Thu, mostly in the two down days (CLF $-154.86, CTRN $-190.23, KYN $-227.90, DAKT $-171.12), and 5 time stops on old pre-Dec 5 buys (LRN $+15.12, UTMD $+47.70, FCPT $-71.34, ROL $-2.16, STRZ $-70.33). Average win $+31.41 vs average loss $-126.85, realized $-825.12, open P&L $+452.78 (LMND $+315, SCM $+136, GPRE $+102).
+- Lifetime closed 41: 6 wins, 35 losses (15%). Average win $+232.97 vs average loss $-165.17, so the break-even win rate is about 41%.
+
+Buys under the Dec 5 rules (75+, all 2%): 9 filled, 3 closed (0 wins), together $-88 on about $17,000 (-0.5%), 2.9 points behind SPY on average. Still too few to judge the 75 bar.
+
+Slices (lifetime, every filled buy, closed plus open marked at the Dec 18 close; vs SPY over the same days; Yahoo daily prices):
+- 65 to 74: 20 buys, 3 wins in 18 closed, -5.8% per dollar, 2.3 points behind SPY. Already removed Dec 5.
+- 75 to 84: 19 buys, 3 wins in 12 closed, +0.6% per dollar, 1.1 points ahead of SPY, 8 of 19 beat it.
+- 85+: 13 buys, 0 wins in 11 closed, -6.6% per dollar, 4.3 points behind SPY, 4 of 13 beat it. First time this band has 10 or more closed trades.
+- Senior exec at 75+: 22 buys, 1 win in 17 closed, -4.7% per dollar, 2.2 points behind SPY. Directors at 75+: 8 buys, 2 wins in 5 closed, +1.2% (under 10 closed).
+
+Change 1 (size by score): size_pct_by_score is now [(85, 0.01), (75, 0.02)] in bots/common.py, so a buy scoring 85+ gets 1% of equity and 75 to 84 keeps 2%.
+- 85+ now clears the 10 closed trades bar: 0 for 11 closed, -6.6% per dollar, while 75 to 84 is +0.6%. A higher score has not meant a better trade on any measure.
+- Replay at today's equity: the 13 buys in the band at 2% each come to about $-1,643; at 1% about $-821, so about $820 less loss.
+- This only shrinks risk. 85+ buys are still taken, so if the band turns around it still counts. To undo, set it back to [(75, 0.02)].
+- size_pct() now reads the table highest floor first, so the order in RISK cannot pick the wrong size. Tests: tests/test_rules.py checks 85+ is 1%, 75 to 84 is 2%, no score ever gets more than 2%, and the table order does not matter.
+
+Tested and NOT applied:
+- Cut the senior exec bonus from +15 to +8 or +10 (rechecked as planned last week, now against SPY). It would have skipped the low scoring senior buys (75 to 81), which together were about even: with +8 the 10 skipped buys made $+36 (ENPH $+402, LMND $+316, SCM $+140 among them) and the 22 kept lost $-2,261. The losing senior buys are the 85+ ones (12 of the 13 buys at 85+ are senior execs), which Change 1 already sizes down. Cutting the bonus would remove the wrong trades.
+- Extra points for several buyers (cluster +10 to +20): at 75+ cluster buys did -3.4% per dollar (22 buys, 2 wins in 16 closed) vs -2.0% for single buyers (10 buys, 7 closed). The single side is under 10 closed, and most cluster buys are also the 85+ buys, so this overlaps Change 1. No change.
+- Stops, take profit, red-day brake, cooldown, money cap, sector cap: no change (see blocks below).
+
+Blocked buys (33 this week, 221 lifetime). Move from the first block day close to the Dec 18 close; SPY over the same days in brackets:
+- Sector cap, banks (COFS, RBCAA, EQBK; held CUBI and NTB): -0.9%, -2.7%, -0.6% (SPY +5.6%, +4.5%, +1.1%). Helped.
+- Sector cap, retail (TMS): -11.6%. Helped.
+- Sector cap, brokers (GLXY 4 days, SF 5 days): GLXY +22.0% from Dec 14, SF +1.1% (SPY +4.3%). Hurt this week.
+- Cooldown (CLF, MTDR, SCM): CLF +17.5%, MTDR +1.8%, SCM +2.9% (SCM was bought Dec 17 when the cooldown ran out). Hurt this week, mostly CLF, in a week SPY rose 4.3%. Three stocks is not evidence; earlier weeks every checked cooldown block fell.
+- Red-day brake: did not fire (SPY never fell 1% in a day).
+
+Found, NOT changed (needs Doug's call): the only "broker" the account holds is the leftover SPAC from Oct 30 (SCQCU, now split into SCQC and SCQCW, about $1,480, SEC code 6770 blank check). Its two halves count as 2 positions in "Brokers and asset managers", so the sector cap has blocked every broker buy since mid November (22 blocks: GLXY, SF, BULL, JYNT). Over their whole span those blocks mostly helped (GLXY -18.3% from its first block on Nov 18, JYNT -4.2%, BULL +0.5%, SF +1.7%), so fixing it now would not have made money. Options: sell the SPAC leftover, or give SEC code 6770 its own sector. Either one opens the door to broker buys again, which is why it is left for Doug.
+
+Tests: python -m pytest -q, 24 passed.
+
 ## 2026-12-12 (week 2026-W50, Dec 7 to Dec 11)
 
 **No changes. The market explains most of the loss, every blocked buy that could be checked fell, and the one slice that looks bad loses most of its gap once the market is taken out.**
