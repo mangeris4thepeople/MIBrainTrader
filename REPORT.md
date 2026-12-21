@@ -1,28 +1,28 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-21 16:25 UTC. Paper account, no real money._
+_Updated 2026-12-21 16:41 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,728.41 | $+103.47 | $-4,271.59 (-4.27%) | $-115.45 | $100 |
+| $95,772.72 | $+147.78 | $-4,227.28 (-4.23%) | $-114.25 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $175.16 | $-44.96 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $37.49 | $-83.42 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $69.94 | $-70.98 | insider Sidhu Samvir S. (score 75) |
-| GPRE | 238 | $12.23 | $12.67 | $+104.79 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $4.98 | $+68.68 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.31 | $+26.64 | insider Batista Wesley Mendonca (score 83) |
-| LMND | 51 | $37.20 | $44.04 | $+348.84 | insider Wininger Shai (score 80) |
-| MTDR | 22 | $43.48 | $43.83 | $+7.80 | insider Foran Joseph Wm (score 90) |
-| NTB | 27 | $52.95 | $50.73 | $-59.80 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $6.20 | $+180.73 | insider Ladd Robert T. (score 75) |
+| AN | 16 | $177.97 | $175.56 | $-38.56 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $37.50 | $-82.81 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $70.45 | $-57.72 | insider Sidhu Samvir S. (score 75) |
+| GPRE | 238 | $12.23 | $12.68 | $+107.17 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $4.97 | $+66.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.28 | $+21.46 | insider Batista Wesley Mendonca (score 83) |
+| LMND | 51 | $37.20 | $44.20 | $+356.75 | insider Wininger Shai (score 80) |
+| MTDR | 22 | $43.48 | $43.80 | $+7.03 | insider Foran Joseph Wm (score 90) |
+| NTB | 27 | $52.95 | $50.74 | $-59.67 | insider Lynch Mark T (score 68) |
+| SCM | 341 | $5.67 | $6.25 | $+196.07 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.95 | $-5.96 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.47 |   (score ?) |
-| TEAM | 15 | $127.58 | $129.09 | $+22.65 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $129.55 | $+29.55 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 58
@@ -31,7 +31,7 @@ _Updated 2026-12-21 16:25 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 35
 - Insider buys: 1457
-- Sells tracked: 3096
+- Sells tracked: 3097
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
