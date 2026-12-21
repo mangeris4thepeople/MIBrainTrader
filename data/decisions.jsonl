@@ -1500,3 +1500,4 @@
 {"signal": "F4-0001193125-26-504698-buy", "ticker": "PCSZX", "person": "Jain Rakesh", "source": "insider", "score": 50, "reasons": ["$100,000 buy +10"], "date": "2026-12-21"}
 {"signal": "F4-0001104659-26-139499-buy", "ticker": "NBBK", "person": "EVANGELISTA PAUL A", "source": "insider", "score": 0, "reasons": ["too small ($19,885)"], "date": "2026-12-21"}
 {"signal": "F4-0002043837-26-000010-buy", "ticker": "AROW", "person": "Duffy Kristine D", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-21"}
+{"signal": "F4-0000811589-26-000171-buy", "ticker": "FBNC", "person": "Nevin Katharine Caldwell", "source": "insider", "score": 0, "reasons": ["too small ($15,520)"], "date": "2026-12-21"}
