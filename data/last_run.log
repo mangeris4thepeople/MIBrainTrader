@@ -1,22 +1,20 @@
-[14:37:05] [network] run start, mode=live
-[14:37:05] [house] 0 new electronic PTRs in the last 30 days
-[14:37:05] [house] 0 stock trades parsed
-[14:37:05] [senate] home 200, csrf found
-[14:37:05] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[14:37:06] [senate] 0 new electronic PTRs
-[14:37:06] [senate] 0 stock trades parsed
-[14:37:07] [insider] 223 recent Form 4 filings, 223 new
-[14:38:16] [insider] 24 open-market trades found (10 buys)
-[14:38:16] [network] 24 new signals saved
-[14:38:19] [network] 18 candidates scored, 6 cleared the bar of 75
-[14:38:19] [network]    90 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $641,640 buy +15; 2 other buyer(s) in 30d +20
-[14:38:19] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
-[14:38:19] [network]    78 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; 2 other buyer(s) in 30d +20
-[14:38:19] [network]    75 SF     insider  KRUSZEWSKI RONALD J          senior exec (Chief Executive Officer) +15; $1,000,000 buy +20
-[14:38:19] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,688,594 buy +20
-[14:38:19] [network]    75 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20
-[14:38:21] [trader] BUY 22 MTDR @~$43.51 ($957) score 90: insider Foran Joseph Wm
-[14:38:21] [trader] skip COFS: sector cap: already 2 in Banks and lenders
-[14:38:21] [trader] skip SF: sector cap: already 2 in Brokers and asset managers
-[14:38:21] [trader] skip RBCAA: sector cap: already 2 in Banks and lenders
-[14:38:23] [network] run complete
+[14:53:26] [network] run start, mode=live
+[14:53:26] [house] 0 new electronic PTRs in the last 30 days
+[14:53:26] [house] 0 stock trades parsed
+[14:53:26] [senate] home 200, csrf found
+[14:53:27] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[14:53:27] [senate] 0 new electronic PTRs
+[14:53:27] [senate] 0 stock trades parsed
+[14:53:35] [insider] 226 recent Form 4 filings, 9 new
+[14:53:39] [insider] 0 open-market trades found (0 buys)
+[14:53:39] [network] 0 new signals saved
+[14:53:40] [network] 5 candidates scored, 5 cleared the bar of 75
+[14:53:40] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
+[14:53:40] [network]    78 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; 2 other buyer(s) in 30d +20
+[14:53:40] [network]    75 SF     insider  KRUSZEWSKI RONALD J          senior exec (Chief Executive Officer) +15; $1,000,000 buy +20
+[14:53:40] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,688,594 buy +20
+[14:53:40] [network]    75 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20
+[14:53:42] [trader] skip COFS: sector cap: already 2 in Banks and lenders
+[14:53:42] [trader] skip SF: sector cap: already 2 in Brokers and asset managers
+[14:53:42] [trader] skip RBCAA: sector cap: already 2 in Banks and lenders
+[14:53:44] [network] run complete
