@@ -1486,3 +1486,13 @@
 {"signal": "F4-0001213900-26-130901-buy", "ticker": "MDAI", "person": "DiMaio John Michael", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
 {"signal": "F4-0001213900-26-130900-buy", "ticker": "MDAI", "person": "DiMaio John Michael", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
 {"signal": "F4-0001213900-26-130899-buy", "ticker": "MDAI", "person": "DiMaio John Michael", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-18"}
+{"signal": "F4-0001202557-26-000015-buy", "ticker": "CVSI", "person": "CHEEVER CHARLIE E III", "source": "insider", "score": 0, "reasons": ["too small ($24,074)"], "date": "2026-12-21"}
+{"signal": "F4-0001493152-26-057584-buy", "ticker": "AGIG", "person": "LONGO PETER F.", "source": "insider", "score": 0, "reasons": ["too small ($12,500)"], "date": "2026-12-21"}
+{"signal": "F4-0001493152-26-057583-buy", "ticker": "AGIG", "person": "Bailey Robert J.", "source": "insider", "score": 0, "reasons": ["too small ($11,986)"], "date": "2026-12-21"}
+{"signal": "F4-0001140361-26-048942-buy", "ticker": "TROX", "person": "Srivisal John", "source": "insider", "score": 0, "reasons": ["price $1.82 under minimum"], "date": "2026-12-21"}
+{"signal": "F4-0001628280-26-080546-buy", "ticker": "BBT", "person": "Rosengren Eric S", "source": "insider", "score": 63, "reasons": ["director +8", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10"], "date": "2026-12-21"}
+{"signal": "F4-0001753926-26-002460-buy", "ticker": "VANI", "person": "Williams Gregg", "source": "insider", "score": 0, "reasons": ["price $1.33 under minimum"], "date": "2026-12-21"}
+{"signal": "F4-0001193125-26-503770-buy", "ticker": "YSG", "person": "Yang Donghao", "source": "insider", "score": 0, "reasons": ["price $2.49 under minimum"], "date": "2026-12-21"}
+{"signal": "F4-0001193125-26-503752-buy", "ticker": "MSC", "person": "HO LAWRENCE YAU LUNG", "source": "insider", "score": 0, "reasons": ["too small ($2,253)"], "date": "2026-12-21"}
+{"signal": "F4-0001213900-26-131091-buy", "ticker": "XTIA", "person": "Evans Allan Thomas", "source": "insider", "score": 0, "reasons": ["price $0.94 under minimum"], "date": "2026-12-21"}
+{"signal": "F4-0001178913-26-005790-buy", "ticker": "ELTK", "person": "Nissan Yitzhak", "source": "insider", "score": 0, "reasons": ["too small ($4,937)"], "date": "2026-12-21"}

@@ -99,3 +99,4 @@
 {"event": "closed", "ticker": "FCPT", "person": "Lenehan William H", "reason": "time stop (45 days)", "pnl": -71.34001, "date": "2026-12-18", "entry": 23.2395, "dry_run": false}
 {"event": "closed", "ticker": "ROL", "person": "R. Randall Rollins Voting Trust U/A dated August 25, 1994", "reason": "time stop (45 days)", "pnl": -2.16, "date": "2026-12-18", "entry": 36.88, "dry_run": false}
 {"event": "closed", "ticker": "STRZ", "person": "Hirsch Jeffrey", "reason": "time stop (45 days)", "pnl": -70.33, "date": "2026-12-18", "entry": 23.54, "dry_run": false}
+{"event": "opened", "ticker": "MTDR", "qty": 22, "price": 43.51, "score": 90, "reasons": ["senior exec (Chairman and CEO) +15", "$641,640 buy +15", "2 other buyer(s) in 30d +20"], "person": "Foran Joseph Wm", "source": "insider", "role": "Chairman and CEO", "sector": "Energy", "signal": "F4-0001540655-26-000045-buy", "date": "2026-12-21", "spy_day": 0.0064, "dry_run": false}

@@ -62,6 +62,15 @@
   "signal": "F4-0001803365-26-000011-buy",
   "source": "insider"
  },
+ "MTDR": {
+  "date": "2026-12-21",
+  "entry": 43.51,
+  "person": "Foran Joseph Wm",
+  "qty": 22,
+  "score": 90,
+  "signal": "F4-0001540655-26-000045-buy",
+  "source": "insider"
+ },
  "NTB": {
   "date": "2026-12-03",
   "entry": 52.95,
