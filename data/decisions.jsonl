@@ -1530,3 +1530,32 @@
 {"signal": "F4-0002119764-26-000069-buy", "ticker": "CRESY", "person": "Elsztain Alejandro Gustavo", "source": "insider", "score": 53, "reasons": ["director +8", "$99,567 buy +5"], "date": "2026-12-22"}
 {"signal": "F4-0001493152-26-057855-buy", "ticker": "MEDS", "person": "COMMISSIONG GERALD", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-22"}
 {"signal": "F4-0001104659-26-140051-buy", "ticker": "BHM", "person": "Vohs Christopher J.", "source": "insider", "score": 50, "reasons": ["senior exec (CFO and Treasurer) +15", "$54,000 buy +5", "down -72% since trade -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-0", "ticker": "SPYM", "person": "John Boozman", "source": "congress", "score": 35, "reasons": [], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-1", "ticker": "NVDA", "person": "John Boozman", "source": "congress", "score": 35, "reasons": [], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-2", "ticker": "TPYP", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-3", "ticker": "CMBS", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-4", "ticker": "RNWGX", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-5", "ticker": "GIGB", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-6", "ticker": "JMBS", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-7", "ticker": "GEM", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-8", "ticker": "HYBB", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-9", "ticker": "CVS", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (46d) -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-10", "ticker": "SYY", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (46d) -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-11", "ticker": "COF", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (47d) -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-12", "ticker": "GNRC", "person": "John Boozman", "source": "congress", "score": 0, "reasons": ["slow filer (47d) -10", "already up 29% since trade -25"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-13", "ticker": "BABA", "person": "John Boozman", "source": "congress", "score": 15, "reasons": ["slow filer (47d) -10", "down -22% since trade -10"], "date": "2026-12-22"}
+{"signal": "S-faa857d3-c22a-44c7-ad42-79020a0f256c-14", "ticker": "GOOGL", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (47d) -10"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-0", "ticker": "SPYM", "person": "John Boozman", "source": "congress", "score": 35, "reasons": [], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-1", "ticker": "NVDA", "person": "John Boozman", "source": "congress", "score": 35, "reasons": [], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-3", "ticker": "CMBS", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-4", "ticker": "RNWGX", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-5", "ticker": "GIGB", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-6", "ticker": "JMBS", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-7", "ticker": "GEM", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-8", "ticker": "HYBB", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (42d) -10"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-9", "ticker": "CVS", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (46d) -10"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-10", "ticker": "SYY", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (46d) -10"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-11", "ticker": "COF", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (47d) -10"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-12", "ticker": "GNRC", "person": "John Boozman", "source": "congress", "score": 0, "reasons": ["slow filer (47d) -10", "already up 29% since trade -25"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-13", "ticker": "BABA", "person": "John Boozman", "source": "congress", "score": 15, "reasons": ["slow filer (47d) -10", "down -22% since trade -10"], "date": "2026-12-22"}
+{"signal": "S-50c9381a-112f-41da-85d0-3ec7d3e1ef80-14", "ticker": "GOOGL", "person": "John Boozman", "source": "congress", "score": 25, "reasons": ["slow filer (47d) -10"], "date": "2026-12-22"}

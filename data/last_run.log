@@ -1,21 +1,18 @@
-[20:46:21] [network] run start, mode=live
-[20:46:21] [house] 0 new electronic PTRs in the last 30 days
-[20:46:21] [house] 0 stock trades parsed
-[20:46:21] [senate] home 200, csrf found
-[20:46:22] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[20:46:22] [senate] 0 new electronic PTRs
-[20:46:22] [senate] 0 stock trades parsed
-[20:46:34] [insider] 158 recent Form 4 filings, 24 new
-[20:46:49] [insider] 0 open-market trades found (0 buys)
-[20:46:49] [network] 0 new signals saved
-[20:46:49] [network] 5 candidates scored, 5 cleared the bar of 75
-[20:46:49] [network]    93 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[20:46:49] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
-[20:46:49] [network]    78 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; 2 other buyer(s) in 30d +20
-[20:46:49] [network]    78 UBCP   insider  Glessner Gary W              director +8; $58,307 buy +5; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20
-[20:46:49] [network]    75 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20
-[20:46:50] [trader] skip BORR: sector cap: already 2 in Energy
-[20:46:50] [trader] skip COFS: sector cap: already 2 in Banks and lenders
-[20:46:50] [trader] skip UBCP: sector cap: already 2 in Banks and lenders
-[20:46:50] [trader] skip RBCAA: sector cap: already 2 in Banks and lenders
-[20:46:51] [network] run complete
+[21:01:53] [network] run start, mode=live
+[21:01:53] [house] 0 new electronic PTRs in the last 30 days
+[21:01:53] [house] 0 stock trades parsed
+[21:01:53] [senate] home 200, csrf found
+[21:01:53] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[21:01:53] [senate] 3 new electronic PTRs
+[21:01:54] [senate] 47 stock trades parsed
+[21:01:57] [insider] 146 recent Form 4 filings, 57 new
+[21:02:20] [insider] 4 open-market trades found (0 buys)
+[21:02:20] [network] 51 new signals saved
+[21:02:24] [network] 34 candidates scored, 5 cleared the bar of 75
+[21:02:24] [network]    93 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[21:02:24] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
+[21:02:24] [network]    78 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; 2 other buyer(s) in 30d +20
+[21:02:24] [network]    78 UBCP   insider  Glessner Gary W              director +8; $58,307 buy +5; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20
+[21:02:24] [network]    75 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20
+[21:02:24] [network] market closed: scored only, no orders
+[21:02:25] [network] run complete
