@@ -15,6 +15,9 @@ def bucket(sic):
     s = int(sic)
     if s == 6798 or 6500 <= s < 6600:
         return "Real estate and REITs"
+    if s == 6770:
+        # blank check shells (SPACs) own no business yet, so they are not brokers (Doug's call, Dec 22)
+        return "Blank check shells (SPACs)"
     if 6000 <= s < 6200:
         return "Banks and lenders"
     if 6200 <= s < 6300 or 6700 <= s < 6800:
@@ -48,6 +51,11 @@ def sectors_for(tickers):
     """Return {ticker: sector}. Unknown tickers are looked up once on SEC EDGAR and cached."""
     cache = load_json("sectors.json", {})
     missing = [t for t in set(tickers) if t not in cache]
+    # keep cached sectors in step with bucket() when the buckets change
+    stale = [t for t, v in cache.items() if v.get("sic") and v.get("sector") != bucket(v["sic"])]
+    for t in stale:
+        log(BOT, f"{t}: SIC {cache[t]['sic']} {cache[t]['sector']} -> {bucket(cache[t]['sic'])}")
+        cache[t]["sector"] = bucket(cache[t]["sic"])
     if missing:
         r = http_get(TICKERS_URL, ua=SEC_UA)
         index = {}
@@ -64,5 +72,6 @@ def sectors_for(tickers):
                     sic = s.json().get("sic")
             cache[t] = {"sic": sic, "sector": bucket(sic)}
             log(BOT, f"{t}: SIC {sic} -> {cache[t]['sector']}")
+    if missing or stale:
         save_json("sectors.json", cache)
     return {t: cache.get(t, {}).get("sector", "Unknown") for t in tickers}

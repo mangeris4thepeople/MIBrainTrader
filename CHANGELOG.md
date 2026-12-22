@@ -2,6 +2,17 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2026-12-22, later the same day (Doug picked option 2 on the SPAC leftover)
+
+**One change: blank check shells (SEC code 6770, SPACs) are now their own sector instead of "Brokers and asset managers". No risk limit touched.**
+
+- Why: the Oct 30 SPAC leftover (SCQC and SCQCW, about $1,480) counted as 2 broker positions, so the 2 per sector cap has turned down every broker buy since mid November (23 blocks: GLXY, SF, BULL, JYNT, and SF again on Dec 21). That was an accident of labeling, not a rule anyone chose. Doug chose to keep the SPAC and fix the label.
+- What the blocks did so far (from the Dec 19 and Dec 22 checks): GLXY -18.3% from its first block, JYNT -4.2%, BULL +0.5%, SF +1.7% then +1.3% this week. So the accidental block mostly helped. Expect broker buys to start again from the next run (SF is still signaling at 75).
+- Code: bots/sectors.py bucket() returns "Blank check shells (SPACs)" for 6770. Other 67xx codes stay brokers. sectors_for() now refreshes any cached sector that no longer matches bucket(), so data/sectors.json moved SCQC, SCQCU and SCQCW to the new sector (no other ticker changed).
+- The sector cap is still 2 per sector, including the new SPAC sector.
+- To undo: delete the 6770 line in bucket().
+- Tests: tests/test_rules.py checks 6770 is its own sector and other 67xx stay brokers, stale cached sectors get refreshed, holding both SPAC halves no longer blocks a broker buy, and a third SPAC is still blocked by the cap. python -m pytest -q, 28 passed.
+
 ## 2026-12-22 (week 2026-W52 so far, Dec 21 to Dec 22, run by hand)
 
 **No changes. Two trading days and one closed trade is not evidence for anything.**

@@ -178,3 +178,38 @@ def test_hard_limits_not_loosened():
     assert RISK["red_day_brake_pct"] <= 0.01
     assert RISK["max_per_sector"] <= 2
     assert RISK["max_entry_slippage_pct"] <= 0.015
+
+
+def test_spac_shells_are_not_brokers():
+    assert sectors.bucket("6770") == "Blank check shells (SPACs)"
+    assert sectors.bucket("6211") == "Brokers and asset managers"
+    assert sectors.bucket("6726") == "Brokers and asset managers"
+
+
+def test_stale_cached_sector_is_refreshed(monkeypatch):
+    saved = {}
+    cache = {"SCQC": {"sic": "6770", "sector": "Brokers and asset managers"},
+             "SF": {"sic": "6211", "sector": "Brokers and asset managers"}}
+    monkeypatch.setattr(sectors, "load_json", lambda n, d: cache)
+    monkeypatch.setattr(sectors, "save_json", lambda n, o: saved.update(o))
+    monkeypatch.setattr(sectors, "log", lambda *a: None)
+    got = sectors.sectors_for(["SCQC", "SF"])
+    assert got == {"SCQC": "Blank check shells (SPACs)", "SF": "Brokers and asset managers"}
+    assert saved["SCQC"]["sector"] == "Blank check shells (SPACs)"
+
+
+def test_spac_halves_no_longer_block_a_broker_buy(monkeypatch, tmp_path):
+    m = {"SCQC": "Blank check shells (SPACs)", "SCQCW": "Blank check shells (SPACs)",
+         "SF": "Brokers and asset managers"}
+    setup(monkeypatch, tmp_path, m)
+    api = FakeAPI(0.002, ["SCQC", "SCQCW"])
+    trader.enter(api, True, [sig("SF", 1)])
+    assert api.orders == ["SF"]
+
+
+def test_sector_cap_still_two_for_spacs(monkeypatch, tmp_path):
+    m = {"S1": "Blank check shells (SPACs)", "S2": "Blank check shells (SPACs)", "S3": "Blank check shells (SPACs)"}
+    setup(monkeypatch, tmp_path, m)
+    api = FakeAPI(0.002, ["S1", "S2"])
+    trader.enter(api, True, [sig("S3", 1)])
+    assert api.orders == []
