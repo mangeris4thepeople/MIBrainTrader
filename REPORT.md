@@ -1,27 +1,27 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-22 20:00 UTC. Paper account, no real money._
+_Updated 2026-12-22 20:15 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,817.21 | $+3.93 | $-4,182.79 (-4.18%) | $-110.07 | $100 |
+| $95,789.93 | $-23.35 | $-4,210.07 (-4.21%) | $-110.79 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $175.40 | $-41.12 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $36.41 | $-135.97 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $70.50 | $-56.42 | insider Sidhu Samvir S. (score 75) |
-| GPRE | 238 | $12.23 | $12.81 | $+138.11 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.07 | $+102.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.56 | $+64.38 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $44.67 | $+26.39 | insider Foran Joseph Wm (score 90) |
-| NTB | 27 | $52.95 | $50.82 | $-57.51 | insider Lynch Mark T (score 68) |
+| AN | 16 | $177.97 | $175.28 | $-43.12 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $36.42 | $-135.73 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $70.52 | $-55.90 | insider Sidhu Samvir S. (score 75) |
+| GPRE | 238 | $12.23 | $12.70 | $+112.41 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $5.07 | $+104.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.55 | $+62.16 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $44.65 | $+25.84 | insider Foran Joseph Wm (score 90) |
+| NTB | 27 | $52.95 | $50.80 | $-58.05 | insider Lynch Mark T (score 68) |
 | SCM | 341 | $5.67 | $6.18 | $+173.91 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.95 | $-5.96 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $127.34 | $-3.52 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $127.41 | $-2.55 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 58
@@ -29,12 +29,14 @@ _Updated 2026-12-22 20:00 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 39
-- Insider buys: 1483
-- Sells tracked: 3146
+- Insider buys: 1485
+- Sells tracked: 3147
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-22 | BHM | 50 | Vohs Christopher J. | senior exec (CFO and Treasurer) +15; $54,000 buy +5; down -72% since trade -10 |
+| 2026-12-22 | MEDS | 0 | COMMISSIONG GERALD | insider trade too old |
 | 2026-12-22 | CRESY | 53 | Elsztain Alejandro Gustavo | director +8; $99,567 buy +5 |
 | 2026-12-22 | BRNX | 0 | Sasson Avi | too small ($3,076) |
 | 2026-12-22 | BRNX | 0 | Brenmiller Doron | too small ($2,836) |
@@ -58,5 +60,3 @@ _Updated 2026-12-22 20:00 UTC. Paper account, no real money._
 | 2026-12-22 | BORR | 93 | Troim Tor Olav | director +8; $2,499,250 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-12-22 | UBCP | 78 | Glessner Gary W | director +8; $58,307 buy +5; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20 |
 | 2026-12-22 | UBCP | 0 | Branstetter Matthew Fredrick | too small ($2,272) |
-| 2026-12-22 | UBCP | 0 | EVERSON SCOTT A | too small ($24,470) |
-| 2026-12-22 | GAIA | 0 | Sutherland Paul Howard | too small ($1,240) |

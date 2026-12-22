@@ -1528,3 +1528,5 @@
 {"signal": "F4-0001213900-26-131835-buy", "ticker": "BRNX", "person": "Brenmiller Doron", "source": "insider", "score": 0, "reasons": ["too small ($2,836)"], "date": "2026-12-22"}
 {"signal": "F4-0001213900-26-131834-buy", "ticker": "BRNX", "person": "Sasson Avi", "source": "insider", "score": 0, "reasons": ["too small ($3,076)"], "date": "2026-12-22"}
 {"signal": "F4-0002119764-26-000069-buy", "ticker": "CRESY", "person": "Elsztain Alejandro Gustavo", "source": "insider", "score": 53, "reasons": ["director +8", "$99,567 buy +5"], "date": "2026-12-22"}
+{"signal": "F4-0001493152-26-057855-buy", "ticker": "MEDS", "person": "COMMISSIONG GERALD", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-22"}
+{"signal": "F4-0001104659-26-140051-buy", "ticker": "BHM", "person": "Vohs Christopher J.", "source": "insider", "score": 50, "reasons": ["senior exec (CFO and Treasurer) +15", "$54,000 buy +5", "down -72% since trade -10"], "date": "2026-12-22"}
