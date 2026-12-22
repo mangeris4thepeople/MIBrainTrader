@@ -1,11 +1,11 @@
 # MIBrain Weekly Tally
 
-_Updated 2026-12-22 19:14 UTC. Paper account. Raw data: data/weekly/2026-W52.json_
+_Updated 2026-12-22 19:29 UTC. Paper account. Raw data: data/weekly/2026-W52.json_
 
 ## This week (2026-12-21 to 2026-12-25)
 
-- P&L $+170.30 over 2 trading days vs target $200
-- S&P 500 (SPY) this week: +0.05% (Friday to Friday close)
+- P&L $+176.80 over 2 trading days vs target $200
+- S&P 500 (SPY) this week: -0.02% (Friday to Friday close)
 - Trades opened 1, closed 1 (1 wins, 0 losses, win rate 100%), entries cancelled 0
 - Average win $+379.95, average loss n/a, realized $+379.95
 - Exits: take profit 1
@@ -15,31 +15,31 @@ _Updated 2026-12-22 19:14 UTC. Paper account. Raw data: data/weekly/2026-W52.jso
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| 85+ | 1 | 0 | 0 | $+0.00 | $+26.50 |
+| 85+ | 1 | 0 | 0 | $+0.00 | $+27.38 |
 | 75-84 | 0 | 1 | 1 | $+379.95 | $+0.00 |
 
 **By source**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| insider | 1 | 1 | 1 | $+379.95 | $+26.50 |
+| insider | 1 | 1 | 1 | $+379.95 | $+27.38 |
 
 **By insider type**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Senior exec | 1 | 1 | 1 | $+379.95 | $+26.50 |
+| Senior exec | 1 | 1 | 1 | $+379.95 | $+27.38 |
 
 **By sector**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Energy | 1 | 0 | 0 | $+0.00 | $+26.50 |
+| Energy | 1 | 0 | 0 | $+0.00 | $+27.38 |
 | Insurance | 0 | 1 | 1 | $+379.95 | $+0.00 |
 
 ## Since start
 
-- P&L $-4,185.79 over 38 trading days vs target $3,800
+- P&L $-4,179.29 over 38 trading days vs target $3,800
 - Trades opened 58, closed 42 (7 wins, 35 losses, win rate 17%), entries cancelled 3
 - Average win $+253.97, average loss $-165.17, realized $-4,003.27
 - Exits: stop loss 32, take profit 5, time stop (47 days) 1, time stop (45 days) 4
@@ -49,45 +49,45 @@ _Updated 2026-12-22 19:14 UTC. Paper account. Raw data: data/weekly/2026-W52.jso
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| 65-74 | 22 | 15 | 3 | $-1,285.14 | $+122.11 |
-| 75-84 | 22 | 14 | 4 | $-32.59 | $+140.37 |
-| 85+ | 14 | 8 | 0 | $-1,737.28 | $+136.88 |
+| 65-74 | 22 | 15 | 3 | $-1,285.14 | $+121.20 |
+| 75-84 | 22 | 14 | 4 | $-32.59 | $+140.05 |
+| 85+ | 14 | 8 | 0 | $-1,737.28 | $+127.74 |
 | unknown | 0 | 5 | 0 | $-948.26 | $+0.00 |
 
 **By source**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| insider | 58 | 37 | 7 | $-3,055.01 | $+399.36 |
+| insider | 58 | 37 | 7 | $-3,055.01 | $+389.00 |
 | unknown | 0 | 5 | 0 | $-948.26 | $+0.00 |
 
 **By insider type**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Senior exec | 32 | 20 | 3 | $-2,230.94 | $+141.01 |
-| Director | 21 | 14 | 4 | $-554.59 | $+134.51 |
+| Senior exec | 32 | 20 | 3 | $-2,230.94 | $+110.91 |
+| Director | 21 | 14 | 4 | $-554.59 | $+138.78 |
 | 10% owner | 3 | 3 | 0 | $-269.48 | $+0.00 |
-| Other officer | 2 | 0 | 0 | $+0.00 | $+123.83 |
+| Other officer | 2 | 0 | 0 | $+0.00 | $+139.30 |
 | Unknown | 0 | 5 | 0 | $-948.26 | $+0.00 |
 
 **By sector**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Technology | 9 | 4 | 1 | $-177.95 | $+13.10 |
-| Banks and lenders | 7 | 4 | 0 | $-491.34 | $-121.09 |
+| Technology | 9 | 4 | 1 | $-177.95 | $+7.44 |
+| Banks and lenders | 7 | 4 | 0 | $-491.34 | $-118.39 |
 | Health care and biotech | 6 | 6 | 4 | $+682.86 | $+0.00 |
-| Retail and distribution | 6 | 5 | 0 | $-950.44 | $-44.32 |
-| Energy | 6 | 3 | 0 | $-663.89 | $+147.00 |
-| Unknown | 4 | 7 | 0 | $-1,298.37 | $+358.06 |
+| Retail and distribution | 6 | 5 | 0 | $-950.44 | $-68.80 |
+| Energy | 6 | 3 | 0 | $-663.89 | $+154.76 |
+| Unknown | 4 | 7 | 0 | $-1,298.37 | $+354.64 |
 | Real estate and REITs | 4 | 3 | 0 | $-489.92 | $+0.00 |
-| Transport and autos | 3 | 1 | 0 | $-114.32 | $-141.61 |
-| Industrials and manufacturing | 3 | 2 | 0 | $-372.72 | $+123.83 |
+| Transport and autos | 3 | 1 | 0 | $-114.32 | $-141.37 |
+| Industrials and manufacturing | 3 | 2 | 0 | $-372.72 | $+139.30 |
 | Services and other | 2 | 2 | 1 | $+12.96 | $+0.00 |
 | Insurance | 2 | 2 | 1 | $+260.25 | $+0.00 |
 | Materials and construction | 2 | 1 | 0 | $-154.86 | $+0.00 |
 | Brokers and asset managers | 1 | 0 | 0 | $+0.00 | $+0.00 |
 | Media and telecom | 1 | 1 | 0 | $-70.33 | $+0.00 |
 | Utilities | 1 | 1 | 0 | $-175.20 | $+0.00 |
-| Food and beverage | 1 | 0 | 0 | $+0.00 | $+64.38 |
+| Food and beverage | 1 | 0 | 0 | $+0.00 | $+61.42 |
