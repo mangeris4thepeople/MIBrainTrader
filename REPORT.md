@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-22 15:07 UTC. Paper account, no real money._
+_Updated 2026-12-22 15:08 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,864.54 | $+51.26 | $-4,135.46 (-4.14%) | $-108.83 | $100 |
+| $95,870.15 | $+56.87 | $-4,129.85 (-4.13%) | $-108.68 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -15,13 +15,13 @@ _Updated 2026-12-22 15:07 UTC. Paper account, no real money._
 | CUBI | 26 | $72.67 | $69.78 | $-75.14 | insider Sidhu Samvir S. (score 75) |
 | GPRE | 238 | $12.23 | $12.63 | $+96.46 | insider Havasi Imre (score 85) |
 | GRNT | 400 | $4.81 | $5.12 | $+126.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.55 | $+62.90 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $44.97 | $+32.88 | insider Foran Joseph Wm (score 90) |
-| NTB | 27 | $52.95 | $50.51 | $-65.88 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $6.26 | $+201.19 | insider Ladd Robert T. (score 75) |
+| JBS | 148 | $13.13 | $13.58 | $+66.60 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $45.00 | $+33.54 | insider Foran Joseph Wm (score 90) |
+| NTB | 27 | $52.95 | $50.47 | $-66.96 | insider Lynch Mark T (score 68) |
+| SCM | 341 | $5.67 | $6.27 | $+204.57 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.92 | $-10.43 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $128.04 | $+6.90 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $127.97 | $+5.85 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 58
