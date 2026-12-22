@@ -1,27 +1,27 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-22 16:39 UTC. Paper account, no real money._
+_Updated 2026-12-22 16:55 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,878.42 | $+65.14 | $-4,121.58 (-4.12%) | $-108.46 | $100 |
+| $95,833.20 | $+19.92 | $-4,166.80 (-4.17%) | $-109.65 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $177.71 | $-4.16 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $36.50 | $-131.81 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $70.66 | $-52.26 | insider Sidhu Samvir S. (score 75) |
+| AN | 16 | $177.97 | $177.51 | $-7.36 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $36.42 | $-135.73 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $70.63 | $-53.04 | insider Sidhu Samvir S. (score 75) |
 | GPRE | 238 | $12.23 | $12.55 | $+76.23 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.11 | $+120.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.61 | $+71.22 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $44.91 | $+31.67 | insider Foran Joseph Wm (score 90) |
+| GRNT | 400 | $4.81 | $5.08 | $+110.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.61 | $+70.30 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $44.80 | $+29.14 | insider Foran Joseph Wm (score 90) |
 | NTB | 27 | $52.95 | $50.91 | $-55.22 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $6.25 | $+197.78 | insider Ladd Robert T. (score 75) |
+| SCM | 341 | $5.67 | $6.19 | $+177.35 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.95 | $-5.96 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $128.78 | $+18.00 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $128.55 | $+14.55 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 58
