@@ -1501,3 +1501,17 @@
 {"signal": "F4-0001104659-26-139499-buy", "ticker": "NBBK", "person": "EVANGELISTA PAUL A", "source": "insider", "score": 0, "reasons": ["too small ($19,885)"], "date": "2026-12-21"}
 {"signal": "F4-0002043837-26-000010-buy", "ticker": "AROW", "person": "Duffy Kristine D", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-21"}
 {"signal": "F4-0000811589-26-000171-buy", "ticker": "FBNC", "person": "Nevin Katharine Caldwell", "source": "insider", "score": 0, "reasons": ["too small ($15,520)"], "date": "2026-12-21"}
+{"signal": "F4-0001199012-26-000021-buy", "ticker": "UBCP", "person": "Clark Jonathan CHASE", "source": "insider", "score": 73, "reasons": ["director +8", "fresh (<=3 days) +5", "6 other buyer(s) in 30d +20"], "date": "2026-12-22"}
+{"signal": "F4-0001199012-26-000020-buy", "ticker": "UBCP", "person": "Ball Erin S", "source": "insider", "score": 0, "reasons": ["too small ($14,012)"], "date": "2026-12-22"}
+{"signal": "F4-0001193125-26-506228-buy", "ticker": "GAIA", "person": "Sutherland Paul Howard", "source": "insider", "score": 0, "reasons": ["too small ($1,240)"], "date": "2026-12-22"}
+{"signal": "F4-0001199012-26-000019-buy", "ticker": "UBCP", "person": "EVERSON SCOTT A", "source": "insider", "score": 0, "reasons": ["too small ($24,470)"], "date": "2026-12-22"}
+{"signal": "F4-0001199012-26-000018-buy", "ticker": "UBCP", "person": "Branstetter Matthew Fredrick", "source": "insider", "score": 0, "reasons": ["too small ($2,272)"], "date": "2026-12-22"}
+{"signal": "F4-0001199012-26-000017-buy", "ticker": "UBCP", "person": "Glessner Gary W", "source": "insider", "score": 78, "reasons": ["director +8", "$58,307 buy +5", "fresh (<=3 days) +5", "6 other buyer(s) in 30d +20"], "date": "2026-12-22"}
+{"signal": "F4-0001628280-26-080780-buy", "ticker": "BORR", "person": "Troim Tor Olav", "source": "insider", "score": 93, "reasons": ["director +8", "$2,499,250 buy +20", "fresh (<=3 days) +5", "3 other buyer(s) in 30d +20"], "date": "2026-12-22"}
+{"signal": "F4-0001199012-26-000016-buy", "ticker": "UBCP", "person": "HOOPINGARNER JOHN M", "source": "insider", "score": 0, "reasons": ["too small ($10,296)"], "date": "2026-12-22"}
+{"signal": "F4-0001199012-26-000015-buy", "ticker": "UBCP", "person": "GREENWOOD RANDALL M", "source": "insider", "score": 0, "reasons": ["too small ($13,998)"], "date": "2026-12-22"}
+{"signal": "F4-0000108985-26-000100-buy", "ticker": "YORW", "person": "Brossman Douglas S", "source": "insider", "score": 0, "reasons": ["too small ($1,000)"], "date": "2026-12-22"}
+{"signal": "F4-0002119764-26-000067-buy", "ticker": "LND", "person": "Elsztain Alejandro Gustavo", "source": "insider", "score": 0, "reasons": ["price $2.83 under minimum"], "date": "2026-12-22"}
+{"signal": "F4-0001104659-26-139833-buy", "ticker": "BZUN", "person": "Qiu Wenbin", "source": "insider", "score": 0, "reasons": ["too small ($19,875)"], "date": "2026-12-22"}
+{"signal": "F4-0001213900-26-131616-buy", "ticker": "ITOC", "person": "Zhang Jianfei", "source": "insider", "score": 0, "reasons": ["too small ($15,233)"], "date": "2026-12-22"}
+{"signal": "F4-0001493152-26-057727-buy", "ticker": "FBLG", "person": "Khoja Hamid", "source": "insider", "score": 0, "reasons": ["price $0.03 under minimum"], "date": "2026-12-22"}

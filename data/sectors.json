@@ -79,6 +79,10 @@
   "sector": "Retail and distribution",
   "sic": "5661"
  },
+ "BORR": {
+  "sector": "Energy",
+  "sic": "1381"
+ },
  "BPRE": {
   "sector": "Unknown",
   "sic": ""
@@ -502,6 +506,10 @@
  "TXO": {
   "sector": "Energy",
   "sic": "1311"
+ },
+ "UBCP": {
+  "sector": "Banks and lenders",
+  "sic": "6022"
  },
  "UPBD": {
   "sector": "Services and other",
