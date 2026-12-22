@@ -2,6 +2,26 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2026-12-22 (week 2026-W52 so far, Dec 21 to Dec 22, run by hand)
+
+**No changes. Two trading days and one closed trade is not evidence for anything.**
+
+The numbers:
+- Week P&L $+200.42 vs a $200 target (2 trading days at $100 a day). Equity $95,643.91 to $95,844.33 (+0.21%). Since start $-4,155.67 over 38 days vs $3,800.
+- S&P 500 (SPY) Dec 18 close 727.39 to Dec 22 close 728.70, +0.18% (Mon +0.4%, Tue -0.5%). With roughly $25,000 in stocks the market alone was worth about $+45, so the picks did about $150 better than the market, almost all of it LMND.
+- Opened 1: MTDR 90 on Dec 21 (senior exec plus 2 other buyers, Energy, 1% size under the 85+ rule), open $+28.04. Closed 1: LMND (score 80) hit its 20% take profit, $+379.95. 1 win, 0 losses.
+- Lifetime closed 42: 7 wins, 35 losses (17%). Average win $+253.97 vs average loss $-165.17, so the break-even win rate is about 39%.
+
+Blocked buys (7 this week, all sector cap). Move from the Dec 18 close to the Dec 22 close, SPY +0.18% over the same days:
+- Banks (COFS 2 days, RBCAA 2 days, UBCP): COFS -1.0%, UBCP +4.5% (one day, Dec 21 to Dec 22 alone it went 14.74 to 15.96, +8.3%). RBCAA price not reachable.
+- Brokers (SF): +1.3%. Still blocked by the SPAC leftover issue noted Dec 19, still left for Doug.
+- Energy (BORR 93, blocked Dec 22 once MTDR filled the second Energy slot): no later close yet.
+- Mixed, small moves, two days. Red-day brake and cooldown did not fire.
+
+Slices: the 85+ size cut from Dec 19 has one new trade (MTDR, open). Nothing new reaches 10 closed trades in any slice this week, so every slice reading from Dec 19 stands as is.
+
+Tests: no code changed. python -m pytest -q, 24 passed.
+
 ## 2026-12-19 (week 2026-W51, Dec 14 to Dec 18)
 
 **One change: buys scoring 85+ are now 1% of equity instead of 2%. No risk limit touched.**
