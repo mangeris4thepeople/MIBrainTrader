@@ -1517,3 +1517,4 @@
 {"signal": "F4-0001493152-26-057727-buy", "ticker": "FBLG", "person": "Khoja Hamid", "source": "insider", "score": 0, "reasons": ["price $0.03 under minimum"], "date": "2026-12-22"}
 {"signal": "F4-0001104659-26-139953-buy", "ticker": "ESOA", "person": "Farrell Patrick J", "source": "insider", "score": 48, "reasons": ["director +8"], "date": "2026-12-22"}
 {"signal": "F4-0001698638-26-000012-buy", "ticker": "FRME", "person": "FISHER MICHAEL J", "source": "insider", "score": 0, "reasons": ["too small ($15,014)"], "date": "2026-12-22"}
+{"signal": "F4-0001104659-26-140009-buy", "ticker": "KTTA", "person": "Coastlands Capital LP", "source": "insider", "score": 0, "reasons": ["price $0.38 under minimum"], "date": "2026-12-22"}
