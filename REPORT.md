@@ -1,27 +1,27 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-22 19:29 UTC. Paper account, no real money._
+_Updated 2026-12-22 19:45 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,820.71 | $+7.43 | $-4,179.29 (-4.18%) | $-109.98 | $100 |
+| $95,810.89 | $-2.39 | $-4,189.11 (-4.19%) | $-110.24 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $175.82 | $-34.40 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $36.30 | $-141.37 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $70.37 | $-59.80 | insider Sidhu Samvir S. (score 75) |
-| GPRE | 238 | $12.23 | $12.81 | $+139.30 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.06 | $+100.00 | insider Perry Griffin (score 78) |
+| AN | 16 | $177.97 | $175.60 | $-37.92 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $36.34 | $-139.41 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $70.43 | $-58.24 | insider Sidhu Samvir S. (score 75) |
+| GPRE | 238 | $12.23 | $12.79 | $+134.54 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $5.05 | $+98.00 | insider Perry Griffin (score 78) |
 | JBS | 148 | $13.13 | $13.54 | $+61.42 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $44.72 | $+27.38 | insider Foran Joseph Wm (score 90) |
-| NTB | 27 | $52.95 | $50.78 | $-58.59 | insider Lynch Mark T (score 68) |
+| MTDR | 22 | $43.48 | $44.70 | $+27.05 | insider Foran Joseph Wm (score 90) |
+| NTB | 27 | $52.95 | $50.81 | $-57.65 | insider Lynch Mark T (score 68) |
 | SCM | 341 | $5.67 | $6.19 | $+177.32 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.95 | $-5.96 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $127.75 | $+2.48 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $127.50 | $-1.20 | insider Cannon-Brookes Michael (score 80) |
 
 ## Track record
 - Trades opened: 58
@@ -29,12 +29,16 @@ _Updated 2026-12-22 19:29 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 39
-- Insider buys: 1478
-- Sells tracked: 3144
+- Insider buys: 1482
+- Sells tracked: 3145
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-22 | BRNX | 0 | Sasson Avi | too small ($3,076) |
+| 2026-12-22 | BRNX | 0 | Brenmiller Doron | too small ($2,836) |
+| 2026-12-22 | BRNX | 0 | Brenmiller Nir | too small ($3,001) |
+| 2026-12-22 | BRNX | 0 | Zimmerman Ofir | too small ($2,970) |
 | 2026-12-22 | XFLT | 0 | Spence John Yogi | too small ($14,330) |
 | 2026-12-22 | PANW | 10 | Jared Moskowitz | already up 35% since trade -25 |
 | 2026-12-22 | PANW | 10 | Jared Moskowitz | already up 35% since trade -25 |
@@ -56,7 +60,3 @@ _Updated 2026-12-22 19:29 UTC. Paper account, no real money._
 | 2026-12-22 | UBCP | 0 | EVERSON SCOTT A | too small ($24,470) |
 | 2026-12-22 | GAIA | 0 | Sutherland Paul Howard | too small ($1,240) |
 | 2026-12-22 | UBCP | 0 | Ball Erin S | too small ($14,012) |
-| 2026-12-22 | UBCP | 73 | Clark Jonathan CHASE | director +8; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20 |
-| 2026-12-21 | FBNC | 0 | Nevin Katharine Caldwell | too small ($15,520) |
-| 2026-12-21 | AROW | 0 | Duffy Kristine D | insider trade too old |
-| 2026-12-21 | NBBK | 0 | EVANGELISTA PAUL A | too small ($19,885) |

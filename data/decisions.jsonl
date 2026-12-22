@@ -1523,3 +1523,7 @@
 {"signal": "H-20037985-2", "ticker": "PANW", "person": "Jared Moskowitz", "source": "congress", "score": 10, "reasons": ["already up 35% since trade -25"], "date": "2026-12-22"}
 {"signal": "H-20037985-3", "ticker": "PANW", "person": "Jared Moskowitz", "source": "congress", "score": 10, "reasons": ["already up 35% since trade -25"], "date": "2026-12-22"}
 {"signal": "F4-0001718133-26-000008-buy", "ticker": "XFLT", "person": "Spence John Yogi", "source": "insider", "score": 0, "reasons": ["too small ($14,330)"], "date": "2026-12-22"}
+{"signal": "F4-0001213900-26-131837-buy", "ticker": "BRNX", "person": "Zimmerman Ofir", "source": "insider", "score": 0, "reasons": ["too small ($2,970)"], "date": "2026-12-22"}
+{"signal": "F4-0001213900-26-131836-buy", "ticker": "BRNX", "person": "Brenmiller Nir", "source": "insider", "score": 0, "reasons": ["too small ($3,001)"], "date": "2026-12-22"}
+{"signal": "F4-0001213900-26-131835-buy", "ticker": "BRNX", "person": "Brenmiller Doron", "source": "insider", "score": 0, "reasons": ["too small ($2,836)"], "date": "2026-12-22"}
+{"signal": "F4-0001213900-26-131834-buy", "ticker": "BRNX", "person": "Sasson Avi", "source": "insider", "score": 0, "reasons": ["too small ($3,076)"], "date": "2026-12-22"}
