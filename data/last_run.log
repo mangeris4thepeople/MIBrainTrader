@@ -1,18 +1,31 @@
-[21:01:53] [network] run start, mode=live
-[21:01:53] [house] 0 new electronic PTRs in the last 30 days
-[21:01:53] [house] 0 stock trades parsed
-[21:01:53] [senate] home 200, csrf found
-[21:01:53] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[21:01:53] [senate] 3 new electronic PTRs
-[21:01:54] [senate] 47 stock trades parsed
-[21:01:57] [insider] 146 recent Form 4 filings, 57 new
-[21:02:20] [insider] 4 open-market trades found (0 buys)
-[21:02:20] [network] 51 new signals saved
-[21:02:24] [network] 34 candidates scored, 5 cleared the bar of 75
-[21:02:24] [network]    93 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[21:02:24] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
-[21:02:24] [network]    78 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; 2 other buyer(s) in 30d +20
-[21:02:24] [network]    78 UBCP   insider  Glessner Gary W              director +8; $58,307 buy +5; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20
-[21:02:24] [network]    75 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20
-[21:02:24] [network] market closed: scored only, no orders
-[21:02:25] [network] run complete
+[14:33:49] [network] run start, mode=live
+[14:33:50] [house] 0 new electronic PTRs in the last 30 days
+[14:33:50] [house] 0 stock trades parsed
+[14:33:50] [senate] home 200, csrf found
+[14:33:50] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[14:33:51] [senate] 0 new electronic PTRs
+[14:33:51] [senate] 0 stock trades parsed
+[14:33:58] [insider] 176 recent Form 4 filings, 176 new
+[14:35:14] [insider] 38 open-market trades found (15 buys)
+[14:35:14] [network] 38 new signals saved
+[14:35:17] [network] 20 candidates scored, 10 cleared the bar of 75
+[14:35:17] [network]    93 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[14:35:17] [network]    88 CMCT   insider  Kuba Shaul                   director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20
+[14:35:17] [network]    88 CMCT   insider  Shemesh Avraham              director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20
+[14:35:17] [network]    88 CMCT   insider  RESSLER RICHARD S            director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20
+[14:35:17] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
+[14:35:17] [network]    85 TSM    insider  Hsu Kuo-Chin                 officer +10; $107,700 buy +10; fresh (<=3 days) +5; 29 other buyer(s) in 30d +20
+[14:35:17] [network]    78 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; 2 other buyer(s) in 30d +20
+[14:35:17] [network]    78 UBCP   insider  Glessner Gary W              director +8; $58,307 buy +5; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20
+[14:35:17] [network]    75 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20
+[14:35:17] [network]    75 GLSI   insider  Hallock Kenneth              senior exec (CEO and CFO) +15; $999,995 buy +15; fresh (<=3 days) +5
+[14:35:21] [sectors] GLSI: SIC 2834 -> Health care and biotech
+[14:35:21] [sectors] CMCT: SIC 6798 -> Real estate and REITs
+[14:35:21] [trader] skip BORR: sector cap: already 2 in Energy
+[14:35:22] [trader] BUY 157 CMCT @~$6.08 ($955) score 88: insider Kuba Shaul
+[14:35:22] [trader] BUY 2 TSM @~$341.69 ($683) score 85: insider Hsu Kuo-Chin
+[14:35:22] [trader] skip COFS: sector cap: already 2 in Banks and lenders
+[14:35:22] [trader] skip UBCP: sector cap: already 2 in Banks and lenders
+[14:35:22] [trader] skip RBCAA: sector cap: already 2 in Banks and lenders
+[14:35:23] [trader] BUY 125 GLSI @~$15.32 ($1,916) score 75: insider Hallock Kenneth
+[14:35:24] [network] run complete

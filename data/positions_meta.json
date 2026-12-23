@@ -17,6 +17,15 @@
   "signal": "F4-0001626076-26-000007-buy",
   "source": "insider"
  },
+ "CMCT": {
+  "date": "2026-12-23",
+  "entry": 6.08,
+  "person": "Kuba Shaul",
+  "qty": 157,
+  "score": 88,
+  "signal": "F4-0001601806-26-000009-buy",
+  "source": "insider"
+ },
  "CUBI": {
   "date": "2026-12-08",
   "entry": 72.67,
@@ -24,6 +33,15 @@
   "qty": 26,
   "score": 75,
   "signal": "F4-0001749894-26-000009-buy",
+  "source": "insider"
+ },
+ "GLSI": {
+  "date": "2026-12-23",
+  "entry": 15.32,
+  "person": "Hallock Kenneth",
+  "qty": 125,
+  "score": 75,
+  "signal": "F4-0001493152-26-057972-buy",
   "source": "insider"
  },
  "GPRE": {
@@ -96,6 +114,15 @@
   "qty": 15,
   "score": 80,
   "signal": "F4-0001666120-26-000051-buy",
+  "source": "insider"
+ },
+ "TSM": {
+  "date": "2026-12-23",
+  "entry": 341.69,
+  "person": "Hsu Kuo-Chin",
+  "qty": 2,
+  "score": 85,
+  "signal": "F4-0001046179-26-000882-buy",
   "source": "insider"
  }
 }
