@@ -1721,3 +1721,14 @@
 {"signal": "H-20035402-223", "ticker": "DIS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1406d) -10", "already up 24% since trade -25"], "date": "2026-12-23"}
 {"signal": "H-20035402-225", "ticker": "DIS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1252d) -10", "already up 55% since trade -25"], "date": "2026-12-23"}
 {"signal": "H-20035402-227", "ticker": "DIS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (2483d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-230", "ticker": "DIS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1601d) -10", "already up 25% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-232", "ticker": "DIS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1506d) -10", "already up 34% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-233", "ticker": "DIS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (943d) -10", "already up 34% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-234", "ticker": "DIS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1034d) -10", "already up 25% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-236", "ticker": "DIS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1398d) -10", "already up 33% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-240", "ticker": "YUM", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1398d) -10", "already up 29% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-241", "ticker": "YUM", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1383d) -10", "already up 33% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-243", "ticker": "YUM", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1380d) -10", "already up 33% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-245", "ticker": "YUM", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (972d) -10", "already up 17% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-246", "ticker": "YUM", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (943d) -10", "already up 21% since trade -25"], "date": "2026-12-23"}
+{"signal": "F4-0001475597-26-000268-buy", "ticker": "CODX", "person": "HRT FINANCIAL LP", "source": "insider", "score": 0, "reasons": ["too small ($1,694)"], "date": "2026-12-23"}
