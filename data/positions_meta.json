@@ -19,7 +19,7 @@
  },
  "CMCT": {
   "date": "2026-12-23",
-  "entry": 6.08,
+  "entry": 6.15,
   "person": "Kuba Shaul",
   "qty": 157,
   "score": 88,
@@ -33,15 +33,6 @@
   "qty": 26,
   "score": 75,
   "signal": "F4-0001749894-26-000009-buy",
-  "source": "insider"
- },
- "GLSI": {
-  "date": "2026-12-23",
-  "entry": 15.32,
-  "person": "Hallock Kenneth",
-  "qty": 125,
-  "score": 75,
-  "signal": "F4-0001493152-26-057972-buy",
   "source": "insider"
  },
  "GPRE": {
