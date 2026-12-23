@@ -203,6 +203,10 @@
   "sector": "Services and other",
   "sic": "7359"
  },
+ "ESOA": {
+  "sector": "Materials and construction",
+  "sic": "1623"
+ },
  "ETN": {
   "sector": "Industrials and manufacturing",
   "sic": "3590"

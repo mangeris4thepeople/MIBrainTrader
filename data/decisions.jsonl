@@ -1735,3 +1735,10 @@
 {"signal": "F4-0001510281-26-000570-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$694,365 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-23"}
 {"signal": "F4-0002162082-26-000010-buy", "ticker": "GAIA", "person": "Carson, LLC", "source": "insider", "score": 0, "reasons": ["price $1.27 under minimum"], "date": "2026-12-23"}
 {"signal": "F4-0001193125-26-507945-buy", "ticker": "N", "person": "Brookfield Corp Ltd.", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-23"}
+{"signal": "F4-0001510281-26-000571-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$101,653 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-23"}
+{"signal": "F4-0001104659-26-140492-buy", "ticker": "ESOA", "person": "REYNOLDS DOUGLAS V", "source": "insider", "score": 90, "reasons": ["senior exec (President) +15", "$101,001 buy +10", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-23"}
+{"signal": "F4-0001213900-26-132293-buy", "ticker": "BRNX", "person": "Zimmerman Ofir", "source": "insider", "score": 0, "reasons": ["too small ($1,669)"], "date": "2026-12-23"}
+{"signal": "F4-0001213900-26-132291-buy", "ticker": "BRNX", "person": "Brenmiller Nir", "source": "insider", "score": 0, "reasons": ["too small ($1,520)"], "date": "2026-12-23"}
+{"signal": "F4-0001213900-26-132290-buy", "ticker": "BRNX", "person": "Brenmiller Doron", "source": "insider", "score": 0, "reasons": ["too small ($2,914)"], "date": "2026-12-23"}
+{"signal": "F4-0001213900-26-132289-buy", "ticker": "BRNX", "person": "Sasson Avi", "source": "insider", "score": 0, "reasons": ["too small ($2,964)"], "date": "2026-12-23"}
+{"signal": "F4-0001104659-26-140490-buy", "ticker": "ESOA", "person": "REYNOLDS MARSHALL T", "source": "insider", "score": 88, "reasons": ["director +8", "$865,000 buy +15", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-23"}

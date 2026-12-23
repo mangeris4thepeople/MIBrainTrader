@@ -35,6 +35,15 @@
   "signal": "F4-0001749894-26-000009-buy",
   "source": "insider"
  },
+ "ESOA": {
+  "date": "2026-12-23",
+  "entry": 8.7,
+  "person": "REYNOLDS DOUGLAS V",
+  "qty": 110,
+  "score": 90,
+  "signal": "F4-0001104659-26-140492-buy",
+  "source": "insider"
+ },
  "GPRE": {
   "date": "2026-12-03",
   "entry": 12.2297,
