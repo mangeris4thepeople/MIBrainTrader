@@ -1575,3 +1575,76 @@
 {"signal": "F4-0001510281-26-000564-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$59,926 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-23"}
 {"signal": "F4-0001193125-26-507099-buy", "ticker": "PSUS", "person": "Bakst Evan", "source": "insider", "score": 68, "reasons": ["director +8", "$500,016 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-23"}
 {"signal": "F4-0001493152-26-058023-buy", "ticker": "TOFB", "person": "A-6684 Ltd.", "source": "insider", "score": 0, "reasons": ["too small ($6,210)"], "date": "2026-12-23"}
+{"signal": "H-20035402-0", "ticker": "ATVI", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1398d) -10", "already up 23% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-2", "ticker": "ATVI", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (1198d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-3", "ticker": "AYI", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1398d) -10", "already up 61% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-5", "ticker": "AYI", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (252d) -10", "already up 9% -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-6", "ticker": "MO", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1398d) -10", "already up 63% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-8", "ticker": "MO", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1744d) -10", "already up 53% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-9", "ticker": "MO", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (2441d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-10", "ticker": "AFCL", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (449d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-12", "ticker": "AME", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (743d) -10", "already up 25% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-14", "ticker": "AME", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1324d) -10", "already up 64% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-15", "ticker": "AME", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1198d) -10", "already up 55% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-17", "ticker": "ANTM", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (1744d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-18", "ticker": "T", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (2678d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-19", "ticker": "T", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (2408d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-21", "ticker": "T", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1219d) -10", "already up 71% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-22", "ticker": "T", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1539d) -10", "already up 51% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-23", "ticker": "T", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (1855d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-25", "ticker": "T", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (222d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-26", "ticker": "ATI", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (222d) -10", "already up 33% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-29", "ticker": "BAYRY", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (132d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-30", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (2678d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-31", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (488d) -10", "down -28% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-32", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (385d) -10", "down -22% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-33", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (1398d) -10", "down -23% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-34", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (743d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-35", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (943d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-36", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (769d) -10", "already up 15% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-37", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (1034d) -10", "down -20% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-38", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (1198d) -10", "down -24% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-40", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (2441d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-42", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (1744d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-43", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (144d) -10", "down -26% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-44", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (222d) -10", "down -30% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-45", "ticker": "BA", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (63d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-47", "ticker": "CIEN", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (109d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-48", "ticker": "CIEN", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (78d) -10", "down -31% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-52", "ticker": "CLX", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (1398d) -10", "down -32% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-55", "ticker": "KO", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 35, "reasons": ["slow filer (2678d) -10", "1 other buyer(s) in 30d +10"], "date": "2026-12-23"}
+{"signal": "H-20035402-57", "ticker": "KO", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 35, "reasons": ["slow filer (2379d) -10", "1 other buyer(s) in 30d +10"], "date": "2026-12-23"}
+{"signal": "H-20035402-58", "ticker": "KO", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 35, "reasons": ["slow filer (2483d) -10", "1 other buyer(s) in 30d +10"], "date": "2026-12-23"}
+{"signal": "H-20035402-59", "ticker": "CCK", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (743d) -10", "already up 37% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-61", "ticker": "DEO", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (806d) -10", "down -28% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-62", "ticker": "DEO", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (1034d) -10", "down -36% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-63", "ticker": "DEO", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (515d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-64", "ticker": "DOW", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (449d) -10", "already up 13% -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-65", "ticker": "DUK", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1744d) -10", "already up 20% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-66", "ticker": "DUK", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (2408d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-67", "ticker": "EQNR", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1198d) -10", "already up 19% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-68", "ticker": "EQNR", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1398d) -10", "already up 23% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-70", "ticker": "ES", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (357d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-71", "ticker": "ES", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (623d) -10", "already up 28% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-74", "ticker": "FN", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (183d) -10", "down -44% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-75", "ticker": "IT", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (1398d) -10", "down -49% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-76", "ticker": "IT", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (1198d) -10", "down -51% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-81", "ticker": "GS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (209d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-82", "ticker": "HD", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (1744d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-84", "ticker": "HD", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (2408d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-86", "ticker": "HD", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (2678d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-87", "ticker": "HD", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (196d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-88", "ticker": "HD", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (222d) -10", "already up 9% -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-89", "ticker": "IVZ", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (1398d) -10", "already up 57% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-90", "ticker": "KBR", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (183d) -10", "already up 16% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-91", "ticker": "KEY", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (78d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-92", "ticker": "KR", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (502d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-93", "ticker": "KR", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (515d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-94", "ticker": "KR", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (357d) -10", "already up 9% -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-98", "ticker": "MOS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (580d) -10", "down -36% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-99", "ticker": "MOS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (537d) -10", "down -39% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-100", "ticker": "MOS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (502d) -10", "down -28% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-101", "ticker": "MOS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 15, "reasons": ["slow filer (488d) -10", "down -30% since trade -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-102", "ticker": "MOS", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 25, "reasons": ["slow filer (357d) -10"], "date": "2026-12-23"}
+{"signal": "H-20035402-105", "ticker": "NEM", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (515d) -10", "already up 62% since trade -25"], "date": "2026-12-23"}
+{"signal": "H-20035402-107", "ticker": "NEM", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (566d) -10", "already up 93% since trade -25"], "date": "2026-12-23"}
