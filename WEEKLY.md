@@ -1,11 +1,11 @@
 # MIBrain Weekly Tally
 
-_Updated 2026-12-23 19:30 UTC. Paper account. Raw data: data/weekly/2026-W52.json_
+_Updated 2026-12-23 19:45 UTC. Paper account. Raw data: data/weekly/2026-W52.json_
 
 ## This week (2026-12-21 to 2026-12-25)
 
-- P&L $+274.55 over 3 trading days vs target $300
-- S&P 500 (SPY) this week: +0.74% (Friday to Friday close)
+- P&L $+277.45 over 3 trading days vs target $300
+- S&P 500 (SPY) this week: +0.75% (Friday to Friday close)
 - Trades opened 5, closed 1 (1 wins, 0 losses, win rate 100%), entries cancelled 1
 - Average win $+379.95, average loss n/a, realized $+379.95
 - Exits: take profit 1
@@ -15,37 +15,37 @@ _Updated 2026-12-23 19:30 UTC. Paper account. Raw data: data/weekly/2026-W52.jso
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| 85+ | 4 | 0 | 0 | $+0.00 | $+131.69 |
+| 85+ | 4 | 0 | 0 | $+0.00 | $+153.78 |
 | 75-84 | 1 | 1 | 1 | $+379.95 | $+0.00 |
 
 **By source**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| insider | 5 | 1 | 1 | $+379.95 | $+131.69 |
+| insider | 5 | 1 | 1 | $+379.95 | $+153.78 |
 
 **By insider type**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Senior exec | 3 | 1 | 1 | $+379.95 | $+55.21 |
-| Director | 1 | 0 | 0 | $+0.00 | $+65.94 |
-| Other officer | 1 | 0 | 0 | $+0.00 | $+10.54 |
+| Senior exec | 3 | 1 | 1 | $+379.95 | $+56.64 |
+| Director | 1 | 0 | 0 | $+0.00 | $+86.35 |
+| Other officer | 1 | 0 | 0 | $+0.00 | $+10.79 |
 
 **By sector**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Energy | 1 | 0 | 0 | $+0.00 | $+29.91 |
-| Real estate and REITs | 1 | 0 | 0 | $+0.00 | $+65.94 |
-| Technology | 1 | 0 | 0 | $+0.00 | $+10.54 |
+| Energy | 1 | 0 | 0 | $+0.00 | $+29.14 |
+| Real estate and REITs | 1 | 0 | 0 | $+0.00 | $+86.35 |
+| Technology | 1 | 0 | 0 | $+0.00 | $+10.79 |
 | Health care and biotech | 1 | 0 | 0 | $+0.00 | $+0.00 |
-| Materials and construction | 1 | 0 | 0 | $+0.00 | $+25.30 |
+| Materials and construction | 1 | 0 | 0 | $+0.00 | $+27.50 |
 | Insurance | 0 | 1 | 1 | $+379.95 | $+0.00 |
 
 ## Since start
 
-- P&L $-4,081.54 over 39 trading days vs target $3,900
+- P&L $-4,078.64 over 39 trading days vs target $3,900
 - Trades opened 62, closed 42 (7 wins, 35 losses, win rate 17%), entries cancelled 4
 - Average win $+253.97, average loss $-165.17, realized $-4,003.27
 - Exits: stop loss 32, take profit 5, time stop (47 days) 1, time stop (45 days) 4
@@ -55,45 +55,45 @@ _Updated 2026-12-23 19:30 UTC. Paper account. Raw data: data/weekly/2026-W52.jso
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| 75-84 | 23 | 14 | 4 | $-32.59 | $+196.78 |
-| 65-74 | 22 | 15 | 3 | $-1,285.14 | $+85.68 |
-| 85+ | 17 | 8 | 0 | $-1,737.28 | $+151.61 |
+| 75-84 | 23 | 14 | 4 | $-32.59 | $+188.94 |
+| 65-74 | 22 | 15 | 3 | $-1,285.14 | $+85.10 |
+| 85+ | 17 | 8 | 0 | $-1,737.28 | $+159.64 |
 | unknown | 0 | 5 | 0 | $-948.26 | $+0.00 |
 
 **By source**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| insider | 62 | 37 | 7 | $-3,055.01 | $+434.07 |
+| insider | 62 | 37 | 7 | $-3,055.01 | $+433.68 |
 | unknown | 0 | 5 | 0 | $-948.26 | $+0.00 |
 
 **By insider type**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Senior exec | 34 | 20 | 3 | $-2,230.94 | $+91.31 |
-| Director | 22 | 14 | 4 | $-554.59 | $+276.22 |
+| Senior exec | 34 | 20 | 3 | $-2,230.94 | $+87.92 |
+| Director | 22 | 14 | 4 | $-554.59 | $+287.30 |
 | 10% owner | 3 | 3 | 0 | $-269.48 | $+0.00 |
-| Other officer | 3 | 0 | 0 | $+0.00 | $+66.54 |
+| Other officer | 3 | 0 | 0 | $+0.00 | $+58.46 |
 | Unknown | 0 | 5 | 0 | $-948.26 | $+0.00 |
 
 **By sector**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Technology | 10 | 4 | 1 | $-177.95 | $-58.31 |
+| Technology | 10 | 4 | 1 | $-177.95 | $-61.89 |
 | Health care and biotech | 7 | 6 | 4 | $+682.86 | $+0.00 |
-| Banks and lenders | 7 | 4 | 0 | $-491.34 | $-93.69 |
-| Retail and distribution | 6 | 5 | 0 | $-950.44 | $-43.04 |
-| Energy | 6 | 3 | 0 | $-663.89 | $+151.82 |
-| Real estate and REITs | 5 | 3 | 0 | $-489.92 | $+65.94 |
-| Unknown | 4 | 7 | 0 | $-1,298.37 | $+320.40 |
-| Transport and autos | 3 | 1 | 0 | $-114.32 | $-76.19 |
-| Industrials and manufacturing | 3 | 2 | 0 | $-372.72 | $+56.00 |
-| Materials and construction | 3 | 1 | 0 | $-154.86 | $+25.30 |
+| Banks and lenders | 7 | 4 | 0 | $-491.34 | $-93.08 |
+| Retail and distribution | 6 | 5 | 0 | $-950.44 | $-46.72 |
+| Energy | 6 | 3 | 0 | $-663.89 | $+138.28 |
+| Real estate and REITs | 5 | 3 | 0 | $-489.92 | $+86.35 |
+| Unknown | 4 | 7 | 0 | $-1,298.37 | $+323.94 |
+| Transport and autos | 3 | 1 | 0 | $-114.32 | $-77.91 |
+| Industrials and manufacturing | 3 | 2 | 0 | $-372.72 | $+47.67 |
+| Materials and construction | 3 | 1 | 0 | $-154.86 | $+27.50 |
 | Services and other | 2 | 2 | 1 | $+12.96 | $+0.00 |
 | Insurance | 2 | 2 | 1 | $+260.25 | $+0.00 |
 | Blank check shells (SPACs) | 1 | 0 | 0 | $+0.00 | $+0.00 |
 | Media and telecom | 1 | 1 | 0 | $-70.33 | $+0.00 |
 | Utilities | 1 | 1 | 0 | $-175.20 | $+0.00 |
-| Food and beverage | 1 | 0 | 0 | $+0.00 | $+85.84 |
+| Food and beverage | 1 | 0 | 0 | $+0.00 | $+89.54 |

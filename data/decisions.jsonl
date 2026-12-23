@@ -1744,3 +1744,5 @@
 {"signal": "F4-0001104659-26-140490-buy", "ticker": "ESOA", "person": "REYNOLDS MARSHALL T", "source": "insider", "score": 88, "reasons": ["director +8", "$865,000 buy +15", "fresh (<=3 days) +5", "2 other buyer(s) in 30d +20"], "date": "2026-12-23"}
 {"signal": "F4-0001785329-26-000019-buy", "ticker": "FRME", "person": "KELLOGG CLARK C", "source": "insider", "score": 0, "reasons": ["too small ($14,778)"], "date": "2026-12-23"}
 {"signal": "F4-0000945621-26-001630-buy", "ticker": "N", "person": "Mento Daniel John", "source": "insider", "score": 65, "reasons": ["fresh (<=3 days) +5", "6 other buyer(s) in 30d +20"], "date": "2026-12-23"}
+{"signal": "F4-0001493152-26-058094-buy", "ticker": "RCT", "person": "Kunz Hans Rudolf", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-23"}
+{"signal": "F4-0001493152-26-058093-buy", "ticker": "RCT", "person": "Senn Nikolaus Beat", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-23"}

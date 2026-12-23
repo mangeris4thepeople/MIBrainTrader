@@ -1,25 +1,24 @@
-[19:29:30] [network] run start, mode=live
-[19:29:30] [house] 0 new electronic PTRs in the last 30 days
-[19:29:30] [house] 0 stock trades parsed
-[19:29:30] [senate] home 403, csrf missing
-[19:29:31] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[19:29:31] [senate] report list failed: 403
-[19:29:31] [senate] 0 new electronic PTRs
-[19:29:31] [senate] 0 stock trades parsed
-[19:29:40] [insider] 214 recent Form 4 filings, 42 new
-[19:29:58] [insider] 1 open-market trades found (1 buys)
-[19:29:58] [network] 1 new signals saved
-[19:30:00] [network] 9 candidates scored, 8 cleared the bar of 75
-[19:30:00] [network]    93 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[19:30:00] [network]    88 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[19:30:00] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
-[19:30:00] [network]    78 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; 2 other buyer(s) in 30d +20
-[19:30:00] [network]    78 UBCP   insider  Glessner Gary W              director +8; $58,307 buy +5; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20
-[19:30:00] [network]    78 CMCT   insider  Shemesh Avraham              director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
-[19:30:00] [network]    78 CMCT   insider  RESSLER RICHARD S            director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
-[19:30:00] [network]    75 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20
-[19:30:02] [trader] skip BORR: sector cap: already 2 in Energy
-[19:30:02] [trader] skip COFS: sector cap: already 2 in Banks and lenders
-[19:30:02] [trader] skip UBCP: sector cap: already 2 in Banks and lenders
-[19:30:02] [trader] skip RBCAA: sector cap: already 2 in Banks and lenders
-[19:30:04] [network] run complete
+[19:45:07] [network] run start, mode=live
+[19:45:07] [house] 0 new electronic PTRs in the last 30 days
+[19:45:07] [house] 0 stock trades parsed
+[19:45:07] [senate] home 200, csrf found
+[19:45:08] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[19:45:08] [senate] 0 new electronic PTRs
+[19:45:08] [senate] 0 stock trades parsed
+[19:45:19] [insider] 217 recent Form 4 filings, 42 new
+[19:45:35] [insider] 2 open-market trades found (2 buys)
+[19:45:35] [network] 2 new signals saved
+[19:45:36] [network] 10 candidates scored, 8 cleared the bar of 75
+[19:45:36] [network]    93 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[19:45:36] [network]    88 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[19:45:36] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
+[19:45:36] [network]    78 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; 2 other buyer(s) in 30d +20
+[19:45:36] [network]    78 UBCP   insider  Glessner Gary W              director +8; $58,307 buy +5; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20
+[19:45:36] [network]    78 CMCT   insider  Shemesh Avraham              director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
+[19:45:36] [network]    78 CMCT   insider  RESSLER RICHARD S            director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
+[19:45:36] [network]    75 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20
+[19:45:37] [trader] skip BORR: sector cap: already 2 in Energy
+[19:45:37] [trader] skip COFS: sector cap: already 2 in Banks and lenders
+[19:45:37] [trader] skip UBCP: sector cap: already 2 in Banks and lenders
+[19:45:37] [trader] skip RBCAA: sector cap: already 2 in Banks and lenders
+[19:45:39] [network] run complete
