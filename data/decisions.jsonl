@@ -1574,3 +1574,4 @@
 {"signal": "F4-0001510281-26-000566-buy", "ticker": "DSM", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($5,764)"], "date": "2026-12-23"}
 {"signal": "F4-0001510281-26-000564-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$59,926 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-23"}
 {"signal": "F4-0001193125-26-507099-buy", "ticker": "PSUS", "person": "Bakst Evan", "source": "insider", "score": 68, "reasons": ["director +8", "$500,016 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-23"}
+{"signal": "F4-0001493152-26-058023-buy", "ticker": "TOFB", "person": "A-6684 Ltd.", "source": "insider", "score": 0, "reasons": ["too small ($6,210)"], "date": "2026-12-23"}

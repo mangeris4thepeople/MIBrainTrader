@@ -1,27 +1,28 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-23 14:35 UTC. Paper account, no real money._
+_Updated 2026-12-23 14:50 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,853.85 | $+9.70 | $-4,146.15 (-4.15%) | $-106.31 | $100 |
+| $95,911.66 | $+67.51 | $-4,088.34 (-4.09%) | $-104.83 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $177.33 | $-10.24 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $37.24 | $-95.55 | insider Penn Kevin S. (score 78) |
-| CUBI | 26 | $72.67 | $70.78 | $-49.14 | insider Sidhu Samvir S. (score 75) |
-| GPRE | 238 | $12.23 | $12.56 | $+78.61 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.03 | $+88.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.71 | $+86.58 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $44.57 | $+24.08 | insider Foran Joseph Wm (score 90) |
+| AN | 16 | $177.97 | $176.60 | $-21.84 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $37.37 | $-89.18 | insider Penn Kevin S. (score 78) |
+| CUBI | 26 | $72.67 | $70.72 | $-50.57 | insider Sidhu Samvir S. (score 75) |
+| GPRE | 238 | $12.23 | $12.68 | $+107.17 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $5.05 | $+98.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.76 | $+92.50 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $44.58 | $+24.30 | insider Foran Joseph Wm (score 90) |
 | NTB | 27 | $52.95 | $51.03 | $-51.84 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $6.25 | $+199.49 | insider Ladd Robert T. (score 75) |
+| SCM | 341 | $5.67 | $6.25 | $+197.78 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.95 | $-5.96 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $126.04 | $-23.10 | insider Cannon-Brookes Michael (score 80) |
+| TEAM | 15 | $127.58 | $127.01 | $-8.55 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $345.36 | $+6.98 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 61
@@ -29,12 +30,13 @@ _Updated 2026-12-23 14:35 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 68
-- Insider buys: 1500
+- Insider buys: 1501
 - Sells tracked: 3192
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-23 | TOFB | 0 | A-6684 Ltd. | too small ($6,210) |
 | 2026-12-23 | PSUS | 68 | Bakst Evan | director +8; $500,016 buy +15; fresh (<=3 days) +5 |
 | 2026-12-23 | GF | 40 | Saba Capital Management, L.P. | fund 10% owner -10; $59,926 buy +5; fresh (<=3 days) +5 |
 | 2026-12-23 | DSM | 0 | Saba Capital Management, L.P. | too small ($5,764) |
@@ -59,9 +61,3 @@ _Updated 2026-12-23 14:35 UTC. Paper account, no real money._
 | 2026-12-22 | HYBB | 25 | John Boozman | slow filer (42d) -10 |
 | 2026-12-22 | GEM | 25 | John Boozman | slow filer (42d) -10 |
 | 2026-12-22 | JMBS | 25 | John Boozman | slow filer (42d) -10 |
-| 2026-12-22 | GIGB | 25 | John Boozman | slow filer (42d) -10 |
-
-## This run
-- opened CMCT (score 88)
-- opened TSM (score 85)
-- opened GLSI (score 75)
