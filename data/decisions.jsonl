@@ -1733,3 +1733,4 @@
 {"signal": "H-20035402-246", "ticker": "YUM", "person": "Lucia Kay Ms McBath", "source": "congress", "score": 0, "reasons": ["slow filer (943d) -10", "already up 21% since trade -25"], "date": "2026-12-23"}
 {"signal": "F4-0001475597-26-000268-buy", "ticker": "CODX", "person": "HRT FINANCIAL LP", "source": "insider", "score": 0, "reasons": ["too small ($1,694)"], "date": "2026-12-23"}
 {"signal": "F4-0001510281-26-000570-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 50, "reasons": ["fund 10% owner -10", "$694,365 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-23"}
+{"signal": "F4-0002162082-26-000010-buy", "ticker": "GAIA", "person": "Carson, LLC", "source": "insider", "score": 0, "reasons": ["price $1.27 under minimum"], "date": "2026-12-23"}
