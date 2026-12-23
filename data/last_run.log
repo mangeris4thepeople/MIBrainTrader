@@ -1,24 +1,24 @@
-[18:11:47] [network] run start, mode=live
-[18:11:47] [house] 0 new electronic PTRs in the last 30 days
-[18:11:47] [house] 0 stock trades parsed
-[18:11:48] [senate] home 200, csrf found
-[18:11:48] [senate] agreement 403 -> https://efdsearch.senate.gov/search/
-[18:11:48] [senate] 0 new electronic PTRs
-[18:11:48] [senate] 0 stock trades parsed
-[18:11:52] [insider] 187 recent Form 4 filings, 32 new
-[18:12:09] [insider] 0 open-market trades found (0 buys)
-[18:12:09] [network] 0 new signals saved
-[18:12:10] [network] 8 candidates scored, 8 cleared the bar of 75
-[18:12:10] [network]    93 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[18:12:10] [network]    88 CMCT   insider  Shemesh Avraham              director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20
-[18:12:10] [network]    88 CMCT   insider  RESSLER RICHARD S            director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20
-[18:12:10] [network]    88 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[18:12:10] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
-[18:12:10] [network]    78 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; 2 other buyer(s) in 30d +20
-[18:12:10] [network]    78 UBCP   insider  Glessner Gary W              director +8; $58,307 buy +5; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20
-[18:12:10] [network]    75 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20
-[18:12:11] [trader] skip BORR: sector cap: already 2 in Energy
-[18:12:11] [trader] skip COFS: sector cap: already 2 in Banks and lenders
-[18:12:11] [trader] skip UBCP: sector cap: already 2 in Banks and lenders
-[18:12:11] [trader] skip RBCAA: sector cap: already 2 in Banks and lenders
-[18:12:12] [network] run complete
+[18:27:14] [network] run start, mode=live
+[18:27:15] [house] 0 new electronic PTRs in the last 30 days
+[18:27:15] [house] 0 stock trades parsed
+[18:27:15] [senate] home 200, csrf found
+[18:27:15] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[18:27:16] [senate] 0 new electronic PTRs
+[18:27:16] [senate] 0 stock trades parsed
+[18:27:24] [insider] 186 recent Form 4 filings, 33 new
+[18:27:39] [insider] 1 open-market trades found (0 buys)
+[18:27:39] [network] 1 new signals saved
+[18:27:40] [network] 8 candidates scored, 8 cleared the bar of 75
+[18:27:40] [network]    93 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[18:27:40] [network]    88 CMCT   insider  Shemesh Avraham              director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20
+[18:27:40] [network]    88 CMCT   insider  RESSLER RICHARD S            director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20
+[18:27:40] [network]    88 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
+[18:27:40] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
+[18:27:40] [network]    78 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; 2 other buyer(s) in 30d +20
+[18:27:40] [network]    78 UBCP   insider  Glessner Gary W              director +8; $58,307 buy +5; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20
+[18:27:40] [network]    75 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20
+[18:27:41] [trader] skip BORR: sector cap: already 2 in Energy
+[18:27:41] [trader] skip COFS: sector cap: already 2 in Banks and lenders
+[18:27:41] [trader] skip UBCP: sector cap: already 2 in Banks and lenders
+[18:27:41] [trader] skip RBCAA: sector cap: already 2 in Banks and lenders
+[18:27:42] [network] run complete
