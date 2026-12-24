@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-23 21:03 UTC. Paper account, no real money._
+_Updated 2026-12-24 14:36 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,959.62 | $+115.47 | $-4,040.38 (-4.04%) | $-103.60 | $100 |
+| $96,065.99 | $+133.78 | $-3,934.01 (-3.93%) | $-98.35 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $175.84 | $-34.08 | insider Szlosek Thomas A (score 90) |
-| BLBD | 49 | $39.19 | $38.01 | $-57.82 | insider Penn Kevin S. (score 78) |
-| CMCT | 157 | $6.15 | $6.83 | $+106.76 | insider Kuba Shaul (score 88) |
-| CUBI | 26 | $72.67 | $71.49 | $-30.68 | insider Sidhu Samvir S. (score 75) |
+| AN | 16 | $177.97 | $175.29 | $-42.88 | insider Szlosek Thomas A (score 90) |
+| BLBD | 49 | $39.19 | $38.25 | $-46.06 | insider Penn Kevin S. (score 78) |
+| CMCT | 157 | $6.15 | $6.89 | $+116.97 | insider Kuba Shaul (score 88) |
+| CUBI | 26 | $72.67 | $71.85 | $-21.32 | insider Sidhu Samvir S. (score 75) |
 | ESOA | 110 | $8.70 | $9.01 | $+34.10 | insider REYNOLDS DOUGLAS V (score 90) |
-| GPRE | 238 | $12.23 | $12.35 | $+28.63 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.02 | $+84.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.81 | $+100.64 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $44.77 | $+28.48 | insider Foran Joseph Wm (score 90) |
-| NTB | 27 | $52.95 | $51.09 | $-50.22 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $6.14 | $+160.27 | insider Ladd Robert T. (score 75) |
+| GPRE | 238 | $12.23 | $12.39 | $+38.15 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $5.03 | $+88.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.78 | $+96.20 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $44.91 | $+31.56 | insider Foran Joseph Wm (score 90) |
+| NTB | 27 | $52.95 | $51.50 | $-39.15 | insider Lynch Mark T (score 68) |
+| SCM | 341 | $5.67 | $6.13 | $+156.86 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.95 | $-5.96 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $125.33 | $-33.75 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $350.03 | $+16.32 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $129.49 | $+28.65 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $350.87 | $+18.00 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
@@ -32,12 +32,23 @@ _Updated 2026-12-23 21:03 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 224
-- Insider buys: 1516
-- Sells tracked: 3303
+- Insider buys: 1527
+- Sells tracked: 3345
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-24 | PRLD | 73 | ORBIMED ADVISORS LLC | director +8; $8,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10; already up 12% -10 |
+| 2026-12-24 | PRLD | 73 | Bonita David P | director +8; $8,000,000 buy +20; fresh (<=3 days) +5; 1 other buyer(s) in 30d +10; already up 12% -10 |
+| 2026-12-24 | TEAM | 80 | Cannon-Brookes Michael | senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20; fresh (<=3 days) +5 |
+| 2026-12-24 | GRSD | 0 | Gillespie Charles | too small ($0) |
+| 2026-12-24 | PINE | 50 | CTO Realty Growth, Inc. | 10% owner +5; fresh (<=3 days) +5 |
+| 2026-12-24 | RAVE | 0 | Rooney Jay | price $2.47 under minimum |
+| 2026-12-24 | GECC | 0 | Great Elm Group, Inc. | too small ($0) |
+| 2026-12-24 | BPRE | 73 | KAMFAR RAMIN | director +8; $2,482,806 buy +20; fresh (<=3 days) +5 |
+| 2026-12-24 | JUSH | 70 | Cacioppo James | senior exec (Chief Executive Officer) +15; $123,000 buy +10; fresh (<=3 days) +5 |
+| 2026-12-24 | API | 65 | Zhao Bin | senior exec (Chief Executive Officer) +15; $95,182 buy +5; fresh (<=3 days) +5 |
+| 2026-12-24 | NGTF | 0 | CHAN JIMMY | insider trade too old |
 | 2026-12-23 | RCT | 0 | Senn Nikolaus Beat | insider trade too old |
 | 2026-12-23 | RCT | 0 | Kunz Hans Rudolf | insider trade too old |
 | 2026-12-23 | N | 65 | Mento Daniel John | fresh (<=3 days) +5; 6 other buyer(s) in 30d +20 |
@@ -52,14 +63,3 @@ _Updated 2026-12-23 21:03 UTC. Paper account, no real money._
 | 2026-12-23 | N | 0 | Brookfield Corp Ltd. | insider trade too old |
 | 2026-12-23 | GAIA | 0 | Carson, LLC | price $1.27 under minimum |
 | 2026-12-23 | MXF | 50 | Saba Capital Management, L.P. | fund 10% owner -10; $694,365 buy +15; fresh (<=3 days) +5 |
-| 2026-12-23 | CODX | 0 | HRT FINANCIAL LP | too small ($1,694) |
-| 2026-12-23 | YUM | 0 | Lucia Kay Ms McBath | slow filer (943d) -10; already up 21% since trade -25 |
-| 2026-12-23 | YUM | 0 | Lucia Kay Ms McBath | slow filer (972d) -10; already up 17% since trade -25 |
-| 2026-12-23 | YUM | 0 | Lucia Kay Ms McBath | slow filer (1380d) -10; already up 33% since trade -25 |
-| 2026-12-23 | YUM | 0 | Lucia Kay Ms McBath | slow filer (1383d) -10; already up 33% since trade -25 |
-| 2026-12-23 | YUM | 0 | Lucia Kay Ms McBath | slow filer (1398d) -10; already up 29% since trade -25 |
-| 2026-12-23 | DIS | 0 | Lucia Kay Ms McBath | slow filer (1398d) -10; already up 33% since trade -25 |
-| 2026-12-23 | DIS | 0 | Lucia Kay Ms McBath | slow filer (1034d) -10; already up 25% since trade -25 |
-| 2026-12-23 | DIS | 0 | Lucia Kay Ms McBath | slow filer (943d) -10; already up 34% since trade -25 |
-| 2026-12-23 | DIS | 0 | Lucia Kay Ms McBath | slow filer (1506d) -10; already up 34% since trade -25 |
-| 2026-12-23 | DIS | 0 | Lucia Kay Ms McBath | slow filer (1601d) -10; already up 25% since trade -25 |
