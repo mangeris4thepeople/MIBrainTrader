@@ -1,11 +1,11 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-24 18:10 UTC. Paper account, no real money._
+_Updated 2026-12-25 06:42 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,140.24 | $+208.03 | $-3,859.76 (-3.86%) | $-96.49 | $100 |
+| $96,140.02 | $+207.81 | $-3,859.98 (-3.86%) | $-94.15 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -21,10 +21,10 @@ _Updated 2026-12-24 18:10 UTC. Paper account, no real money._
 | MTDR | 22 | $43.48 | $45.35 | $+41.24 | insider Foran Joseph Wm (score 90) |
 | NTB | 27 | $52.95 | $51.32 | $-44.01 | insider Lynch Mark T (score 68) |
 | SCM | 341 | $5.67 | $6.12 | $+153.45 | insider Ladd Robert T. (score 75) |
-| SCQC | 149 | $9.99 | $9.95 | $-5.96 |   (score ?) |
-| SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
+| SCQC | 149 | $9.99 | $9.95 | $-6.71 |   (score ?) |
+| SCQCW | 149 | $0.00 | $0.03 | $+3.99 |   (score ?) |
 | TEAM | 15 | $127.58 | $128.68 | $+16.50 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $347.79 | $+11.84 | insider Hsu Kuo-Chin (score 85) |
+| TSM | 2 | $341.87 | $348.11 | $+12.48 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62

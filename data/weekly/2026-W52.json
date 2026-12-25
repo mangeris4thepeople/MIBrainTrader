@@ -3,16 +3,17 @@
   "week": "2026-W52",
   "from": "2026-12-21",
   "to": "2026-12-25",
-  "trading_days": 4,
+  "trading_days": 5,
   "start_equity": 95643.91,
-  "end_equity": 96140.24,
-  "pnl": 496.33,
-  "target": 400.0,
+  "end_equity": 96140.02,
+  "pnl": 496.11,
+  "target": 500.0,
   "daily_equity": {
    "2026-12-21": 95884.42,
    "2026-12-22": 95844.33,
    "2026-12-23": 95959.62,
-   "2026-12-24": 96140.24
+   "2026-12-24": 96140.24,
+   "2026-12-25": 96140.02
   },
   "spy_daily": {
    "2026-12-21": 0.0043,
@@ -58,7 +59,7 @@
   "avg_win": 379.95,
   "avg_loss": null,
   "realized": 379.95,
-  "unrealized_open": 233.02,
+  "unrealized_open": 233.66,
   "exits": {
    "take profit": 1
   },
@@ -68,7 +69,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 233.02
+    "open_pnl": 233.66
    },
    "75-84": {
     "opened": 1,
@@ -84,7 +85,7 @@
     "closed": 1,
     "wins": 1,
     "realized": 379.95,
-    "open_pnl": 233.02
+    "open_pnl": 233.66
    }
   },
   "by_role": {
@@ -107,7 +108,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 11.84
+    "open_pnl": 12.48
    }
   },
   "by_sector": {
@@ -130,7 +131,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 11.84
+    "open_pnl": 12.48
    },
    "Health care and biotech": {
     "opened": 1,
@@ -168,7 +169,7 @@
   "avg_win": 253.97,
   "avg_loss": -165.17,
   "realized": -4003.27,
-  "unrealized_open": 779.21,
+  "unrealized_open": 779.85,
   "exits": {
    "stop loss": 32,
    "take profit": 5,
@@ -188,7 +189,7 @@
     "closed": 8,
     "wins": 0,
     "realized": -1737.28,
-    "open_pnl": 343.97
+    "open_pnl": 344.61
    },
    "75-84": {
     "opened": 23,
@@ -211,7 +212,7 @@
     "closed": 37,
     "wins": 7,
     "realized": -3055.01,
-    "open_pnl": 779.21
+    "open_pnl": 779.85
    },
    "unknown": {
     "opened": 0,
@@ -248,7 +249,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 28.57
+    "open_pnl": 29.21
    },
    "Unknown": {
     "opened": 0,
@@ -285,7 +286,7 @@
     "closed": 4,
     "wins": 1,
     "realized": -177.95,
-    "open_pnl": 61.34
+    "open_pnl": 61.98
    },
    "Unknown": {
     "opened": 4,
@@ -378,7 +379,7 @@
    "money cap": 16,
    "red-day brake": 115
   },
-  "pnl": -3859.76,
-  "trading_days": 40
+  "pnl": -3859.98,
+  "trading_days": 41
  }
 }

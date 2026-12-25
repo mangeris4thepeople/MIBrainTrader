@@ -1,22 +1,19 @@
-[18:10:26] [network] run start, mode=live
-[18:10:26] [house] 0 new electronic PTRs in the last 30 days
-[18:10:26] [house] 0 stock trades parsed
-[18:10:26] [senate] home 200, csrf found
-[18:10:27] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[18:10:27] [senate] 0 new electronic PTRs
-[18:10:27] [senate] 0 stock trades parsed
-[18:10:28] [insider] 154 recent Form 4 filings, 0 new
-[18:10:28] [insider] 0 open-market trades found (0 buys)
-[18:10:28] [network] 0 new signals saved
-[18:10:30] [network] 9 candidates scored, 9 cleared the bar of 75
-[18:10:30] [network]    93 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[18:10:30] [network]    88 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20
-[18:10:30] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
-[18:10:30] [network]    80 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20; fresh (<=3 days) +5
-[18:10:30] [network]    78 COFS   insider  Burrough Eric E              director +8; $160,654 buy +10; 2 other buyer(s) in 30d +20
-[18:10:30] [network]    78 UBCP   insider  Glessner Gary W              director +8; $58,307 buy +5; fresh (<=3 days) +5; 6 other buyer(s) in 30d +20
-[18:10:30] [network]    78 CMCT   insider  Shemesh Avraham              director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
-[18:10:30] [network]    78 CMCT   insider  RESSLER RICHARD S            director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
-[18:10:30] [network]    75 RBCAA  insider  TRAGER STEVE                 senior exec (EXECUTIVE CHAIR & CEO) +15; $46,345,351 buy +20
-[18:10:30] [network] market closed: scored only, no orders
-[18:10:32] [network] run complete
+[06:42:17] [network] run start, mode=live
+[06:42:17] [house] 0 new electronic PTRs in the last 30 days
+[06:42:17] [house] 0 stock trades parsed
+[06:42:17] [senate] home 200, csrf found
+[06:42:18] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[06:42:18] [senate] 0 new electronic PTRs
+[06:42:18] [senate] 0 stock trades parsed
+[06:42:19] [insider] 154 recent Form 4 filings, 0 new
+[06:42:19] [insider] 0 open-market trades found (0 buys)
+[06:42:19] [network] 0 new signals saved
+[06:42:21] [network] 9 candidates scored, 6 cleared the bar of 75
+[06:42:21] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
+[06:42:21] [network]    85 MTDR   insider  Foran Joseph Wm              senior exec (Chairman and CEO) +15; $190,475 buy +10; 2 other buyer(s) in 30d +20
+[06:42:21] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
+[06:42:21] [network]    80 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20; fresh (<=3 days) +5
+[06:42:21] [network]    78 CMCT   insider  Shemesh Avraham              director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
+[06:42:21] [network]    78 CMCT   insider  RESSLER RICHARD S            director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
+[06:42:21] [network] market closed: scored only, no orders
+[06:42:22] [network] run complete
