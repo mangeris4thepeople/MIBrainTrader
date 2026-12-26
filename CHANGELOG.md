@@ -2,6 +2,31 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2026-12-26 (week 2026-W52, Dec 21 to Dec 25)
+
+**No changes. Only one trade closed this week, nothing new reaches 10 closed trades in any slice, and the market explains nearly all of the gain.**
+
+The numbers:
+- Week P&L $+496.11 vs a $500 target. The tally counts Dec 25 as a trading day, but markets were closed for Christmas, so on the 4 real trading days the target was $400 and the week beat it. Equity $95,643.91 to $96,140.02 (+0.52%). Since start $-3,859.98 over 41 days.
+- S&P 500 (SPY) Dec 18 close 727.39 to Dec 24 close 740.23, +1.76%. With roughly $25,000 in stocks, the market alone was worth about $+440, so the picks added only about $+60 on top. The market explains the week.
+- Opened 4 that filled: MTDR 90, CMCT 88, TSM 85, ESOA 90 (all 1% size under the 85+ rule, all open, together $+233.66 at the Dec 24 close; CMCT alone $+160). GLSI 75 did not fill inside the 1.5% cap and was cancelled (it closed Dec 24 at 15.88 vs the 15.55 limit, so the cap cost little).
+- Closed 1: LMND (score 80) hit its 20% take profit, $+379.95. 1 win, 0 losses.
+- Lifetime closed 42: 7 wins, 35 losses (17%). Average win $+253.97 vs average loss $-165.17, so the break-even win rate is about 39%.
+- Buys under the Dec 5 rules (75+), 13 filled: 4 closed (CLF, CTRN, DAKT stop losses, LMND take profit, together $-136), 9 open (together about $+438 at the Dec 24 close). About $+300 overall. Encouraging, still too few to judge.
+
+Blocked buys (15 this week, all sector cap). Move from the first block day close to the Dec 24 close (Yahoo daily prices), SPY over the same days in brackets:
+- Banks (COFS, RBCAA from Dec 21; UBCP from Dec 22; held CUBI and NTB): COFS +0.8%, RBCAA +0.7% (SPY +1.2%), UBCP -0.3% (SPY +1.6%).
+- Energy (BORR 93 from Dec 22; held GPRE and MTDR): -2.4% (SPY +1.6%).
+- Brokers (SF, blocked Dec 21 only, before the SPAC sector fix): +0.9% (SPY +1.2%).
+- At normal sizes these blocked buys would have netted roughly $0. All five trailed SPY. The cap neither helped nor hurt in dollars this week.
+- Red-day brake and cooldown did not fire (SPY never fell 1% in a day).
+
+Slices: every slice touched this week has 0 or 1 closed trades, so the Dec 19 readings stand. The 85+ size cut has 4 buys since Dec 19 (MTDR, CMCT, TSM, ESOA), none closed yet.
+
+Considered and NOT applied: no scorer weight, minimum score, size or filter change. No slice has new evidence (10+ closed trades) pointing anywhere, and the hard limits (paper only, 8% stop, 25 positions, 6 buys a day, 3% loss halt, red-day brake, sector cap 2, 1.5% entry cap) are unchanged.
+
+Tests: no code changed. python -m pytest -q, 28 passed.
+
 ## 2026-12-22, later the same day (Doug picked option 2 on the SPAC leftover)
 
 **One change: blank check shells (SEC code 6770, SPACs) are now their own sector instead of "Brokers and asset managers". No risk limit touched.**
