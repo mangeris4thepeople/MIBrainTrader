@@ -1,19 +1,18 @@
-[16:39:26] [network] run start, mode=live
-[16:39:27] [house] 0 new electronic PTRs in the last 30 days
-[16:39:27] [house] 0 stock trades parsed
-[16:39:27] [senate] home 403, csrf missing
-[16:39:27] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
-[16:39:27] [senate] report list failed: 403
-[16:39:27] [senate] 0 new electronic PTRs
-[16:39:27] [senate] 0 stock trades parsed
-[16:39:28] [insider] 193 recent Form 4 filings, 38 new
-[16:39:42] [insider] 0 open-market trades found (0 buys)
-[16:39:42] [network] 0 new signals saved
-[16:39:43] [network] 5 candidates scored, 5 cleared the bar of 75
-[16:39:43] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
-[16:39:43] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
-[16:39:43] [network]    78 CMCT   insider  Shemesh Avraham              director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
-[16:39:43] [network]    78 CMCT   insider  RESSLER RICHARD S            director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
-[16:39:43] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
-[16:39:45] [trader] skip BORR: sector cap: already 2 in Energy
-[16:39:47] [network] run complete
+[16:54:49] [network] run start, mode=live
+[16:54:50] [house] 0 new electronic PTRs in the last 30 days
+[16:54:50] [house] 0 stock trades parsed
+[16:54:50] [senate] home 200, csrf found
+[16:54:50] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[16:54:51] [senate] 0 new electronic PTRs
+[16:54:51] [senate] 0 stock trades parsed
+[16:54:55] [insider] 197 recent Form 4 filings, 19 new
+[16:55:01] [insider] 1 open-market trades found (0 buys)
+[16:55:01] [network] 1 new signals saved
+[16:55:02] [network] 5 candidates scored, 5 cleared the bar of 75
+[16:55:02] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
+[16:55:02] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
+[16:55:02] [network]    78 CMCT   insider  Shemesh Avraham              director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
+[16:55:02] [network]    78 CMCT   insider  RESSLER RICHARD S            director +8; $2,553,932 buy +20; 2 other buyer(s) in 30d +20; already up 14% -10
+[16:55:02] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
+[16:55:06] [trader] skip BORR: sector cap: already 2 in Energy
+[16:55:08] [network] run complete
