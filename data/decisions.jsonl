@@ -1765,3 +1765,6 @@
 {"signal": "F4-0000921895-26-003399-buy", "ticker": "BNC", "person": "YZILabs Management Ltd.", "source": "insider", "score": 0, "reasons": ["price $2.94 under minimum"], "date": "2026-12-28"}
 {"signal": "F4-0001174567-26-000008-buy", "ticker": "RVP", "person": "SHAW THOMAS J", "source": "insider", "score": 0, "reasons": ["too small ($3,100)"], "date": "2026-12-28"}
 {"signal": "F4-0001887436-26-000007-buy", "ticker": "DMAC", "person": "TRILL AB", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-28"}
+{"signal": "F4-0001213900-26-132927-buy", "ticker": "BRNX", "person": "Brenmiller Doron", "source": "insider", "score": 0, "reasons": ["too small ($1,784)"], "date": "2026-12-28"}
+{"signal": "F4-0001213900-26-132926-buy", "ticker": "BRNX", "person": "Brenmiller Nir", "source": "insider", "score": 0, "reasons": ["too small ($2,656)"], "date": "2026-12-28"}
+{"signal": "F4-0001213900-26-132925-buy", "ticker": "BRNX", "person": "Zimmerman Ofir", "source": "insider", "score": 0, "reasons": ["too small ($760)"], "date": "2026-12-28"}

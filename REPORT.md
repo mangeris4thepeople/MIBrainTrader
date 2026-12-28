@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-28 17:10 UTC. Paper account, no real money._
+_Updated 2026-12-28 17:25 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,986.33 | $-153.69 | $-4,013.67 (-4.01%) | $-95.56 | $100 |
+| $96,029.46 | $-110.56 | $-3,970.54 (-3.97%) | $-94.54 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $179.72 | $+27.92 |   (score ?) |
-| BLBD | 49 | $39.19 | $37.48 | $-83.79 | insider Penn Kevin S. (score 78) |
-| CMCT | 157 | $6.15 | $6.97 | $+128.74 | insider Kuba Shaul (score 88) |
-| CUBI | 26 | $72.67 | $71.81 | $-22.23 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.82 | $+13.75 | insider REYNOLDS DOUGLAS V (score 90) |
-| GPRE | 238 | $12.23 | $12.16 | $-16.59 | insider Havasi Imre (score 85) |
+| AN | 16 | $177.97 | $179.80 | $+29.28 |   (score ?) |
+| BLBD | 49 | $39.19 | $37.52 | $-81.83 | insider Penn Kevin S. (score 78) |
+| CMCT | 157 | $6.15 | $7.10 | $+149.15 | insider Kuba Shaul (score 88) |
+| CUBI | 26 | $72.67 | $71.94 | $-18.85 | insider Sidhu Samvir S. (score 75) |
+| ESOA | 110 | $8.70 | $8.92 | $+24.30 | insider REYNOLDS DOUGLAS V (score 90) |
+| GPRE | 238 | $12.23 | $12.15 | $-18.97 | insider Havasi Imre (score 85) |
 | GRNT | 400 | $4.81 | $5.07 | $+104.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.56 | $+64.38 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $45.47 | $+43.88 | insider Foran Joseph Wm (score 90) |
+| JBS | 148 | $13.13 | $13.59 | $+68.08 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $45.50 | $+44.54 | insider Foran Joseph Wm (score 90) |
 | NTB | 27 | $52.95 | $51.49 | $-39.28 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $6.12 | $+153.45 | insider Ladd Robert T. (score 75) |
+| SCM | 341 | $5.67 | $6.13 | $+156.86 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.95 | $-5.96 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
 | TEAM | 15 | $127.58 | $127.65 | $+1.05 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $343.92 | $+4.10 | insider Hsu Kuo-Chin (score 85) |
+| TSM | 2 | $341.87 | $343.96 | $+4.18 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
@@ -32,12 +32,15 @@ _Updated 2026-12-28 17:10 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 224
-- Insider buys: 1519
+- Insider buys: 1522
 - Sells tracked: 3308
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-28 | BRNX | 0 | Zimmerman Ofir | too small ($760) |
+| 2026-12-28 | BRNX | 0 | Brenmiller Nir | too small ($2,656) |
+| 2026-12-28 | BRNX | 0 | Brenmiller Doron | too small ($1,784) |
 | 2026-12-28 | DMAC | 0 | TRILL AB | insider trade too old |
 | 2026-12-28 | RVP | 0 | SHAW THOMAS J | too small ($3,100) |
 | 2026-12-28 | BNC | 0 | YZILabs Management Ltd. | price $2.94 under minimum |
@@ -60,6 +63,3 @@ _Updated 2026-12-28 17:10 UTC. Paper account, no real money._
 | 2026-12-23 | RCT | 0 | Senn Nikolaus Beat | insider trade too old |
 | 2026-12-23 | RCT | 0 | Kunz Hans Rudolf | insider trade too old |
 | 2026-12-23 | N | 65 | Mento Daniel John | fresh (<=3 days) +5; 6 other buyer(s) in 30d +20 |
-| 2026-12-23 | FRME | 0 | KELLOGG CLARK C | too small ($14,778) |
-| 2026-12-23 | ESOA | 88 | REYNOLDS MARSHALL T | director +8; $865,000 buy +15; fresh (<=3 days) +5; 2 other buyer(s) in 30d +20 |
-| 2026-12-23 | BRNX | 0 | Sasson Avi | too small ($2,964) |
