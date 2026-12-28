@@ -1771,3 +1771,5 @@
 {"signal": "F4-0001493152-26-058366-buy", "ticker": "BBCI", "person": "LOO SEE YUEN", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$435,872 buy +15"], "date": "2026-12-28"}
 {"signal": "F4-0001545879-26-000010-buy", "ticker": "TPYTX", "person": "Tarica Andrew", "source": "insider", "score": 0, "reasons": ["too small ($11,588)"], "date": "2026-12-28"}
 {"signal": "F4-0001803506-26-000004-buy", "ticker": "TPYTX", "person": "Swell Michael", "source": "insider", "score": 0, "reasons": ["too small ($13,331)"], "date": "2026-12-28"}
+{"signal": "F4-0001510281-26-000573-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($6,038)"], "date": "2026-12-28"}
+{"signal": "F4-0001510281-26-000572-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$139,558 buy +10"], "date": "2026-12-28"}
