@@ -1757,3 +1757,8 @@
 {"signal": "F4-0001666120-26-000061-buy", "ticker": "TEAM", "person": "Cannon-Brookes Michael", "source": "insider", "score": 80, "reasons": ["senior exec (CEO, Co-Founder) +15", "$1,717,108 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-24"}
 {"signal": "F4-0000947871-26-001131-buy", "ticker": "PRLD", "person": "Bonita David P", "source": "insider", "score": 73, "reasons": ["director +8", "$8,000,000 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10", "already up 12% -10"], "date": "2026-12-24"}
 {"signal": "F4-0000947871-26-001130-buy", "ticker": "PRLD", "person": "ORBIMED ADVISORS LLC", "source": "insider", "score": 73, "reasons": ["director +8", "$8,000,000 buy +20", "fresh (<=3 days) +5", "1 other buyer(s) in 30d +10", "already up 12% -10"], "date": "2026-12-24"}
+{"signal": "F4-0001753926-26-002502-buy", "ticker": "VANI", "person": "Williams Gregg", "source": "insider", "score": 0, "reasons": ["too small ($21,879)"], "date": "2026-12-28"}
+{"signal": "F4-0001166573-26-000011-buy", "ticker": "GYRO", "person": "TOWERVIEW LLC", "source": "insider", "score": 0, "reasons": ["too small ($5,142)"], "date": "2026-12-28"}
+{"signal": "F4-0002116299-26-000002-buy", "ticker": "OWLS", "person": "YU CHIH CHANG", "source": "insider", "score": 0, "reasons": ["too small ($4,197)"], "date": "2026-12-28"}
+{"signal": "F4-0001477932-26-007731-buy", "ticker": "CELZ", "person": "Warbington Timothy", "source": "insider", "score": 0, "reasons": ["too small ($5,754)"], "date": "2026-12-28"}
+{"signal": "F4-0002109337-26-000026-buy", "ticker": "OWLS", "person": "WANG CHUN KAI", "source": "insider", "score": 0, "reasons": ["too small ($2,635)"], "date": "2026-12-28"}
