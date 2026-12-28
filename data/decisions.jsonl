@@ -1769,3 +1769,5 @@
 {"signal": "F4-0001213900-26-132926-buy", "ticker": "BRNX", "person": "Brenmiller Nir", "source": "insider", "score": 0, "reasons": ["too small ($2,656)"], "date": "2026-12-28"}
 {"signal": "F4-0001213900-26-132925-buy", "ticker": "BRNX", "person": "Zimmerman Ofir", "source": "insider", "score": 0, "reasons": ["too small ($760)"], "date": "2026-12-28"}
 {"signal": "F4-0001493152-26-058366-buy", "ticker": "BBCI", "person": "LOO SEE YUEN", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$435,872 buy +15"], "date": "2026-12-28"}
+{"signal": "F4-0001545879-26-000010-buy", "ticker": "TPYTX", "person": "Tarica Andrew", "source": "insider", "score": 0, "reasons": ["too small ($11,588)"], "date": "2026-12-28"}
+{"signal": "F4-0001803506-26-000004-buy", "ticker": "TPYTX", "person": "Swell Michael", "source": "insider", "score": 0, "reasons": ["too small ($13,331)"], "date": "2026-12-28"}
