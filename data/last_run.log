@@ -1,16 +1,17 @@
-[15:05:06] [network] run start, mode=live
-[15:05:06] [house] 0 new electronic PTRs in the last 30 days
-[15:05:06] [house] 0 stock trades parsed
-[15:05:06] [senate] home 200, csrf found
-[15:05:06] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[15:05:07] [senate] 0 new electronic PTRs
-[15:05:07] [senate] 0 stock trades parsed
-[15:05:20] [insider] 201 recent Form 4 filings, 45 new
-[15:05:31] [insider] 0 open-market trades found (0 buys)
-[15:05:31] [network] 0 new signals saved
-[15:05:31] [network] 3 candidates scored, 3 cleared the bar of 75
-[15:05:31] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
-[15:05:31] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
-[15:05:31] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
-[15:05:32] [trader] skip BORR: sector cap: already 2 in Energy
-[15:05:32] [network] run complete
+[15:20:34] [network] run start, mode=live
+[15:20:34] [house] 0 new electronic PTRs in the last 30 days
+[15:20:34] [house] 0 stock trades parsed
+[15:20:34] [senate] home 403, csrf missing
+[15:20:34] [senate] agreement 403 -> https://efdsearch.senate.gov/search/home/
+[15:20:35] [senate] report list failed: 403
+[15:20:35] [senate] 0 new electronic PTRs
+[15:20:35] [senate] 0 stock trades parsed
+[15:20:36] [insider] 228 recent Form 4 filings, 56 new
+[15:20:52] [insider] 0 open-market trades found (0 buys)
+[15:20:52] [network] 0 new signals saved
+[15:20:53] [network] 3 candidates scored, 3 cleared the bar of 75
+[15:20:53] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
+[15:20:53] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
+[15:20:53] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
+[15:20:53] [trader] skip BORR: sector cap: already 2 in Energy
+[15:20:53] [network] run complete
