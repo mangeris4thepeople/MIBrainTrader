@@ -1,16 +1,16 @@
-[18:25:18] [network] run start, mode=live
-[18:25:18] [house] 0 new electronic PTRs in the last 30 days
-[18:25:18] [house] 0 stock trades parsed
-[18:25:19] [senate] home 200, csrf found
-[18:25:20] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[18:25:20] [senate] 0 new electronic PTRs
-[18:25:20] [senate] 0 stock trades parsed
-[18:25:21] [insider] 172 recent Form 4 filings, 15 new
-[18:25:26] [insider] 1 open-market trades found (0 buys)
-[18:25:26] [network] 1 new signals saved
-[18:25:27] [network] 3 candidates scored, 3 cleared the bar of 75
-[18:25:27] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
-[18:25:27] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
-[18:25:27] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
-[18:25:27] [trader] skip BORR: sector cap: already 2 in Energy
-[18:25:28] [network] run complete
+[18:40:30] [network] run start, mode=live
+[18:40:30] [house] 0 new electronic PTRs in the last 30 days
+[18:40:30] [house] 0 stock trades parsed
+[18:40:30] [senate] home 200, csrf found
+[18:40:30] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[18:40:31] [senate] 0 new electronic PTRs
+[18:40:31] [senate] 0 stock trades parsed
+[18:40:41] [insider] 172 recent Form 4 filings, 6 new
+[18:40:42] [insider] 0 open-market trades found (0 buys)
+[18:40:42] [network] 0 new signals saved
+[18:40:43] [network] 3 candidates scored, 3 cleared the bar of 75
+[18:40:43] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
+[18:40:43] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
+[18:40:43] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
+[18:40:43] [trader] skip BORR: sector cap: already 2 in Energy
+[18:40:43] [network] run complete
