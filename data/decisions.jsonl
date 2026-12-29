@@ -1773,3 +1773,15 @@
 {"signal": "F4-0001803506-26-000004-buy", "ticker": "TPYTX", "person": "Swell Michael", "source": "insider", "score": 0, "reasons": ["too small ($13,331)"], "date": "2026-12-28"}
 {"signal": "F4-0001510281-26-000573-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 0, "reasons": ["too small ($6,038)"], "date": "2026-12-28"}
 {"signal": "F4-0001510281-26-000572-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 40, "reasons": ["fund 10% owner -10", "$139,558 buy +10"], "date": "2026-12-28"}
+{"signal": "F4-0001376339-26-000101-buy", "ticker": "MDXG", "person": "Capper Joseph H", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$958,371 buy +15"], "date": "2026-12-29"}
+{"signal": "F4-0001213900-26-133349-buy", "ticker": "SAGT", "person": "Ng Chen Lok", "source": "insider", "score": 0, "reasons": ["price $0.95 under minimum"], "date": "2026-12-29"}
+{"signal": "F4-0002109337-26-000027-buy", "ticker": "OWLS", "person": "WANG CHUN KAI", "source": "insider", "score": 0, "reasons": ["too small ($1,483)"], "date": "2026-12-29"}
+{"signal": "F4-0001185185-26-006266-buy", "ticker": "VFS", "person": "Vuong Pham Nhat", "source": "insider", "score": 0, "reasons": ["too small ($0)"], "date": "2026-12-29"}
+{"signal": "F4-0001731122-26-001566-buy", "ticker": "SNES", "person": "GLENBROOK CAPITAL MANAGEMENT", "source": "insider", "score": 0, "reasons": ["price $0.70 under minimum"], "date": "2026-12-29"}
+{"signal": "F4-0001493152-26-058542-buy", "ticker": "FCHL", "person": "Lee Joyce Jue Hui", "source": "insider", "score": 0, "reasons": ["too small ($10,807)"], "date": "2026-12-29"}
+{"signal": "F4-0001493152-26-058540-buy", "ticker": "FCHL", "person": "Lee Joyce Jue Hui", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-29"}
+{"signal": "F4-0001493152-26-058530-buy", "ticker": "CLDI", "person": "Schoeneck James A", "source": "insider", "score": 0, "reasons": ["price $1.02 under minimum"], "date": "2026-12-29"}
+{"signal": "F4-0001493152-26-058528-buy", "ticker": "CLDI", "person": "Poma Eric E", "source": "insider", "score": 0, "reasons": ["price $1.02 under minimum"], "date": "2026-12-29"}
+{"signal": "F4-0001493152-26-058526-buy", "ticker": "CLDI", "person": "Leftwich Scott", "source": "insider", "score": 0, "reasons": ["price $1.02 under minimum"], "date": "2026-12-29"}
+{"signal": "F4-0001214659-26-015849-buy", "ticker": "DCM", "person": "AULT MILTON C III", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-29"}
+{"signal": "F4-0001193125-26-511001-buy", "ticker": "API", "person": "Zhao Bin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$130,427 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-29"}
