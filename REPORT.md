@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-29 18:56 UTC. Paper account, no real money._
+_Updated 2026-12-29 19:11 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,025.27 | $-104.77 | $-3,974.73 (-3.97%) | $-92.44 | $100 |
+| $96,030.19 | $-99.85 | $-3,969.81 (-3.97%) | $-92.32 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $178.50 | $+8.40 |   (score ?) |
-| BLBD | 49 | $39.19 | $36.49 | $-132.30 | insider Penn Kevin S. (score 78) |
+| AN | 16 | $177.97 | $178.20 | $+3.68 |   (score ?) |
+| BLBD | 49 | $39.19 | $36.41 | $-136.22 | insider Penn Kevin S. (score 78) |
 | CMCT | 157 | $6.15 | $6.46 | $+48.67 | insider Kuba Shaul (score 88) |
-| CUBI | 26 | $72.67 | $71.93 | $-19.24 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.83 | $+14.30 | insider REYNOLDS DOUGLAS V (score 90) |
-| GPRE | 238 | $12.23 | $12.55 | $+76.23 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.13 | $+130.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.63 | $+74.74 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $45.92 | $+53.78 | insider Foran Joseph Wm (score 90) |
-| NTB | 27 | $52.95 | $51.69 | $-34.02 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $6.22 | $+187.55 | insider Ladd Robert T. (score 75) |
+| CUBI | 26 | $72.67 | $71.88 | $-20.54 | insider Sidhu Samvir S. (score 75) |
+| ESOA | 110 | $8.70 | $8.87 | $+18.70 | insider REYNOLDS DOUGLAS V (score 90) |
+| GPRE | 238 | $12.23 | $12.54 | $+73.85 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $5.14 | $+132.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.66 | $+79.18 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $45.90 | $+53.34 | insider Foran Joseph Wm (score 90) |
+| NTB | 27 | $52.95 | $51.81 | $-30.78 | insider Lynch Mark T (score 68) |
+| SCM | 341 | $5.67 | $6.23 | $+190.96 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.93 | $-8.94 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $128.24 | $+9.90 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $343.51 | $+3.28 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $128.36 | $+11.70 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $342.70 | $+1.67 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
