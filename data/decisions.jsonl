@@ -1787,3 +1787,4 @@
 {"signal": "F4-0001193125-26-511001-buy", "ticker": "API", "person": "Zhao Bin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$130,427 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-29"}
 {"signal": "F4-0001814053-26-000004-buy", "ticker": "QNBC", "person": "Bimes Randy S.", "source": "insider", "score": 0, "reasons": ["too small ($10,000)"], "date": "2026-12-29"}
 {"signal": "F4-0001653242-26-000191-buy", "ticker": "NTB", "person": "Lynch Mark T", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-29"}
+{"signal": "F4-0001596063-26-000011-buy", "ticker": "BY", "person": "Howe Douglas D", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-29"}
