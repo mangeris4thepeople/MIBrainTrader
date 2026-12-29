@@ -5,7 +5,7 @@ _Updated 2026-12-29 14:34 UTC. Paper account, no real money._
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,152.93 | $+22.89 | $-3,847.07 (-3.85%) | $-89.47 | $100 |
+| $96,148.17 | $+18.13 | $-3,851.83 (-3.85%) | $-89.58 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
@@ -17,14 +17,14 @@ _Updated 2026-12-29 14:34 UTC. Paper account, no real money._
 | ESOA | 110 | $8.70 | $8.80 | $+11.00 | insider REYNOLDS DOUGLAS V (score 90) |
 | GPRE | 238 | $12.23 | $12.39 | $+38.15 | insider Havasi Imre (score 85) |
 | GRNT | 400 | $4.81 | $5.17 | $+142.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.57 | $+65.12 | insider Batista Wesley Mendonca (score 83) |
+| JBS | 148 | $13.13 | $13.58 | $+66.60 | insider Batista Wesley Mendonca (score 83) |
 | MTDR | 22 | $43.48 | $45.84 | $+52.13 | insider Foran Joseph Wm (score 90) |
 | NTB | 27 | $52.95 | $51.61 | $-36.18 | insider Lynch Mark T (score 68) |
 | SCM | 341 | $5.67 | $6.14 | $+160.27 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.95 | $-5.96 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $128.80 | $+18.30 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $347.00 | $+10.26 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $128.44 | $+12.90 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $346.58 | $+9.42 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
