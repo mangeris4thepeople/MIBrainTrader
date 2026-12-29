@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-29 20:59 UTC. Paper account, no real money._
+_Updated 2026-12-29 21:14 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,104.42 | $-25.62 | $-3,895.58 (-3.90%) | $-90.59 | $100 |
+| $96,094.60 | $-35.44 | $-3,905.40 (-3.91%) | $-90.82 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $178.93 | $+15.32 |   (score ?) |
-| BLBD | 49 | $39.19 | $36.50 | $-131.81 | insider Penn Kevin S. (score 78) |
-| CMCT | 157 | $6.15 | $6.50 | $+54.95 | insider Kuba Shaul (score 88) |
-| CUBI | 26 | $72.67 | $72.02 | $-16.90 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.80 | $+11.55 | insider REYNOLDS DOUGLAS V (score 90) |
+| AN | 16 | $177.97 | $178.84 | $+13.92 |   (score ?) |
+| BLBD | 49 | $39.19 | $36.48 | $-132.79 | insider Penn Kevin S. (score 78) |
+| CMCT | 157 | $6.15 | $6.49 | $+53.38 | insider Kuba Shaul (score 88) |
+| CUBI | 26 | $72.67 | $71.95 | $-18.72 | insider Sidhu Samvir S. (score 75) |
+| ESOA | 110 | $8.70 | $8.81 | $+12.10 | insider REYNOLDS DOUGLAS V (score 90) |
 | GPRE | 238 | $12.23 | $12.60 | $+88.13 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.17 | $+146.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.67 | $+79.92 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $46.20 | $+59.94 | insider Foran Joseph Wm (score 90) |
-| NTB | 27 | $52.95 | $51.83 | $-30.24 | insider Lynch Mark T (score 68) |
+| GRNT | 400 | $4.81 | $5.17 | $+144.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $13.65 | $+76.96 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $46.19 | $+59.72 | insider Foran Joseph Wm (score 90) |
+| NTB | 27 | $52.95 | $51.85 | $-29.70 | insider Lynch Mark T (score 68) |
 | SCM | 341 | $5.67 | $6.25 | $+197.78 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.93 | $-8.94 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $129.12 | $+23.10 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $343.22 | $+2.70 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $129.16 | $+23.70 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $342.94 | $+2.15 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
@@ -33,7 +33,7 @@ _Updated 2026-12-29 20:59 UTC. Paper account, no real money._
 ## Signal intake (last 60 days)
 - Congress buys: 223
 - Insider buys: 1528
-- Sells tracked: 3315
+- Sells tracked: 3322
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |

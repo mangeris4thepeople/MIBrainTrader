@@ -1,16 +1,16 @@
-[20:58:25] [network] run start, mode=live
-[20:58:26] [house] 0 new electronic PTRs in the last 30 days
-[20:58:26] [house] 0 stock trades parsed
-[20:58:26] [senate] home 200, csrf found
-[20:58:26] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[20:58:26] [senate] 0 new electronic PTRs
-[20:58:26] [senate] 0 stock trades parsed
-[20:58:36] [insider] 202 recent Form 4 filings, 73 new
-[20:59:06] [insider] 0 open-market trades found (0 buys)
-[20:59:06] [network] 0 new signals saved
-[20:59:07] [network] 3 candidates scored, 3 cleared the bar of 75
-[20:59:07] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
-[20:59:07] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
-[20:59:07] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
-[20:59:07] [trader] skip BORR: sector cap: already 2 in Energy
-[20:59:08] [network] run complete
+[21:14:11] [network] run start, mode=live
+[21:14:11] [house] 0 new electronic PTRs in the last 30 days
+[21:14:11] [house] 0 stock trades parsed
+[21:14:11] [senate] home 200, csrf found
+[21:14:12] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[21:14:12] [senate] 0 new electronic PTRs
+[21:14:12] [senate] 0 stock trades parsed
+[21:14:15] [insider] 193 recent Form 4 filings, 53 new
+[21:14:34] [insider] 7 open-market trades found (0 buys)
+[21:14:34] [network] 7 new signals saved
+[21:14:35] [network] 3 candidates scored, 3 cleared the bar of 75
+[21:14:35] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
+[21:14:35] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
+[21:14:35] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
+[21:14:35] [network] market closed: scored only, no orders
+[21:14:35] [network] run complete
