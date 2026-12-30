@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-30 19:09 UTC. Paper account, no real money._
+_Updated 2026-12-30 19:24 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,903.72 | $-192.52 | $-4,096.28 (-4.10%) | $-93.10 | $100 |
+| $95,880.29 | $-215.95 | $-4,119.71 (-4.12%) | $-93.63 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $175.34 | $-42.08 |   (score ?) |
-| BLBD | 49 | $39.19 | $36.35 | $-139.16 | insider Penn Kevin S. (score 78) |
+| AN | 16 | $177.97 | $175.12 | $-45.52 |   (score ?) |
+| BLBD | 49 | $39.19 | $36.26 | $-143.57 | insider Penn Kevin S. (score 78) |
 | CMCT | 157 | $6.15 | $6.04 | $-18.05 | insider Kuba Shaul (score 88) |
-| CUBI | 26 | $72.67 | $70.64 | $-52.78 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.78 | $+8.80 | insider REYNOLDS DOUGLAS V (score 90) |
-| GPRE | 238 | $12.23 | $12.63 | $+95.27 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.11 | $+120.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $14.26 | $+167.24 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $45.75 | $+50.04 | insider Foran Joseph Wm (score 90) |
+| CUBI | 26 | $72.67 | $70.70 | $-51.22 | insider Sidhu Samvir S. (score 75) |
+| ESOA | 110 | $8.70 | $8.75 | $+5.50 | insider REYNOLDS DOUGLAS V (score 90) |
+| GPRE | 238 | $12.23 | $12.64 | $+98.84 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $5.11 | $+118.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $14.22 | $+161.32 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $45.66 | $+47.95 | insider Foran Joseph Wm (score 90) |
 | NTB | 27 | $52.95 | $51.45 | $-40.50 | insider Lynch Mark T (score 68) |
 | SCM | 341 | $5.67 | $6.08 | $+139.81 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.96 | $-5.21 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $128.17 | $+8.85 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $341.16 | $-1.42 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $127.73 | $+2.25 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $340.76 | $-2.22 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
@@ -32,12 +32,14 @@ _Updated 2026-12-30 19:09 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 223
-- Insider buys: 1529
-- Sells tracked: 3283
+- Insider buys: 1531
+- Sells tracked: 3285
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-30 | STRL | 63 | ROSE B ANDREW | director +8; $296,607 buy +15 |
+| 2026-12-30 | MHD | 45 | KALINOSKI MICHAEL | fresh (<=3 days) +5 |
 | 2026-12-30 | PRTA | 65 | SCULLY WILLIAM P | 10% owner +5; $371,105 buy +15; fresh (<=3 days) +5 |
 | 2026-12-30 | GAIA | 0 | Carson, LLC | price $1.30 under minimum |
 | 2026-12-30 | AIM | 0 | Equels Thomas K | too small ($7,750) |
@@ -61,5 +63,3 @@ _Updated 2026-12-30 19:09 UTC. Paper account, no real money._
 | 2026-12-30 | KBSX | 0 | CHUANG DAVID | insider trade too old |
 | 2026-12-30 | KBSX | 0 | Chao Marie Wen-Chi | insider trade too old |
 | 2026-12-30 | KBSX | 0 | Tadla Sebastian Waldemar | insider trade too old |
-| 2026-12-29 | GWRS | 0 | Cohn Andrew M. | too small ($3,234) |
-| 2026-12-29 | BPRE | 68 | KAMFAR RAMIN | director +8; $872,828 buy +15; fresh (<=3 days) +5 |

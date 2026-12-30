@@ -1815,3 +1815,5 @@
 {"signal": "F4-0001493152-26-058753-buy", "ticker": "AIM", "person": "Equels Thomas K", "source": "insider", "score": 0, "reasons": ["too small ($7,750)"], "date": "2026-12-30"}
 {"signal": "F4-0002162082-26-000012-buy", "ticker": "GAIA", "person": "Carson, LLC", "source": "insider", "score": 0, "reasons": ["price $1.30 under minimum"], "date": "2026-12-30"}
 {"signal": "F4-0001045463-26-000033-buy", "ticker": "PRTA", "person": "SCULLY WILLIAM P", "source": "insider", "score": 65, "reasons": ["10% owner +5", "$371,105 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-30"}
+{"signal": "F4-0001193125-26-514975-buy", "ticker": "MHD", "person": "KALINOSKI MICHAEL", "source": "insider", "score": 45, "reasons": ["fresh (<=3 days) +5"], "date": "2026-12-30"}
+{"signal": "F4-0000874238-26-000130-buy", "ticker": "STRL", "person": "ROSE B ANDREW", "source": "insider", "score": 63, "reasons": ["director +8", "$296,607 buy +15"], "date": "2026-12-30"}
