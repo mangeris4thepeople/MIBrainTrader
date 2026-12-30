@@ -1813,3 +1813,4 @@
 {"signal": "F4-0001628280-26-081470-buy", "ticker": "EFC", "person": "Penn Laurence", "source": "insider", "score": 70, "reasons": ["senior exec (CEO and President) +15", "$115,973 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-30"}
 {"signal": "F4-0002011620-26-000008-buy", "ticker": "LEE", "person": "Quint Digital Ltd", "source": "insider", "score": 65, "reasons": ["10% owner +5", "$347,627 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-30"}
 {"signal": "F4-0001493152-26-058753-buy", "ticker": "AIM", "person": "Equels Thomas K", "source": "insider", "score": 0, "reasons": ["too small ($7,750)"], "date": "2026-12-30"}
+{"signal": "F4-0002162082-26-000012-buy", "ticker": "GAIA", "person": "Carson, LLC", "source": "insider", "score": 0, "reasons": ["price $1.30 under minimum"], "date": "2026-12-30"}

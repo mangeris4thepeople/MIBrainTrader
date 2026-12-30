@@ -1,10 +1,10 @@
 # MIBrain Weekly Tally
 
-_Updated 2026-12-30 16:20 UTC. Paper account. Raw data: data/weekly/2026-W53.json_
+_Updated 2026-12-30 16:36 UTC. Paper account. Raw data: data/weekly/2026-W53.json_
 
 ## This week (2026-12-28 to 2027-01-01)
 
-- P&L $-165.45 over 3 trading days vs target $300
+- P&L $-193.02 over 3 trading days vs target $300
 - S&P 500 (SPY) this week: -0.87% (Friday to Friday close)
 - Trades opened 0, closed 1 (1 wins, 0 losses, win rate 100%), entries cancelled 0
 - Average win $+10.20, average loss n/a, realized $+10.20
@@ -37,7 +37,7 @@ _Updated 2026-12-30 16:20 UTC. Paper account. Raw data: data/weekly/2026-W53.jso
 
 ## Since start
 
-- P&L $-4,025.43 over 44 trading days vs target $4,400
+- P&L $-4,053.00 over 44 trading days vs target $4,400
 - Trades opened 62, closed 43 (8 wins, 35 losses, win rate 19%), entries cancelled 4
 - Average win $+223.50, average loss $-165.17, realized $-3,993.08
 - Exits: stop loss 32, take profit 5, time stop (47 days) 1, time stop (45 days) 5
@@ -47,45 +47,45 @@ _Updated 2026-12-30 16:20 UTC. Paper account. Raw data: data/weekly/2026-W53.jso
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| 75-84 | 23 | 14 | 4 | $-32.59 | $+297.37 |
-| 65-74 | 22 | 15 | 3 | $-1,285.14 | $+118.08 |
-| 85+ | 17 | 9 | 1 | $-1,727.08 | $+158.97 |
+| 75-84 | 23 | 14 | 4 | $-32.59 | $+265.49 |
+| 65-74 | 22 | 15 | 3 | $-1,285.14 | $+109.65 |
+| 85+ | 17 | 9 | 1 | $-1,727.08 | $+148.90 |
 | unknown | 0 | 5 | 0 | $-948.26 | $+0.00 |
 
 **By source**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| insider | 62 | 38 | 8 | $-3,044.81 | $+574.42 |
+| insider | 62 | 38 | 8 | $-3,044.81 | $+524.04 |
 | unknown | 0 | 5 | 0 | $-948.26 | $+0.00 |
 
 **By insider type**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Senior exec | 34 | 21 | 4 | $-2,220.74 | $+208.54 |
-| Director | 22 | 14 | 4 | $-554.59 | $+263.93 |
+| Senior exec | 34 | 21 | 4 | $-2,220.74 | $+163.77 |
+| Director | 22 | 14 | 4 | $-554.59 | $+255.08 |
 | 10% owner | 3 | 3 | 0 | $-269.48 | $+0.00 |
-| Other officer | 3 | 0 | 0 | $+0.00 | $+101.96 |
+| Other officer | 3 | 0 | 0 | $+0.00 | $+105.19 |
 | Unknown | 0 | 5 | 0 | $-948.26 | $+0.00 |
 
 **By sector**
 
 | | Opened | Closed | Wins | Realized | Open P&L |
 |---|---|---|---|---|---|
-| Technology | 10 | 4 | 1 | $-177.95 | $+55.64 |
+| Technology | 10 | 4 | 1 | $-177.95 | $+30.10 |
 | Health care and biotech | 7 | 6 | 4 | $+682.86 | $+0.00 |
-| Banks and lenders | 7 | 4 | 0 | $-491.34 | $-95.34 |
-| Retail and distribution | 6 | 6 | 1 | $-940.24 | $-62.24 |
-| Energy | 6 | 3 | 0 | $-663.89 | $+236.20 |
-| Real estate and REITs | 5 | 3 | 0 | $-489.92 | $-23.55 |
-| Unknown | 4 | 7 | 0 | $-1,298.37 | $+286.50 |
-| Transport and autos | 3 | 1 | 0 | $-114.32 | $-149.21 |
-| Industrials and manufacturing | 3 | 2 | 0 | $-372.72 | $+101.22 |
-| Materials and construction | 3 | 1 | 0 | $-154.86 | $+14.30 |
+| Banks and lenders | 7 | 4 | 0 | $-491.34 | $-97.42 |
+| Retail and distribution | 6 | 6 | 1 | $-940.24 | $-73.76 |
+| Energy | 6 | 3 | 0 | $-663.89 | $+239.76 |
+| Real estate and REITs | 5 | 3 | 0 | $-489.92 | $-10.99 |
+| Unknown | 4 | 7 | 0 | $-1,298.37 | $+286.44 |
+| Transport and autos | 3 | 1 | 0 | $-114.32 | $-152.38 |
+| Industrials and manufacturing | 3 | 2 | 0 | $-372.72 | $+104.79 |
+| Materials and construction | 3 | 1 | 0 | $-154.86 | $+8.80 |
 | Services and other | 2 | 2 | 1 | $+12.96 | $+0.00 |
 | Insurance | 2 | 2 | 1 | $+260.25 | $+0.00 |
 | Blank check shells (SPACs) | 1 | 0 | 0 | $+0.00 | $+0.00 |
 | Media and telecom | 1 | 1 | 0 | $-70.33 | $+0.00 |
 | Utilities | 1 | 1 | 0 | $-175.20 | $+0.00 |
-| Food and beverage | 1 | 0 | 0 | $+0.00 | $+210.90 |
+| Food and beverage | 1 | 0 | 0 | $+0.00 | $+188.70 |
