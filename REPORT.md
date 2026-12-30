@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-30 20:26 UTC. Paper account, no real money._
+_Updated 2026-12-30 20:41 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,851.69 | $-244.55 | $-4,148.31 (-4.15%) | $-94.28 | $100 |
+| $95,876.03 | $-220.21 | $-4,123.97 (-4.12%) | $-93.73 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $174.21 | $-60.24 |   (score ?) |
-| BLBD | 49 | $39.19 | $36.30 | $-141.61 | insider Penn Kevin S. (score 78) |
-| CMCT | 157 | $6.15 | $5.75 | $-62.80 | insider Kuba Shaul (score 88) |
-| CUBI | 26 | $72.67 | $70.60 | $-53.82 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.85 | $+16.50 | insider REYNOLDS DOUGLAS V (score 90) |
-| GPRE | 238 | $12.23 | $12.66 | $+102.41 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.16 | $+138.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $14.26 | $+167.06 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $45.66 | $+48.06 | insider Foran Joseph Wm (score 90) |
-| NTB | 27 | $52.95 | $51.49 | $-39.42 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $6.06 | $+132.99 | insider Ladd Robert T. (score 75) |
+| AN | 16 | $177.97 | $174.40 | $-57.12 |   (score ?) |
+| BLBD | 49 | $39.19 | $36.34 | $-139.65 | insider Penn Kevin S. (score 78) |
+| CMCT | 157 | $6.15 | $5.73 | $-65.94 | insider Kuba Shaul (score 88) |
+| CUBI | 26 | $72.67 | $70.74 | $-50.18 | insider Sidhu Samvir S. (score 75) |
+| ESOA | 110 | $8.70 | $8.84 | $+15.40 | insider REYNOLDS DOUGLAS V (score 90) |
+| GPRE | 238 | $12.23 | $12.67 | $+104.79 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $5.14 | $+132.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $14.22 | $+162.06 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $45.79 | $+50.92 | insider Foran Joseph Wm (score 90) |
+| NTB | 27 | $52.95 | $51.40 | $-41.85 | insider Lynch Mark T (score 68) |
+| SCM | 341 | $5.67 | $6.12 | $+155.16 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.96 | $-5.21 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $127.42 | $-2.40 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $341.50 | $-0.74 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $127.74 | $+2.40 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $342.04 | $+0.34 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
@@ -32,12 +32,13 @@ _Updated 2026-12-30 20:26 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 223
-- Insider buys: 1533
+- Insider buys: 1534
 - Sells tracked: 3288
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-30 | LONA | 0 | Portman David J. | too small ($0) |
 | 2026-12-30 | OFG | 58 | Garcia Rodriguez Roberto | director +8; $79,574 buy +5; fresh (<=3 days) +5 |
 | 2026-12-30 | MONIX | 65 | Meli Ali | senior exec (President and CEO) +15; $55,275 buy +5; fresh (<=3 days) +5 |
 | 2026-12-30 | STRL | 63 | ROSE B ANDREW | director +8; $296,607 buy +15 |
@@ -62,4 +63,3 @@ _Updated 2026-12-30 20:26 UTC. Paper account, no real money._
 | 2026-12-30 | TRCK | 0 | JCP Investment Management, LLC | too small ($11,000) |
 | 2026-12-30 | XRPN | 55 | SBI Holdings USA, Inc. | fund 10% owner -10; $4,306,955 buy +20; fresh (<=3 days) +5 |
 | 2026-12-30 | FCHL | 0 | Lee Joyce Jue Hui | too small ($11,716) |
-| 2026-12-30 | KBSX | 0 | CHUANG DAVID | insider trade too old |
