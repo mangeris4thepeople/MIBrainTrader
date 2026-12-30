@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-30 20:57 UTC. Paper account, no real money._
+_Updated 2026-12-30 21:12 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,878.56 | $-217.68 | $-4,121.44 (-4.12%) | $-93.67 | $100 |
+| $95,909.80 | $-186.44 | $-4,090.20 (-4.09%) | $-92.96 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $174.11 | $-61.76 |   (score ?) |
-| BLBD | 49 | $39.19 | $36.16 | $-148.22 | insider Penn Kevin S. (score 78) |
-| CMCT | 157 | $6.15 | $5.78 | $-58.09 | insider Kuba Shaul (score 88) |
-| CUBI | 26 | $72.67 | $70.66 | $-52.26 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.82 | $+13.20 | insider REYNOLDS DOUGLAS V (score 90) |
-| GPRE | 238 | $12.23 | $12.70 | $+110.74 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.14 | $+134.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $14.26 | $+167.24 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $45.84 | $+51.91 | insider Foran Joseph Wm (score 90) |
+| AN | 16 | $177.97 | $174.24 | $-59.68 |   (score ?) |
+| BLBD | 49 | $39.19 | $36.18 | $-147.49 | insider Penn Kevin S. (score 78) |
+| CMCT | 157 | $6.15 | $5.79 | $-57.30 | insider Kuba Shaul (score 88) |
+| CUBI | 26 | $72.67 | $70.96 | $-44.46 | insider Sidhu Samvir S. (score 75) |
+| ESOA | 110 | $8.70 | $8.83 | $+14.30 | insider REYNOLDS DOUGLAS V (score 90) |
+| GPRE | 238 | $12.23 | $12.72 | $+116.69 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $5.14 | $+132.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $14.27 | $+168.72 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $45.77 | $+50.48 | insider Foran Joseph Wm (score 90) |
 | NTB | 27 | $52.95 | $51.40 | $-41.85 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $6.11 | $+150.04 | insider Ladd Robert T. (score 75) |
+| SCM | 341 | $5.67 | $6.14 | $+160.27 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.96 | $-5.21 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $127.99 | $+6.15 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $341.64 | $-0.46 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $128.30 | $+10.80 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $341.68 | $-0.38 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
@@ -32,12 +32,15 @@ _Updated 2026-12-30 20:57 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 223
-- Insider buys: 1535
-- Sells tracked: 3288
+- Insider buys: 1538
+- Sells tracked: 3304
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-30 | AGIG | 0 | Gillespie Edward Oliver | too small ($9,330) |
+| 2026-12-30 | VRNO | 80 | Archos George Peter | senior exec (CEO, President) +15; $1,285,000 buy +20; fresh (<=3 days) +5 |
+| 2026-12-30 | VTS | 70 | Henderson James P | senior exec (Chief Financial Officer) +15; $131,700 buy +10; fresh (<=3 days) +5 |
 | 2026-12-30 | INLX | 0 | SEID PAUL | price $2.95 under minimum |
 | 2026-12-30 | LONA | 0 | Portman David J. | too small ($0) |
 | 2026-12-30 | OFG | 58 | Garcia Rodriguez Roberto | director +8; $79,574 buy +5; fresh (<=3 days) +5 |
@@ -60,6 +63,3 @@ _Updated 2026-12-30 20:57 UTC. Paper account, no real money._
 | 2026-12-30 | EP | 0 | Mulacek Phil E | too small ($16,543) |
 | 2026-12-30 | MXF | 45 | Saba Capital Management, L.P. | fund 10% owner -10; $192,639 buy +10; fresh (<=3 days) +5 |
 | 2026-12-30 | PAVM | 0 | Tasso Partners, LLC | price $0.91 under minimum |
-| 2026-12-30 | GF | 35 | Saba Capital Management, L.P. | fund 10% owner -10; fresh (<=3 days) +5 |
-| 2026-12-30 | TRCK | 0 | JCP Investment Management, LLC | too small ($11,000) |
-| 2026-12-30 | XRPN | 55 | SBI Holdings USA, Inc. | fund 10% owner -10; $4,306,955 buy +20; fresh (<=3 days) +5 |

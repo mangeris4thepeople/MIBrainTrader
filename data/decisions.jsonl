@@ -1821,3 +1821,6 @@
 {"signal": "F4-0001434653-26-000010-buy", "ticker": "OFG", "person": "Garcia Rodriguez Roberto", "source": "insider", "score": 58, "reasons": ["director +8", "$79,574 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-30"}
 {"signal": "F4-0002126186-26-000003-buy", "ticker": "LONA", "person": "Portman David J.", "source": "insider", "score": 0, "reasons": ["too small ($0)"], "date": "2026-12-30"}
 {"signal": "F4-0001493152-26-058837-buy", "ticker": "INLX", "person": "SEID PAUL", "source": "insider", "score": 0, "reasons": ["price $2.95 under minimum"], "date": "2026-12-30"}
+{"signal": "F4-0001400706-26-000013-buy", "ticker": "VTS", "person": "Henderson James P", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Financial Officer) +15", "$131,700 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-30"}
+{"signal": "F4-0001493152-26-058850-buy", "ticker": "VRNO", "person": "Archos George Peter", "source": "insider", "score": 80, "reasons": ["senior exec (CEO, President) +15", "$1,285,000 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-30"}
+{"signal": "F4-0001493152-26-058847-buy", "ticker": "AGIG", "person": "Gillespie Edward Oliver", "source": "insider", "score": 0, "reasons": ["too small ($9,330)"], "date": "2026-12-30"}
