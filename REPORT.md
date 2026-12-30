@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-30 14:48 UTC. Paper account, no real money._
+_Updated 2026-12-30 15:04 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,149.07 | $+52.83 | $-3,850.93 (-3.85%) | $-87.52 | $100 |
+| $96,155.58 | $+59.34 | $-3,844.42 (-3.84%) | $-87.37 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $177.12 | $-13.60 |   (score ?) |
-| BLBD | 49 | $39.19 | $36.48 | $-132.79 | insider Penn Kevin S. (score 78) |
+| AN | 16 | $177.97 | $175.86 | $-33.76 |   (score ?) |
+| BLBD | 49 | $39.19 | $36.45 | $-134.01 | insider Penn Kevin S. (score 78) |
 | CMCT | 157 | $6.15 | $6.50 | $+54.95 | insider Kuba Shaul (score 88) |
-| CUBI | 26 | $72.67 | $71.80 | $-22.75 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.77 | $+7.70 | insider REYNOLDS DOUGLAS V (score 90) |
-| GPRE | 238 | $12.23 | $12.59 | $+85.75 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.10 | $+116.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $14.51 | $+203.50 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $45.82 | $+51.58 | insider Foran Joseph Wm (score 90) |
+| CUBI | 26 | $72.67 | $71.23 | $-37.44 | insider Sidhu Samvir S. (score 75) |
+| ESOA | 110 | $8.70 | $8.80 | $+11.00 | insider REYNOLDS DOUGLAS V (score 90) |
+| GPRE | 238 | $12.23 | $12.71 | $+114.31 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $5.12 | $+124.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $14.62 | $+221.26 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $46.12 | $+58.18 | insider Foran Joseph Wm (score 90) |
 | NTB | 27 | $52.95 | $51.72 | $-33.21 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $6.14 | $+160.27 | insider Ladd Robert T. (score 75) |
+| SCM | 341 | $5.67 | $6.13 | $+158.56 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.93 | $-8.94 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $131.31 | $+55.95 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $347.74 | $+11.74 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $130.20 | $+39.30 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $346.10 | $+8.46 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
@@ -32,12 +32,13 @@ _Updated 2026-12-30 14:48 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 223
-- Insider buys: 1525
+- Insider buys: 1526
 - Sells tracked: 3281
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-30 | LEE | 65 | Quint Digital Ltd | 10% owner +5; $347,627 buy +15; fresh (<=3 days) +5 |
 | 2026-12-30 | EFC | 70 | Penn Laurence | senior exec (CEO and President) +15; $115,973 buy +10; fresh (<=3 days) +5 |
 | 2026-12-30 | ELTK | 0 | Nissan Yitzhak | too small ($13,613) |
 | 2026-12-30 | MSC | 0 | HO LAWRENCE YAU LUNG | too small ($4,933) |
@@ -62,4 +63,3 @@ _Updated 2026-12-30 14:48 UTC. Paper account, no real money._
 | 2026-12-29 | CULP | 0 | CULP ROBERT GEORGE IV | too small ($18,419) |
 | 2026-12-29 | RICK | 0 | Molina Albert M. | too small ($8,600) |
 | 2026-12-29 | BY | 0 | Howe Douglas D | insider trade too old |
-| 2026-12-29 | NTB | 0 | Lynch Mark T | insider trade too old |
