@@ -1820,3 +1820,4 @@
 {"signal": "F4-0001953760-26-000002-buy", "ticker": "MONIX", "person": "Meli Ali", "source": "insider", "score": 65, "reasons": ["senior exec (President and CEO) +15", "$55,275 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-30"}
 {"signal": "F4-0001434653-26-000010-buy", "ticker": "OFG", "person": "Garcia Rodriguez Roberto", "source": "insider", "score": 58, "reasons": ["director +8", "$79,574 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-30"}
 {"signal": "F4-0002126186-26-000003-buy", "ticker": "LONA", "person": "Portman David J.", "source": "insider", "score": 0, "reasons": ["too small ($0)"], "date": "2026-12-30"}
+{"signal": "F4-0001493152-26-058837-buy", "ticker": "INLX", "person": "SEID PAUL", "source": "insider", "score": 0, "reasons": ["price $2.95 under minimum"], "date": "2026-12-30"}
