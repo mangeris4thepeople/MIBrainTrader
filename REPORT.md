@@ -1,30 +1,30 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-30 08:01 UTC. Paper account, no real money._
+_Updated 2026-12-30 14:33 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $96,108.04 | $-22.00 | $-3,891.96 (-3.89%) | $-88.45 | $100 |
+| $96,145.77 | $+49.53 | $-3,854.23 (-3.85%) | $-87.60 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $178.84 | $+13.92 |   (score ?) |
-| BLBD | 49 | $39.19 | $36.49 | $-132.06 | insider Penn Kevin S. (score 78) |
-| CMCT | 157 | $6.15 | $6.22 | $+10.99 | insider Kuba Shaul (score 88) |
-| CUBI | 26 | $72.67 | $71.95 | $-18.72 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.82 | $+13.20 | insider REYNOLDS DOUGLAS V (score 90) |
-| GPRE | 238 | $12.23 | $12.74 | $+121.45 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.17 | $+144.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $13.65 | $+76.96 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $46.19 | $+59.72 | insider Foran Joseph Wm (score 90) |
-| NTB | 27 | $52.95 | $51.85 | $-29.70 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $6.25 | $+197.78 | insider Ladd Robert T. (score 75) |
+| AN | 16 | $177.97 | $178.66 | $+10.96 |   (score ?) |
+| BLBD | 49 | $39.19 | $36.99 | $-107.80 | insider Penn Kevin S. (score 78) |
+| CMCT | 157 | $6.15 | $6.50 | $+54.95 | insider Kuba Shaul (score 88) |
+| CUBI | 26 | $72.67 | $71.99 | $-17.68 | insider Sidhu Samvir S. (score 75) |
+| ESOA | 110 | $8.70 | $8.78 | $+8.80 | insider REYNOLDS DOUGLAS V (score 90) |
+| GPRE | 238 | $12.23 | $12.53 | $+70.28 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $5.12 | $+124.00 | insider Perry Griffin (score 78) |
+| JBS | 148 | $13.13 | $14.19 | $+156.88 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $45.83 | $+51.80 | insider Foran Joseph Wm (score 90) |
+| NTB | 27 | $52.95 | $51.65 | $-35.10 | insider Lynch Mark T (score 68) |
+| SCM | 341 | $5.67 | $6.18 | $+173.91 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.93 | $-8.94 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.10 |   (score ?) |
-| TEAM | 15 | $127.58 | $129.80 | $+33.30 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $348.48 | $+13.22 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $130.17 | $+38.85 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $347.84 | $+11.94 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
@@ -32,12 +32,18 @@ _Updated 2026-12-30 08:01 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 223
-- Insider buys: 1518
-- Sells tracked: 3274
+- Insider buys: 1524
+- Sells tracked: 3280
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-30 | ELTK | 0 | Nissan Yitzhak | too small ($13,613) |
+| 2026-12-30 | MSC | 0 | HO LAWRENCE YAU LUNG | too small ($4,933) |
+| 2026-12-30 | YSG | 45 | Yang Donghao | senior exec (Chief Financial Officer) +15; $184,645 buy +10; fresh (<=3 days) +5; already up 2274% since trade -25 |
+| 2026-12-30 | COE | 55 | Huang Jack Jiajia | senior exec (Chief Executive Officer) +15; $129,794 buy +10; already up 9% -10 |
+| 2026-12-30 | YQ | 0 | Liu Chang | too small ($2,021) |
+| 2026-12-30 | BORR | 93 | Troim Tor Olav | director +8; $18,200,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20 |
 | 2026-12-30 | RDGL | 0 | Weeks Brad Allan | too small ($5,000) |
 | 2026-12-30 | TEAM | 80 | Cannon-Brookes Michael | senior exec (CEO, Co-Founder) +15; $1,709,446 buy +20; fresh (<=3 days) +5 |
 | 2026-12-30 | EP | 0 | Mulacek Phil E | too small ($16,543) |
@@ -57,9 +63,3 @@ _Updated 2026-12-30 08:01 UTC. Paper account, no real money._
 | 2026-12-29 | BY | 0 | Howe Douglas D | insider trade too old |
 | 2026-12-29 | NTB | 0 | Lynch Mark T | insider trade too old |
 | 2026-12-29 | QNBC | 0 | Bimes Randy S. | too small ($10,000) |
-| 2026-12-29 | API | 70 | Zhao Bin | senior exec (Chief Executive Officer) +15; $130,427 buy +10; fresh (<=3 days) +5 |
-| 2026-12-29 | DCM | 53 | AULT MILTON C III | director +8; fresh (<=3 days) +5 |
-| 2026-12-29 | CLDI | 0 | Leftwich Scott | price $1.02 under minimum |
-| 2026-12-29 | CLDI | 0 | Poma Eric E | price $1.02 under minimum |
-| 2026-12-29 | CLDI | 0 | Schoeneck James A | price $1.02 under minimum |
-| 2026-12-29 | FCHL | 0 | Lee Joyce Jue Hui | insider trade too old |
