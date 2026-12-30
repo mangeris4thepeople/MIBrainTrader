@@ -1810,3 +1810,4 @@
 {"signal": "F4-0001193125-26-513915-buy", "ticker": "YSG", "person": "Yang Donghao", "source": "insider", "score": 45, "reasons": ["senior exec (Chief Financial Officer) +15", "$184,645 buy +10", "fresh (<=3 days) +5", "already up 2274% since trade -25"], "date": "2026-12-30"}
 {"signal": "F4-0001193125-26-513912-buy", "ticker": "MSC", "person": "HO LAWRENCE YAU LUNG", "source": "insider", "score": 0, "reasons": ["too small ($4,933)"], "date": "2026-12-30"}
 {"signal": "F4-0001178913-26-005933-buy", "ticker": "ELTK", "person": "Nissan Yitzhak", "source": "insider", "score": 0, "reasons": ["too small ($13,613)"], "date": "2026-12-30"}
+{"signal": "F4-0001628280-26-081470-buy", "ticker": "EFC", "person": "Penn Laurence", "source": "insider", "score": 70, "reasons": ["senior exec (CEO and President) +15", "$115,973 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-30"}
