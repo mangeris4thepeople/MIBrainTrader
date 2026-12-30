@@ -1,19 +1,19 @@
-[18:38:25] [network] run start, mode=live
-[18:38:26] [house] 0 new electronic PTRs in the last 30 days
-[18:38:26] [house] 0 stock trades parsed
-[18:38:26] [senate] home 200, csrf found
-[18:38:26] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[18:38:26] [senate] 0 new electronic PTRs
-[18:38:26] [senate] 0 stock trades parsed
-[18:38:28] [insider] 196 recent Form 4 filings, 29 new
-[18:38:37] [insider] 0 open-market trades found (0 buys)
-[18:38:38] [network] 0 new signals saved
-[18:38:38] [network] 5 candidates scored, 5 cleared the bar of 75
-[18:38:38] [network]    93 BORR   insider  Troim Tor Olav               director +8; $18,200,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[18:38:38] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
-[18:38:38] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
-[18:38:38] [network]    80 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,709,446 buy +20; fresh (<=3 days) +5
-[18:38:38] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
-[18:38:38] [trader] skip BORR: sector cap: already 2 in Energy
-[18:38:38] [trader] skip BORR: sector cap: already 2 in Energy
-[18:38:39] [network] run complete
+[18:53:40] [network] run start, mode=live
+[18:53:41] [house] 0 new electronic PTRs in the last 30 days
+[18:53:41] [house] 0 stock trades parsed
+[18:53:41] [senate] home 200, csrf found
+[18:53:41] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[18:53:41] [senate] 0 new electronic PTRs
+[18:53:41] [senate] 0 stock trades parsed
+[18:53:42] [insider] 230 recent Form 4 filings, 111 new
+[18:54:07] [insider] 1 open-market trades found (0 buys)
+[18:54:08] [network] 1 new signals saved
+[18:54:08] [network] 5 candidates scored, 5 cleared the bar of 75
+[18:54:08] [network]    93 BORR   insider  Troim Tor Olav               director +8; $18,200,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[18:54:08] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
+[18:54:08] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
+[18:54:08] [network]    80 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,709,446 buy +20; fresh (<=3 days) +5
+[18:54:08] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
+[18:54:08] [trader] skip BORR: sector cap: already 2 in Energy
+[18:54:08] [trader] skip BORR: sector cap: already 2 in Energy
+[18:54:08] [network] run complete
