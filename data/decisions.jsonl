@@ -1792,3 +1792,15 @@
 {"signal": "F4-0001294280-26-000010-buy", "ticker": "CULP", "person": "CULP ROBERT GEORGE IV", "source": "insider", "score": 0, "reasons": ["too small ($18,419)"], "date": "2026-12-29"}
 {"signal": "F4-0001398344-26-022410-buy", "ticker": "BPRE", "person": "KAMFAR RAMIN", "source": "insider", "score": 68, "reasons": ["director +8", "$872,828 buy +15", "fresh (<=3 days) +5"], "date": "2026-12-29"}
 {"signal": "F4-0001628280-26-081399-buy", "ticker": "GWRS", "person": "Cohn Andrew M.", "source": "insider", "score": 0, "reasons": ["too small ($3,234)"], "date": "2026-12-29"}
+{"signal": "F4-0001213900-26-133758-buy", "ticker": "KBSX", "person": "Tadla Sebastian Waldemar", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-30"}
+{"signal": "F4-0001213900-26-133754-buy", "ticker": "KBSX", "person": "Chao Marie Wen-Chi", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-30"}
+{"signal": "F4-0001213900-26-133746-buy", "ticker": "KBSX", "person": "CHUANG DAVID", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-30"}
+{"signal": "F4-0001493152-26-058638-buy", "ticker": "FCHL", "person": "Lee Joyce Jue Hui", "source": "insider", "score": 0, "reasons": ["too small ($11,716)"], "date": "2026-12-30"}
+{"signal": "F4-0001140361-26-049789-buy", "ticker": "XRPN", "person": "SBI Holdings USA, Inc.", "source": "insider", "score": 55, "reasons": ["fund 10% owner -10", "$4,306,955 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-30"}
+{"signal": "F4-0000921895-26-003407-buy", "ticker": "TRCK", "person": "JCP Investment Management, LLC", "source": "insider", "score": 0, "reasons": ["too small ($11,000)"], "date": "2026-12-30"}
+{"signal": "F4-0001510281-26-000576-buy", "ticker": "GF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 35, "reasons": ["fund 10% owner -10", "fresh (<=3 days) +5"], "date": "2026-12-30"}
+{"signal": "F4-0001104659-26-141426-buy", "ticker": "PAVM", "person": "Tasso Partners, LLC", "source": "insider", "score": 0, "reasons": ["price $0.91 under minimum"], "date": "2026-12-30"}
+{"signal": "F4-0001510281-26-000575-buy", "ticker": "MXF", "person": "Saba Capital Management, L.P.", "source": "insider", "score": 45, "reasons": ["fund 10% owner -10", "$192,639 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-30"}
+{"signal": "F4-0001072613-26-000976-buy", "ticker": "EP", "person": "Mulacek Phil E", "source": "insider", "score": 0, "reasons": ["too small ($16,543)"], "date": "2026-12-30"}
+{"signal": "F4-0001666120-26-000064-buy", "ticker": "TEAM", "person": "Cannon-Brookes Michael", "source": "insider", "score": 80, "reasons": ["senior exec (CEO, Co-Founder) +15", "$1,709,446 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-30"}
+{"signal": "F4-0002131351-26-000018-buy", "ticker": "RDGL", "person": "Weeks Brad Allan", "source": "insider", "score": 0, "reasons": ["too small ($5,000)"], "date": "2026-12-30"}
