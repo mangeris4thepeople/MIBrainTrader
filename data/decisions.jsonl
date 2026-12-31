@@ -1838,3 +1838,4 @@
 {"signal": "F4-0002114106-26-000004-buy", "ticker": "OWLS", "person": "HSIEH CHUNG HAN", "source": "insider", "score": 0, "reasons": ["too small ($546)"], "date": "2026-12-31"}
 {"signal": "F4-0001750240-26-000007-buy", "ticker": "CRK", "person": "Arkoma Drilling, L.P.", "source": "insider", "score": 55, "reasons": ["fund 10% owner -10", "$7,499,998 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-31"}
 {"signal": "F4-0001928835-26-000003-buy", "ticker": "FKYS", "person": "Jones Jack W.", "source": "insider", "score": 0, "reasons": ["too small ($9,390)"], "date": "2026-12-31"}
+{"signal": "F4-0000919574-26-008665-buy", "ticker": "PYXS", "person": "GordonMD Global Investments LP", "source": "insider", "score": 0, "reasons": ["price $2.00 under minimum"], "date": "2026-12-31"}
