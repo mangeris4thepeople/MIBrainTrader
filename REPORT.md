@@ -5,14 +5,14 @@ _Updated 2026-12-31 18:54 UTC. Paper account, no real money._
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,751.08 | $-141.14 | $-4,248.92 (-4.25%) | $-94.42 | $100 |
+| $95,752.96 | $-139.26 | $-4,247.04 (-4.25%) | $-94.38 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
 | AN | 16 | $177.97 | $175.15 | $-45.12 |   (score ?) |
 | CUBI | 26 | $72.67 | $69.97 | $-70.20 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.49 | $-22.55 | insider REYNOLDS DOUGLAS V (score 90) |
+| ESOA | 110 | $8.70 | $8.51 | $-20.90 | insider REYNOLDS DOUGLAS V (score 90) |
 | GPRE | 238 | $12.23 | $12.77 | $+127.40 | insider Havasi Imre (score 85) |
 | GRNT | 400 | $4.81 | $5.14 | $+134.00 | insider Perry Griffin (score 78) |
 | JBS | 148 | $13.13 | $14.35 | $+180.56 | insider Batista Wesley Mendonca (score 83) |
@@ -21,8 +21,8 @@ _Updated 2026-12-31 18:54 UTC. Paper account, no real money._
 | SCM | 341 | $5.67 | $5.94 | $+92.07 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.96 | $-5.21 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| TEAM | 15 | $127.58 | $127.24 | $-5.10 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $337.42 | $-8.90 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $127.25 | $-4.95 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $337.46 | $-8.82 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
@@ -30,12 +30,13 @@ _Updated 2026-12-31 18:54 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 223
-- Insider buys: 1551
+- Insider buys: 1552
 - Sells tracked: 3308
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-31 | BBSI | 53 | Finn Mark Steven | director +8; fresh (<=3 days) +5 |
 | 2026-12-31 | BMR | 0 | Carmel Sharon | too small ($17,500) |
 | 2026-12-31 | PYXS | 0 | GordonMD Global Investments LP | price $2.00 under minimum |
 | 2026-12-31 | FKYS | 0 | Jones Jack W. | too small ($9,390) |
@@ -60,4 +61,3 @@ _Updated 2026-12-31 18:54 UTC. Paper account, no real money._
 | 2026-12-30 | OFG | 58 | Garcia Rodriguez Roberto | director +8; $79,574 buy +5; fresh (<=3 days) +5 |
 | 2026-12-30 | MONIX | 65 | Meli Ali | senior exec (President and CEO) +15; $55,275 buy +5; fresh (<=3 days) +5 |
 | 2026-12-30 | STRL | 63 | ROSE B ANDREW | director +8; $296,607 buy +15 |
-| 2026-12-30 | MHD | 45 | KALINOSKI MICHAEL | fresh (<=3 days) +5 |

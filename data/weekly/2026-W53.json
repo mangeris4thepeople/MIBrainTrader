@@ -5,14 +5,14 @@
   "to": "2027-01-01",
   "trading_days": 4,
   "start_equity": 96140.02,
-  "end_equity": 95751.08,
-  "pnl": -388.94,
+  "end_equity": 95752.96,
+  "pnl": -387.06,
   "target": 400.0,
   "daily_equity": {
    "2026-12-28": 96130.63,
    "2026-12-29": 96094.6,
    "2026-12-30": 95909.8,
-   "2026-12-31": 95751.08
+   "2026-12-31": 95752.96
   },
   "spy_daily": {
    "2026-12-28": -0.0026,
@@ -142,7 +142,7 @@
   "avg_win": 223.5,
   "avg_loss": -163.39,
   "realized": -4257.56,
-  "unrealized_open": 504.26,
+  "unrealized_open": 506.44,
   "exits": {
    "stop loss": 34,
    "take profit": 5,
@@ -155,21 +155,21 @@
     "closed": 15,
     "wins": 3,
     "realized": -1285.14,
-    "open_pnl": 53.76
+    "open_pnl": 53.91
    },
    "85+": {
     "opened": 17,
     "closed": 10,
     "wins": 1,
     "realized": -1827.56,
-    "open_pnl": 119.17
+    "open_pnl": 121.05
    },
    "75-84": {
     "opened": 23,
     "closed": 15,
     "wins": 4,
     "realized": -196.59,
-    "open_pnl": 331.33
+    "open_pnl": 331.48
    },
    "unknown": {
     "opened": 0,
@@ -185,7 +185,7 @@
     "closed": 40,
     "wins": 8,
     "realized": -3309.29,
-    "open_pnl": 504.26
+    "open_pnl": 506.44
    },
    "unknown": {
     "opened": 0,
@@ -208,7 +208,7 @@
     "closed": 21,
     "wins": 4,
     "realized": -2220.74,
-    "open_pnl": 12.34
+    "open_pnl": 14.44
    },
    "10% owner": {
     "opened": 3,
@@ -222,7 +222,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 118.5
+    "open_pnl": 118.58
    },
    "Unknown": {
     "opened": 0,
@@ -259,7 +259,7 @@
     "closed": 4,
     "wins": 1,
     "realized": -177.95,
-    "open_pnl": -24.2
+    "open_pnl": -23.67
    },
    "Unknown": {
     "opened": 4,
@@ -343,7 +343,7 @@
     "closed": 1,
     "wins": 0,
     "realized": -154.86,
-    "open_pnl": -22.55
+    "open_pnl": -20.9
    }
   },
   "blocked": {
@@ -352,7 +352,7 @@
    "money cap": 16,
    "red-day brake": 121
   },
-  "pnl": -4248.92,
+  "pnl": -4247.04,
   "trading_days": 45
  }
 }

@@ -1840,3 +1840,4 @@
 {"signal": "F4-0001928835-26-000003-buy", "ticker": "FKYS", "person": "Jones Jack W.", "source": "insider", "score": 0, "reasons": ["too small ($9,390)"], "date": "2026-12-31"}
 {"signal": "F4-0000919574-26-008665-buy", "ticker": "PYXS", "person": "GordonMD Global Investments LP", "source": "insider", "score": 0, "reasons": ["price $2.00 under minimum"], "date": "2026-12-31"}
 {"signal": "F4-0001213900-26-134426-buy", "ticker": "BMR", "person": "Carmel Sharon", "source": "insider", "score": 0, "reasons": ["too small ($17,500)"], "date": "2026-12-31"}
+{"signal": "F4-0002064118-26-000006-buy", "ticker": "BBSI", "person": "Finn Mark Steven", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-31"}
