@@ -1831,3 +1831,7 @@
 {"signal": "F4-0001035422-26-000026-buy", "ticker": "CTTH", "person": "CTT PHARMACEUTICAL HOLDINGS, INC.", "source": "insider", "score": 0, "reasons": ["too small ($285)"], "date": "2026-12-31"}
 {"signal": "F4-0001199835-26-000447-buy", "ticker": "WVVI", "person": "Osborn Michael Jordan", "source": "insider", "score": 0, "reasons": ["too small ($17,648)"], "date": "2026-12-31"}
 {"signal": "F4-0001601702-26-000002-buy", "ticker": "ISD", "person": "Cignarella Robert", "source": "insider", "score": 50, "reasons": ["$99,445 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-31"}
+{"signal": "F4-0001193125-26-515831-buy", "ticker": "YQ", "person": "Liu Chang", "source": "insider", "score": 0, "reasons": ["too small ($8,104)"], "date": "2026-12-31"}
+{"signal": "F4-0001445826-26-000025-buy", "ticker": "AGMB", "person": "Epstein David R", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-31"}
+{"signal": "F4-0001213900-26-134246-buy", "ticker": "KBSX", "person": "Chao Marie Wen-Chi", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-31"}
+{"signal": "F4-0001213900-26-134245-buy", "ticker": "KBSX", "person": "Tadla Sebastian Waldemar", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-31"}
