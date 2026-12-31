@@ -1835,3 +1835,4 @@
 {"signal": "F4-0001445826-26-000025-buy", "ticker": "AGMB", "person": "Epstein David R", "source": "insider", "score": 53, "reasons": ["director +8", "fresh (<=3 days) +5"], "date": "2026-12-31"}
 {"signal": "F4-0001213900-26-134246-buy", "ticker": "KBSX", "person": "Chao Marie Wen-Chi", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-31"}
 {"signal": "F4-0001213900-26-134245-buy", "ticker": "KBSX", "person": "Tadla Sebastian Waldemar", "source": "insider", "score": 0, "reasons": ["insider trade too old"], "date": "2026-12-31"}
+{"signal": "F4-0002114106-26-000004-buy", "ticker": "OWLS", "person": "HSIEH CHUNG HAN", "source": "insider", "score": 0, "reasons": ["too small ($546)"], "date": "2026-12-31"}
