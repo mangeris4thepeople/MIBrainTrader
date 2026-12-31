@@ -241,3 +241,6 @@
 {"date": "2026-12-30", "ticker": "ESOA", "score": 83, "source": "insider", "person": "REYNOLDS MARSHALL T", "reason": "red-day brake (SPY -1.16%)"}
 {"date": "2026-12-30", "ticker": "TEAM", "score": 80, "source": "insider", "person": "Cannon-Brookes Michael", "reason": "red-day brake (SPY -1.16%)"}
 {"date": "2026-12-31", "ticker": "BORR", "score": 93, "source": "insider", "person": "Troim Tor Olav", "reason": "sector cap: already 2 in Energy"}
+{"date": "2026-12-31", "ticker": "BORR", "score": 93, "source": "insider", "person": "Troim Tor Olav", "reason": "red-day brake (SPY -1.02%)"}
+{"date": "2026-12-31", "ticker": "ESOA", "score": 83, "source": "insider", "person": "REYNOLDS MARSHALL T", "reason": "red-day brake (SPY -1.02%)"}
+{"date": "2026-12-31", "ticker": "TEAM", "score": 80, "source": "insider", "person": "Cannon-Brookes Michael", "reason": "red-day brake (SPY -1.02%)"}
