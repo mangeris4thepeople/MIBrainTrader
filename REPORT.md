@@ -1,28 +1,28 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-31 16:35 UTC. Paper account, no real money._
+_Updated 2026-12-31 16:50 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,645.33 | $-246.89 | $-4,354.67 (-4.35%) | $-96.77 | $100 |
+| $95,645.05 | $-247.17 | $-4,354.95 (-4.35%) | $-96.78 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $173.59 | $-70.08 |   (score ?) |
-| CUBI | 26 | $72.67 | $70.03 | $-68.77 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.47 | $-25.30 | insider REYNOLDS DOUGLAS V (score 90) |
-| GPRE | 238 | $12.23 | $12.71 | $+114.31 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.10 | $+116.00 | insider Perry Griffin (score 78) |
+| AN | 16 | $177.97 | $173.81 | $-66.56 |   (score ?) |
+| CUBI | 26 | $72.67 | $69.85 | $-73.32 | insider Sidhu Samvir S. (score 75) |
+| ESOA | 110 | $8.70 | $8.46 | $-25.85 | insider REYNOLDS DOUGLAS V (score 90) |
+| GPRE | 238 | $12.23 | $12.69 | $+109.55 | insider Havasi Imre (score 85) |
+| GRNT | 400 | $4.81 | $5.11 | $+120.00 | insider Perry Griffin (score 78) |
 | JBS | 148 | $13.13 | $14.30 | $+173.90 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $45.98 | $+55.10 | insider Foran Joseph Wm (score 90) |
+| MTDR | 22 | $43.48 | $45.97 | $+54.77 | insider Foran Joseph Wm (score 90) |
 | NTB | 27 | $52.95 | $51.44 | $-40.77 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $5.91 | $+80.14 | insider Ladd Robert T. (score 75) |
+| SCM | 341 | $5.67 | $5.89 | $+75.02 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.94 | $-7.45 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.87 |   (score ?) |
-| TEAM | 15 | $127.58 | $126.04 | $-23.10 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $338.44 | $-6.86 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $126.57 | $-15.15 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $338.22 | $-7.30 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
@@ -30,12 +30,13 @@ _Updated 2026-12-31 16:35 UTC. Paper account, no real money._
 
 ## Signal intake (last 60 days)
 - Congress buys: 223
-- Insider buys: 1547
+- Insider buys: 1548
 - Sells tracked: 3308
 
 ## Latest decisions
 | Date | Ticker | Score | Who | Why |
 |---|---|---|---|---|
+| 2026-12-31 | CRK | 55 | Arkoma Drilling, L.P. | fund 10% owner -10; $7,499,998 buy +20; fresh (<=3 days) +5 |
 | 2026-12-31 | OWLS | 0 | HSIEH CHUNG HAN | too small ($546) |
 | 2026-12-31 | KBSX | 0 | Tadla Sebastian Waldemar | insider trade too old |
 | 2026-12-31 | KBSX | 0 | Chao Marie Wen-Chi | insider trade too old |
@@ -60,7 +61,3 @@ _Updated 2026-12-31 16:35 UTC. Paper account, no real money._
 | 2026-12-30 | PRTA | 65 | SCULLY WILLIAM P | 10% owner +5; $371,105 buy +15; fresh (<=3 days) +5 |
 | 2026-12-30 | GAIA | 0 | Carson, LLC | price $1.30 under minimum |
 | 2026-12-30 | AIM | 0 | Equels Thomas K | too small ($7,750) |
-| 2026-12-30 | LEE | 65 | Quint Digital Ltd | 10% owner +5; $347,627 buy +15; fresh (<=3 days) +5 |
-
-## This run
-- closed CMCT stop or target hit
