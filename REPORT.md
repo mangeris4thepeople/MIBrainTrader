@@ -1,28 +1,28 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-31 19:55 UTC. Paper account, no real money._
+_Updated 2026-12-31 20:10 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,772.17 | $-120.05 | $-4,227.83 (-4.23%) | $-93.95 | $100 |
+| $95,774.58 | $-117.64 | $-4,225.42 (-4.23%) | $-93.90 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $175.56 | $-38.48 |   (score ?) |
-| CUBI | 26 | $72.67 | $70.16 | $-65.26 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.47 | $-25.30 | insider REYNOLDS DOUGLAS V (score 90) |
+| AN | 16 | $177.97 | $175.26 | $-43.36 |   (score ?) |
+| CUBI | 26 | $72.67 | $70.19 | $-64.35 | insider Sidhu Samvir S. (score 75) |
+| ESOA | 110 | $8.70 | $8.46 | $-25.85 | insider REYNOLDS DOUGLAS V (score 90) |
 | GPRE | 238 | $12.23 | $12.78 | $+130.97 | insider Havasi Imre (score 85) |
 | GRNT | 400 | $4.81 | $5.17 | $+142.00 | insider Perry Griffin (score 78) |
-| JBS | 148 | $13.13 | $14.35 | $+180.56 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $46.29 | $+61.92 | insider Foran Joseph Wm (score 90) |
-| NTB | 27 | $52.95 | $51.68 | $-34.29 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $5.93 | $+88.66 | insider Ladd Robert T. (score 75) |
+| JBS | 148 | $13.13 | $14.36 | $+182.04 | insider Batista Wesley Mendonca (score 83) |
+| MTDR | 22 | $43.48 | $46.34 | $+62.91 | insider Foran Joseph Wm (score 90) |
+| NTB | 27 | $52.95 | $51.66 | $-34.83 | insider Lynch Mark T (score 68) |
+| SCM | 341 | $5.67 | $5.93 | $+90.36 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.96 | $-5.21 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+3.73 |   (score ?) |
-| TEAM | 15 | $127.58 | $127.30 | $-4.20 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $338.24 | $-7.26 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $127.51 | $-1.05 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $338.31 | $-7.12 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
