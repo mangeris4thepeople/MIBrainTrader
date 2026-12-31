@@ -1824,3 +1824,10 @@
 {"signal": "F4-0001400706-26-000013-buy", "ticker": "VTS", "person": "Henderson James P", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Financial Officer) +15", "$131,700 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-30"}
 {"signal": "F4-0001493152-26-058850-buy", "ticker": "VRNO", "person": "Archos George Peter", "source": "insider", "score": 80, "reasons": ["senior exec (CEO, President) +15", "$1,285,000 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-30"}
 {"signal": "F4-0001493152-26-058847-buy", "ticker": "AGIG", "person": "Gillespie Edward Oliver", "source": "insider", "score": 0, "reasons": ["too small ($9,330)"], "date": "2026-12-30"}
+{"signal": "F4-0001493152-26-058921-buy", "ticker": "LGPS", "person": "Nozawa Yasuyuki", "source": "insider", "score": 0, "reasons": ["too small ($2,220)"], "date": "2026-12-31"}
+{"signal": "F4-0001193125-26-515606-buy", "ticker": "API", "person": "Zhao Bin", "source": "insider", "score": 70, "reasons": ["senior exec (Chief Executive Officer) +15", "$155,499 buy +10", "fresh (<=3 days) +5"], "date": "2026-12-31"}
+{"signal": "F4-0001193125-26-515534-buy", "ticker": "KYMR", "person": "BAKER BROS. ADVISORS LP", "source": "insider", "score": 73, "reasons": ["director +8", "$19,999,863 buy +20", "fresh (<=3 days) +5"], "date": "2026-12-31"}
+{"signal": "F4-0001554855-26-002537-buy", "ticker": "VANI", "person": "Williams Gregg", "source": "insider", "score": 0, "reasons": ["too small ($22,113)"], "date": "2026-12-31"}
+{"signal": "F4-0001035422-26-000026-buy", "ticker": "CTTH", "person": "CTT PHARMACEUTICAL HOLDINGS, INC.", "source": "insider", "score": 0, "reasons": ["too small ($285)"], "date": "2026-12-31"}
+{"signal": "F4-0001199835-26-000447-buy", "ticker": "WVVI", "person": "Osborn Michael Jordan", "source": "insider", "score": 0, "reasons": ["too small ($17,648)"], "date": "2026-12-31"}
+{"signal": "F4-0001601702-26-000002-buy", "ticker": "ISD", "person": "Cignarella Robert", "source": "insider", "score": 50, "reasons": ["$99,445 buy +5", "fresh (<=3 days) +5"], "date": "2026-12-31"}

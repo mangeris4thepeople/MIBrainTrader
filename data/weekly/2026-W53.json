@@ -3,15 +3,16 @@
   "week": "2026-W53",
   "from": "2026-12-28",
   "to": "2027-01-01",
-  "trading_days": 3,
+  "trading_days": 4,
   "start_equity": 96140.02,
-  "end_equity": 95909.8,
-  "pnl": -230.22,
-  "target": 300.0,
+  "end_equity": 95921.85,
+  "pnl": -218.17,
+  "target": 400.0,
   "daily_equity": {
    "2026-12-28": 96130.63,
    "2026-12-29": 96094.6,
-   "2026-12-30": 95909.8
+   "2026-12-30": 95909.8,
+   "2026-12-31": 95921.85
   },
   "spy_daily": {
    "2026-12-28": -0.0026,
@@ -111,7 +112,7 @@
   "avg_win": 223.5,
   "avg_loss": -165.17,
   "realized": -3993.08,
-  "unrealized_open": 474.76,
+  "unrealized_open": 499.25,
   "exits": {
    "stop loss": 32,
    "take profit": 5,
@@ -124,21 +125,21 @@
     "closed": 15,
     "wins": 3,
     "realized": -1285.14,
-    "open_pnl": 129.22
+    "open_pnl": 134.0
    },
    "85+": {
     "opened": 17,
     "closed": 9,
     "wins": 1,
     "realized": -1727.08,
-    "open_pnl": 65.71
+    "open_pnl": 95.46
    },
    "75-84": {
     "opened": 23,
     "closed": 14,
     "wins": 4,
     "realized": -32.59,
-    "open_pnl": 279.84
+    "open_pnl": 269.78
    },
    "unknown": {
     "opened": 0,
@@ -154,7 +155,7 @@
     "closed": 38,
     "wins": 8,
     "realized": -3044.81,
-    "open_pnl": 474.76
+    "open_pnl": 499.24
    },
    "unknown": {
     "opened": 0,
@@ -170,14 +171,14 @@
     "closed": 14,
     "wins": 4,
     "realized": -554.59,
-    "open_pnl": 214.34
+    "open_pnl": 217.56
    },
    "Senior exec": {
     "opened": 34,
     "closed": 21,
     "wins": 4,
     "realized": -2220.74,
-    "open_pnl": 144.11
+    "open_pnl": 164.17
    },
    "10% owner": {
     "opened": 3,
@@ -191,7 +192,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 116.31
+    "open_pnl": 117.51
    },
    "Unknown": {
     "opened": 0,
@@ -228,7 +229,7 @@
     "closed": 4,
     "wins": 1,
     "realized": -177.95,
-    "open_pnl": 32.02
+    "open_pnl": 47.56
    },
    "Unknown": {
     "opened": 4,
@@ -249,7 +250,7 @@
     "closed": 3,
     "wins": 0,
     "realized": -663.89,
-    "open_pnl": 232.96
+    "open_pnl": 238.68
    },
    "Blank check shells (SPACs)": {
     "opened": 1,
@@ -277,14 +278,14 @@
     "closed": 3,
     "wins": 0,
     "realized": -489.92,
-    "open_pnl": -57.3
+    "open_pnl": -39.25
    },
    "Transport and autos": {
     "opened": 3,
     "closed": 1,
     "wins": 0,
     "realized": -114.32,
-    "open_pnl": -147.49
+    "open_pnl": -154.93
    },
    "Industrials and manufacturing": {
     "opened": 3,
@@ -305,7 +306,7 @@
     "closed": 0,
     "wins": 0,
     "realized": 0.0,
-    "open_pnl": 168.72
+    "open_pnl": 161.32
    },
    "Materials and construction": {
     "opened": 3,
@@ -321,7 +322,7 @@
    "money cap": 16,
    "red-day brake": 118
   },
-  "pnl": -4090.2,
-  "trading_days": 44
+  "pnl": -4078.15,
+  "trading_days": 45
  }
 }
