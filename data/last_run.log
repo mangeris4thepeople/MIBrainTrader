@@ -1,23 +1,23 @@
-[18:07:22] [network] run start, mode=live
-[18:07:22] [house] 0 new electronic PTRs in the last 30 days
-[18:07:22] [house] 0 stock trades parsed
-[18:07:22] [senate] home 200, csrf found
-[18:07:23] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
-[18:07:24] [senate] 0 new electronic PTRs
-[18:07:24] [senate] 0 stock trades parsed
-[18:07:32] [insider] 203 recent Form 4 filings, 36 new
-[18:07:47] [insider] 0 open-market trades found (0 buys)
-[18:07:47] [network] 0 new signals saved
-[18:07:48] [network] 6 candidates scored, 5 cleared the bar of 75
-[18:07:48] [network]    93 BORR   insider  Troim Tor Olav               director +8; $18,200,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
-[18:07:48] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
-[18:07:48] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
-[18:07:48] [network]    80 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,709,446 buy +20; fresh (<=3 days) +5
-[18:07:48] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
-[18:07:49] [trader] red-day brake: SPY -1.32%, no new buys today
-[18:07:49] [trader] skip BORR: red-day brake (SPY -1.32%)
-[18:07:49] [trader] skip BORR: red-day brake (SPY -1.32%)
-[18:07:49] [trader] skip ESOA: red-day brake (SPY -1.32%)
-[18:07:49] [trader] skip TEAM: red-day brake (SPY -1.32%)
-[18:07:49] [trader] skip TEAM: red-day brake (SPY -1.32%)
-[18:07:50] [network] run complete
+[18:22:52] [network] run start, mode=live
+[18:22:52] [house] 0 new electronic PTRs in the last 30 days
+[18:22:52] [house] 0 stock trades parsed
+[18:22:53] [senate] home 200, csrf found
+[18:22:54] [senate] agreement 200 -> https://efdsearch.senate.gov/search/
+[18:22:54] [senate] 0 new electronic PTRs
+[18:22:54] [senate] 0 stock trades parsed
+[18:23:08] [insider] 195 recent Form 4 filings, 22 new
+[18:23:16] [insider] 0 open-market trades found (0 buys)
+[18:23:16] [network] 0 new signals saved
+[18:23:17] [network] 6 candidates scored, 5 cleared the bar of 75
+[18:23:17] [network]    93 BORR   insider  Troim Tor Olav               director +8; $18,200,000 buy +20; fresh (<=3 days) +5; 3 other buyer(s) in 30d +20
+[18:23:17] [network]    88 BORR   insider  Troim Tor Olav               director +8; $2,499,250 buy +20; 3 other buyer(s) in 30d +20
+[18:23:17] [network]    83 ESOA   insider  REYNOLDS MARSHALL T          director +8; $865,000 buy +15; 2 other buyer(s) in 30d +20
+[18:23:17] [network]    80 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,709,446 buy +20; fresh (<=3 days) +5
+[18:23:17] [network]    75 TEAM   insider  Cannon-Brookes Michael       senior exec (CEO, Co-Founder) +15; $1,717,108 buy +20
+[18:23:19] [trader] red-day brake: SPY -1.29%, no new buys today
+[18:23:19] [trader] skip BORR: red-day brake (SPY -1.29%)
+[18:23:19] [trader] skip BORR: red-day brake (SPY -1.29%)
+[18:23:19] [trader] skip ESOA: red-day brake (SPY -1.29%)
+[18:23:19] [trader] skip TEAM: red-day brake (SPY -1.29%)
+[18:23:19] [trader] skip TEAM: red-day brake (SPY -1.29%)
+[18:23:20] [network] run complete
