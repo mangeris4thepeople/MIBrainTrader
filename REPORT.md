@@ -1,29 +1,29 @@
 # MIBrain Trading Network: Scorecard
 
-_Updated 2026-12-31 15:49 UTC. Paper account, no real money._
+_Updated 2026-12-31 16:04 UTC. Paper account, no real money._
 
 ## Account
 | Equity | Today | Since start | Avg per day | Target per day |
 |---|---|---|---|---|
-| $95,699.60 | $-192.62 | $-4,300.40 (-4.30%) | $-95.56 | $100 |
+| $95,687.76 | $-204.46 | $-4,312.24 (-4.31%) | $-95.83 | $100 |
 
 ## Open positions
 | Ticker | Qty | Entry | Now | P&L | Why |
 |---|---|---|---|---|---|
-| AN | 16 | $177.97 | $173.19 | $-76.48 |   (score ?) |
+| AN | 16 | $177.97 | $173.16 | $-76.88 |   (score ?) |
 | CMCT | 157 | $6.15 | $5.63 | $-81.64 | insider Kuba Shaul (score 88) |
 | CUBI | 26 | $72.67 | $69.84 | $-73.58 | insider Sidhu Samvir S. (score 75) |
-| ESOA | 110 | $8.70 | $8.53 | $-18.70 | insider REYNOLDS DOUGLAS V (score 90) |
+| ESOA | 110 | $8.70 | $8.51 | $-20.90 | insider REYNOLDS DOUGLAS V (score 90) |
 | GPRE | 238 | $12.23 | $12.76 | $+126.21 | insider Havasi Imre (score 85) |
-| GRNT | 400 | $4.81 | $5.14 | $+134.00 | insider Perry Griffin (score 78) |
+| GRNT | 400 | $4.81 | $5.13 | $+128.00 | insider Perry Griffin (score 78) |
 | JBS | 148 | $13.13 | $14.27 | $+167.98 | insider Batista Wesley Mendonca (score 83) |
-| MTDR | 22 | $43.48 | $46.21 | $+60.16 | insider Foran Joseph Wm (score 90) |
+| MTDR | 22 | $43.48 | $46.20 | $+59.94 | insider Foran Joseph Wm (score 90) |
 | NTB | 27 | $52.95 | $51.48 | $-39.69 | insider Lynch Mark T (score 68) |
-| SCM | 341 | $5.67 | $5.91 | $+81.84 | insider Ladd Robert T. (score 75) |
+| SCM | 341 | $5.67 | $5.91 | $+80.14 | insider Ladd Robert T. (score 75) |
 | SCQC | 149 | $9.99 | $9.96 | $-5.21 |   (score ?) |
 | SCQCW | 149 | $0.00 | $0.03 | $+4.08 |   (score ?) |
-| TEAM | 15 | $127.58 | $126.27 | $-19.65 | insider Cannon-Brookes Michael (score 80) |
-| TSM | 2 | $341.87 | $339.60 | $-4.54 | insider Hsu Kuo-Chin (score 85) |
+| TEAM | 15 | $127.58 | $126.26 | $-19.80 | insider Cannon-Brookes Michael (score 80) |
+| TSM | 2 | $341.87 | $339.02 | $-5.70 | insider Hsu Kuo-Chin (score 85) |
 
 ## Track record
 - Trades opened: 62
