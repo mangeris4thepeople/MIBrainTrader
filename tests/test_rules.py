@@ -213,3 +213,93 @@ def test_sector_cap_still_two_for_spacs(monkeypatch, tmp_path):
     api = FakeAPI(0.002, ["S1", "S2"])
     trader.enter(api, True, [sig("S3", 1)])
     assert api.orders == []
+
+
+# ---------- 2027-01-02 review: a time stop that fails must not be recorded as a close ----------
+
+class ExitAPI:
+    """Fake broker for exits(): positions held, no open orders, close_position returns a status."""
+    def __init__(self, held, close_status=200):
+        self.held, self.close_status, self.closed = held, close_status, []
+    def positions(self):
+        return [{"symbol": s, "avg_entry_price": "100", "unrealized_pl": "5"} for s in self.held]
+    def open_orders(self): return []
+    def close_position(self, sym):
+        self.closed.append(sym); return self.close_status
+
+
+def exit_setup(monkeypatch, meta, ledger):
+    saved = {}
+    monkeypatch.setattr(trader, "load_json", lambda n, d: meta if n == "positions_meta.json" else d)
+    monkeypatch.setattr(trader, "save_json", lambda n, o: saved.__setitem__(n, o))
+    monkeypatch.setattr(trader, "read_jsonl", lambda n: ledger if n == "trades.jsonl" else [])
+    return saved
+
+
+def test_failed_time_stop_is_not_recorded_and_keeps_tracking(monkeypatch):
+    meta = {"AN": {"date": "2026-11-13", "person": "P", "entry": 100, "qty": 16}}
+    saved = exit_setup(monkeypatch, meta, [])
+    api = ExitAPI(["AN"], close_status=403)
+    ev = trader.exits(api, True, [])
+    assert api.closed == ["AN"]
+    assert ev == []                              # no "closed" event for a sell that was refused
+    assert "AN" in saved["positions_meta.json"]  # still tracked, so the next run tries again
+
+
+def test_successful_time_stop_is_recorded(monkeypatch):
+    meta = {"AN": {"date": "2026-11-13", "person": "P", "entry": 100, "qty": 16}}
+    saved = exit_setup(monkeypatch, meta, [])
+    ev = trader.exits(ExitAPI(["AN"], close_status=200), True, [])
+    assert [e["event"] for e in ev] == ["closed"] and "time stop" in ev[0]["reason"]
+    assert "AN" not in saved["positions_meta.json"]
+
+
+def test_untracked_held_stock_is_tracked_again_and_time_stopped(monkeypatch):
+    ledger = [{"event": "opened", "ticker": "AN", "date": "2026-11-13", "price": 177.5, "qty": 16, "score": 90,
+               "person": "P", "source": "insider", "signal": "s"},
+              {"event": "close_failed", "ticker": "AN", "date": "2026-12-28", "pnl": 10.2}]
+    exit_setup(monkeypatch, {}, ledger)
+    api = ExitAPI(["AN"])
+    ev = trader.exits(api, True, [])
+    assert api.closed == ["AN"] and ev[0]["event"] == "closed"
+
+
+def test_spac_leftover_without_opened_entry_is_left_alone(monkeypatch):
+    exit_setup(monkeypatch, {}, [{"event": "opened", "ticker": "SCQCU", "date": "2026-10-30"}])
+    api = ExitAPI(["SCQC", "SCQCW"])
+    assert trader.exits(api, True, []) == [] and api.closed == []
+
+
+def test_closed_stock_is_not_tracked_again(monkeypatch):
+    ledger = [{"event": "opened", "ticker": "X", "date": "2026-11-01"},
+              {"event": "closed", "ticker": "X", "date": "2026-11-10"}]
+    saved = exit_setup(monkeypatch, {}, ledger)
+    trader.exits(ExitAPI(["X"]), True, [])
+    assert "X" not in saved["positions_meta.json"]
+
+
+def test_red_day_brake_does_not_log_stocks_already_held(monkeypatch, tmp_path):
+    setup(monkeypatch, tmp_path, {})
+    logged = []
+    monkeypatch.setattr(trader, "_log_blocks", lambda b: logged.extend(b))
+    api = FakeAPI(-0.012, ["TEAM"])
+    trader.enter(api, True, [sig("TEAM", 1), sig("BORR", 2)])
+    assert [b["ticker"] for b in logged] == ["BORR"] and api.orders == []
+
+
+def test_alpaca_close_waits_for_cancels(monkeypatch):
+    import os
+    monkeypatch.setenv("ALPACA_KEY", "k"); monkeypatch.setenv("ALPACA_SECRET", "s")
+    from bots import alpaca
+    calls = {"open": 0, "deleted": []}
+    api = alpaca.Alpaca()
+    def open_orders():
+        calls["open"] += 1
+        return [{"symbol": "AN", "id": "o1"}] if calls["open"] <= 2 else []
+    api.open_orders = open_orders
+    class R:
+        status_code = 200
+    monkeypatch.setattr(alpaca.requests, "delete", lambda url, **k: calls["deleted"].append(url) or R())
+    monkeypatch.setattr(alpaca.time, "sleep", lambda s: None)
+    assert api.close_position("AN") == 200
+    assert calls["deleted"][-1].endswith("/v2/positions/AN") and calls["open"] >= 3

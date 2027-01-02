@@ -1,5 +1,6 @@
 """Thin Alpaca client. Paper trading endpoint only; keys come from repo secrets."""
 import os
+import time
 from datetime import timedelta
 
 import requests
@@ -106,10 +107,19 @@ class Alpaca:
         r = requests.post(TRADE + "/v2/orders", headers=self.h, json=body, timeout=30)
         return r.status_code, r.json() if r.content else {}
 
-    def close_position(self, sym):
+    def close_position(self, sym, wait_s=15):
+        """Cancel the bracket legs, wait until Alpaca has released the shares, then sell.
+
+        Returns the HTTP status of the sell. Cancels are not instant: selling straight after them
+        can be refused because the shares are still held by the stop order (AN on 2026-12-28).
+        """
         for o in self.open_orders():
             if o.get("symbol") == sym:
                 requests.delete(f"{TRADE}/v2/orders/{o['id']}", headers=self.h, timeout=30)
+        for _ in range(wait_s):
+            if not any(o.get("symbol") == sym for o in self.open_orders()):
+                break
+            time.sleep(1)
         r = requests.delete(f"{TRADE}/v2/positions/{sym}", headers=self.h, timeout=30)
         return r.status_code
 

@@ -2,6 +2,39 @@
 
 Weekly review entries. Each change lists the numbers behind it. Paper account only.
 
+## 2027-01-02 (week 2026-W53, Dec 28 to Dec 31)
+
+**No scoring, size or filter changes. Three fixes to how exits and blocks are handled, because a time stop sale failed and the ledger called it a win. No risk limit touched.**
+
+The numbers:
+- Week P&L $-363.22 vs a $400 target (4 trading days, Jan 1 closed). Equity $96,140.02 to $95,776.80 (-0.38%). Since start $-4,223.20 over 45 days.
+- S&P 500 (SPY) Dec 24 close 740.23 to Dec 31 close 723.41, -2.27% (the tally says -2.11%), down all four days, -1.16% and -1.02% on Dec 30 and 31. About $24,300 was in stocks, so the market alone was worth about $-550. The account lost $363, so the picks did about $190 better than the market. The market explains the losing week.
+- The 11 stocks held all week netted about $0 from Dec 24 to Dec 31. The whole loss is the two stop losses.
+- Opened 0 (the only 75+ signals were BORR, held back by the sector cap and the red-day brake, and stocks already owned).
+- Closed, corrected: 2, both stop losses, 0 wins. BLBD (score 78) $-164.00, CMCT (score 88, 1% size) $-100.48. CMCT ran from 5.63 to 7.21 in the week before, then gave it all back. Realized $-264.48.
+- The tally shows 3 closed and 1 win because it counted AN (time stop, $+10.20) as closed on Dec 28. It was not: see fix 1. AN is still held, 16 shares, $-39.20 at the Dec 31 close.
+- Lifetime closed, corrected: 44, 7 wins, 37 losses (16%). Average win $+253.97 vs average loss $-163.39, so the break-even win rate is about 39%.
+- Buys under the Dec 5 rules (75+): 13 filled, 6 closed (1 win, LMND), realized $-400.74, 7 open together about $+210 at the Dec 31 close. About $-190 overall on roughly $22,000. Still under 10 closed in every slice.
+
+Blocked buys (10 logged, really 1 stock). Move from the Dec 28 close to the Dec 31 close (Yahoo daily prices), SPY -2.05% over the same days:
+- BORR 88 to 93 (Energy, held GPRE and MTDR): sector cap 4 days, red-day brake 2 days. 4.85 to 4.67, -3.7%. At 1% size that is about $35 saved. Helped, a little.
+- The other 4 red-day brake blocks were ESOA and TEAM, which the account already owns, so they would never have been bought. Counting them overstated the brake (fix 3).
+- Cooldown did not fire.
+
+Slices: only 2 trades closed this week, so no slice gains evidence. 85+ at 1% size since Dec 19: 4 buys, 1 closed (CMCT $-100.48). The Dec 19 readings stand.
+
+Fix 1 (exits, bots/alpaca.py and bots/trader.py): a time stop sale that fails is no longer written down as closed.
+- What happened: on Dec 28 the 45 day time stop for AN cancelled its stop and target orders, then asked Alpaca to sell straight away. Cancels take a moment, so the sale was most likely refused because the shares were still held by the stop order. The code did not check, wrote "closed, $+10.20" to the ledger and stopped tracking AN. AN has been held since with no 45 day exit, and most likely without its 8% stop.
+- Now close_position() waits up to 15 seconds for the cancels to clear before selling and returns the result. exits() only records a close and stops tracking a stock when the sale went through; otherwise it logs "EXIT FAILED" and tries again on the next run.
+
+Fix 2 (reconciler, bots/trader.py): a stock that is held but no longer tracked is picked up again from its last "opened" ledger entry, so the time stop and insider sale exits work on it. AN will be time stopped (50 days held) at the first market hours run, Jan 4. Stocks with no opened entry, the SPAC leftover SCQC and SCQCW that Doug chose to keep, are left alone. data/trades.jsonl: the Dec 28 AN line is now "close_failed" with a note, so it no longer counts as a closed win.
+
+Fix 3 (block log, bots/trader.py): on a red day the brake no longer logs stocks already owned as blocked buys. This only changes the count; no buy decision changes.
+
+Considered and NOT applied: no scorer weight, minimum score, size or filter change. Two closed trades is not evidence, the market explains the week, and the one real block helped. Hard limits unchanged (paper only, 8% stop, 25 positions, 6 buys a day, 3% loss halt, red-day brake, sector cap 2, 1.5% entry cap).
+
+Tests: tests/test_rules.py checks a refused sale is not recorded and stays tracked, a good sale is recorded, an untracked held stock with an opened entry is tracked again and time stopped, the SPAC leftover and a properly closed stock are not, the red-day brake skips stocks already held in the block log, and close_position() waits for cancels before selling. python -m pytest -q, 35 passed.
+
 ## 2026-12-26 (week 2026-W52, Dec 21 to Dec 25)
 
 **No changes. Only one trade closed this week, nothing new reaches 10 closed trades in any slice, and the market explains nearly all of the gain.**

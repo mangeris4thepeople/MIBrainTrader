@@ -40,6 +40,23 @@ def exits(api, live, sell_signals):
     for s in sell_signals:
         sellers.setdefault(s["ticker"], set()).add(s.get("person"))
     events = []
+    # Reconciler: a stock still held with no tracking (an exit that did not go through) is tracked
+    # again from its last "opened" entry, so the time stop and sale exits keep working on it.
+    # Stocks with no opened entry (the SPAC leftover) are left alone.
+    ledger = read_jsonl("trades.jsonl")
+    for sym in held:
+        if sym in meta:
+            continue
+        last_open = max((i for i, t in enumerate(ledger) if t.get("ticker") == sym and t.get("event") == "opened"),
+                        default=None)
+        last_close = max((i for i, t in enumerate(ledger) if t.get("ticker") == sym and t.get("event") == "closed"),
+                         default=-1)
+        if last_open is not None and last_open > last_close:
+            o = ledger[last_open]
+            meta[sym] = {"date": o.get("date"), "person": o.get("person"), "source": o.get("source"),
+                         "score": o.get("score"), "signal": o.get("signal"), "entry": o.get("price"),
+                         "qty": o.get("qty")}
+            log(BOT, f"RECONCILE {sym}: held but untracked, tracking again from {o.get('date')}")
     # entries are limit orders; one still unfilled after 30 minutes means the price ran away: cancel it
     for o in api.open_orders():
         if o.get("side") == "buy" and float(o.get("filled_qty") or 0) == 0 and o.get("symbol") not in held:
@@ -82,7 +99,11 @@ def exits(api, live, sell_signals):
             pnl = float(p.get("unrealized_pl") or 0)
             log(BOT, f"EXIT {sym}: {reason}, P&L ${pnl:,.2f}" + ("" if live else " (dry run)"))
             if live:
-                api.close_position(sym)
+                status = api.close_position(sym)
+                if not status or status >= 300:
+                    # the sell did not go through: keep tracking it and try again next run
+                    log(BOT, f"EXIT FAILED {sym}: sell refused (HTTP {status}), will retry next run")
+                    continue
                 meta.pop(sym)
             events.append({"event": "closed", "ticker": sym, "person": m.get("person"), "reason": reason,
                            "pnl": pnl, "date": today_str(), "entry": m.get("entry"), "dry_run": not live})
@@ -142,6 +163,8 @@ def enter(api, live, ranked, just_closed=None):
     if spy is not None and spy <= -RISK["red_day_brake_pct"]:
         log(BOT, f"red-day brake: SPY {spy:+.2%}, no new buys today")
         for sig, sc, _, _ in ranked:
+            if sig["ticker"] in held:
+                continue  # already owned: it would not have been bought anyway, so it is not a block
             blocked(sig, sc, f"red-day brake (SPY {spy:+.2%})")
         if live:
             _log_blocks(blocks)
